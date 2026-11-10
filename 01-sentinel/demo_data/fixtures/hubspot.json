@@ -1,0 +1,178 @@
+{
+  "companies": {
+    "9101": {
+      "domain": "marigoldhome.example",
+      "name": "Marigold Home Goods"
+    },
+    "9204": {
+      "domain": "ostrandercap.example",
+      "name": "Ostrander Capital"
+    },
+    "9310": {
+      "domain": "copperlinefit.example",
+      "name": "Copperline Fitness"
+    }
+  },
+  "deals": [
+    {
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "9204",
+              "type": "deal_to_company"
+            }
+          ]
+        }
+      },
+      "id": "5101",
+      "properties": {
+        "amount": "64000",
+        "closedate": "2026-12-18T17:00:00.000Z",
+        "createdate": "2026-09-15T10:00:00.000Z",
+        "dealname": "Ostrander Capital - Phase 2 data room",
+        "dealstage": "contractsent",
+        "dealtype": "newbusiness",
+        "description": "",
+        "hubspot_owner_id": "301",
+        "notes_last_contacted": "2026-10-30T10:00:00.000Z",
+        "notes_last_updated": "2026-10-30T10:00:00.000Z"
+      },
+      "propertiesWithHistory": {
+        "closedate": [
+          {
+            "timestamp": "2026-09-15T10:00:00.000Z",
+            "value": "2026-12-18T17:00:00.000Z"
+          }
+        ],
+        "dealstage": [
+          {
+            "timestamp": "2026-10-06T10:00:00.000Z",
+            "value": "contractsent"
+          },
+          {
+            "timestamp": "2026-09-15T10:00:00.000Z",
+            "value": "appointmentscheduled"
+          }
+        ]
+      }
+    },
+    {
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "9101",
+              "type": "deal_to_company"
+            }
+          ]
+        }
+      },
+      "id": "5102",
+      "properties": {
+        "amount": "27000",
+        "closedate": "2027-01-15T17:00:00.000Z",
+        "createdate": "2026-10-29T10:00:00.000Z",
+        "dealname": "Marigold - Q1 retainer extension",
+        "dealstage": "appointmentscheduled",
+        "dealtype": "existingbusiness",
+        "description": "",
+        "hubspot_owner_id": "301",
+        "notes_last_contacted": "2026-10-29T10:00:00.000Z",
+        "notes_last_updated": "2026-10-29T10:00:00.000Z"
+      },
+      "propertiesWithHistory": {
+        "closedate": [
+          {
+            "timestamp": "2026-10-29T10:00:00.000Z",
+            "value": "2027-01-15T17:00:00.000Z"
+          }
+        ],
+        "dealstage": [
+          {
+            "timestamp": "2026-10-29T10:00:00.000Z",
+            "value": "appointmentscheduled"
+          }
+        ]
+      }
+    },
+    {
+      "associations": {
+        "companies": {
+          "results": [
+            {
+              "id": "9310",
+              "type": "deal_to_company"
+            }
+          ]
+        }
+      },
+      "id": "5103",
+      "properties": {
+        "amount": "22000",
+        "closedate": "2026-10-10T17:00:00.000Z",
+        "createdate": "2026-09-20T10:00:00.000Z",
+        "dealname": "Copperline Fitness - Onboarding package",
+        "dealstage": "closedwon",
+        "dealtype": "newbusiness",
+        "description": "",
+        "hubspot_owner_id": "301",
+        "notes_last_contacted": "2026-10-10T10:00:00.000Z",
+        "notes_last_updated": "2026-10-10T10:00:00.000Z"
+      },
+      "propertiesWithHistory": {
+        "closedate": [
+          {
+            "timestamp": "2026-09-20T10:00:00.000Z",
+            "value": "2026-10-10T17:00:00.000Z"
+          }
+        ],
+        "dealstage": [
+          {
+            "timestamp": "2026-10-10T10:00:00.000Z",
+            "value": "closedwon"
+          },
+          {
+            "timestamp": "2026-09-20T10:00:00.000Z",
+            "value": "appointmentscheduled"
+          }
+        ]
+      }
+    }
+  ],
+  "engagements": [
+    {
+      "associations": {
+        "dealIds": [
+          5101
+        ]
+      },
+      "engagement": {
+        "id": 88001,
+        "timestamp": 1793354400000,
+        "type": "EMAIL"
+      }
+    }
+  ],
+  "owners": {
+    "301": "Aditya"
+  },
+  "portal_id": "7700123",
+  "stages": {
+    "appointmentscheduled": {
+      "closed": false,
+      "label": "Discovery",
+      "won": false
+    },
+    "closedwon": {
+      "closed": true,
+      "label": "Closed won",
+      "won": true
+    },
+    "contractsent": {
+      "closed": false,
+      "label": "Contract sent",
+      "won": false
+    }
+  }
+}

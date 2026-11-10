@@ -1,0 +1,3 @@
+client,id,key,title,status,type,due,assignee,estimate,sprint,sprint_end,blocked,updated,url,description
+Example Client Co,t1,EXC-12,Homepage redesign,In Progress,task,2026-11-14,Sam,3,Sprint 4,2026-11-14,no,2026-11-05,,
+Example Client Co,inv-101,INV-101,Invoice INV-101 for October,Overdue,invoice,2026-10-31,,,,,no,2026-10-31,,

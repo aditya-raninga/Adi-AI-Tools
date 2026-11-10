@@ -1,0 +1,200 @@
+{
+  "accounts": [
+    {
+      "Id": "001KES0000000001",
+      "Name": "Kestrel Logistics",
+      "Website": "kestrel-logistics.example"
+    },
+    {
+      "Id": "001HAR0000000002",
+      "Name": "Harbor & Pine Dental Group",
+      "Website": "harborpine.example"
+    },
+    {
+      "Id": "001JUN0000000003",
+      "Name": "Juniper Lane Realty",
+      "Website": "juniperlane.example"
+    },
+    {
+      "Id": "001PAL0000000004",
+      "Name": "Pallas Insurance",
+      "Website": "pallasins.example"
+    }
+  ],
+  "cases": [
+    {
+      "Account": {
+        "Name": "Harbor & Pine Dental Group"
+      },
+      "AccountId": "001HAR0000000002",
+      "CaseNumber": "00001042",
+      "CreatedDate": "2026-10-27T15:10:00.000+0000",
+      "Description": "Patients report the booking form sometimes fails after the date picker step.",
+      "Id": "500HAR0000000001",
+      "IsClosed": false,
+      "LastModifiedDate": "2026-11-02T10:00:00.000+0000",
+      "Owner": {
+        "Name": "Priya Shah"
+      },
+      "Priority": "High",
+      "Status": "Working",
+      "Subject": "Online booking form drops appointment requests"
+    },
+    {
+      "Account": {
+        "Name": "Juniper Lane Realty"
+      },
+      "AccountId": "001JUN0000000003",
+      "CaseNumber": "00001039",
+      "CreatedDate": "2026-10-12T09:00:00.000+0000",
+      "Description": "",
+      "Id": "500JUN0000000002",
+      "IsClosed": true,
+      "LastModifiedDate": "2026-10-14T09:00:00.000+0000",
+      "Owner": {
+        "Name": "Tom Ellery"
+      },
+      "Priority": "Medium",
+      "Status": "Closed",
+      "Subject": "Listing photos not loading"
+    }
+  ],
+  "history": [
+    {
+      "CreatedDate": "2026-09-25T10:00:00.000+0000",
+      "Field": "StageName",
+      "NewValue": "Proposal/Price Quote",
+      "OldValue": "Qualification",
+      "OpportunityId": "006PAL0000000001"
+    },
+    {
+      "CreatedDate": "2026-10-09T10:00:00.000+0000",
+      "Field": "CloseDate",
+      "NewValue": "2026-10-31",
+      "OldValue": "2026-10-15",
+      "OpportunityId": "006PAL0000000001"
+    },
+    {
+      "CreatedDate": "2026-10-28T10:00:00.000+0000",
+      "Field": "CloseDate",
+      "NewValue": "2026-11-20",
+      "OldValue": "2026-10-31",
+      "OpportunityId": "006PAL0000000001"
+    },
+    {
+      "CreatedDate": "2026-10-05T10:00:00.000+0000",
+      "Field": "StageName",
+      "NewValue": "Negotiation/Review",
+      "OldValue": "Proposal/Price Quote",
+      "OpportunityId": "006KES0000000002"
+    },
+    {
+      "CreatedDate": "2026-11-02T10:00:00.000+0000",
+      "Field": "StageName",
+      "NewValue": "Qualification",
+      "OldValue": "",
+      "OpportunityId": "006JUN0000000003"
+    }
+  ],
+  "instance_url": "https://brightwork-demo.my.salesforce.example",
+  "opportunities": [
+    {
+      "Account": {
+        "Name": "Pallas Insurance"
+      },
+      "AccountId": "001PAL0000000004",
+      "Amount": 96000,
+      "CloseDate": "2026-11-20",
+      "CreatedDate": "2026-09-02T10:00:00.000+0000",
+      "Description": "12-month retainer. Procurement is reviewing payment terms.",
+      "Id": "006PAL0000000001",
+      "IsClosed": false,
+      "IsWon": false,
+      "LastActivityDate": "2026-10-27",
+      "Name": "Pallas Insurance - Agency retainer",
+      "Owner": {
+        "Name": "Aditya"
+      },
+      "StageName": "Proposal/Price Quote",
+      "Type": "New Business"
+    },
+    {
+      "Account": {
+        "Name": "Kestrel Logistics"
+      },
+      "AccountId": "001KES0000000001",
+      "Amount": 216000,
+      "CloseDate": "2026-12-01",
+      "CreatedDate": "2026-09-01T10:00:00.000+0000",
+      "Description": "Annual renewal of the logistics platform retainer.",
+      "Id": "006KES0000000002",
+      "IsClosed": false,
+      "IsWon": false,
+      "LastActivityDate": "2026-10-20",
+      "Name": "Kestrel Logistics - 2027 renewal",
+      "Owner": {
+        "Name": "Aditya"
+      },
+      "StageName": "Negotiation/Review",
+      "Type": "Renewal"
+    },
+    {
+      "Account": {
+        "Name": "Juniper Lane Realty"
+      },
+      "AccountId": "001JUN0000000003",
+      "Amount": 18000,
+      "CloseDate": "2026-12-15",
+      "CreatedDate": "2026-11-02T10:00:00.000+0000",
+      "Description": "",
+      "Id": "006JUN0000000003",
+      "IsClosed": false,
+      "IsWon": false,
+      "LastActivityDate": "2026-11-06",
+      "Name": "Juniper Lane - SEO add-on",
+      "Owner": {
+        "Name": "Tom Ellery"
+      },
+      "StageName": "Qualification",
+      "Type": "New Business"
+    },
+    {
+      "Account": {
+        "Name": "Harbor & Pine Dental Group"
+      },
+      "AccountId": "001HAR0000000002",
+      "Amount": 30000,
+      "CloseDate": "2026-09-30",
+      "CreatedDate": "2026-08-01T10:00:00.000+0000",
+      "Description": "",
+      "Id": "006HAR0000000004",
+      "IsClosed": true,
+      "IsWon": true,
+      "LastActivityDate": "2026-09-30",
+      "Name": "Harbor & Pine - Website care plan",
+      "Owner": {
+        "Name": "Priya Shah"
+      },
+      "StageName": "Closed Won",
+      "Type": "New Business"
+    }
+  ],
+  "tasks": [
+    {
+      "ActivityDate": "2026-10-27",
+      "CreatedDate": "2026-10-27T15:00:00.000+0000",
+      "Id": "00TPAL1",
+      "Status": "Completed",
+      "Subject": "Call with Hannah: procurement questions",
+      "WhatId": "006PAL0000000001"
+    },
+    {
+      "ActivityDate": "2026-11-06",
+      "CreatedDate": "2026-11-06T11:00:00.000+0000",
+      "Id": "00TJUN1",
+      "Status": "Completed",
+      "Subject": "Email Kate: SEO add-on",
+      "WhatId": "006JUN0000000003"
+    }
+  ]
+}

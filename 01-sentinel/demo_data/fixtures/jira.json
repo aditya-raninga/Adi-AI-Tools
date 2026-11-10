@@ -1,0 +1,1011 @@
+{
+  "issues": [
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Sam Okafor"
+        },
+        "created": "2026-09-10T10:00:00.000+0000",
+        "customfield_10016": 5,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-10-01",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "KES"
+        },
+        "status": {
+          "name": "Done",
+          "statusCategory": {
+            "key": "done"
+          }
+        },
+        "summary": "Tracking page v1",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-01T16:00:00.000+0000"
+      },
+      "id": "20000",
+      "key": "KES-138"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Lena Fischer"
+        },
+        "created": "2026-09-15T10:00:00.000+0000",
+        "customfield_10016": 3,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-10-08",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "KES"
+        },
+        "status": {
+          "name": "Done",
+          "statusCategory": {
+            "key": "done"
+          }
+        },
+        "summary": "Exceptions view",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-08T12:00:00.000+0000"
+      },
+      "id": "20001",
+      "key": "KES-139"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Sam Okafor"
+        },
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": 5,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-11T17:00:00.000Z",
+            "id": 14,
+            "name": "KES Sprint 14",
+            "startDate": "2026-10-29T09:00:00.000Z",
+            "state": "active"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-11-02",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "KES"
+        },
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "key": "indeterminate"
+          }
+        },
+        "summary": "Carrier API rate-limit handling",
+        "timeoriginalestimate": null,
+        "updated": "2026-11-06T15:30:00.000+0000"
+      },
+      "id": "20002",
+      "key": "KES-141"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Sam Okafor"
+        },
+        "created": "2026-10-22T10:00:00.000+0000",
+        "customfield_10016": 3,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-11T17:00:00.000Z",
+            "id": 14,
+            "name": "KES Sprint 14",
+            "startDate": "2026-10-29T09:00:00.000Z",
+            "state": "active"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-11-05",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "KES"
+        },
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "key": "indeterminate"
+          }
+        },
+        "summary": "Retry queue for failed label requests",
+        "timeoriginalestimate": null,
+        "updated": "2026-11-05T11:00:00.000+0000"
+      },
+      "id": "20003",
+      "key": "KES-144"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Lena Fischer"
+        },
+        "created": "2026-10-23T10:00:00.000+0000",
+        "customfield_10016": 2,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-11T17:00:00.000Z",
+            "id": 14,
+            "name": "KES Sprint 14",
+            "startDate": "2026-10-29T09:00:00.000Z",
+            "state": "active"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-11-06",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "KES"
+        },
+        "status": {
+          "name": "In Review",
+          "statusCategory": {
+            "key": "indeterminate"
+          }
+        },
+        "summary": "Ops dashboard: delayed shipments widget",
+        "timeoriginalestimate": null,
+        "updated": "2026-11-07T09:00:00.000+0000"
+      },
+      "id": "20004",
+      "key": "KES-147"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Sam Okafor"
+        },
+        "created": "2026-10-29T10:00:00.000+0000",
+        "customfield_10016": 3,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-11T17:00:00.000Z",
+            "id": 14,
+            "name": "KES Sprint 14",
+            "startDate": "2026-10-29T09:00:00.000Z",
+            "state": "active"
+          }
+        ],
+        "customfield_10021": [
+          {
+            "value": "Impediment"
+          }
+        ],
+        "description": {
+          "content": [
+            {
+              "content": [
+                {
+                  "text": "Waiting on production API keys from Kestrel IT. Requested on 29 Oct and again on 4 Nov.",
+                  "type": "text"
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "type": "doc",
+          "version": 1
+        },
+        "duedate": "2026-11-09",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "KES"
+        },
+        "status": {
+          "name": "Blocked",
+          "statusCategory": {
+            "key": "indeterminate"
+          }
+        },
+        "summary": "Switch to the carrier production API",
+        "timeoriginalestimate": null,
+        "updated": "2026-11-04T10:00:00.000+0000"
+      },
+      "id": "20005",
+      "key": "KES-149"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Sam Okafor"
+        },
+        "created": "2026-10-29T10:00:00.000+0000",
+        "customfield_10016": 2,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-11T17:00:00.000Z",
+            "id": 14,
+            "name": "KES Sprint 14",
+            "startDate": "2026-10-29T09:00:00.000Z",
+            "state": "active"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-11-12",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "KES"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Load test the carrier sync",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-29T10:00:00.000+0000"
+      },
+      "id": "20006",
+      "key": "KES-150"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Priya Shah"
+        },
+        "created": "2026-10-29T10:00:00.000+0000",
+        "customfield_10016": 1,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-11T17:00:00.000Z",
+            "id": 14,
+            "name": "KES Sprint 14",
+            "startDate": "2026-10-29T09:00:00.000Z",
+            "state": "active"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "KES"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Runbook for manual label fallback",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-29T10:00:00.000+0000"
+      },
+      "id": "20007",
+      "key": "KES-151"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Tom Ellery"
+        },
+        "created": "2026-11-02T10:00:00.000+0000",
+        "customfield_10016": 3,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-14T17:00:00.000Z",
+            "id": 9,
+            "name": "BLU Sprint 9",
+            "startDate": "2026-11-03T09:00:00.000Z",
+            "state": "active"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-11-13",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "BLU"
+        },
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "key": "indeterminate"
+          }
+        },
+        "summary": "Churn model: weekly refresh job",
+        "timeoriginalestimate": null,
+        "updated": "2026-11-09T10:00:00.000+0000"
+      },
+      "id": "20008",
+      "key": "BLU-88"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Tom Ellery"
+        },
+        "created": "2026-11-02T10:00:00.000+0000",
+        "customfield_10016": 2,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-14T17:00:00.000Z",
+            "id": 9,
+            "name": "BLU Sprint 9",
+            "startDate": "2026-11-03T09:00:00.000Z",
+            "state": "active"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-11-14",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "BLU"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Board pack dashboard",
+        "timeoriginalestimate": null,
+        "updated": "2026-11-03T10:00:00.000+0000"
+      },
+      "id": "20009",
+      "key": "BLU-89"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Tom Ellery"
+        },
+        "created": "2026-11-02T10:00:00.000+0000",
+        "customfield_10016": 1,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-14T17:00:00.000Z",
+            "id": 9,
+            "name": "BLU Sprint 9",
+            "startDate": "2026-11-03T09:00:00.000Z",
+            "state": "active"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-11-06",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "BLU"
+        },
+        "status": {
+          "name": "Done",
+          "statusCategory": {
+            "key": "done"
+          }
+        },
+        "summary": "Data dictionary update",
+        "timeoriginalestimate": null,
+        "updated": "2026-11-06T10:00:00.000+0000"
+      },
+      "id": "20010",
+      "key": "BLU-90"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Lena Fischer"
+        },
+        "created": "2026-10-12T10:00:00.000+0000",
+        "customfield_10016": 5,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-10-30",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "TAL"
+        },
+        "status": {
+          "name": "Done",
+          "statusCategory": {
+            "key": "done"
+          }
+        },
+        "summary": "Landing pages batch 2",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-30T10:00:00.000+0000"
+      },
+      "id": "20011",
+      "key": "TAL-31"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Lena Fischer"
+        },
+        "created": "2026-11-05T10:00:00.000+0000",
+        "customfield_10016": 3,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-11-20",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "TAL"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "CR-7 analytics events",
+        "timeoriginalestimate": null,
+        "updated": "2026-11-05T10:00:00.000+0000"
+      },
+      "id": "20012",
+      "key": "TAL-34"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Lena Fischer"
+        },
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": 5,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": "2026-11-14",
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "MAR"
+        },
+        "status": {
+          "name": "In Progress",
+          "statusCategory": {
+            "key": "indeterminate"
+          }
+        },
+        "summary": "Spring catalogue page templates",
+        "timeoriginalestimate": null,
+        "updated": "2026-11-06T10:00:00.000+0000"
+      },
+      "id": "20013",
+      "key": "MAR-22"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-25T17:00:00.000Z",
+            "id": 1,
+            "name": "COP Sprint 1",
+            "startDate": "2026-11-12T09:00:00.000Z",
+            "state": "future"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Member sign-up flow",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20014",
+      "key": "COP-1"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-25T17:00:00.000Z",
+            "id": 1,
+            "name": "COP Sprint 1",
+            "startDate": "2026-11-12T09:00:00.000Z",
+            "state": "future"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Class timetable page",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20015",
+      "key": "COP-2"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-25T17:00:00.000Z",
+            "id": 1,
+            "name": "COP Sprint 1",
+            "startDate": "2026-11-12T09:00:00.000Z",
+            "state": "future"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Trainer profiles",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20016",
+      "key": "COP-3"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-25T17:00:00.000Z",
+            "id": 1,
+            "name": "COP Sprint 1",
+            "startDate": "2026-11-12T09:00:00.000Z",
+            "state": "future"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Studio location finder",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20017",
+      "key": "COP-4"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-25T17:00:00.000Z",
+            "id": 1,
+            "name": "COP Sprint 1",
+            "startDate": "2026-11-12T09:00:00.000Z",
+            "state": "future"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Membership pricing page",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20018",
+      "key": "COP-5"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": [
+          {
+            "endDate": "2026-11-25T17:00:00.000Z",
+            "id": 1,
+            "name": "COP Sprint 1",
+            "startDate": "2026-11-12T09:00:00.000Z",
+            "state": "future"
+          }
+        ],
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Payment provider integration",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20019",
+      "key": "COP-6"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Welcome email series",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20020",
+      "key": "COP-7"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Referral programme page",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20021",
+      "key": "COP-8"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Class booking reminders",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20022",
+      "key": "COP-9"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Corporate wellness landing page",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20023",
+      "key": "COP-10"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Blog templates",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20024",
+      "key": "COP-11"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Analytics events plan",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20025",
+      "key": "COP-12"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Accessibility review",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20026",
+      "key": "COP-13"
+    },
+    {
+      "fields": {
+        "assignee": null,
+        "created": "2026-10-20T10:00:00.000+0000",
+        "customfield_10016": null,
+        "customfield_10020": null,
+        "customfield_10021": null,
+        "description": null,
+        "duedate": null,
+        "issuelinks": [],
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [],
+        "project": {
+          "key": "COP"
+        },
+        "status": {
+          "name": "To Do",
+          "statusCategory": {
+            "key": "new"
+          }
+        },
+        "summary": "Content migration",
+        "timeoriginalestimate": null,
+        "updated": "2026-10-20T10:00:00.000+0000"
+      },
+      "id": "20027",
+      "key": "COP-14"
+    }
+  ],
+  "site": "brightwork-demo.atlassian.example"
+}

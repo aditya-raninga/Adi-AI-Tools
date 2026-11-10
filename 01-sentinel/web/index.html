@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>Sentinel</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<!-- Icon sprite: referenced from app.js with <use href="#i-name">. -->
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5ee7ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#5ee7ff" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6 8.5-6"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M4 7a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2v-3a2 2 0 0 0 0-4z"/><path d="M10 9h4M10 15h4"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.2 9.5 4.25 4.25 0 0 0 7 18z"/></symbol>
+  <symbol id="i-hub" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="4" r="1.6"/><circle cx="19" cy="16" r="1.6"/><circle cx="5" cy="16" r="1.6"/><path d="M12 5.6V9M17.6 15.2l-3-1.7M6.4 15.2l3-1.7"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9L20 16M20 20v-4h-4"/></symbol>
+  <symbol id="i-report" viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M9 16v-3M12 16V9M15 16v-5"/></symbol>
+  <symbol id="i-speaker" viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.7.3-1 .9-1 1.6v.6M12 17h.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z"/><path d="M11.5 13.5L20 4"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h.01"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="app" id="app">
+  <header class="hud" id="hud">
+    <div class="hud-brand">
+      <div class="radar" aria-hidden="true">
+        <svg viewBox="0 0 100 100" class="radar-svg">
+          <circle class="r-ring r-outer" cx="50" cy="50" r="46"/>
+          <g class="r-ticks"><circle cx="50" cy="50" r="42" class="r-dash"/></g>
+          <circle class="r-ring" cx="50" cy="50" r="31"/>
+          <circle class="r-ring" cx="50" cy="50" r="16"/>
+          <path class="r-cross" d="M50 6v88M6 50h88"/>
+          <g class="r-sweep"><path d="M50 50L50 8A42 42 0 0 1 86.4 29z" fill="url(#g-sweep)"/><path class="r-beam" d="M50 50L86.4 29"/></g>
+          <circle class="r-blip b1" cx="68" cy="36" r="2.6"/>
+          <circle class="r-blip b2" cx="34" cy="62" r="2.2"/>
+          <circle class="r-blip b3 warm" cx="61" cy="70" r="2.6"/>
+          <circle class="r-core" cx="50" cy="50" r="2.4"/>
+        </svg>
+      </div>
+      <div class="hud-title">
+        <div class="wordmark">SENTINEL<span class="wordmark-sub">client command centre</span></div>
+        <p class="greeting" id="greeting"><span class="sr-only" id="greeting-full"></span><span class="typed" id="greeting-typed" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span></p>
+      </div>
+    </div>
+    <div class="hud-right">
+      <div class="clock" aria-label="Current time"><span class="clock-time num" id="clock-time">--:--:--</span><span class="clock-date" id="clock-date"></span></div>
+      <div class="pills" id="pills"></div>
+      <nav class="hud-actions" aria-label="Main actions">
+        <button class="btn ghost" id="btn-systems" type="button" title="Systems"><svg class="ic"><use href="#i-grid"/></svg><span class="lbl">Systems</span></button>
+        <button class="btn ghost cc-only" id="btn-reports" type="button" title="Reports"><svg class="ic"><use href="#i-report"/></svg><span class="lbl">Reports</span></button>
+        <button class="btn ghost cc-only" id="btn-speak" type="button" hidden title="Read briefing aloud"><svg class="ic"><use href="#i-speaker"/></svg><span class="lbl">Read aloud</span></button>
+        <button class="btn primary cc-only" id="btn-refresh" type="button" title="Refresh (r)"><svg class="ic"><use href="#i-refresh"/></svg><span class="lbl">Refresh</span></button>
+        <button class="btn icon-only" id="btn-help" type="button" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts"><svg class="ic"><use href="#i-help"/></svg></button>
+      </nav>
+    </div>
+    <div class="hud-line" aria-hidden="true"></div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="banner-slot" id="global-banner" role="alert"></div>
+
+    <!-- Boot / fatal screen -->
+    <section class="screen" id="screen-boot">
+      <div class="boot">
+        <div class="boot-scan" aria-hidden="true"></div>
+        <p class="boot-text" id="boot-text" role="status">Establishing a secure local session…</p>
+      </div>
+    </section>
+
+    <!-- Screen 1: Connect -->
+    <section class="screen" id="screen-connect" hidden aria-labelledby="connect-title">
+      <div class="connect-head">
+        <div>
+          <p class="eyebrow">Systems</p>
+          <h1 id="connect-title">Connect what you already use</h1>
+          <p class="lede">Sentinel only <strong>reads</strong>. It never sends, posts, changes or deletes anything. Secrets are stored on this computer and are never shown again.</p>
+        </div>
+        <div class="connect-cta" id="connect-cta"></div>
+      </div>
+      <div class="connect-note" id="connect-note"></div>
+      <div class="connect-grid" id="connect-grid"></div>
+    </section>
+
+    <!-- Screen 2: Command centre -->
+    <section class="screen" id="screen-command" hidden aria-label="Command centre">
+      <div class="kpis" id="kpis" aria-label="Today at a glance"></div>
+      <div class="cc-grid">
+        <section class="panel steps" aria-labelledby="steps-title">
+          <div class="panel-head">
+            <h2 id="steps-title"><span class="idx num">01</span>Next steps</h2>
+            <span class="panel-meta" id="steps-meta"></span>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Filter by category" id="tabs"></div>
+          <div class="filter-row" id="filter-row"></div>
+          <div class="summary" id="summary"></div>
+          <div class="steps-body" id="steps-body" aria-live="polite"></div>
+        </section>
+        <div class="side">
+          <section class="panel pulse" aria-labelledby="pulse-title">
+            <div class="panel-head">
+              <h2 id="pulse-title"><span class="idx num">02</span>Client pulse</h2>
+              <span class="panel-meta">click to filter</span>
+            </div>
+            <div id="pulse-body"></div>
+          </section>
+          <section class="panel systems" aria-labelledby="systems-title">
+            <div class="panel-head">
+              <h2 id="systems-title"><span class="idx num">03</span>Systems</h2>
+              <button class="link-btn" type="button" id="btn-manage">Manage</button>
+            </div>
+            <div id="systems-body"></div>
+          </section>
+          <section class="panel ask" aria-labelledby="ask-title">
+            <div class="panel-head">
+              <h2 id="ask-title"><span class="idx num">04</span>Ask Sentinel</h2>
+              <span class="panel-meta"><kbd>/</kbd> to focus</span>
+            </div>
+            <div class="ask-log" id="ask-log" aria-live="polite"></div>
+            <form class="ask-form" id="ask-form" autocomplete="off">
+              <label class="sr-only" for="ask-input">Ask a question about your clients</label>
+              <input id="ask-input" type="text" maxlength="500" placeholder="e.g. Why is Kestrel at Red?">
+              <button class="btn primary icon-only" type="submit" aria-label="Ask"><svg class="ic"><use href="#i-send"/></svg></button>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- Reports drawer -->
+<div class="scrim" id="drawer-scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+  <div class="drawer-head">
+    <h2 id="drawer-title"><span class="idx num">05</span>Reports</h2>
+    <button class="btn icon-only ghost" type="button" id="drawer-close" aria-label="Close reports"><svg class="ic"><use href="#i-x"/></svg></button>
+  </div>
+  <p class="drawer-lede">Print-ready HTML (use your browser's Print to save a PDF), plus Markdown and a CSV of actions.</p>
+  <div class="gen-list" id="gen-list"></div>
+  <h3 class="sub-h">Previous reports</h3>
+  <div id="report-list"></div>
+</aside>
+
+<!-- Shortcut help -->
+<div class="overlay" id="help" role="dialog" aria-modal="true" aria-labelledby="help-title" hidden>
+  <div class="help-card panel">
+    <div class="panel-head">
+      <h2 id="help-title">Keyboard shortcuts</h2>
+      <button class="btn icon-only ghost" type="button" id="help-close" aria-label="Close shortcuts"><svg class="ic"><use href="#i-x"/></svg></button>
+    </div>
+    <dl class="keys">
+      <div><dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Move down / up the next steps</dd></div>
+      <div><dt><kbd>Enter</kbd></dt><dd>Expand or collapse the selected step</dd></div>
+      <div><dt><kbd>d</kbd></dt><dd>Mark done</dd></div>
+      <div><dt><kbd>s</kbd></dt><dd>Snooze</dd></div>
+      <div><dt><kbd>x</kbd></dt><dd>Not relevant</dd></div>
+      <div><dt><kbd>/</kbd></dt><dd>Focus Ask Sentinel</dd></div>
+      <div><dt><kbd>r</kbd></dt><dd>Refresh all systems</dd></div>
+      <div><dt><kbd>?</kbd></dt><dd>Show this help</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>Close panels, leave a text box</dd></div>
+    </dl>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

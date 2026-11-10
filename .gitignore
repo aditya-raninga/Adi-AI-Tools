@@ -1,0 +1,17 @@
+# Secrets and personal data: never commit these
+.env
+**/settings.ini
+**/my_data/
+**/output/
+**/google_credentials.json
+**/google_token.json
+**/accounting_token.json
+**/microsoft_token.json
+**/salesforce_token.json
+
+# Python and system files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

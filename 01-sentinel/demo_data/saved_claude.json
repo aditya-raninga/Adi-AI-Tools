@@ -1,0 +1,286 @@
+{
+  "ask": [
+    {
+      "answer": {
+        "answer": "Kestrel is your most at-risk client. Raj Patel says the carrier integration has missed two dates and calls it unacceptable; he is bringing in his COO and has tied the renewal to a firm plan [EM-a2ebb1c1]. He chased you for the recovery plan on Slack on 6 November [SL-725ea17c]. The switch to the production API is blocked on keys from Kestrel IT [JI-23ecac8e], and the $216,000 renewal closes on 1 December [SF-200388e3].",
+        "citations": [
+          "EM-a2ebb1c1",
+          "SL-725ea17c",
+          "JI-23ecac8e",
+          "SF-200388e3"
+        ]
+      },
+      "keywords": [
+        "kestrel"
+      ],
+      "question": "What's going on with Kestrel?"
+    },
+    {
+      "answer": {
+        "answer": "The $96,000 Pallas retainer is in Proposal/Price Quote with a close date of 2026-11-20, after two pushes [SF-c9b2f69a]. Hannah Reyes said procurement has questions about payment terms [EM-660ce0c7], and you offered a call the same day [EM-481fa3fb].",
+        "citations": [
+          "SF-c9b2f69a",
+          "EM-660ce0c7",
+          "EM-481fa3fb"
+        ]
+      },
+      "keywords": [
+        "pallas"
+      ],
+      "question": "Where are we with Pallas Insurance?"
+    },
+    {
+      "answer": {
+        "answer": "One: Marigold's INV-2291 for the October retainer, due 2026-10-24 [FD-45c730b7]. Dana says it will be paid at the end of the month [EM-ef1356d3].",
+        "citations": [
+          "FD-45c730b7",
+          "EM-ef1356d3"
+        ]
+      },
+      "keywords": [
+        "invoice"
+      ],
+      "question": "Which invoices are overdue?"
+    },
+    {
+      "answer": {
+        "answer": "Graham Tallis says the extra landing pages were not what was agreed in the SOW and he is frustrated about being billed for them [SL-bbd3bf2d]. Separately, he wants a breakdown of the 18 hours on CR-7 before he signs [EM-cb3ad988].",
+        "citations": [
+          "SL-bbd3bf2d",
+          "EM-cb3ad988"
+        ]
+      },
+      "keywords": [
+        "tallis"
+      ],
+      "question": "Why is Tallis & Reed unhappy?"
+    }
+  ],
+  "briefing": {
+    "actions": [
+      {
+        "candidate_id": "a-f72049bf4b",
+        "category": "client",
+        "client": "Kestrel Logistics",
+        "draft": "Hi Raj,\n\nYou're right, and I'm sorry: the carrier integration has missed two dates and your team has carried the cost. Here is the recovery plan, with an owner and a date for each step:\n\n1. Rate-limit handling (KES-141)\n2. Retry queue for failed labels (KES-144)\n3. Switch to the production API (KES-149), which needs the production API keys from Kestrel IT\n\nCould you help us get those keys today? I'll walk you and your COO through the plan before the review on Thursday 12 November.\n\nAditya",
+        "est_minutes": 30,
+        "evidence_ids": [
+          "EM-a2ebb1c1",
+          "SL-725ea17c",
+          "JI-ea7d5623",
+          "JI-06ffde42",
+          "JI-d5183122"
+        ],
+        "quote": "Frankly this is unacceptable.",
+        "title": "Send Raj Patel a dated recovery plan for the carrier integration",
+        "why": "Raj called the delays unacceptable, is bringing in his COO on 12 November and has tied the renewal to a firm plan."
+      },
+      {
+        "candidate_id": "a-d8268c3005",
+        "category": "sales",
+        "client": "Kestrel Logistics",
+        "draft": "Renewal plan: deliver the recovery plan first, then book 30 minutes with Raj and the COO to agree the fixes and dates, and only then raise the renewal terms.",
+        "est_minutes": 30,
+        "evidence_ids": [
+          "SF-200388e3"
+        ],
+        "quote": "",
+        "title": "Protect the Kestrel renewal before the COO review",
+        "why": "The $216,000 renewal closes on 1 December and has had no logged activity since 2026-10-20."
+      },
+      {
+        "candidate_id": "a-455afe1356",
+        "category": "delivery",
+        "client": "Kestrel Logistics",
+        "draft": "Hi Raj, the last blocker on the carrier switch (KES-149) is the production API keys from Kestrel IT. Could you put us in touch with whoever can issue them today?",
+        "est_minutes": 15,
+        "evidence_ids": [
+          "JI-23ecac8e"
+        ],
+        "quote": "Waiting on production API keys from Kestrel IT.",
+        "title": "Get Kestrel IT's production API keys for KES-149",
+        "why": "KES-149 is flagged as an impediment because it is waiting on production API keys from Kestrel IT."
+      },
+      {
+        "candidate_id": "a-abadfcf7e6",
+        "category": "client",
+        "client": "Tallis & Reed LLP",
+        "draft": "Hi Graham, fair question. I'll send a breakdown of the landing-page hours against the SOW today, together with the 18 hours estimated for CR-7, and I'm happy to talk it through on a call.",
+        "est_minutes": 15,
+        "evidence_ids": [
+          "SL-bbd3bf2d",
+          "EM-cb3ad988"
+        ],
+        "quote": "I'm frustrated we're being billed for them.",
+        "title": "Walk Graham Tallis through the landing-page hours",
+        "why": "Graham says the extra landing pages were not what was agreed and asked you directly for the hours."
+      },
+      {
+        "candidate_id": "a-b436a25d7e",
+        "category": "client",
+        "client": "Marigold Home Goods",
+        "draft": "Hi Dana,\n\nThanks for the note on INV-2291, end of the month is fine. Sorry the revised Q1 proposal is late: Priya and I will send it with options that fit the reduced budget.\n\nAditya",
+        "est_minutes": 15,
+        "evidence_ids": [
+          "EM-ef1356d3",
+          "EM-2276d5e9",
+          "FD-45c730b7"
+        ],
+        "quote": "we're still waiting on the revised Q1 proposal Priya mentioned",
+        "title": "Reply to Dana about INV-2291 and the Q1 proposal",
+        "why": "Dana is still waiting on the revised Q1 proposal after a budget cut, and INV-2291 will be paid late."
+      },
+      {
+        "candidate_id": "a-ca6dea7c33",
+        "category": "sales",
+        "client": "Pallas Insurance",
+        "draft": "Hi Hannah, I'd love to help procurement close out their questions on payment terms. Would a 20-minute call this week work? It would also help to know who signs off and what date you're working towards.",
+        "est_minutes": 20,
+        "evidence_ids": [
+          "SF-c9b2f69a",
+          "EM-660ce0c7"
+        ],
+        "quote": "procurement has a few questions about payment terms",
+        "title": "Ask Hannah Reyes for a real decision date on the Pallas retainer",
+        "why": "The $96,000 retainer has slipped from 2026-10-15 to 2026-11-20 with no activity since 2026-10-27."
+      },
+      {
+        "candidate_id": "a-8b636f41f6",
+        "category": "admin",
+        "client": "Copperline Fitness",
+        "draft": "Agenda for Copperline grooming (45 min): estimate the 14 unestimated tickets, agree the Sprint 1 scope, and confirm it with Jess.",
+        "est_minutes": 45,
+        "evidence_ids": [
+          "JI-ca132f7a",
+          "JI-bda8b022",
+          "JI-fd24d081",
+          "JI-1d2e4550"
+        ],
+        "quote": "",
+        "title": "Estimate the Copperline backlog before Sprint 1",
+        "why": "COP Sprint 1 starts on 12 November and the Copperline backlog has 14 unestimated tickets."
+      }
+    ],
+    "summary": "Kestrel Logistics comes first today: Raj Patel is waiting on a recovery plan and has tied the renewal to it."
+  },
+  "briefing_trace": [
+    {
+      "error": false,
+      "input": {
+        "client": ""
+      },
+      "result": "(saved example)",
+      "tool": "candidate_actions"
+    },
+    {
+      "error": false,
+      "input": {
+        "id": "EM-a2ebb1c1"
+      },
+      "result": "(saved example)",
+      "tool": "get_item"
+    },
+    {
+      "error": false,
+      "input": {
+        "client": "Kestrel Logistics"
+      },
+      "result": "(saved example)",
+      "tool": "client_overview"
+    },
+    {
+      "error": false,
+      "input": {
+        "id": "JI-23ecac8e"
+      },
+      "result": "(saved example)",
+      "tool": "get_item"
+    },
+    {
+      "error": false,
+      "input": {
+        "query": "landing pages hours",
+        "source": ""
+      },
+      "result": "(saved example)",
+      "tool": "search"
+    }
+  ],
+  "model": "claude-sonnet-5-5",
+  "note": "Saved example of Claude's output for the no-key demo. Checked by the same validators.",
+  "sentiment": {
+    "Bluefin Analytics": {
+      "escalations": [],
+      "headline": "Bluefin is happy.",
+      "tone": 1,
+      "tone_reason": "Nora is consistently positive about the work."
+    },
+    "Copperline Fitness": {
+      "escalations": [],
+      "headline": "Copperline's onboarding is going well.",
+      "tone": 1,
+      "tone_reason": "Jess is engaged and looking forward to sprint planning."
+    },
+    "Harbor & Pine Dental Group": {
+      "escalations": [],
+      "headline": "Harbor & Pine is positive, with one open booking-form case.",
+      "tone": 1,
+      "tone_reason": "Alan thanked the team for the newsletter."
+    },
+    "Juniper Lane Realty": {
+      "escalations": [],
+      "headline": "Juniper Lane is expanding.",
+      "tone": 2,
+      "tone_reason": "Kate is happy and expanding the work."
+    },
+    "Kestrel Logistics": {
+      "escalations": [
+        {
+          "evidence_id": "EM-a2ebb1c1",
+          "quote": "Frankly this is unacceptable."
+        },
+        {
+          "evidence_id": "EM-a2ebb1c1",
+          "quote": "we will be reconsidering the renewal if we can't see a firm plan by then"
+        }
+      ],
+      "headline": "Kestrel is at risk: missed integration dates have turned into a renewal threat.",
+      "tone": -2,
+      "tone_reason": "Raj calls the delays unacceptable and ties the renewal to a recovery plan."
+    },
+    "Marigold Home Goods": {
+      "escalations": [
+        {
+          "evidence_id": "EM-ef1356d3",
+          "quote": "we're still waiting on the revised Q1 proposal Priya mentioned"
+        }
+      ],
+      "headline": "Marigold is cooling: a budget cut, a late invoice and a shoot they think is behind.",
+      "tone": -1,
+      "tone_reason": "Dana is polite but chasing a proposal and flagging a late payment and a slipping shoot."
+    },
+    "Ostrander Capital": {
+      "escalations": [],
+      "headline": "Ostrander is quiet while legal reviews.",
+      "tone": 0,
+      "tone_reason": "Only a short note that legal is reviewing."
+    },
+    "Pallas Insurance": {
+      "escalations": [],
+      "headline": "Pallas is still in procurement review.",
+      "tone": 0,
+      "tone_reason": "Hannah is neutral; procurement is still reviewing."
+    },
+    "Tallis & Reed LLP": {
+      "escalations": [
+        {
+          "evidence_id": "SL-bbd3bf2d",
+          "quote": "The extra landing pages were not what we agreed in the SOW, and I'm frustrated we're being billed for them."
+        }
+      ],
+      "headline": "Tallis & Reed is disputing scope on the extra landing pages.",
+      "tone": -1,
+      "tone_reason": "Graham disputes the billing for extra landing pages."
+    }
+  }
+}

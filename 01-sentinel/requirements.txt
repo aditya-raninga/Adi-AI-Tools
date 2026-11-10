@@ -1,0 +1,5 @@
+# Needed for live Claude (Python 3.10 or newer). The demo and the evals need nothing.
+anthropic>=1.13,<2
+# Needed only if you connect Gmail.
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.2

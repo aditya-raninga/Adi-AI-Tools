@@ -1,0 +1,2 @@
+client,id,name,stage,amount,close_date,close_date_history,last_activity,stage_since,owner,status,deal_kind,url,notes
+Example Client Co,d1,Example Client Co - Phase 2,Proposal,48000,2026-11-28,2026-10-31;2026-11-14;2026-11-28,2026-10-20,2026-10-01,Your Name,open,new,,
