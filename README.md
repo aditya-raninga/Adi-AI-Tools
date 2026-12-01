@@ -1,8 +1,19 @@
-# Adi's AI Tools for Founders, Project Directors, and Scaling Teams
+# Adi's AI Tools — 31-Day AI Agent Advent Calendar
 
-Free, practical AI tools for founders, project directors and scaling teams. Each one replaces the core of a well-known paid product with something you run on your own computer, with your own Claude API key. A new tool is added every weekday.
+Free, practical AI tools for founders, project directors and scaling teams. Each one replaces the core of a well-known paid product with something you run on your own computer, with your own Claude API key. During the 31-Day AI Agent Advent Calendar, a new tool is released every day.
 
-**1 tool released so far.**
+**Day 1 is live. 30 more tools are coming.**
+
+> ### Start with Sentinel — Tool 1 of 31
+> Sentinel turns the important signals scattered across Slack, email, Jira and your CRM into an evidence-backed list of the next steps that matter today. It runs entirely on your computer, and its demo needs no API key.
+>
+> **Try it in a minute:**
+> ```bash
+> cd 01-sentinel
+> python3 run.py --demo
+> ```
+>
+> [Open Sentinel →](01-sentinel/HOW_TO_USE.md)
 
 ## The tools
 
