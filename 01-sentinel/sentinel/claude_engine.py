@@ -37,6 +37,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
 
+from .env import ensure_private_dir, write_private_bytes
+
 # Bump when any prompt or schema changes, so cached answers from older prompts are not reused.
 PROMPT_VERSION = "2026-11-06.1"
 
@@ -158,7 +160,7 @@ class ResponseCache:
     def __init__(self, folder: Optional[Path]):
         self.folder = Path(folder) if folder else None
         if self.folder:
-            self.folder.mkdir(parents=True, exist_ok=True)
+            ensure_private_dir(self.folder)
 
     @staticmethod
     def key(model: str, system: Any, user: Any, schema: Optional[dict], effort: str, extra: str = "") -> str:
@@ -178,7 +180,7 @@ class ResponseCache:
 
     def put(self, key: str, value: dict) -> None:
         if self.folder:
-            (self.folder / f"{key}.json").write_bytes(json.dumps(value, ensure_ascii=False).encode("utf-8"))
+            write_private_bytes(self.folder / f"{key}.json", json.dumps(value, ensure_ascii=False).encode("utf-8"))
 
 
 # ----------------------------------------------------------------------------- tools for the agent loop
