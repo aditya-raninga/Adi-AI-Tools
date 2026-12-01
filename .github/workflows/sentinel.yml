@@ -1,16 +1,8 @@
-name: Sentinel checks
+name: Released tool checks
 
 on:
   push:
-    paths:
-      - '01-sentinel/**'
-      - 'run_all_evals.py'
-      - '.github/workflows/sentinel.yml'
   pull_request:
-    paths:
-      - '01-sentinel/**'
-      - 'run_all_evals.py'
-      - '.github/workflows/sentinel.yml'
 
 permissions:
   contents: read
@@ -19,14 +11,17 @@ jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.9', '3.14']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - name: Run Sentinel's offline regression suite
-        run: python3 evals/run_evals.py
-        working-directory: 01-sentinel
+          python-version: ${{ matrix.python-version }}
+      - name: Run every released tool's offline regression suite
+        run: python3 run_all_evals.py
       - name: Reject committed secrets
         run: |
-          ! git grep -nEI '(sk-ant-[A-Za-z0-9_-]{20,}|xox[baprs]-[A-Za-z0-9-]{10,}|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' -- ':!01-sentinel/evals/**'
+          ! git grep -nEI '(sk-ant-[A-Za-z0-9_-]{20,}|xox[baprs]-[A-Za-z0-9-]{10,}|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16})' -- ':!*/evals/**'
