@@ -20,7 +20,7 @@ from .config import (DEMO_DIR, FIXTURES, MODEL_PRICES, PLUGIN_DIR, TOOL_DIR, Set
                      update_ini)
 from .connectors import BY_ID, BUILTIN, files as files_conn, gmail as gmail_conn, plugins
 from .connectors.common import mark_replies
-from .env import load_env, save_secrets
+from .env import ensure_private_dir, load_env, save_secrets, write_private_bytes
 from .models import Dataset, Deal, Message, Task, iso
 from .state import ActionState
 
@@ -557,9 +557,9 @@ class Sentinel:
                              "open_loops": c["open_loops"]} for c in b["clients"]],
                 "pipeline": b["pipeline"],
                 "claude_usage": self.usage, "injection_flags": len(self.injection_flags), "agent_tool_calls": len(self.trace)}
-        self.out_dir.mkdir(parents=True, exist_ok=True)
+        ensure_private_dir(self.out_dir)
         path = self.out_dir / "latest.json"
-        path.write_bytes(json.dumps(data, indent=2, ensure_ascii=False).encode("utf-8"))
+        write_private_bytes(path, json.dumps(data, indent=2, ensure_ascii=False).encode("utf-8"))
         return path
 
 
