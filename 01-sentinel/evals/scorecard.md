@@ -1,6 +1,6 @@
 # Eval scorecard: Sentinel
 
-92/92 checks passed. Suites: connectors, detectors, engine, golden, guards, mcp, server, setup.
+94/94 checks passed. Suites: connectors, detectors, engine, golden, guards, mcp, server, setup.
 
 | Suite | Check | Result |
 |---|---|---|
@@ -26,6 +26,7 @@
 | guards | Action that is not a candidate (invented work) is caught | pass |
 | guards | Evidence belonging to another client is caught | pass |
 | guards | Fake 'already replied' claim is caught | pass |
+| guards | Unsupported blanket plan commitments are caught | pass |
 | guards | An action without evidence is caught | pass |
 | guards | Ask Sentinel: every cited id must exist | pass |
 | guards | Sentiment read: invented escalation quote is dropped; prompt is fenced | pass |
@@ -76,7 +77,8 @@
 | server | POST /api/ask matches the contract (saved answer and search) | pass |
 | server | POST /api/connect and /api/disconnect answer {ok, detail} | pass |
 | server | POST /api/refresh runs in the background and finishes | pass |
-| server | Reports: generate all three kinds, list them, open without a token | pass |
+| server | Reports: generate all three kinds, list them, and require a session token | pass |
+| server | Local reports and summary files are owner-readable only | pass |
 | server | Only files inside output/reports (and the templates) are served | pass |
 | server | Static page with CSP; placeholder when web/index.html is missing | pass |
 | server | Server stops cleanly | pass |

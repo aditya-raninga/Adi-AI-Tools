@@ -10,6 +10,7 @@ from datetime import datetime, time
 from pathlib import Path
 from typing import Dict, Optional
 
+from .env import write_private_bytes
 from .models import add_working_days, iso, parse_dt
 
 STATES = ("open", "done", "snoozed", "dismissed")
@@ -53,8 +54,5 @@ class ActionState:
             self._save()
 
     def _save(self) -> None:
-        self.path.parent.mkdir(parents=True, exist_ok=True)
-        tmp = self.path.with_suffix(".tmp")
-        tmp.write_bytes(json.dumps({"actions": self.data}, indent=2, sort_keys=True).encode("utf-8"))
-        tmp.replace(self.path)
+        write_private_bytes(self.path, json.dumps({"actions": self.data}, indent=2, sort_keys=True).encode("utf-8"))
 

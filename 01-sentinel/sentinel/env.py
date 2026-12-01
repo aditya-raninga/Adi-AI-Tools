@@ -9,6 +9,37 @@ from pathlib import Path
 from typing import Dict, Iterable
 
 
+def ensure_private_dir(path: Path) -> Path:
+    """Create a directory readable only by the current user (including if it already exists)."""
+    import os
+
+    path = Path(path)
+    path.mkdir(parents=True, exist_ok=True)
+    os.chmod(path, 0o700)
+    return path
+
+
+def write_private_bytes(path: Path, data: bytes) -> None:
+    """Atomically write local business data with owner-only permissions."""
+    import os
+    import secrets
+
+    path = Path(path)
+    ensure_private_dir(path.parent)
+    tmp = path.with_name(f".{path.name}.{secrets.token_hex(8)}.tmp")
+    try:
+        fd = os.open(str(tmp), os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        with os.fdopen(fd, "wb") as f:
+            f.write(data)
+        os.replace(tmp, path)
+        os.chmod(path, 0o600)
+    finally:
+        try:
+            tmp.unlink()
+        except FileNotFoundError:
+            pass
+
+
 def load_env(folders: Iterable[Path]) -> Dict[str, str]:
     values: Dict[str, str] = {}
     for folder in folders:

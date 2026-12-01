@@ -12,6 +12,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Dict, List
 
+from .env import ensure_private_dir, write_private_bytes
 from .models import short_day
 
 KINDS = {"daily": "Daily briefing", "weekly": "Weekly client report", "portfolio": "Portfolio report"}
@@ -70,7 +71,7 @@ def write(kind: str, app) -> Dict[str, Path]:
     b = app.briefing(include_all=False)
     now = app.local(app.now())
     folder = app.out_dir / "reports"
-    folder.mkdir(parents=True, exist_ok=True)
+    ensure_private_dir(folder)
     stem = f"sentinel-{kind}-{now:%Y-%m-%d}" + ("-demo" if app.demo else "")
     title = KINDS[kind]
     demo = "DEMO: every client, person and number is made up. " if app.demo else ""
@@ -93,15 +94,15 @@ def write(kind: str, app) -> Dict[str, Path]:
                (" Message text was sent only to the Claude API for analysis." if app.ai_mode() == "live" else " No data left this machine."))
     body.append(f"<footer>Generated {now:%Y-%m-%d %H:%M}. {_e(privacy)}</footer></main></body></html>")
     paths = {"html": folder / f"{stem}.html", "md": folder / f"{stem}.md", "csv": folder / f"{stem}.csv"}
-    paths["html"].write_bytes((head + "".join(body)).encode("utf-8"))
-    paths["md"].write_bytes(("\n".join(md) + "\n").encode("utf-8"))
+    write_private_bytes(paths["html"], (head + "".join(body)).encode("utf-8"))
+    write_private_bytes(paths["md"], ("\n".join(md) + "\n").encode("utf-8"))
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
     w.writerow(["rank", "focus", "title", "client", "category", "est_minutes", "priority", "level", "why", "also_covers", "evidence_ids", "action_id"])
     for a in b["actions"]:
         w.writerow([a["rank"], a["focus"], a["title"], a["client"], a["category"], a["est_minutes"], a["score"], a["priority"], a["why"],
                     "; ".join(a["also_covers"]), " ".join(e["id"] for e in a["evidence"]), a["id"]])
-    paths["csv"].write_bytes(buf.getvalue().encode("utf-8"))
+    write_private_bytes(paths["csv"], buf.getvalue().encode("utf-8"))
     return paths
 
 

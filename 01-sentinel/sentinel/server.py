@@ -8,7 +8,7 @@ Security:
   The page reads it from the URL fragment (#t=...), which browsers never send to servers or in Referer headers.
   The custom header also means another website cannot send these requests at all (no CORS is allowed).
 - Secrets are write-only: /api/connect accepts them; nothing ever returns them.
-- /reports/<file> serves only files directly inside output/reports (no token, so a new tab can open them).
+- /reports/<file> serves only files directly inside output/reports and requires the session token.
 - Request bodies are capped at 1 MB; errors are JSON {"error": "..."}.
 """
 from __future__ import annotations
@@ -22,7 +22,7 @@ import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Optional, Tuple
-from urllib.parse import parse_qs, unquote, urlsplit
+from urllib.parse import parse_qs, unquote, urlencode, urlsplit
 
 from . import reports
 from .config import TEMPLATES_DIR, WEB_DIR
@@ -81,6 +81,11 @@ class Handler(BaseHTTPRequestHandler):
         given = self.headers.get("X-Sentinel-Token") or ""
         return hmac.compare_digest(given.encode("utf-8"), self.server.token.encode("utf-8"))  # type: ignore[attr-defined]
 
+    def _report_token_ok(self, query: dict) -> bool:
+        """Reports contain client data, so a direct browser navigation needs the session token too."""
+        given = (query.get("t") or [""])[0]
+        return hmac.compare_digest(given.encode("utf-8"), self.server.token.encode("utf-8"))  # type: ignore[attr-defined]
+
     def _body(self) -> Tuple[Optional[dict], str]:
         try:
             n = int(self.headers.get("Content-Length") or 0)
@@ -134,6 +139,8 @@ class Handler(BaseHTTPRequestHandler):
             if path in STATIC:
                 return self._static(STATIC[path])
             if path.startswith("/reports/"):
+                if not self._report_token_ok(parse_qs(url.query)):
+                    return self._error(401, "missing or wrong session token")
                 return self._file(self.app.out_dir / "reports", unquote(path[len("/reports/"):]), REPORT_CSP)
             if path.startswith("/templates/"):
                 return self._file(TEMPLATES_DIR, unquote(path[len("/templates/"):]), REPORT_CSP, download=True)
@@ -200,8 +207,8 @@ class Handler(BaseHTTPRequestHandler):
             items = []
             for r in reports.list_reports(app.out_dir / "reports"):
                 stem = r["file"][:-5]
-                fmt = {k: f"/reports/{stem}.{k}" for k in ("html", "md", "csv") if (app.out_dir / "reports" / f"{stem}.{k}").is_file()}
-                items.append({"kind": r["kind"], "title": r["title"], "path": f"output/reports/{r['file']}", "url": f"/reports/{r['file']}",
+                fmt = {k: self._report_url(f"{stem}.{k}") for k in ("html", "md", "csv") if (app.out_dir / "reports" / f"{stem}.{k}").is_file()}
+                items.append({"kind": r["kind"], "title": r["title"], "path": f"output/reports/{r['file']}", "url": self._report_url(r["file"]),
                               "created": r["created"], "formats": fmt})
             return self._json(200, {"reports": items})
         if route == ("POST", "reports", 2):
@@ -211,9 +218,12 @@ class Handler(BaseHTTPRequestHandler):
             if not app.ready:
                 app.refresh()
             paths = reports.write(kind, app)
-            fmt = {k: f"/reports/{p.name}" for k, p in paths.items()}
+            fmt = {k: self._report_url(p.name) for k, p in paths.items()}
             return self._json(200, {"ok": True, "url": fmt["html"], "formats": fmt})
         return self._error(404, "unknown API endpoint")
+
+    def _report_url(self, name: str) -> str:
+        return f"/reports/{name}?{urlencode({'t': self.server.token})}"  # type: ignore[attr-defined]
 
 
 class SentinelServer(ThreadingHTTPServer):

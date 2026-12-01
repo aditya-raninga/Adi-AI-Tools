@@ -24,6 +24,7 @@ from typing import Dict, List, Optional, Tuple
 
 from .claude_engine import PROMPT_VERSION, CallRecord, Engine, Tool, system_blocks, untrusted
 from .detect import CATEGORIES, Health
+from .env import ensure_private_dir, write_private_bytes
 from .models import Dataset, Evidence, iso, short_day
 from .rank import Ranked
 
@@ -34,6 +35,10 @@ _DATE_RE = re.compile(r"\b(\d{4})-(\d{2})-(\d{2})\b|\b(\d{1,2}) (jan|feb|mar|apr
 _NUM_RE = re.compile(r"(?<![\w-])\$?\d[\d,]*(?:\.\d+)?(?![\w-])")
 DONE_CLAIM = re.compile(r"\b(already (been )?(done|replied|sent|resolved|fixed|handled|answered|closed|paid|sorted)|"
                         r"(has|have) been (resolved|handled|answered|paid|sorted)|no (action|reply|response) (is )?needed)\b", re.I)
+UNSUPPORTED_COMPLETENESS_CLAIM = re.compile(
+    r"\b(?:with|has|have|including)\s+(?:an?\s+)?(?:owner|date|deadline)\s+and\s+(?:an?\s+)?(?:owner|date|deadline)\s+for\s+(?:each|every|all)\s+(?:step|task|item)s?\b",
+    re.I,
+)
 
 BRIEFING_SYSTEM = """You are Sentinel, a chief-of-staff for a consultant at an agency who juggles many clients. Your job is the opposite of more information: one short ranked list of next steps for today.
 
@@ -47,6 +52,7 @@ Rules:
 - evidence_ids: the ids of the evidence the action rests on (at least one), all for that client.
 - quote: the most telling sentence from one cited evidence item, copied word for word (at most 30 words), or "" if none helps.
 - draft: a short, ready-to-send reply, message or agenda the person can copy. Plain, warm, specific. No placeholders for facts you do not have.
+- Do not promise a complete plan, owner, date, deadline, approval or outcome unless you state the supporting specifics in the draft and they are in the evidence.
 - Use only numbers and dates that appear in the evidence or the candidate list.
 - Never say something is already done, replied to or resolved unless the evidence says so.
 - summary: one sentence for the whole day, naming the most important client.
@@ -318,6 +324,9 @@ def briefing_problems(raw: dict, ctx: Context) -> List[str]:
             claim = DONE_CLAIM.search(text)
             if claim and claim.group(0).lower() not in cited.lower():
                 out.append(f'{where} {part}: says "{claim.group(0)}", but no evidence shows that. Do not claim work is done.')
+            completeness = UNSUPPORTED_COMPLETENESS_CLAIM.search(text)
+            if completeness:
+                out.append(f'{where} {part}: promises "{completeness.group(0)}" without stating the supporting specifics. Do not make blanket plan, owner or date commitments.')
     return out
 
 
@@ -389,8 +398,8 @@ def run_briefing(engine: Engine, ctx: Context, top_n: int, cache_dir=None) -> Tu
         repaired = True
         problems = briefing_problems(raw, ctx)
     if not problems and path is not None:
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(json.dumps({"answer": raw, "trace": trace}, ensure_ascii=False).encode("utf-8"))
+        ensure_private_dir(path.parent)
+        write_private_bytes(path, json.dumps({"answer": raw, "trace": trace}, ensure_ascii=False).encode("utf-8"))
     return raw, trace, problems, repaired
 
 
