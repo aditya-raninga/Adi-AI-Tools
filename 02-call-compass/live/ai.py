@@ -1,4 +1,4 @@
-"""Claude's three jobs in Sentinel Live, and the checks every answer must pass.
+"""Claude's three jobs in Call Compass, and the checks every answer must pass.
 
 1. Next line (during the call): rewrite the suggested next line for what the client just said, using only the
    cards the matcher found. Low effort, no extended thinking, so it comes back in a second or two.

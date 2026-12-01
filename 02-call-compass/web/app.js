@@ -1,4 +1,4 @@
-/* Sentinel Live web UI. Vanilla JS, no dependencies, works offline against the local server.
+/* Call Compass web UI. Vanilla JS, no dependencies, works offline against the local server.
  *
  * Safety rules:
  *  - Every string from the API is inserted as text (h() uses textContent); innerHTML is never used.
@@ -11,7 +11,7 @@
 (function () {
   'use strict';
 
-  var TOKEN_KEY = 'sentinel-live.session';
+  var TOKEN_KEY = 'call-compass.session';
   var KIND_ICON = { ticket: 'ticket', promise: 'flag', risk: 'alert', alert: 'alert', decision: 'pin', invoice: 'coin', budget: 'coin',
     scope: 'scope', question: 'q', captured: 'check', note: 'doc' };
   var S = {
@@ -197,7 +197,7 @@
     var a = S.account;
     if (a) {
       var m = a.metrics;
-      center.appendChild(h('div', { class: 'acct-head' }, h('div', { class: 'sect-title', style: 'margin-top:0', text: 'Call prep · what Sentinel Live will have ready' }),
+      center.appendChild(h('div', { class: 'acct-head' }, h('div', { class: 'sect-title', style: 'margin-top:0', text: 'Call prep · what Call Compass will have ready' }),
         h('h1', { text: a.name }), h('p', { text: a.summary })));
       var people = h('div', { class: 'people' });
       a.people.forEach(function (p) {
@@ -251,7 +251,7 @@
     });
     start.appendChild(pick);
     if (S.source === 'demo') start.appendChild(h('p', { class: 'hint', text: 'Replays a scripted Kestrel Logistics COO review in real time. Cards pop up as the client speaks.' }));
-    if (S.source === 'mic') start.appendChild(h('p', { class: 'hint', text: 'Microphone only; it does not capture meeting audio directly. Use speakers if you need the other person heard. Your browser may send audio to its speech service. Sentinel Live saves text, not audio. Tap Me / Them (M / T) to label the speaker.' }));
+    if (S.source === 'mic') start.appendChild(h('p', { class: 'hint', text: 'Microphone only; it does not capture meeting audio directly. Use speakers if you need the other person heard. Your browser may send audio to its speech service. Call Compass saves text, not audio. Tap Me / Them (M / T) to label the speaker.' }));
     if (S.source === 'paste') {
       var ta = h('textarea', { class: 'paste', placeholder: 'One turn per line:\nAditya: Thanks for joining...\nRaj Patel: Where is the retry queue?' });
       ta.value = S.paste;
@@ -376,7 +376,7 @@
     }).catch(function (e) { toast(e.message); });
   }
   function popOut() {
-    var w = window.open('/#t=' + encodeURIComponent(S.token) + '&view=overlay', 'sentinel-live-overlay', 'width=430,height=760');
+    var w = window.open('/#t=' + encodeURIComponent(S.token) + '&view=overlay', 'call-compass-overlay', 'width=430,height=760');
     if (!w) toast('Your browser blocked the pop-out window. Allow pop-ups for this page.');
   }
 
@@ -567,7 +567,7 @@
     colB.appendChild(h('section', { class: 'panel wsec', style: 'margin-bottom:18px' }, h('div', { style: 'display:flex;align-items:center;gap:8px;margin-bottom:10px' },
       h('h2', { style: 'margin:0;flex:1', text: 'Follow-up email · draft' }), h('button', { class: 'btn sm', type: 'button', onclick: function () { copy(e.body || '', 'Email'); } }, icon('copy'), 'Copy')),
     h('div', { class: 'email' }, h('div', { class: 'hdr', text: 'To: ' + (e.to || '') }), h('div', { class: 'hdr', text: 'Subject: ' + (e.subject || '') }), h('pre', { text: e.body || '' })),
-    h('p', { class: 'hint', text: 'Sentinel Live never sends anything. Review it and send it from your own email.' })));
+    h('p', { class: 'hint', text: 'Call Compass never sends anything. Review it and send it from your own email.' })));
     var tr = h('div', { class: 'transcript', style: 'padding:0' });
     lines.forEach(function (l) {
       tr.appendChild(h('div', { class: 'tl ' + l.side }, h('span', { class: 'avatar' + (l.side === 'us' ? '' : ' them'), text: initials(l.speaker) }),
@@ -618,7 +618,7 @@
   // ------------------------------------------------------------------ overlay (pop-out window)
   var OV = { since: 0, cards: [], lines: [], sugg: null, call: null };
   function startOverlay() {
-    document.title = 'Sentinel Live · overlay';
+    document.title = 'Call Compass · overlay';
     clear($('app')).appendChild(h('div', { class: 'ov' }, h('div', { class: 'ov-top', id: 'ov-top' }), h('div', { class: 'ov-body', id: 'ov-body' }), h('div', { class: 'ov-tick', id: 'ov-tick' })));
     poll(); setInterval(poll, 700);
   }
@@ -638,7 +638,7 @@
     var top = clear($('ov-top')), body = clear($('ov-body')), tick = clear($('ov-tick'));
     top.appendChild(notesPill(!!OV.call));
     top.appendChild(h('span', { class: 'sp' }));
-    top.appendChild(h('span', { class: 'brand', style: 'font-size:14px' }, 'Sentinel ', h('b', { text: 'Live' })));
+    top.appendChild(h('span', { class: 'brand', style: 'font-size:14px' }, 'Call ', h('b', { text: 'Compass' })));
     if (!OV.call) { body.appendChild(h('div', { class: 'empty-state' }, h('div', { class: 'big', text: 'No call running' }), 'Start a call in the main window.')); return; }
     body.appendChild(h('div', { class: 'muted', style: 'font-size:12.5px;margin-bottom:8px', text: OV.call.title }));
     var say = h('div', { class: 'say' + (OV.sugg ? '' : ' empty') }, h('div', { class: 'lbl' }, icon('hand'), 'Say this'), h('div', { class: 'line', text: OV.sugg ? OV.sugg.text : 'Listening…' }));

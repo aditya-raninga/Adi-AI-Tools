@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sentinel Live: a disclosed call co-pilot. Context cards pop up as the client speaks; a wrap-up and follow-up draft when you hang up.
+"""Call Compass: a disclosed call co-pilot. Context cards pop up as the client speaks; a wrap-up and follow-up draft when you hang up.
 
     python3 run.py --demo               replay a scripted Kestrel Logistics call in real time (no setup needed)
     python3 run.py                      use your own account packs (my_data/accounts/*.json)
@@ -35,7 +35,7 @@ from live.server import TOKEN_HEADER, make_server, serve_in_thread
 
 
 def parse_args() -> argparse.Namespace:
-    p = argparse.ArgumentParser(description="Sentinel Live: a disclosed call co-pilot for client calls.")
+    p = argparse.ArgumentParser(description="Call Compass: a disclosed call co-pilot for client calls.")
     p.add_argument("--demo", action="store_true", help="replay the scripted demo call (no setup needed)")
     p.add_argument("--no-open", action="store_true", help="do not open the browser")
     p.add_argument("--port", type=int, help="port for the local web app (default 8771; 0 = any free port)")
@@ -47,13 +47,13 @@ def parse_args() -> argparse.Namespace:
 
 def check_setup(args: argparse.Namespace, env: dict) -> None:
     ok, warn = "  [ok]  ", "  [--]  "
-    print("\nSentinel Live: setup check\n")
+    print("\nCall Compass: setup check\n")
     print(f"{ok}Python {sys.version.split()[0]}")
     print((ok if anthropic_installed() else warn) + ("Claude add-on installed" if anthropic_installed()
                                                     else "Claude add-on not installed (only needed for live Claude). Run: python3 -m pip install -r requirements.txt"))
     key = env.get("ANTHROPIC_API_KEY", "")
     print((ok if key else warn) + (f"Claude API key found (ends in ...{key[-4:]})" if key
-                                   else "No ANTHROPIC_API_KEY in .env. Sentinel Live still works: rule-based cards and lines."))
+                                   else "No ANTHROPIC_API_KEY in .env. Call Compass still works: rule-based cards and lines."))
     app = LiveApp(demo=args.demo, settings_path=Path(args.settings), no_ai=True, env=env)
     sp = Path(args.settings)
     if not args.demo:
@@ -98,7 +98,7 @@ def main() -> int:
     port = args.port if args.port is not None else app.s.port
     server = make_server(app, port)
     url = server.url()
-    print("\nSentinel Live is running" + (" on demo data" if args.demo else "") + f" at http://127.0.0.1:{server.port}/")
+    print("\nCall Compass is running" + (" on demo data" if args.demo else "") + f" at http://127.0.0.1:{server.port}/")
     if port and server.port != port:
         print(f"  (port {port} was busy, so a free port was used)")
     print("  Open this link (it contains this session's private key):")
@@ -116,7 +116,7 @@ def main() -> int:
     try:
         server.serve_forever(poll_interval=0.5)
     except KeyboardInterrupt:
-        print("\nStopping Sentinel Live...")
+        print("\nStopping Call Compass...")
     finally:
         server.server_close()
     print("Stopped.")

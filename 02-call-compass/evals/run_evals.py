@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Evals for Sentinel Live.
+"""Evals for Call Compass.
 
     python3 evals/run_evals.py           offline suites (free, under a minute)
 
@@ -47,7 +47,7 @@ from live.first_run import TEST_NO_KEY_ENV  # noqa: E402
 
 PACKAGE = "live"
 GOLDEN = json.loads((EVALS / "golden.json").read_text(encoding="utf-8"))
-TMP = tempfile.mkdtemp(prefix="sentinel-live-evals-")
+TMP = tempfile.mkdtemp(prefix="call-compass-evals-")
 CALL_DAY = date(2026, 11, 12)
 
 
@@ -417,7 +417,7 @@ def server_checks() -> List[Tuple[str, Callable[[], None]]]:
     def static_and_templates():
         p = state["port"]
         code, hdrs, raw = _req(p, "/")
-        assert code == 200 and "script-src 'self'" in hdrs.get("Content-Security-Policy", "") and b"Sentinel Live" in raw
+        assert code == 200 and "script-src 'self'" in hdrs.get("Content-Security-Policy", "") and b"Call Compass" in raw
         assert _req(p, "/app.js")[0] == 200 and _req(p, "/styles.css")[0] == 200
         assert _req(p, "/templates/account_template.json")[0] == 200
         for bad in ("/templates/..%2Frun.py", "/templates/.hidden", "/run.py", "/live/app.py"):
@@ -492,7 +492,7 @@ def golden_checks() -> List[Tuple[str, Callable[[], None]]]:
 
     def latest_written():
         L = state["latest"]
-        assert L["tool"] == "sentinel-live" and L["ai"] == "saved" and L["actions"] and L["follow_up_email"]["body"]
+        assert L["tool"] == "call-compass" and L["ai"] == "saved" and L["actions"] and L["follow_up_email"]["body"]
         assert L["injection_flags"] == [] and "claude_usage" in L
         assert any(f.endswith(".json") for f in state["files"]) and any(f.endswith(".md") for f in state["files"])
         blob = json.dumps(L)
@@ -500,7 +500,7 @@ def golden_checks() -> List[Tuple[str, Callable[[], None]]]:
 
     def run_py_link_and_ctrl_c():
         env = offline_env()
-        env["SENTINEL_LIVE_OUTPUT_DIR"] = str(tmpdir())
+        env["CALL_COMPASS_OUTPUT_DIR"] = str(tmpdir())
         proc = subprocess.Popen([sys.executable, str(TOOL / "run.py"), "--demo", "--no-open", "--port", "0"], cwd=TOOL, env=env,
                                 stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
         try:
@@ -521,7 +521,7 @@ def golden_checks() -> List[Tuple[str, Callable[[], None]]]:
 
     def check_runs():
         env = offline_env()
-        env["SENTINEL_LIVE_OUTPUT_DIR"] = str(tmpdir())
+        env["CALL_COMPASS_OUTPUT_DIR"] = str(tmpdir())
         proc = subprocess.run([sys.executable, str(TOOL / "run.py"), "--demo", "--check"], cwd=TOOL, env=env, capture_output=True, text=True,
                               timeout=120, stdin=subprocess.DEVNULL)
         assert proc.returncode == 0 and "Demo call replayed" in proc.stdout, proc.stdout[-500:] + proc.stderr[-500:]
@@ -550,14 +550,14 @@ def mcp_checks() -> List[Tuple[str, Callable[[], None]]]:
             {"jsonrpc": "2.0", "method": "notifications/initialized"},
             {"jsonrpc": "2.0", "id": 2, "method": "tools/list"},
             {"jsonrpc": "2.0", "id": 3, "method": "tools/call", "params": {"name": "get_last_call", "arguments": {}}},
-            {"jsonrpc": "2.0", "id": 4, "method": "tools/call", "params": {"name": "run_sentinel_live", "arguments": {}}},
+            {"jsonrpc": "2.0", "id": 4, "method": "tools/call", "params": {"name": "run_call_compass", "arguments": {}}},
             {"jsonrpc": "2.0", "id": 5, "method": "tools/call", "params": {"name": "get_action_items", "arguments": {"side": "them"}}},
             {"jsonrpc": "2.0", "id": 6, "method": "tools/call", "params": {"name": "get_account_context", "arguments": {"account": "kestrel"}}},
             {"jsonrpc": "2.0", "id": 7, "method": "tools/call", "params": {"name": "get_account_context", "arguments": {"account": "nobody"}}},
             {"jsonrpc": "2.0", "id": 8, "method": "no/such/method"},
         ]
         env = offline_env()
-        env["SENTINEL_LIVE_OUTPUT_DIR"] = str(tmpdir())
+        env["CALL_COMPASS_OUTPUT_DIR"] = str(tmpdir())
         proc = subprocess.run([sys.executable, str(TOOL / "mcp_server.py"), "--demo"], input="\n".join(json.dumps(m) for m in msgs) + "\n",
                               capture_output=True, text=True, timeout=120, env=env)
         replies = [json.loads(x) for x in proc.stdout.splitlines() if x.strip()]
@@ -568,8 +568,8 @@ def mcp_checks() -> List[Tuple[str, Callable[[], None]]]:
         b = state["by"]
         assert b[1]["result"]["protocolVersion"] and "tools" in b[1]["result"]["capabilities"]
         tools = {t["name"]: t for t in b[2]["result"]["tools"]}
-        assert set(tools) == {"run_sentinel_live", "get_last_call", "get_action_items", "get_account_context"}
-        assert tools["get_last_call"]["annotations"]["readOnlyHint"] is True and tools["run_sentinel_live"]["annotations"]["readOnlyHint"] is False
+        assert set(tools) == {"run_call_compass", "get_last_call", "get_action_items", "get_account_context"}
+        assert tools["get_last_call"]["annotations"]["readOnlyHint"] is True and tools["run_call_compass"]["annotations"]["readOnlyHint"] is False
 
     def calls():
         b = state["by"]
@@ -587,7 +587,7 @@ def mcp_checks() -> List[Tuple[str, Callable[[], None]]]:
     return [
         ("MCP server answers a full stdio session", session),
         ("Handshake; four tools; read-only hints are honest", handshake),
-        ("run_sentinel_live, get_action_items and get_account_context work on the demo", calls),
+        ("run_call_compass, get_action_items and get_account_context work on the demo", calls),
         ("Unknown accounts and methods return proper errors", errors),
     ]
 
@@ -622,7 +622,7 @@ def main() -> int:
     rows += run_suite("setup", first_run_checks.checks(PACKAGE, TOOL))
     shutil.rmtree(TMP, ignore_errors=True)
     passed = sum(1 for r in rows if r[2])
-    lines = ["# Eval scorecard: Sentinel Live", "", f"{passed}/{len(rows)} checks passed. Suites: " + ", ".join(sorted({r[0] for r in rows})) + ".", "",
+    lines = ["# Eval scorecard: Call Compass", "", f"{passed}/{len(rows)} checks passed. Suites: " + ", ".join(sorted({r[0] for r in rows})) + ".", "",
              "| Suite | Check | Result |", "|---|---|---|"]
     for suite, title, ok, err, _ in rows:
         lines.append(f"| {suite} | {title} | {'pass' if ok else 'FAIL: ' + err.replace('|', '/')} |")

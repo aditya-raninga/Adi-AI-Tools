@@ -1,4 +1,4 @@
-"""Sentinel Live: the call co-pilot behind the web page, the MCP server and the evals.
+"""Call Compass: the call co-pilot behind the web page, the MCP server and the evals.
 
 One LiveApp holds the account packs and the call sessions. A session is opened only after the user confirms
 everyone on the call was told AI notes are on (disclosed by design). Each line of transcript goes through the
@@ -196,7 +196,7 @@ class LiveApp:
 
     def start(self, account_id: str, title: str = "", attendees: Optional[List[str]] = None, disclosed: bool = False) -> dict:
         if not disclosed:
-            raise ValueError("Tell everyone on the call that AI notes are on, then tick the box. Sentinel Live never runs hidden.")
+            raise ValueError("Tell everyone on the call that AI notes are on, then tick the box. Call Compass never runs hidden.")
         acc = self.account(account_id)
         if acc is None:
             raise ValueError(f"No account '{account_id}'. Known: {', '.join(a.name for a in self.accounts) or 'none yet'}")
@@ -337,12 +337,12 @@ class LiveApp:
         folder = self.out_dir / "sessions"
         folder.mkdir(parents=True, exist_ok=True)
         stamp = f"{sess.on.isoformat()}-{slug(sess.acc.name)}-{sess.id.lower()}-{secrets.token_hex(8)}"
-        record = {"tool": "sentinel-live", "id": sess.id, "account": sess.acc.name, "title": sess.title, "date": sess.on.isoformat(),
+        record = {"tool": "call-compass", "id": sess.id, "account": sess.acc.name, "title": sess.title, "date": sess.on.isoformat(),
                   "attendees": sess.attendees, "disclosed": True, "disclosure": sess.disclosure, "lines": sess.lines,
                   "cards_shown": len(sess.cards), "wrap": sess.wrap, "wrap_by": sess.wrap_by}
         (folder / f"{stamp}.json").write_bytes(json.dumps(record, indent=2, ensure_ascii=False).encode("utf-8"))
         (folder / f"{stamp}.md").write_bytes(self.markdown(sess).encode("utf-8"))
-        latest = {"tool": "sentinel-live", "generated_at": datetime.now().isoformat(timespec="seconds"), "demo": self.demo, "ai": self.ai_mode(),
+        latest = {"tool": "call-compass", "generated_at": datetime.now().isoformat(timespec="seconds"), "demo": self.demo, "ai": self.ai_mode(),
                   "call": {"id": sess.id, "account": sess.acc.name, "title": sess.title, "date": sess.on.isoformat(), "attendees": sess.attendees,
                            "lines": len(sess.lines), "cards_shown": len(sess.cards), "transcript_file": f"sessions/{stamp}.json"},
                   "summary": sess.wrap.get("summary", ""), "decisions": sess.wrap.get("decisions", []), "actions": sess.wrap.get("actions", []),

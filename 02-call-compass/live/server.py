@@ -21,20 +21,20 @@ from urllib.parse import parse_qs, unquote, urlsplit
 
 from .config import TEMPLATES_DIR, WEB_DIR
 
-TOOL_NAME = "Sentinel Live"
+TOOL_NAME = "Call Compass"
 TOKEN_HEADER = "X-Session-Token"
 MAX_BODY = 2_000_000
 STATIC = {"/": "index.html", "/index.html": "index.html", "/app.js": "app.js", "/styles.css": "styles.css"}
 PAGE_CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; "
             "font-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'")
 FILE_CSP = "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'"
-PLACEHOLDER = (b"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Sentinel Live</title></head>"
-               b"<body style=\"font-family:system-ui,sans-serif;background:#0e0d0b;color:#eee;padding:40px\"><h1>Sentinel Live is running</h1>"
+PLACEHOLDER = (b"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Call Compass</title></head>"
+               b"<body style=\"font-family:system-ui,sans-serif;background:#0e0d0b;color:#eee;padding:40px\"><h1>Call Compass is running</h1>"
                b"<p>The web page (web/index.html) is missing, but the API and the MCP server work.</p></body></html>")
 
 
 class Handler(BaseHTTPRequestHandler):
-    server_version = "SentinelLive"
+    server_version = "CallCompass"
     sys_version = ""
     protocol_version = "HTTP/1.1"
 

@@ -1,4 +1,4 @@
-# Eval scorecard: Sentinel Live
+# Eval scorecard: Call Compass
 
 65/65 checks passed. Suites: engine, golden, guards, matcher, mcp, release, server, setup.
 
@@ -61,7 +61,7 @@
 | golden | run.py --demo --check replays the call headless | pass |
 | mcp | MCP server answers a full stdio session | pass |
 | mcp | Handshake; four tools; read-only hints are honest | pass |
-| mcp | run_sentinel_live, get_action_items and get_account_context work on the demo | pass |
+| mcp | run_call_compass, get_action_items and get_account_context work on the demo | pass |
 | mcp | Unknown accounts and methods return proper errors | pass |
 | setup | Key format check accepts real keys and rejects junk | pass |
 | setup | Saved key replaces only its own line and is readable only by the user (600) | pass |

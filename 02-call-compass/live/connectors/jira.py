@@ -1,6 +1,6 @@
 """Jira Cloud, read-only: the open issues in one project become ticket cards on the account.
 
-Runs one JQL search with your email and an API token (GET only). Sentinel Live cannot create, edit, move or
+Runs one JQL search with your email and an API token (GET only). Call Compass cannot create, edit, move or
 comment on an issue.
 """
 from __future__ import annotations
@@ -61,7 +61,7 @@ def fetch(site: str, email: str, token: str, project: str, limit: int = 200) -> 
             params["nextPageToken"] = next_token
         query = urllib.parse.urlencode(params)
         req = urllib.request.Request(f"https://{site}/rest/api/3/search/jql?{query}", method="GET",
-                                     headers={"Authorization": f"Basic {auth}", "Accept": "application/json", "User-Agent": "Sentinel Live (read-only)"})
+                                     headers={"Authorization": f"Basic {auth}", "Accept": "application/json", "User-Agent": "Call Compass (read-only)"})
         with urllib.request.urlopen(req, timeout=30) as resp:
             data = json.loads(resp.read().decode("utf-8") or "{}")
         issues.extend(data.get("issues", []))

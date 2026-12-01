@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""MCP server for Sentinel Live (standard library only: JSON-RPC 2.0 over stdio, one message per line).
+"""MCP server for Call Compass (standard library only: JSON-RPC 2.0 over stdio, one message per line).
 
-    claude mcp add sentinel-live -- python3 /full/path/to/02-sentinel-live/mcp_server.py
-    claude mcp add sentinel-live-demo -- python3 /full/path/to/02-sentinel-live/mcp_server.py --demo
+    claude mcp add call-compass -- python3 /full/path/to/02-call-compass/mcp_server.py
+    claude mcp add call-compass-demo -- python3 /full/path/to/02-call-compass/mcp_server.py --demo
 
 Tools
-    run_sentinel_live(account?, transcript?)  run a whole call through the co-pilot (the scripted demo call, or your
+    run_call_compass(account?, transcript?)  run a whole call through the co-pilot (the scripted demo call, or your
                                               'Name: text' transcript) and return the wrap-up; writes output/latest.json
     get_last_call()                           the latest call's summary, decisions, risks and follow-up draft (output/latest.json)
     get_action_items(owner?, side?)           the latest call's action items, optionally for one person or side
@@ -28,7 +28,7 @@ from live.config import TOOL_DIR as _TD  # noqa: E402,F401
 from live.env import load_env  # noqa: E402
 
 PROTOCOL_VERSION = "2025-06-18"
-SERVER = {"name": "sentinel-live", "version": "1.0.0"}
+SERVER = {"name": "call-compass", "version": "1.0.0"}
 DEMO = "--demo" in sys.argv[1:]
 _APP: Optional[LiveApp] = None
 
@@ -46,11 +46,11 @@ def app() -> LiveApp:
 def _latest() -> dict:
     path = app().out_dir / "latest.json"
     if not path.is_file():
-        raise ValueError("No call has been wrapped up yet. Run run_sentinel_live first, or finish a call in the app.")
+        raise ValueError("No call has been wrapped up yet. Run run_call_compass first, or finish a call in the app.")
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def run_sentinel_live(account: str = "", transcript: str = "") -> dict:
+def run_call_compass(account: str = "", transcript: str = "") -> dict:
     out = app().replay(account, transcript)
     w = out["wrap"]
     return {"call": out["title"], "account": out["account_name"], "lines": len(out["lines"]), "cards_shown": len(out["cards"]),
@@ -86,9 +86,9 @@ def _schema(props: Dict[str, dict], required=()) -> dict:
 
 
 TOOLS: Dict[str, Dict[str, Any]] = {
-    "run_sentinel_live": {
-        "fn": run_sentinel_live, "readOnly": False,
-        "description": "Run a whole call through Sentinel Live and return the wrap-up (summary, decisions, actions, risks, scope requests, "
+    "run_call_compass": {
+        "fn": run_call_compass, "readOnly": False,
+        "description": "Run a whole call through Call Compass and return the wrap-up (summary, decisions, actions, risks, scope requests, "
                        "follow-up email draft). With no transcript in demo mode it replays the scripted Kestrel call. Writes output/latest.json.",
         "schema": _schema({"account": {"type": "string", "description": "Account name or id"},
                            "transcript": {"type": "string", "description": "One 'Name: what they said' line per turn"}})},
@@ -129,7 +129,7 @@ def handle(msg: dict) -> Any:
     method = msg.get("method", "")
     if method == "initialize":
         return {"protocolVersion": PROTOCOL_VERSION, "capabilities": {"tools": {"listChanged": False}}, "serverInfo": SERVER,
-                "instructions": "Sentinel Live is a disclosed call co-pilot. get_last_call and get_action_items read the latest wrap-up."}
+                "instructions": "Call Compass is a disclosed call co-pilot. get_last_call and get_action_items read the latest wrap-up."}
     if method == "ping":
         return {}
     if method == "tools/list":

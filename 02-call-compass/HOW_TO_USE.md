@@ -1,19 +1,19 @@
-# Sentinel Live — a disclosed co-pilot for client calls
+# Call Compass — a disclosed co-pilot for client calls
 
 ## What it does
 
-Sentinel Live matches call transcript text to your client records. Open tickets, missed promises, risks, budget and scope appear as context cards, with a suggested next line. End the call for a summary, decisions, action items, scope requests and a follow-up email draft. Ask questions about the account with citations.
+Call Compass matches call transcript text to your client records. Open tickets, missed promises, risks, budget and scope appear as context cards, with a suggested next line. End the call for a summary, decisions, action items, scope requests and a follow-up email draft. Ask questions about the account with citations.
 
 An independent, free tool inspired by the live call co-pilot category. It does not join meetings, capture meeting-app audio directly, or send emails. You run it on your own computer.
 
 ## Try the demo (no key, packages or accounts needed)
 
 1. Install **Python 3.9 or newer** from [python.org](https://www.python.org/downloads/).
-2. On the [GitHub repository](https://github.com/aditya-raninga/Adi-AI-Tools), choose **Code → Download ZIP**, extract it, and open a terminal in `02-sentinel-live`. Or use Git:
+2. On the [GitHub repository](https://github.com/aditya-raninga/Adi-AI-Tools), choose **Code → Download ZIP**, extract it, and open a terminal in `02-call-compass`. Or use Git:
 
    ```bash
    git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-   cd Adi-AI-Tools/02-sentinel-live
+   cd Adi-AI-Tools/02-call-compass
    ```
 
 3. Run:
@@ -35,7 +35,7 @@ The demo is a fictional Brightwork Studio call with Kestrel Logistics. Tick the 
 
 The rule-based matcher, suggestions, keyword Ask and wrap-up work without Claude. Demo imports stay separate in `output/imported_accounts/`; run without `--demo` to save real account packs in `my_data/accounts/`.
 
-**Microphone** is optional and depends on browser speech recognition (try Chrome or Edge). It captures microphone input, not Zoom/Teams/system audio. With headphones the other person may not be audible; use Transcript instead. Tap **Me / Them** or **M / T** to label speakers manually. Your browser may send audio to its speech service; Sentinel Live itself saves text, not audio. Microphone recognition is not verified for this release.
+**Microphone** is optional and depends on browser speech recognition (try Chrome or Edge). It captures microphone input, not Zoom/Teams/system audio. With headphones the other person may not be audible; use Transcript instead. Tap **Me / Them** or **M / T** to label speakers manually. Your browser may send audio to its speech service; Call Compass itself saves text, not audio. Microphone recognition is not verified for this release.
 
 The “AI notes on” indicator is on your local screen and pop-out. Other participants see it only if you share that screen. Tell them aloud or in chat; the app cannot notify meeting participants for you. The pop-out is a normal browser window, not a guaranteed always-on-top overlay.
 
@@ -45,7 +45,7 @@ Calls are saved in `output/sessions/` as JSON and Markdown. The latest wrap-up i
 
 Live AI requires **your own Anthropic API key**, API credit and **Python 3.10 or newer**. Anthropic bills API use separately. The demo and rule-based mode remain free.
 
-From `02-sentinel-live`:
+From `02-call-compass`:
 
 ```bash
 python3 -m venv .venv
@@ -72,10 +72,10 @@ With Claude enabled, account context and transcript text are sent to Anthropic. 
 With a client supporting MCP stdio, use the absolute path to `mcp_server.py` and Python as the command. Example for Claude Code:
 
 ```bash
-claude mcp add sentinel-live -- python3 /full/path/to/02-sentinel-live/mcp_server.py
+claude mcp add call-compass -- python3 /full/path/to/02-call-compass/mcp_server.py
 ```
 
-Add `--demo` after `mcp_server.py` to use fictional data. Tools: `run_sentinel_live`, `get_last_call`, `get_action_items`, `get_account_context`. Only process transcripts after participants have agreed to the notes. The MCP workflow does not show the browser disclosure checkbox.
+Add `--demo` after `mcp_server.py` to use fictional data. Tools: `run_call_compass`, `get_last_call`, `get_action_items`, `get_account_context`. Only process transcripts after participants have agreed to the notes. The MCP workflow does not show the browser disclosure checkbox.
 
 ## Verification and limits
 

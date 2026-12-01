@@ -4,47 +4,47 @@ Free, practical AI tools for founders, project directors and scaling teams. Run 
 
 **2 tools available. 29 more coming.**
 
-## Start with Sentinel Live — Tool 2
+## Start with Call Compass — Tool 2
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/02-sentinel-live
+cd Adi-AI-Tools/02-call-compass
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Sentinel Live's complete guide →](02-sentinel-live/HOW_TO_USE.md)
+[Open Call Compass's complete guide →](02-call-compass/HOW_TO_USE.md)
 
 ## The tools
 
 | # | Tool | What it does |
 |---|---|---|
 | 1 | [Sentinel](01-sentinel/HOW_TO_USE.md) | A morning cockpit over Slack, Jira, CRM and email: seven next steps, each with evidence. |
-| 2 | [Sentinel Live](02-sentinel-live/HOW_TO_USE.md) | A live call co-pilot: client tickets, promises, risks and budget on your screen as the client speaks, with suggested next lines. |
+| 2 | [Call Compass](02-call-compass/HOW_TO_USE.md) | A live call co-pilot: client tickets, promises, risks and budget on your screen as the client speaks, with suggested next lines. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
 ## Using your own data and key
 
-Each tool's guide explains its data templates and optional connections. Sentinel Live works on imported account packs and pasted transcripts without a key (`python3 run.py --no-ai`).
+Each tool's guide explains its data templates and optional connections. Call Compass works on imported account packs and pasted transcripts without a key (`python3 run.py --no-ai`).
 
 Live Claude needs Python 3.10 or newer, the tool's optional `requirements.txt` dependencies, your own Anthropic API key and API credit. Follow the virtual-environment instructions in the tool guide. Paste your key only into the local terminal prompt, or copy `.env.example` to `.env` in the repository root and set `ANTHROPIC_API_KEY`. Never share or commit that file. API usage is billed separately by Anthropic.
 
 ## Privacy and control
 
 - The apps run locally and connected business services are read-only. Follow-up emails are drafts for you to review and send.
-- With Claude enabled, relevant source text and context are sent to Anthropic. Sentinel Live's optional browser speech recognition may send audio to the browser provider. For local transcript processing, use Transcript with `--no-ai`.
-- Tell call participants about AI notes. Sentinel Live's indicator is local; it is visible to others only when you share that screen.
+- With Claude enabled, relevant source text and context are sent to Anthropic. Call Compass's optional browser speech recognition may send audio to the browser provider. For local transcript processing, use Transcript with `--no-ai`.
+- Tell call participants about AI notes. Call Compass's indicator is local; it is visible to others only when you share that screen.
 - Imported data, transcripts and generated reports stay on disk until you delete them. Protect `my_data/`, `output/` and credentials.
 
 ## Verification
 
 Run `python3 run_all_evals.py` from the repository root for the released tools' offline suites. They cover scripted Claude contracts, grounding guards, local HTTP APIs, demo replay, MCP and first-run setup. See [combined results](EVALS.md) and each tool's `evals/scorecard.md`.
 
-Sentinel Live's demo, account import, transcript workflow, Ask, pop-out and wrap-up have been checked in a browser. No real Claude API key or Jira account was available for this release, so those live integrations remain unverified. Browser microphone recognition and Windows-specific setup are also unverified. Review generated suggestions and notes.
+Call Compass's demo, account import, transcript workflow, Ask, pop-out and wrap-up have been checked in a browser. No real Claude API key or Jira account was available for this release, so those live integrations remain unverified. Browser microphone recognition and Windows-specific setup are also unverified. Review generated suggestions and notes.
 
 ## Tools are the easy part
 

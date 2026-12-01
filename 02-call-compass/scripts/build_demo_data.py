@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the fictional Brightwork Studio demo data for Sentinel Live, deterministically.
+"""Builds the fictional Brightwork Studio demo data for Call Compass, deterministically.
 
     python3 scripts/build_demo_data.py
 

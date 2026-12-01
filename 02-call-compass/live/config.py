@@ -13,7 +13,7 @@ DEMO_DIR = TOOL_DIR / "demo_data"
 WEB_DIR = TOOL_DIR / "web"
 TEMPLATES_DIR = TOOL_DIR / "templates"
 MY_DATA = TOOL_DIR / "my_data"
-OUTPUT_ENV = "SENTINEL_LIVE_OUTPUT_DIR"  # evals only: write output somewhere temporary
+OUTPUT_ENV = "CALL_COMPASS_OUTPUT_DIR"  # evals only: write output somewhere temporary
 DEMO_NOW = datetime(2026, 11, 12, 9, 55, tzinfo=timezone.utc)
 SIBLING_SENTINEL = TOOL_DIR.parent / "01-sentinel" / "output" / "latest.json"
 
