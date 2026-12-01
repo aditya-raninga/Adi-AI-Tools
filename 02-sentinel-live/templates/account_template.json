@@ -1,0 +1,148 @@
+{
+  "name": "Example Client Co",
+  "lead": "Aditya",
+  "summary": "Carrier integration and ops dashboard for a regional freight company. Two missed dates on the carrier work; the COO now reviews the renewal.",
+  "people": [
+    {
+      "name": "Raj Patel",
+      "role": "Head of Operations",
+      "side": "client",
+      "email": "raj.patel@client.example",
+      "notes": "Day-to-day sponsor. Asked for a recovery plan with dates on 3 Nov."
+    },
+    {
+      "name": "Helen Brooks",
+      "role": "COO",
+      "side": "client",
+      "email": "helen.brooks@client.example",
+      "notes": "First call with us. Signs the renewal."
+    },
+    {
+      "name": "Mia Chen",
+      "role": "Operations manager",
+      "side": "client",
+      "email": "mia.chen@client.example",
+      "notes": "Runs dispatch. Liked the exceptions view."
+    },
+    {
+      "name": "Aditya",
+      "role": "Account lead, Brightwork Studio",
+      "side": "team",
+      "email": "aditya@youragency.example"
+    },
+    {
+      "name": "Sam Okafor",
+      "role": "Lead engineer, Brightwork Studio",
+      "side": "team",
+      "email": "sam@youragency.example"
+    }
+  ],
+  "budget": {
+    "currency": "$",
+    "contract_value": 216000,
+    "billed_to_date": 162000,
+    "monthly_fee": 18000,
+    "hours_budget": 1200,
+    "hours_used": 1046,
+    "renewal_date": "2026-12-01",
+    "renewal_value": 216000
+  },
+  "sow": {
+    "in_scope": [
+      "Shipment tracking page",
+      "Exceptions view",
+      "Carrier API integration (rate limits, retries, production switch)",
+      "Ops dashboard"
+    ],
+    "out_of_scope": [
+      "SMS alerts for drivers (phase 2)",
+      "Mobile driver app"
+    ]
+  },
+  "items": [
+    {
+      "id": "KES-141",
+      "kind": "ticket",
+      "title": "Carrier API rate-limit handling",
+      "status": "In Progress",
+      "owner": "Sam Okafor",
+      "due": "2026-11-02",
+      "detail": "Fix is in testing. First promised for 2 Nov.",
+      "source": "Jira",
+      "keywords": [
+        "rate-limit",
+        "rate limit",
+        "carrier integration",
+        "carrier sync",
+        "missed two dates"
+      ]
+    },
+    {
+      "id": "P-1",
+      "kind": "promise",
+      "title": "Rate-limit fix live",
+      "status": "Missed",
+      "owner": "Sam Okafor",
+      "due": "2026-11-02",
+      "quote": "The fix is due by 2 Nov.",
+      "source": "Slack #kestrel-shared, 22 Oct",
+      "keywords": [
+        "missed two dates",
+        "rate-limit fix",
+        "slipped"
+      ]
+    },
+    {
+      "id": "R-1",
+      "kind": "risk",
+      "title": "Renewal at risk: tied to a firm recovery plan",
+      "status": "High",
+      "owner": "Aditya",
+      "detail": "Offer a dated recovery plan with an owner for every step, and a review date.",
+      "quote": "we will be reconsidering the renewal if we can't see a firm plan by then.",
+      "source": "Email from Raj Patel, 3 Nov",
+      "keywords": [
+        "renewal",
+        "not signing",
+        "on my desk",
+        "reconsider"
+      ]
+    },
+    {
+      "id": "D-1",
+      "kind": "decision",
+      "title": "SMS alerts for drivers are phase 2 and need a change request",
+      "status": "Agreed",
+      "source": "Kick-off, 10 Sep",
+      "keywords": [
+        "sms"
+      ]
+    },
+    {
+      "id": "INV-2026-118",
+      "kind": "invoice",
+      "title": "October invoice",
+      "status": "Sent, unpaid",
+      "owner": "Brightwork finance",
+      "due": "2026-12-01",
+      "amount": 18000,
+      "detail": "Sent 1 Nov for the October retainer.",
+      "source": "Accounts",
+      "keywords": [
+        "invoice for october",
+        "october invoice",
+        "invoice"
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "title": "Weekly client call",
+      "when": "2026-11-12T10:00",
+      "attendees": [
+        "You",
+        "Client Contact"
+      ]
+    }
+  ]
+}

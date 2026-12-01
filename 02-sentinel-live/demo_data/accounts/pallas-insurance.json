@@ -1,0 +1,60 @@
+{
+  "name": "Pallas Insurance",
+  "id": "pallas-insurance",
+  "lead": "Aditya",
+  "summary": "Prospect: claims portal redesign. Proposal sent; procurement review pending.",
+  "people": [
+    {
+      "name": "Owen Hartley",
+      "role": "Head of Digital",
+      "side": "client",
+      "email": "owen.hartley@pallasins.example"
+    },
+    {
+      "name": "Aditya",
+      "role": "Account lead, Brightwork Studio",
+      "side": "team",
+      "email": "aditya@brightwork.example"
+    }
+  ],
+  "budget": {
+    "currency": "$",
+    "contract_value": 96000
+  },
+  "items": [
+    {
+      "id": "N-1",
+      "kind": "note",
+      "title": "Proposal sent 2 Nov: $96,000, 16 weeks",
+      "detail": "Owen wants references from a regulated client.",
+      "keywords": [
+        "proposal",
+        "references",
+        "price"
+      ]
+    },
+    {
+      "id": "R-4",
+      "kind": "risk",
+      "title": "Procurement may push the start to January",
+      "status": "Medium",
+      "owner": "Aditya",
+      "keywords": [
+        "procurement",
+        "january",
+        "start date"
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "id": "pal-proc",
+      "title": "Pallas procurement Q&A",
+      "when": "2026-11-13T15:30",
+      "attendees": [
+        "Aditya",
+        "Owen Hartley"
+      ]
+    }
+  ]
+}

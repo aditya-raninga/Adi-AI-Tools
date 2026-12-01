@@ -43,7 +43,7 @@ def main() -> int:
                    and (not wanted or any(p.name.startswith(w) for w in wanted)))
     with ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(run, tools))
-    order = ["engine", "guards", "golden", "mcp", "setup"]
+    order = ["engine", "guards", "matcher", "release", "server", "golden", "mcp", "setup"]
     lines = ["# Eval scorecard: all tools", "",
              "Offline suites only (free, no API key). Each tool's own scorecard is in its `evals/scorecard.md`.", "",
              "| Tool | " + " | ".join(order) + " | Total |", "|---|" + "---|" * (len(order) + 1)]
@@ -57,9 +57,9 @@ def main() -> int:
     failures = [(n, s, t) for n, _, _, _, fails, _ in results for s, t in fails]
     if failures:
         lines += ["## Failing checks", ""] + [f"- {n} [{s}] {t}" for n, s, t in failures]
-    (ROOT / "EVALS.md").write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
+    (ROOT / "EVALS.md").write_bytes(("\n".join(lines).rstrip() + "\n").encode("utf-8"))
     print("\n".join(lines))
-    return 0 if all_pass == all_total and all_total else 1
+    return 0 if all_pass == all_total and all_total and all(r[5] == 0 for r in results) else 1
 
 
 if __name__ == "__main__":

@@ -1,0 +1,19 @@
+{
+  "cards_by_line": {
+    "2": ["KES-141", "P-1"],
+    "4": ["KES-144"],
+    "6": ["KES-147"],
+    "8": ["KES-149"],
+    "11": ["R-1"],
+    "13": ["D-1"],
+    "15": ["INV-2026-118"]
+  },
+  "kinds_by_line": {"11": ["alert", "budget"], "13": ["scope"]},
+  "saved_suggestion_lines": [2, 4, 6, 8, 10, 11, 13, 15, 17],
+  "rules_promises_min": 6,
+  "action_owners": ["Aditya", "Sam Okafor", "Raj Patel"],
+  "action_dues": {"Sam Okafor": "2026-11-13", "Raj Patel": "2026-11-16"},
+  "scope_requests": 1,
+  "renewal_days": 19,
+  "hours_left": 154
+}

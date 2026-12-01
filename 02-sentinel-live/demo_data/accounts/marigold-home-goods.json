@@ -1,0 +1,93 @@
+{
+  "name": "Marigold Home Goods",
+  "id": "marigold-home-goods",
+  "lead": "Priya Shah",
+  "summary": "Spring catalogue and e-commerce retainer. Budget cut for Q1 announced on 28 Oct.",
+  "people": [
+    {
+      "name": "Dana Whitfield",
+      "role": "Marketing director",
+      "side": "client",
+      "email": "dana@marigoldhome.example"
+    },
+    {
+      "name": "Priya Shah",
+      "role": "Account lead, Brightwork Studio",
+      "side": "team",
+      "email": "priya@brightwork.example"
+    }
+  ],
+  "budget": {
+    "currency": "$",
+    "contract_value": 144000,
+    "billed_to_date": 120000,
+    "monthly_fee": 12000,
+    "hours_budget": 800,
+    "hours_used": 655,
+    "renewal_date": "2027-01-15",
+    "renewal_value": 144000
+  },
+  "sow": {
+    "in_scope": [
+      "Spring catalogue layouts",
+      "Product page refresh"
+    ],
+    "out_of_scope": [
+      "Photography",
+      "Paid social"
+    ]
+  },
+  "items": [
+    {
+      "id": "MAR-88",
+      "kind": "ticket",
+      "title": "Spring catalogue: final layouts",
+      "status": "In Progress",
+      "owner": "Lena Fischer",
+      "due": "2026-11-20",
+      "keywords": [
+        "catalogue",
+        "layouts"
+      ]
+    },
+    {
+      "id": "MAR-91",
+      "kind": "ticket",
+      "title": "Product page refresh: mobile gallery",
+      "status": "To Do",
+      "owner": "Tom Ellery",
+      "due": "2026-11-27",
+      "keywords": [
+        "product page",
+        "gallery"
+      ]
+    },
+    {
+      "id": "R-3",
+      "kind": "risk",
+      "title": "Q1 budget cut: retainer scale-back from January",
+      "status": "High",
+      "owner": "Priya Shah",
+      "detail": "Offer a lighter Q1 plan with the catalogue protected.",
+      "quote": "we'll need to scale the retainer back from January",
+      "source": "Email from Dana Whitfield, 28 Oct",
+      "keywords": [
+        "budget",
+        "scale back",
+        "retainer",
+        "cut"
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "id": "mar-q1",
+      "title": "Marigold Q1 planning",
+      "when": "2026-11-12T14:00",
+      "attendees": [
+        "Priya Shah",
+        "Dana Whitfield"
+      ]
+    }
+  ]
+}

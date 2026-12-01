@@ -1,0 +1,261 @@
+{
+  "name": "Kestrel Logistics",
+  "id": "kestrel-logistics",
+  "lead": "Aditya",
+  "summary": "Carrier integration and ops dashboard for a regional freight company. Two missed dates on the carrier work; the COO now reviews the renewal.",
+  "people": [
+    {
+      "name": "Raj Patel",
+      "role": "Head of Operations",
+      "side": "client",
+      "email": "raj.patel@kestrel-logistics.example",
+      "notes": "Day-to-day sponsor. Asked for a recovery plan with dates on 3 Nov."
+    },
+    {
+      "name": "Helen Brooks",
+      "role": "COO",
+      "side": "client",
+      "email": "helen.brooks@kestrel-logistics.example",
+      "notes": "First call with us. Signs the renewal."
+    },
+    {
+      "name": "Mia Chen",
+      "role": "Operations manager",
+      "side": "client",
+      "email": "mia.chen@kestrel-logistics.example",
+      "notes": "Runs dispatch. Liked the exceptions view."
+    },
+    {
+      "name": "Aditya",
+      "role": "Account lead, Brightwork Studio",
+      "side": "team",
+      "email": "aditya@brightwork.example"
+    },
+    {
+      "name": "Sam Okafor",
+      "role": "Lead engineer, Brightwork Studio",
+      "side": "team",
+      "email": "sam@brightwork.example"
+    }
+  ],
+  "budget": {
+    "currency": "$",
+    "contract_value": 216000,
+    "billed_to_date": 162000,
+    "monthly_fee": 18000,
+    "hours_budget": 1200,
+    "hours_used": 1046,
+    "renewal_date": "2026-12-01",
+    "renewal_value": 216000
+  },
+  "sow": {
+    "in_scope": [
+      "Shipment tracking page",
+      "Exceptions view",
+      "Carrier API integration (rate limits, retries, production switch)",
+      "Ops dashboard"
+    ],
+    "out_of_scope": [
+      "SMS alerts for drivers (phase 2)",
+      "Mobile driver app"
+    ]
+  },
+  "items": [
+    {
+      "id": "KES-141",
+      "kind": "ticket",
+      "title": "Carrier API rate-limit handling",
+      "status": "In Progress",
+      "owner": "Sam Okafor",
+      "due": "2026-11-02",
+      "detail": "Fix is in testing. First promised for 2 Nov.",
+      "source": "Jira",
+      "keywords": [
+        "rate-limit",
+        "rate limit",
+        "carrier integration",
+        "carrier sync",
+        "missed two dates"
+      ]
+    },
+    {
+      "id": "KES-144",
+      "kind": "ticket",
+      "title": "Retry queue for failed label requests",
+      "status": "In Review",
+      "owner": "Sam Okafor",
+      "due": "2026-11-05",
+      "detail": "Code review this week; ships with KES-147.",
+      "source": "Jira",
+      "keywords": [
+        "retry queue",
+        "failed labels",
+        "failed label",
+        "re-keying"
+      ]
+    },
+    {
+      "id": "KES-147",
+      "kind": "ticket",
+      "title": "Ops dashboard: delayed shipments widget",
+      "status": "In Review",
+      "owner": "Lena Fischer",
+      "due": "2026-11-06",
+      "detail": "Ships with the retry queue.",
+      "source": "Jira",
+      "keywords": [
+        "delayed shipments",
+        "widget"
+      ]
+    },
+    {
+      "id": "KES-149",
+      "kind": "ticket",
+      "title": "Switch to the carrier production API",
+      "status": "Blocked",
+      "owner": "Sam Okafor",
+      "due": "2026-11-09",
+      "detail": "Waiting on production API keys from Kestrel IT. Requested on 29 Oct and again on 4 Nov.",
+      "source": "Jira",
+      "keywords": [
+        "production carrier api",
+        "production api",
+        "api keys",
+        "stopping the switch"
+      ]
+    },
+    {
+      "id": "KES-150",
+      "kind": "ticket",
+      "title": "Load test the carrier sync",
+      "status": "To Do",
+      "owner": "Sam Okafor",
+      "due": "2026-11-12",
+      "source": "Jira",
+      "keywords": [
+        "load test"
+      ]
+    },
+    {
+      "id": "KES-151",
+      "kind": "ticket",
+      "title": "Runbook for manual label fallback",
+      "status": "To Do",
+      "owner": "Priya Shah",
+      "source": "Jira",
+      "keywords": [
+        "by hand",
+        "runbook"
+      ]
+    },
+    {
+      "id": "P-1",
+      "kind": "promise",
+      "title": "Rate-limit fix live",
+      "status": "Missed",
+      "owner": "Sam Okafor",
+      "due": "2026-11-02",
+      "quote": "The fix is due by 2 Nov.",
+      "source": "Slack #kestrel-shared, 22 Oct",
+      "keywords": [
+        "missed two dates",
+        "rate-limit fix",
+        "slipped"
+      ]
+    },
+    {
+      "id": "P-2",
+      "kind": "promise",
+      "title": "Recovery plan with dates",
+      "status": "Open (asked twice)",
+      "owner": "Aditya",
+      "due": "2026-11-06",
+      "quote": "Can you send me a recovery plan with dates?",
+      "source": "Email from Raj Patel, 3 Nov",
+      "keywords": [
+        "recovery plan",
+        "firm plan"
+      ]
+    },
+    {
+      "id": "R-1",
+      "kind": "risk",
+      "title": "Renewal at risk: tied to a firm recovery plan",
+      "status": "High",
+      "owner": "Aditya",
+      "detail": "Offer a dated recovery plan with an owner for every step, and a review date.",
+      "quote": "we will be reconsidering the renewal if we can't see a firm plan by then.",
+      "source": "Email from Raj Patel, 3 Nov",
+      "keywords": [
+        "renewal",
+        "not signing",
+        "on my desk",
+        "reconsider"
+      ]
+    },
+    {
+      "id": "R-2",
+      "kind": "risk",
+      "title": "Ops team working around failed labels by hand",
+      "status": "Medium",
+      "owner": "Sam Okafor",
+      "detail": "The retry queue (KES-144) removes the manual work; the runbook (KES-151) covers the gap.",
+      "keywords": [
+        "by hand",
+        "re-keying",
+        "manually"
+      ]
+    },
+    {
+      "id": "D-1",
+      "kind": "decision",
+      "title": "SMS alerts for drivers are phase 2 and need a change request",
+      "status": "Agreed",
+      "source": "Kick-off, 10 Sep",
+      "keywords": [
+        "sms"
+      ]
+    },
+    {
+      "id": "D-2",
+      "kind": "decision",
+      "title": "No new features until the carrier switch is live",
+      "status": "Agreed",
+      "source": "Steering committee, 15 Oct",
+      "keywords": [
+        "while we're at it",
+        "new feature"
+      ]
+    },
+    {
+      "id": "INV-2026-118",
+      "kind": "invoice",
+      "title": "October invoice",
+      "status": "Sent, unpaid",
+      "owner": "Brightwork finance",
+      "due": "2026-12-01",
+      "amount": 18000,
+      "detail": "Sent 1 Nov for the October retainer.",
+      "source": "Accounts",
+      "keywords": [
+        "invoice for october",
+        "october invoice",
+        "invoice"
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "id": "kes-coo",
+      "title": "Kestrel COO review",
+      "when": "2026-11-12T10:00",
+      "attendees": [
+        "Aditya",
+        "Sam Okafor",
+        "Raj Patel",
+        "Helen Brooks",
+        "Mia Chen"
+      ]
+    }
+  ]
+}

@@ -2,8 +2,9 @@
 
 Offline suites only (free, no API key). Each tool's own scorecard is in its `evals/scorecard.md`.
 
-| Tool | engine | guards | golden | mcp | setup | Total |
-|---|---|---|---|---|---|---|
-| 01-sentinel | 13/13 | 21/21 | 5/5 | 4/4 | 6/6 | **94/94** |
+| Tool | engine | guards | matcher | release | server | golden | mcp | setup | Total |
+|---|---|---|---|---|---|---|---|---|---|
+| 01-sentinel | 13/13 | 21/21 | - | - | 15/15 | 5/5 | 4/4 | 6/6 | **94/94** |
+| 02-sentinel-live | 13/13 | 14/14 | 9/9 | 5/5 | 7/7 | 7/7 | 4/4 | 6/6 | **65/65** |
 
-**94/94 checks passed across 1 tools.**
+**159/159 checks passed across 2 tools.**

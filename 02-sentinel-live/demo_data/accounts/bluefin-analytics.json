@@ -1,0 +1,72 @@
+{
+  "name": "Bluefin Analytics",
+  "id": "bluefin-analytics",
+  "lead": "Tom Ellery",
+  "summary": "Data platform dashboards. Healthy; asked about a second phase.",
+  "people": [
+    {
+      "name": "Nora Lindqvist",
+      "role": "Head of Data",
+      "side": "client",
+      "email": "nora@bluefin-analytics.example"
+    },
+    {
+      "name": "Tom Ellery",
+      "role": "Account lead, Brightwork Studio",
+      "side": "team",
+      "email": "tom@brightwork.example"
+    }
+  ],
+  "budget": {
+    "currency": "$",
+    "contract_value": 168000,
+    "billed_to_date": 98000,
+    "monthly_fee": 14000,
+    "hours_budget": 1000,
+    "hours_used": 540
+  },
+  "sow": {
+    "in_scope": [
+      "Executive dashboards",
+      "Data quality alerts"
+    ],
+    "out_of_scope": [
+      "Data warehouse migration"
+    ]
+  },
+  "items": [
+    {
+      "id": "BLU-52",
+      "kind": "ticket",
+      "title": "Executive dashboard: churn view",
+      "status": "Done",
+      "owner": "Sam Okafor",
+      "keywords": [
+        "churn"
+      ]
+    },
+    {
+      "id": "BLU-57",
+      "kind": "ticket",
+      "title": "Data quality alerts to Slack",
+      "status": "In Progress",
+      "owner": "Lena Fischer",
+      "due": "2026-11-18",
+      "keywords": [
+        "alerts",
+        "data quality"
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "id": "blu-phase2",
+      "title": "Bluefin phase 2 chat",
+      "when": "2026-11-13T11:00",
+      "attendees": [
+        "Tom Ellery",
+        "Nora Lindqvist"
+      ]
+    }
+  ]
+}

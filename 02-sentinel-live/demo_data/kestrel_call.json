@@ -1,0 +1,128 @@
+{
+  "account": "kestrel-logistics",
+  "title": "Kestrel COO review",
+  "date": "2026-11-12",
+  "attendees": [
+    "Aditya",
+    "Sam Okafor",
+    "Raj Patel",
+    "Helen Brooks",
+    "Mia Chen"
+  ],
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "Aditya",
+      "text": "Thanks for making the time, everyone. Quick note before we start: I have AI notes on for this call, so I can follow up accurately. Is everyone OK with that?",
+      "t": 1.5
+    },
+    {
+      "n": 1,
+      "speaker": "Raj Patel",
+      "text": "Yes, that's fine.",
+      "t": 13.2
+    },
+    {
+      "n": 2,
+      "speaker": "Helen Brooks",
+      "text": "Fine by me. Let's get straight to it. Raj tells me the carrier integration has missed two dates.",
+      "t": 15.7
+    },
+    {
+      "n": 3,
+      "speaker": "Aditya",
+      "text": "That's right, and I'm sorry. The rate-limit fix slipped past the 2 November date we gave you.",
+      "t": 23.3
+    },
+    {
+      "n": 4,
+      "speaker": "Raj Patel",
+      "text": "Our ops team is still re-keying failed labels by hand every morning. Where is the retry queue?",
+      "t": 30.5
+    },
+    {
+      "n": 5,
+      "speaker": "Sam Okafor",
+      "text": "The retry queue is in review now. I'll have it in production by Friday 13 November.",
+      "t": 37.8
+    },
+    {
+      "n": 6,
+      "speaker": "Mia Chen",
+      "text": "And the delayed shipments widget? Dispatch keep asking me for it.",
+      "t": 44.7
+    },
+    {
+      "n": 7,
+      "speaker": "Sam Okafor",
+      "text": "That one is in code review too. It ships with the retry queue.",
+      "t": 49.9
+    },
+    {
+      "n": 8,
+      "speaker": "Helen Brooks",
+      "text": "What is actually stopping the switch to the production carrier API?",
+      "t": 55.8
+    },
+    {
+      "n": 9,
+      "speaker": "Aditya",
+      "text": "The last blocker is the production API keys from your IT team. We asked on 29 October and again on 4 November.",
+      "t": 61.0
+    },
+    {
+      "n": 10,
+      "speaker": "Raj Patel",
+      "text": "I didn't know that. I'll chase IT today and get you the keys by Monday.",
+      "t": 70.0
+    },
+    {
+      "n": 11,
+      "speaker": "Helen Brooks",
+      "text": "I need to be candid. The renewal is on my desk for 1 December and I'm not signing it on hope.",
+      "t": 76.6
+    },
+    {
+      "n": 12,
+      "speaker": "Aditya",
+      "text": "Understood. I'll send a dated recovery plan by end of day tomorrow, with an owner for every step.",
+      "t": 85.2
+    },
+    {
+      "n": 13,
+      "speaker": "Helen Brooks",
+      "text": "Good. And while we're at it, could you also add SMS alerts for drivers? Dispatch have asked twice.",
+      "t": 92.8
+    },
+    {
+      "n": 14,
+      "speaker": "Aditya",
+      "text": "Happy to scope that. It's outside the current statement of work, so I'll send a short change request separately rather than slow down the recovery.",
+      "t": 100.4
+    },
+    {
+      "n": 15,
+      "speaker": "Raj Patel",
+      "text": "That works. What about the invoice for October? Finance flagged it.",
+      "t": 110.4
+    },
+    {
+      "n": 16,
+      "speaker": "Aditya",
+      "text": "I'll check with our finance team and confirm the October invoice details by Friday.",
+      "t": 115.6
+    },
+    {
+      "n": 17,
+      "speaker": "Helen Brooks",
+      "text": "Fine. Let's meet again on 19 November to review progress against the plan.",
+      "t": 121.9
+    },
+    {
+      "n": 18,
+      "speaker": "Aditya",
+      "text": "Thank you all. I'll send the notes and the plan as promised.",
+      "t": 127.7
+    }
+  ]
+}
