@@ -151,6 +151,11 @@ def guard_checks() -> List[Tuple[str, Callable[[], None]]]:
         p = agent.briefing_problems(briefing_with(app, why="You have already replied to Raj, so this is just a check-in."), ctx_of(app))
         assert any("already replied" in x for x in p), p
 
+    def unsupported_completeness_claim():
+        app = demo_app()
+        p = agent.briefing_problems(briefing_with(app, draft="Hi Raj, here is the plan, with an owner and a date for each step."), ctx_of(app))
+        assert any("blanket plan, owner or date commitments" in x for x in p), p
+
     def no_action_without_evidence():
         app = demo_app()
         p = agent.briefing_problems(briefing_with(app, evidence_ids=[], quote=""), ctx_of(app))
@@ -269,6 +274,7 @@ def guard_checks() -> List[Tuple[str, Callable[[], None]]]:
         ("Action that is not a candidate (invented work) is caught", invented_action),
         ("Evidence belonging to another client is caught", evidence_from_other_client),
         ("Fake 'already replied' claim is caught", fake_done_claim),
+        ("Unsupported blanket plan commitments are caught", unsupported_completeness_claim),
         ("An action without evidence is caught", no_action_without_evidence),
         ("Ask Sentinel: every cited id must exist", ask_citations_must_exist),
         ("Sentiment read: invented escalation quote is dropped; prompt is fenced", sentiment_misquote_dropped),
@@ -729,19 +735,28 @@ def server_checks() -> List[Tuple[str, Callable[[], None]]]:
             out = _j(_req(p, f"/api/reports/{kind}", t, "POST", {})[2])
             _shape(out, {"ok": bool, "url": str, "formats": dict}, "report")
             assert out["ok"] and set(out["formats"]) == {"html", "md", "csv"}
-            code, hdrs, raw = _req(p, out["url"])  # no token: a new browser tab can open it
+            code, hdrs, raw = _req(p, out["url"])
             assert code == 200 and raw.startswith(b"<!doctype html>") and str(Path.home()).encode() not in raw and str(TOOL).encode() not in raw
+            assert _req(p, out["url"].split("?", 1)[0])[0] == 401
         lst = _j(_req(p, "/api/reports", t)[2])["reports"]
         assert len(lst) == 3
         for r in lst:
             _shape(r, {"kind": str, "title": str, "path": str, "url": str, "created": str}, "reports item")
         assert _req(p, "/api/reports/monthly", t, "POST", {})[0] == 400
 
+    def private_output_files():
+        app = state["app"]
+        for path in (app.out_dir, app.out_dir / "latest.json", app.out_dir / "reports"):
+            mode = stat.S_IMODE(path.stat().st_mode)
+            assert mode == (0o700 if path.is_dir() else 0o600), (path, oct(mode))
+        for path in (app.out_dir / "reports").iterdir():
+            assert stat.S_IMODE(path.stat().st_mode) == 0o600, (path, oct(stat.S_IMODE(path.stat().st_mode)))
+
     def confinement():
         p = state["port"]
         for bad in ("/reports/../latest.json", "/reports/%2e%2e/latest.json", "/reports/..%2Fstate-demo.json", "/reports/latest.json",
                     "/reports/.hidden", "/dev/mock_server.py", "/web/app.js", "/sentinel/server.py", "/templates/../run.py", "/.env"):
-            assert _req(p, bad)[0] == 404, bad
+            assert _req(p, bad)[0] in (401, 404), bad
         assert _req(p, "/templates/tasks_template.csv")[0] == 200
         assert _req(p, "/api/nothing", state["tok"])[0] == 404
 
@@ -796,7 +811,8 @@ def server_checks() -> List[Tuple[str, Callable[[], None]]]:
         ("POST /api/ask matches the contract (saved answer and search)", ask_contract),
         ("POST /api/connect and /api/disconnect answer {ok, detail}", connect_contract),
         ("POST /api/refresh runs in the background and finishes", refresh_contract),
-        ("Reports: generate all three kinds, list them, open without a token", reports_contract),
+        ("Reports: generate all three kinds, list them, and require a session token", reports_contract),
+        ("Local reports and summary files are owner-readable only", private_output_files),
         ("Only files inside output/reports (and the templates) are served", confinement),
         ("Static page with CSP; placeholder when web/index.html is missing", static_and_placeholder),
         ("Server stops cleanly", stop),
