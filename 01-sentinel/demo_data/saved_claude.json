@@ -62,7 +62,7 @@
         "candidate_id": "a-f72049bf4b",
         "category": "client",
         "client": "Kestrel Logistics",
-        "draft": "Hi Raj,\n\nYou're right, and I'm sorry: the carrier integration has missed two dates and your team has carried the cost. Here is the recovery plan, with an owner and a date for each step:\n\n1. Rate-limit handling (KES-141)\n2. Retry queue for failed labels (KES-144)\n3. Switch to the production API (KES-149), which needs the production API keys from Kestrel IT\n\nCould you help us get those keys today? I'll walk you and your COO through the plan before the review on Thursday 12 November.\n\nAditya",
+        "draft": "Hi Raj,\n\nYou're right, and I'm sorry: the carrier integration has missed two dates and your team has carried the cost. Here are the immediate recovery steps we are taking:\n\n1. Rate-limit handling (KES-141)\n2. Retry queue for failed labels (KES-144)\n3. Switch to the production API (KES-149), which needs the production API keys from Kestrel IT\n\nCould you help us get those keys today? I'll walk you and your COO through the plan before the review on Thursday 12 November.\n\nAditya",
         "est_minutes": 30,
         "evidence_ids": [
           "EM-a2ebb1c1",
