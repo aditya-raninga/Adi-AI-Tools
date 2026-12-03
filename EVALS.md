@@ -7,5 +7,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 01-sentinel | 13/13 | 21/21 | - | - | 15/15 | 5/5 | 4/4 | 6/6 | **94/94** |
 | 02-call-compass | 13/13 | 14/14 | 9/9 | 5/5 | 7/7 | 7/7 | 4/4 | 6/6 | **65/65** |
 | 03-minutes | 13/13 | 13/13 | - | 7/7 | 5/5 | 7/7 | 4/4 | 6/6 | **62/62** |
+| 04-client-call-intel | 13/13 | 12/12 | - | - | 5/5 | 6/6 | 4/4 | 6/6 | **59/59** |
 
-**221/221 checks passed across 3 tools.**
+**280/280 checks passed across 4 tools.**

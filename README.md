@@ -1,22 +1,22 @@
-# Adi's AI Tools — 31-Day AI Agent Advent Calendar
+# Adi's AI Tools : 31-Day AI Agent Advent Calendar
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**3 tools available. 28 more coming.**
+**4 tools available. 27 more coming.**
 
-## Start with Minutes — Tool 3
+## Start with Client Call Intel : Tool 4
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/03-minutes
+cd Adi-AI-Tools/04-client-call-intel
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Minutes's complete guide →](03-minutes/HOW_TO_USE.md)
+[Open Client Call Intel's complete guide →](04-client-call-intel/HOW_TO_USE.md)
 
 ## The tools
 
@@ -25,6 +25,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 1 | [Sentinel](01-sentinel/HOW_TO_USE.md) | A morning cockpit over Slack, Jira, CRM and email: seven next steps, each with evidence. |
 | 2 | [Call Compass](02-call-compass/HOW_TO_USE.md) | A live call co-pilot: client tickets, promises, risks and budget on your screen as the client speaks, with suggested next lines. |
 | 3 | [Minutes](03-minutes/HOW_TO_USE.md) | AI meeting notes that become decisions, owners, draft Jira tickets and RAID log updates before the call ends. |
+| 4 | [Client Call Intel](04-client-call-intel/HOW_TO_USE.md) | Every client delivery call scored for risk, sentiment, commitments and scope requests, trended per account. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -48,6 +49,8 @@ Run `python3 run_all_evals.py` from the repository root for the released tools' 
 Call Compass's demo, account import, transcript workflow, Ask, pop-out and wrap-up have been checked in a browser. No real Claude API key or Jira account was available for this release, so those live integrations remain unverified. Browser microphone recognition and Windows-specific setup are also unverified. Review generated suggestions and notes.
 
 Minutes has also been checked in Chrome: note enhancement, source links, Jira and RAID downloads, ticket rejection, Ask, new transcripts and note-save timing. Its live Anthropic calls, microphone recognition, external calendar feeds, Jira import compatibility and Windows setup remain unverified.
+
+Client Call Intel has been checked in Chrome: call filters, scorecards, account trends, coaching, trackers, search, Ask citations, transcript imports and restart persistence. Live Claude calls, real recording-platform exports and Windows setup remain unverified. Its scores are rule-based indicators for human review.
 
 ## Tools are the easy part
 

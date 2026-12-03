@@ -1,0 +1,63 @@
+{
+  "id": "kes-1022",
+  "title": "Kestrel weekly sync",
+  "account": "Kestrel Logistics",
+  "date": "2026-10-22",
+  "type": "Status",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "Aditya",
+      "text": "Thanks for joining. Shall we start with the carrier sync?",
+      "t": 5.0
+    },
+    {
+      "n": 1,
+      "speaker": "Raj Patel",
+      "text": "Yes. The carrier sync is slipping again and we're concerned about the go-live date.",
+      "t": 19.0
+    },
+    {
+      "n": 2,
+      "speaker": "Sam Okafor",
+      "text": "The carrier API is rate-limiting us harder than its documentation says, so labels fail at peak times.",
+      "t": 37.0
+    },
+    {
+      "n": 3,
+      "speaker": "Raj Patel",
+      "text": "So my team is re-keying failed labels by hand every morning. That's not sustainable.",
+      "t": 58.0
+    },
+    {
+      "n": 4,
+      "speaker": "Aditya",
+      "text": "I understand, that's a real cost to your team.",
+      "t": 76.0
+    },
+    {
+      "n": 5,
+      "speaker": "Sam Okafor",
+      "text": "I'll have the rate-limit fix in by 2 November, and a retry queue straight after.",
+      "t": 89.0
+    },
+    {
+      "n": 6,
+      "speaker": "Mia Chen",
+      "text": "Can you also add an alert when a label fails, so we spot it sooner?",
+      "t": 108.0
+    },
+    {
+      "n": 7,
+      "speaker": "Aditya",
+      "text": "Let me check what that involves and come back to you.",
+      "t": 127.0
+    },
+    {
+      "n": 8,
+      "speaker": "Raj Patel",
+      "text": "Fine. But we need the go-live to hold.",
+      "t": 142.0
+    }
+  ]
+}

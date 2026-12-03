@@ -1,0 +1,57 @@
+{
+  "id": "mar-1014",
+  "title": "Marigold catalogue review",
+  "account": "Marigold Home Goods",
+  "date": "2026-10-14",
+  "type": "Review",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "Priya Shah",
+      "text": "Dana, what did your team think of the first catalogue layouts?",
+      "t": 5.0
+    },
+    {
+      "n": 1,
+      "speaker": "Dana Whitfield",
+      "text": "We love them. The spring palette is exactly right.",
+      "t": 20.0
+    },
+    {
+      "n": 2,
+      "speaker": "Priya Shah",
+      "text": "Brilliant. Which spreads felt weakest to you?",
+      "t": 33.0
+    },
+    {
+      "n": 3,
+      "speaker": "Dana Whitfield",
+      "text": "The kitchen spread feels busy. And could you also do the product photography retouching? Our in-house team is swamped.",
+      "t": 44.0
+    },
+    {
+      "n": 4,
+      "speaker": "Priya Shah",
+      "text": "Retouching isn't in the current statement of work, so I'll send a change request with the cost by Thursday.",
+      "t": 67.0
+    },
+    {
+      "n": 5,
+      "speaker": "Dana Whitfield",
+      "text": "That's fair. Thank you for being clear.",
+      "t": 90.0
+    },
+    {
+      "n": 6,
+      "speaker": "Lena Fischer",
+      "text": "I'll simplify the kitchen spread and share a new version by Friday.",
+      "t": 101.0
+    },
+    {
+      "n": 7,
+      "speaker": "Priya Shah",
+      "text": "Let's review both on next week's call.",
+      "t": 117.0
+    }
+  ]
+}

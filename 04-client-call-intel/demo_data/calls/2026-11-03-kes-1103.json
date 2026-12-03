@@ -1,0 +1,51 @@
+{
+  "id": "kes-1103",
+  "title": "Kestrel escalation call",
+  "account": "Kestrel Logistics",
+  "date": "2026-11-03",
+  "type": "Escalation",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "Raj Patel",
+      "text": "Aditya, the carrier integration has now missed two dates. Frankly this is unacceptable.",
+      "t": 5.0
+    },
+    {
+      "n": 1,
+      "speaker": "Aditya",
+      "text": "Let me give you the full background. The carrier's API behaves differently in production than in their sandbox, and their documentation was out of date, so the rate limits we designed for were wrong, and then the retry approach needed a queue, which needed a review, and our engineer was also covering another release that week, so the work stacked up, and we have been doing everything we can to recover the time, including weekend testing, and we now have a much better picture of the carrier's behaviour than before.",
+      "t": 22.0
+    },
+    {
+      "n": 2,
+      "speaker": "Raj Patel",
+      "text": "I'm not interested in the background. My ops team is working around it manually every single day.",
+      "t": 116.0
+    },
+    {
+      "n": 3,
+      "speaker": "Aditya",
+      "text": "We'll get it sorted as soon as possible.",
+      "t": 137.0
+    },
+    {
+      "n": 4,
+      "speaker": "Raj Patel",
+      "text": "I'm looping in our COO for the review on 12 November, and we will be reconsidering the renewal if we can't see a firm plan by then.",
+      "t": 149.0
+    },
+    {
+      "n": 5,
+      "speaker": "Aditya",
+      "text": "We'll put together a recovery plan.",
+      "t": 180.0
+    },
+    {
+      "n": 6,
+      "speaker": "Raj Patel",
+      "text": "With dates, please. This is the second time we've asked.",
+      "t": 190.0
+    }
+  ]
+}

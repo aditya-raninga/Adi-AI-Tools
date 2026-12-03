@@ -1,0 +1,63 @@
+{
+  "id": "blu-1020",
+  "title": "Bluefin monthly review",
+  "account": "Bluefin Analytics",
+  "date": "2026-10-20",
+  "type": "Review",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "Tom Ellery",
+      "text": "Nora, how are the executive dashboards landing with your leadership team?",
+      "t": 5.0
+    },
+    {
+      "n": 1,
+      "speaker": "Nora Lindqvist",
+      "text": "Really well. The churn view is the first thing our CEO opens on Monday mornings.",
+      "t": 20.0
+    },
+    {
+      "n": 2,
+      "speaker": "Tom Ellery",
+      "text": "That's great to hear. What questions do they still struggle to answer?",
+      "t": 39.0
+    },
+    {
+      "n": 3,
+      "speaker": "Nora Lindqvist",
+      "text": "Mostly data quality. When a feed breaks, we find out a day late.",
+      "t": 55.0
+    },
+    {
+      "n": 4,
+      "speaker": "Tom Ellery",
+      "text": "Tell me more about how you find out today.",
+      "t": 72.0
+    },
+    {
+      "n": 5,
+      "speaker": "Nora Lindqvist",
+      "text": "Someone notices a flat line and asks in Slack. It's embarrassing in front of the board.",
+      "t": 85.0
+    },
+    {
+      "n": 6,
+      "speaker": "Tom Ellery",
+      "text": "We could alert on broken feeds within the hour. I'll share a short outline by Thursday.",
+      "t": 105.0
+    },
+    {
+      "n": 7,
+      "speaker": "Nora Lindqvist",
+      "text": "Perfect. If that works, I'd like to talk about a second phase.",
+      "t": 125.0
+    },
+    {
+      "n": 8,
+      "speaker": "Tom Ellery",
+      "text": "Let's book a phase 2 chat for 13 November.",
+      "t": 141.0
+    }
+  ]
+}

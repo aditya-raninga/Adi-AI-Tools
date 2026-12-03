@@ -1,0 +1,45 @@
+{
+  "id": "tal-1109",
+  "title": "Tallis & Reed website check-in",
+  "account": "Tallis & Reed LLP",
+  "date": "2026-11-09",
+  "type": "Status",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "Priya Shah",
+      "text": "Thanks Graham. Before you start, a quick update from us: the practice area pages are designed, the people directory is in build, the search is being tuned, the content migration tool is ready, we have a test plan for accessibility, the hosting is booked, the analytics tags are agreed, and we expect to have everything on staging in two weeks, with training for your team after that.",
+      "t": 5.0
+    },
+    {
+      "n": 1,
+      "speaker": "Graham Tallis",
+      "text": "Good. One thing: could you also add three extra pages for the new employment team?",
+      "t": 76.0
+    },
+    {
+      "n": 2,
+      "speaker": "Priya Shah",
+      "text": "We can probably fit those in.",
+      "t": 95.0
+    },
+    {
+      "n": 3,
+      "speaker": "Graham Tallis",
+      "text": "And to be transparent, another agency quoted us less for the phase 2 work.",
+      "t": 105.0
+    },
+    {
+      "n": 4,
+      "speaker": "Priya Shah",
+      "text": "Okay. We'll look at the numbers.",
+      "t": 123.0
+    },
+    {
+      "n": 5,
+      "speaker": "Graham Tallis",
+      "text": "Fine. Let me know.",
+      "t": 133.0
+    }
+  ]
+}

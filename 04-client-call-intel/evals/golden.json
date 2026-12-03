@@ -1,0 +1,13 @@
+{
+  "order": ["kes-1112", "mar-1111", "tal-1109", "cop-1106", "kes-1103", "kes-1022", "blu-1020", "mar-1014", "kes-1007"],
+  "risk": {"kes-1103": [100, "high"], "kes-1112": [53, "medium"], "kes-1022": [32, "medium"], "blu-1020": [0, "low"], "kes-1007": [0, "low"]},
+  "talk_pct": {"tal-1109": 70, "kes-1103": 61, "blu-1020": 48},
+  "monologue_over_60": ["tal-1109", "kes-1103"],
+  "coaching_best": ["blu-1020", "kes-1007"],
+  "coaching_worst": "kes-1103",
+  "saved_briefs": ["kes-1103", "kes-1112", "tal-1109"],
+  "accounts_order_first": "Kestrel Logistics",
+  "kestrel_risk_series": [0, 32, 100, 53],
+  "scope_moments": ["mar-1014:L3", "kes-1022:L6", "cop-1106:L4", "tal-1109:L1", "kes-1112:L10"],
+  "competitor_moments": ["tal-1109:L3"]
+}

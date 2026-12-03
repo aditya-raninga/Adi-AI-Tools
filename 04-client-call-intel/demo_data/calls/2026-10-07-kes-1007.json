@@ -1,0 +1,63 @@
+{
+  "id": "kes-1007",
+  "title": "Kestrel weekly sync",
+  "account": "Kestrel Logistics",
+  "date": "2026-10-07",
+  "type": "Status",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "Aditya",
+      "text": "Morning Raj, morning Mia. How has the first week with the tracking page been?",
+      "t": 5.0
+    },
+    {
+      "n": 1,
+      "speaker": "Raj Patel",
+      "text": "Honestly, great. The ops team loves it and dispatch stopped phoning the warehouse.",
+      "t": 23.0
+    },
+    {
+      "n": 2,
+      "speaker": "Mia Chen",
+      "text": "The exceptions view is really helpful too. Thank you.",
+      "t": 40.0
+    },
+    {
+      "n": 3,
+      "speaker": "Aditya",
+      "text": "Glad to hear it. What would make it even more useful for dispatch?",
+      "t": 53.0
+    },
+    {
+      "n": 4,
+      "speaker": "Mia Chen",
+      "text": "Seeing delayed shipments in one place would save us a lot of calls.",
+      "t": 70.0
+    },
+    {
+      "n": 5,
+      "speaker": "Sam Okafor",
+      "text": "That fits the ops dashboard work. I'll scope the delayed shipments widget by Friday.",
+      "t": 87.0
+    },
+    {
+      "n": 6,
+      "speaker": "Raj Patel",
+      "text": "Perfect. And the carrier integration is still on track for the end of October?",
+      "t": 105.0
+    },
+    {
+      "n": 7,
+      "speaker": "Sam Okafor",
+      "text": "Yes, we start the carrier API work on Monday.",
+      "t": 123.0
+    },
+    {
+      "n": 8,
+      "speaker": "Aditya",
+      "text": "Great. Same time next week, then.",
+      "t": 136.0
+    }
+  ]
+}

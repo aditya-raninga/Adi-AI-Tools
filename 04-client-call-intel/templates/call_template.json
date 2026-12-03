@@ -1,0 +1,21 @@
+{
+  "id": "client-weekly-1117",
+  "title": "Client weekly",
+  "account": "Example Client Co",
+  "date": "2026-11-17",
+  "type": "Status",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "Your Name",
+      "text": "How did the launch go for your team?",
+      "t": 5.0
+    },
+    {
+      "n": 1,
+      "speaker": "Client Contact",
+      "text": "Mostly well, but we're worried about the reporting delay.",
+      "t": 17.0
+    }
+  ]
+}

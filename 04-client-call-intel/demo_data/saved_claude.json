@@ -1,0 +1,133 @@
+{
+  "note": "Example Claude call briefs for the demo. They pass the same checks as live answers.",
+  "briefs": {
+    "kes-1103": {
+      "summary": "Raj escalated: the carrier integration has missed two dates, his ops team is working around it manually, and he tied the renewal to a firm plan before the 12 November COO review. The response explained the background at length and promised a plan without a date.",
+      "key_moments": [
+        {
+          "line": "L0",
+          "why": "Escalation",
+          "quote": "Frankly this is unacceptable."
+        },
+        {
+          "line": "L1",
+          "why": "Long explanation",
+          "quote": "Let me give you the full background."
+        },
+        {
+          "line": "L4",
+          "why": "Renewal at risk",
+          "quote": "we will be reconsidering the renewal if we can't see a firm plan by then."
+        },
+        {
+          "line": "L6",
+          "why": "Asked twice",
+          "quote": "This is the second time we've asked."
+        }
+      ],
+      "coaching": [
+        "Acknowledge before explaining: Raj's anger at L0 got a long background answer; open with \"You're right, we missed two dates\" instead.",
+        "Both promises (L3 and L5) had no date. Say when: \"a recovery plan with dates by Thursday\".",
+        "Aditya's answer at L1 ran past a minute. Keep the cause to one sentence and move to the fix."
+      ],
+      "next_step": "Send Raj a dated recovery plan with an owner per step before the 12 November COO review."
+    },
+    "kes-1112": {
+      "summary": "The COO, Helen Brooks, joined and was direct: two missed dates, and she will not sign the 1 December renewal on hope. The team acknowledged the miss, named the blocker (production API keys from Kestrel IT) and committed to a dated recovery plan. A new request for SMS alerts was rightly routed to a change request.",
+      "key_moments": [
+        {
+          "line": "L8",
+          "why": "Renewal on the line",
+          "quote": "I'm not signing it on hope."
+        },
+        {
+          "line": "L2",
+          "why": "Good acknowledgement",
+          "quote": "You're right, and I'm sorry."
+        },
+        {
+          "line": "L10",
+          "why": "Scope request",
+          "quote": "could you also add SMS alerts for drivers?"
+        },
+        {
+          "line": "L7",
+          "why": "Client-side blocker owned",
+          "quote": "I'll chase IT today and get you the keys by Monday."
+        }
+      ],
+      "coaching": [
+        "A clear improvement on the escalation call: the concern was acknowledged first and every promise of ours had a date.",
+        "The SMS request was handled well: scoped as a change request instead of agreed on the spot."
+      ],
+      "next_step": "Send the dated recovery plan by end of day tomorrow and prepare the 19 November progress review."
+    },
+    "tal-1109": {
+      "summary": "Graham asked for three extra pages and mentioned that another agency quoted less for phase 2. Both were answered loosely: the extra pages were half-agreed with no change request, and the competitor quote got no questions back.",
+      "key_moments": [
+        {
+          "line": "L1",
+          "why": "Scope request",
+          "quote": "could you also add three extra pages for the new employment team?"
+        },
+        {
+          "line": "L2",
+          "why": "Agreed without a change request",
+          "quote": "We can probably fit those in."
+        },
+        {
+          "line": "L3",
+          "why": "Competitor",
+          "quote": "another agency quoted us less for the phase 2 work."
+        }
+      ],
+      "coaching": [
+        "Don't half-agree new scope: \"Happy to, I'll send a change request for the three pages by Friday.\"",
+        "When a competitor comes up, ask before answering: \"What did their quote include?\"",
+        "Priya's opening update ran long before Graham could speak; lead with one line and ask what he needs."
+      ],
+      "next_step": "Send Graham a change request for the three employment pages and ask what the other agency's quote covered."
+    }
+  },
+  "ask": [
+    {
+      "keywords": [
+        "scope"
+      ],
+      "answer": {
+        "answer": "Three scope requests stand out: SMS alerts for drivers at Kestrel, product photography retouching at Marigold, and three extra pages at Tallis & Reed, where the request was half-agreed without a change request.",
+        "citations": [
+          "kes-1112:L10",
+          "mar-1014:L3",
+          "tal-1109:L1",
+          "tal-1109:L2"
+        ]
+      }
+    },
+    {
+      "keywords": [
+        "kestrel"
+      ],
+      "answer": {
+        "answer": "Kestrel went from praise on 7 October to an escalation on 3 November, when Raj called the delays unacceptable and tied the renewal to a firm plan. At the COO review the team acknowledged the miss and committed to a dated recovery plan.",
+        "citations": [
+          "kes-1007:L1",
+          "kes-1103:L0",
+          "kes-1103:L4",
+          "kes-1112:L9"
+        ]
+      }
+    },
+    {
+      "keywords": [
+        "competitor"
+      ],
+      "answer": {
+        "answer": "Only Tallis & Reed mentioned a competitor: Graham said another agency quoted less for the phase 2 work.",
+        "citations": [
+          "tal-1109:L3"
+        ]
+      }
+    }
+  ]
+}

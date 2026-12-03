@@ -1,0 +1,87 @@
+{
+  "id": "kes-1112",
+  "title": "Kestrel COO review",
+  "account": "Kestrel Logistics",
+  "date": "2026-11-12",
+  "type": "Steering",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "Aditya",
+      "text": "Thanks for making the time. Quick note: I have AI notes on for this call. Is everyone OK with that?",
+      "t": 5.0
+    },
+    {
+      "n": 1,
+      "speaker": "Helen Brooks",
+      "text": "Fine. Raj tells me the carrier integration has missed two dates.",
+      "t": 29.0
+    },
+    {
+      "n": 2,
+      "speaker": "Aditya",
+      "text": "You're right, and I'm sorry. The rate-limit fix slipped past the 2 November date we gave you.",
+      "t": 44.0
+    },
+    {
+      "n": 3,
+      "speaker": "Raj Patel",
+      "text": "Our ops team is still re-keying failed labels by hand. Where is the retry queue?",
+      "t": 65.0
+    },
+    {
+      "n": 4,
+      "speaker": "Sam Okafor",
+      "text": "It's in review. I'll have it in production by Friday 13 November.",
+      "t": 84.0
+    },
+    {
+      "n": 5,
+      "speaker": "Helen Brooks",
+      "text": "What is actually stopping the switch to the production carrier API?",
+      "t": 100.0
+    },
+    {
+      "n": 6,
+      "speaker": "Aditya",
+      "text": "The production API keys from your IT team. We asked on 29 October and again on 4 November.",
+      "t": 115.0
+    },
+    {
+      "n": 7,
+      "speaker": "Raj Patel",
+      "text": "I didn't know that. I'll chase IT today and get you the keys by Monday.",
+      "t": 137.0
+    },
+    {
+      "n": 8,
+      "speaker": "Helen Brooks",
+      "text": "I need to be candid. The renewal is on my desk for 1 December and I'm not signing it on hope.",
+      "t": 156.0
+    },
+    {
+      "n": 9,
+      "speaker": "Aditya",
+      "text": "Understood. I'll send a dated recovery plan by end of day tomorrow, with an owner for every step.",
+      "t": 181.0
+    },
+    {
+      "n": 10,
+      "speaker": "Helen Brooks",
+      "text": "Good. And while we're at it, could you also add SMS alerts for drivers?",
+      "t": 203.0
+    },
+    {
+      "n": 11,
+      "speaker": "Aditya",
+      "text": "Happy to scope that. It's outside the statement of work, so I'll send a change request separately.",
+      "t": 221.0
+    },
+    {
+      "n": 12,
+      "speaker": "Helen Brooks",
+      "text": "Fine. Let's meet again on 19 November to review progress against the plan.",
+      "t": 242.0
+    }
+  ]
+}

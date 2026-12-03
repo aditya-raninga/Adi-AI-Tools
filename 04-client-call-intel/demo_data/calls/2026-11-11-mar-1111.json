@@ -1,0 +1,57 @@
+{
+  "id": "mar-1111",
+  "title": "Marigold Q1 planning",
+  "account": "Marigold Home Goods",
+  "date": "2026-11-11",
+  "type": "Planning",
+  "lines": [
+    {
+      "n": 0,
+      "speaker": "Priya Shah",
+      "text": "Thanks Dana. How is the Q1 budget looking?",
+      "t": 5.0
+    },
+    {
+      "n": 1,
+      "speaker": "Dana Whitfield",
+      "text": "The budget cut is confirmed. We can do $8,000 a month from January instead of $12,000.",
+      "t": 17.0
+    },
+    {
+      "n": 2,
+      "speaker": "Priya Shah",
+      "text": "I hear you. That's workable if we drop the product page refresh and protect the spring catalogue.",
+      "t": 37.0
+    },
+    {
+      "n": 3,
+      "speaker": "Dana Whitfield",
+      "text": "Agreed. Let's park the product page refresh until April.",
+      "t": 58.0
+    },
+    {
+      "n": 4,
+      "speaker": "Dana Whitfield",
+      "text": "My one concern is photography. Our photographer might slip into December.",
+      "t": 71.0
+    },
+    {
+      "n": 5,
+      "speaker": "Priya Shah",
+      "text": "That's fair. Can you confirm the photography dates by Monday?",
+      "t": 86.0
+    },
+    {
+      "n": 6,
+      "speaker": "Dana Whitfield",
+      "text": "Yes, I'll confirm the photography dates by Monday.",
+      "t": 100.0
+    },
+    {
+      "n": 7,
+      "speaker": "Priya Shah",
+      "text": "I'll send a revised Q1 proposal at $8,000 a month by Friday.",
+      "t": 112.0
+    }
+  ]
+}
