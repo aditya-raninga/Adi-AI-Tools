@@ -1,0 +1,27 @@
+{
+  "id": "client-weekly-1117",
+  "title": "Client weekly",
+  "date": "2026-11-17",
+  "time": "10:00",
+  "account": "Example Client Co",
+  "attendees": [
+    "Your Name",
+    "Client Contact"
+  ],
+  "template": "client",
+  "notes": "Launch:\n- date still OK?",
+  "transcript": [
+    {
+      "n": 0,
+      "speaker": "Your Name",
+      "text": "Let's start with the launch date.",
+      "t": 4.0
+    },
+    {
+      "n": 1,
+      "speaker": "Client Contact",
+      "text": "I'll confirm the content by Friday.",
+      "t": 9.3
+    }
+  ]
+}

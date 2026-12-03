@@ -1,0 +1,331 @@
+{
+  "note": "Example Claude enhances for the demo. They pass the same checks as live answers.",
+  "enhanced": {
+    "kes-weekly-1110": {
+      "hash": "453a71eb81dc1570",
+      "data": {
+        "sections": [
+          {
+            "heading": "Carrier work",
+            "bullets": [
+              {
+                "text": "Rate-limit fix in testing (Sam)",
+                "source": "notes",
+                "ref": ""
+              },
+              {
+                "text": "It held up under 5,000 requests an hour in staging.",
+                "source": "transcript",
+                "ref": "L1"
+              },
+              {
+                "text": "Retry queue in review",
+                "source": "notes",
+                "ref": ""
+              },
+              {
+                "text": "Sam will have the retry queue merged by Friday; the delayed shipments widget goes out with it.",
+                "source": "transcript",
+                "ref": "L2"
+              },
+              {
+                "text": "Keys from Kestrel IT still missing",
+                "source": "notes",
+                "ref": ""
+              },
+              {
+                "text": "The switch to production is blocked until the keys arrive. They were requested on 29 October and again on 4 November.",
+                "source": "transcript",
+                "ref": "L4"
+              }
+            ]
+          },
+          {
+            "heading": "Raj",
+            "bullets": [
+              {
+                "text": "COO review on Thursday, wants a plan",
+                "source": "notes",
+                "ref": ""
+              },
+              {
+                "text": "Raj is worried the COO will ask whether the renewal is safe.",
+                "source": "transcript",
+                "ref": "L8"
+              },
+              {
+                "text": "Ops still fixing labels by hand",
+                "source": "notes",
+                "ref": ""
+              },
+              {
+                "text": "Mia says the manual label fixes take about two hours a day.",
+                "source": "transcript",
+                "ref": "L6"
+              }
+            ]
+          },
+          {
+            "heading": "Next",
+            "bullets": [
+              {
+                "text": "Recovery plan",
+                "source": "notes",
+                "ref": ""
+              },
+              {
+                "text": "Aditya will send Raj a recovery plan with dates before the COO review.",
+                "source": "transcript",
+                "ref": "L9"
+              }
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "text": "Freeze new feature requests until the carrier switch is live.",
+            "quote": "let's freeze any new feature requests until the carrier switch is live.",
+            "ref": "L10"
+          },
+          {
+            "text": "Park SMS alerts for now.",
+            "quote": "We'll go with that and park SMS alerts for now.",
+            "ref": "L11"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "Sam Okafor",
+            "what": "Merge the retry queue for failed labels",
+            "due": "2026-11-13",
+            "quote": "I'll have it merged by Friday.",
+            "ref": "L2"
+          },
+          {
+            "owner": "Raj Patel",
+            "what": "Chase Kestrel IT for the production API keys",
+            "due": "2026-11-10",
+            "quote": "I'll chase IT again today.",
+            "ref": "L5"
+          },
+          {
+            "owner": "Aditya",
+            "what": "Send Raj a recovery plan with dates before the COO review",
+            "due": "2026-11-12",
+            "quote": "I'll send you a recovery plan with dates before the COO review.",
+            "ref": "L9"
+          }
+        ],
+        "raid": [
+          {
+            "op": "update",
+            "type": "Dependency",
+            "id": "D-01",
+            "title": "Production API keys from Kestrel IT",
+            "owner": "Raj Patel",
+            "rating": "High",
+            "note": "Still missing; the production switch is blocked. Raj will chase IT again.",
+            "quote": "the switch to production is blocked until we get those keys.",
+            "ref": "L4"
+          },
+          {
+            "op": "update",
+            "type": "Risk",
+            "id": "R-01",
+            "title": "Renewal at risk if the carrier integration keeps slipping",
+            "owner": "Aditya",
+            "rating": "High",
+            "note": "Raj expects the COO to question the renewal at Thursday's review.",
+            "quote": "Our COO will ask whether the renewal is safe.",
+            "ref": "L8"
+          },
+          {
+            "op": "update",
+            "type": "Risk",
+            "id": "R-02",
+            "title": "Ops team workload from manual label fixes",
+            "owner": "Sam Okafor",
+            "rating": "Medium",
+            "note": "Manual fixes take about two hours a day until the retry queue ships.",
+            "quote": "It takes about two hours a day.",
+            "ref": "L6"
+          },
+          {
+            "op": "update",
+            "type": "Assumption",
+            "id": "A-01",
+            "title": "Depot Wi-Fi upgrade finishes before go-live",
+            "owner": "Mia Chen",
+            "rating": "",
+            "note": "Mia expects the upgrade to finish by 20 November.",
+            "quote": "we expect the depot Wi-Fi upgrade to finish by 20 November.",
+            "ref": "L12"
+          }
+        ],
+        "follow_up": {
+          "subject": "Kestrel weekly sync: notes and actions",
+          "body": "Hi Raj and Mia,\n\nThanks for today. The short version:\n\nDecisions\n- New feature requests are frozen until the carrier switch is live; SMS alerts are parked for now.\n\nActions\n- Sam: retry queue merged by Friday (the delayed shipments widget goes out with it).\n- Raj: chase Kestrel IT for the production API keys today.\n- Aditya: a recovery plan with dates before Thursday's COO review.\n\nThe production switch stays blocked until the keys arrive.\n\nThanks,\nAditya"
+        }
+      }
+    },
+    "mar-q1-1111": {
+      "hash": "52002ce17d1b1c51",
+      "data": {
+        "sections": [
+          {
+            "heading": "Budget",
+            "bullets": [
+              {
+                "text": "Q1 cut confirmed",
+                "source": "notes",
+                "ref": ""
+              },
+              {
+                "text": "Dana can do $8,000 a month from January instead of $12,000.",
+                "source": "transcript",
+                "ref": "L1"
+              },
+              {
+                "text": "Options: a lighter retainer",
+                "source": "notes",
+                "ref": ""
+              },
+              {
+                "text": "Dropping the product page refresh keeps the spring catalogue protected at the lower budget.",
+                "source": "transcript",
+                "ref": "L2"
+              }
+            ]
+          },
+          {
+            "heading": "Catalogue",
+            "bullets": [
+              {
+                "text": "Spring catalogue still on track",
+                "source": "notes",
+                "ref": ""
+              },
+              {
+                "text": "Final catalogue layouts are on track for 20 November.",
+                "source": "transcript",
+                "ref": "L4"
+              },
+              {
+                "text": "Photography might slip into December, which would push the print date.",
+                "source": "transcript",
+                "ref": "L5"
+              }
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "text": "Park the product page refresh until April; the spring catalogue is the priority.",
+            "quote": "Let's park the product page refresh until April.",
+            "ref": "L3"
+          }
+        ],
+        "actions": [
+          {
+            "owner": "Dana Whitfield",
+            "what": "Confirm the photography dates",
+            "due": "2026-11-16",
+            "quote": "I'll confirm the photography dates by Monday.",
+            "ref": "L7"
+          },
+          {
+            "owner": "Priya Shah",
+            "what": "Send a revised Q1 proposal at $8,000 a month",
+            "due": "2026-11-13",
+            "quote": "I'll send a revised Q1 proposal at $8,000 a month by Friday.",
+            "ref": "L8"
+          },
+          {
+            "owner": "Tom Ellery",
+            "what": "Update the delivery plan to drop the product page work",
+            "due": "",
+            "quote": "I'll update the delivery plan to drop the product page work.",
+            "ref": "L9"
+          }
+        ],
+        "raid": [
+          {
+            "op": "update",
+            "type": "Risk",
+            "id": "R-03",
+            "title": "Marigold Q1 budget cut reduces the retainer",
+            "owner": "Priya Shah",
+            "rating": "High",
+            "note": "Confirmed: $8,000 a month from January instead of $12,000.",
+            "quote": "The budget cut is confirmed.",
+            "ref": "L1"
+          },
+          {
+            "op": "new",
+            "type": "Risk",
+            "id": "",
+            "title": "Photography may slip into December and push the print date",
+            "owner": "Dana Whitfield",
+            "rating": "Medium",
+            "note": "",
+            "quote": "Our photographer might slip into December.",
+            "ref": "L5"
+          },
+          {
+            "op": "new",
+            "type": "Assumption",
+            "id": "",
+            "title": "Print still happens in the first week of February",
+            "owner": "Dana Whitfield",
+            "rating": "",
+            "note": "",
+            "quote": "We're assuming print still happens in the first week of February.",
+            "ref": "L10"
+          }
+        ],
+        "follow_up": {
+          "subject": "Marigold Q1 plan: what we agreed",
+          "body": "Hi Dana,\n\nThanks for the clear conversation. We agreed to park the product page refresh until April and keep the spring catalogue as the priority.\n\n- Priya: a revised Q1 proposal at $8,000 a month by Friday.\n- Dana: confirm the photography dates by Monday.\n- Tom: update the delivery plan to drop the product page work.\n\nThe final layouts are on track for 20 November.\n\nThanks,\nPriya"
+        }
+      }
+    }
+  },
+  "ask": [
+    {
+      "keywords": [
+        "keys"
+      ],
+      "answer": {
+        "answer": "The production API keys from Kestrel IT are still missing, so the switch to production is blocked. Raj said he would chase IT again.",
+        "citations": [
+          "kes-weekly-1110:L4",
+          "kes-weekly-1110:L5"
+        ]
+      }
+    },
+    {
+      "keywords": [
+        "photograph"
+      ],
+      "answer": {
+        "answer": "Dana is worried the photographer might slip into December, which would push the print date. She will confirm the photography dates by Monday.",
+        "citations": [
+          "mar-q1-1111:L5",
+          "mar-q1-1111:L7"
+        ]
+      }
+    },
+    {
+      "keywords": [
+        "contractor"
+      ],
+      "answer": {
+        "answer": "Leadership decided to hold off on the contractor hire until January because of the Marigold budget cut.",
+        "citations": [
+          "lead-weekly-1109:L3",
+          "lead-weekly-1109:L2"
+        ]
+      }
+    }
+  ]
+}

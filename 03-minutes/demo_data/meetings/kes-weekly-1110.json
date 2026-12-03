@@ -1,0 +1,102 @@
+{
+  "id": "kes-weekly-1110",
+  "title": "Kestrel weekly sync",
+  "date": "2026-11-10",
+  "time": "10:00",
+  "account": "Kestrel Logistics",
+  "attendees": [
+    "Aditya",
+    "Sam Okafor",
+    "Lena Fischer",
+    "Raj Patel",
+    "Mia Chen"
+  ],
+  "template": "client",
+  "notes": "Carrier work:\n- rate limit fix in testing, Sam\n- retry queue in review\n- keys from Kestrel IT still missing!!\n\nRaj:\n- COO review thurs, wants plan\n- ops still doing labels by hand\n\nNext:\n- recovery plan",
+  "transcript": [
+    {
+      "n": 0,
+      "speaker": "Aditya",
+      "text": "Morning all. Let's start with the carrier integration.",
+      "t": 4.0
+    },
+    {
+      "n": 1,
+      "speaker": "Sam Okafor",
+      "text": "The rate-limit fix is in testing now. It held up under 5,000 requests an hour in staging.",
+      "t": 10.1
+    },
+    {
+      "n": 2,
+      "speaker": "Sam Okafor",
+      "text": "The retry queue for failed labels is in code review. I'll have it merged by Friday.",
+      "t": 19.6
+    },
+    {
+      "n": 3,
+      "speaker": "Raj Patel",
+      "text": "Good. But we're still waiting on the production API keys from our IT team, I know.",
+      "t": 28.8
+    },
+    {
+      "n": 4,
+      "speaker": "Sam Okafor",
+      "text": "Yes, the switch to production is blocked until we get those keys. We asked on 29 October and again on 4 November.",
+      "t": 37.9
+    },
+    {
+      "n": 5,
+      "speaker": "Raj Patel",
+      "text": "I'll chase IT again today.",
+      "t": 49.4
+    },
+    {
+      "n": 6,
+      "speaker": "Mia Chen",
+      "text": "My team is still fixing failed labels by hand every morning. It takes about two hours a day.",
+      "t": 54.3
+    },
+    {
+      "n": 7,
+      "speaker": "Lena Fischer",
+      "text": "The delayed shipments widget is ready for review. It goes out with the retry queue.",
+      "t": 64.2
+    },
+    {
+      "n": 8,
+      "speaker": "Raj Patel",
+      "text": "I have to be honest, I'm worried about Thursday. Our COO will ask whether the renewal is safe.",
+      "t": 73.0
+    },
+    {
+      "n": 9,
+      "speaker": "Aditya",
+      "text": "Understood. I'll send you a recovery plan with dates before the COO review.",
+      "t": 82.9
+    },
+    {
+      "n": 10,
+      "speaker": "Raj Patel",
+      "text": "Please do. And let's freeze any new feature requests until the carrier switch is live.",
+      "t": 90.9
+    },
+    {
+      "n": 11,
+      "speaker": "Aditya",
+      "text": "Agreed. We'll go with that and park SMS alerts for now.",
+      "t": 99.7
+    },
+    {
+      "n": 12,
+      "speaker": "Mia Chen",
+      "text": "One assumption on our side: we expect the depot Wi-Fi upgrade to finish by 20 November.",
+      "t": 106.9
+    },
+    {
+      "n": 13,
+      "speaker": "Aditya",
+      "text": "Thanks everyone. Same time next week.",
+      "t": 116.1
+    }
+  ]
+}

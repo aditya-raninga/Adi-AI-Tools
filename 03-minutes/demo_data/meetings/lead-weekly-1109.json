@@ -1,0 +1,58 @@
+{
+  "id": "lead-weekly-1109",
+  "title": "Brightwork leadership weekly",
+  "date": "2026-11-09",
+  "time": "09:00",
+  "account": "",
+  "attendees": [
+    "Aditya",
+    "Priya Shah",
+    "Tom Ellery"
+  ],
+  "template": "internal",
+  "notes": "",
+  "transcript": [
+    {
+      "n": 0,
+      "speaker": "Aditya",
+      "text": "Quick one today. Kestrel is the priority this week.",
+      "t": 4.0
+    },
+    {
+      "n": 1,
+      "speaker": "Tom Ellery",
+      "text": "Bluefin wants to talk about a second phase on Friday.",
+      "t": 10.5
+    },
+    {
+      "n": 2,
+      "speaker": "Priya Shah",
+      "text": "Marigold is cutting budget in Q1, so we'll lose about a third of that retainer.",
+      "t": 17.3
+    },
+    {
+      "n": 3,
+      "speaker": "Aditya",
+      "text": "Then let's hold off on the contractor hire until January.",
+      "t": 26.1
+    },
+    {
+      "n": 4,
+      "speaker": "Tom Ellery",
+      "text": "Agreed. I'll draft the Bluefin phase 2 outline before Friday.",
+      "t": 32.9
+    },
+    {
+      "n": 5,
+      "speaker": "Priya Shah",
+      "text": "Sam is stretched across Kestrel and Copperline. That's a risk for both.",
+      "t": 39.8
+    },
+    {
+      "n": 6,
+      "speaker": "Aditya",
+      "text": "I'll move Lena onto Copperline for two weeks to free Sam up.",
+      "t": 47.4
+    }
+  ]
+}

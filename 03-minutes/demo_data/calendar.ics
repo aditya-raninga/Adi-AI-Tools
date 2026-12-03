@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brightwork demo//EN
+BEGIN:VEVENT
+SUMMARY:Bluefin phase 2 chat
+DTSTART:20261113T110000
+ATTENDEE;CN=Tom Ellery:mailto:tom@brightwork.example
+ATTENDEE;CN=Nora Lindqvist:mailto:nora@bluefin-analytics.example
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pallas procurement Q&A
+DTSTART:20261113T153000
+ATTENDEE;CN=Aditya:mailto:aditya@brightwork.example
+ATTENDEE;CN=Owen Hartley:mailto:owen.hartley@pallasins.example
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tallis & Reed website check-in
+DTSTART:20261116T100000
+ATTENDEE;CN=Aditya:mailto:aditya@brightwork.example
+ATTENDEE;CN=Graham Tallis:mailto:graham@tallisreed.example
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kestrel weekly sync
+DTSTART:20261117T100000
+ATTENDEE;CN=Aditya:mailto:aditya@brightwork.example
+ATTENDEE;CN=Raj Patel:mailto:raj.patel@kestrel-logistics.example
+END:VEVENT
+END:VCALENDAR

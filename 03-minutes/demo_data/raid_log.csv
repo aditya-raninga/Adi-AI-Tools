@@ -1,0 +1,7 @@
+ID,Type,Title,Description,Owner,Status,Rating,Raised,Due,Last updated,Notes
+R-01,Risk,Renewal at risk if the carrier integration keeps slipping,The 2027 renewal is tied to a firm recovery plan.,Aditya,Open,High,2026-11-03,2026-12-01,2026-11-03,
+R-02,Risk,Ops team workload from manual label fixes,Failed labels are re-keyed by hand until the retry queue ships.,Sam Okafor,Open,Medium,2026-10-22,,2026-10-30,
+R-03,Risk,Marigold Q1 budget cut reduces the retainer,Dana flagged a budget cut for Q1.,Priya Shah,Open,High,2026-10-28,2027-01-01,2026-10-28,
+I-01,Issue,Carrier API rate limits cause failed label requests,,Sam Okafor,Open,High,2026-10-20,2026-11-02,2026-11-06,
+D-01,Dependency,Production API keys from Kestrel IT,Needed for the switch to the carrier production API.,Raj Patel,Open,High,2026-10-29,2026-11-09,2026-11-04,Requested 29 Oct and 4 Nov
+A-01,Assumption,Depot Wi-Fi upgrade finishes before go-live,The app syncs over depot Wi-Fi.,Mia Chen,Open,,2026-10-05,,2026-10-05,

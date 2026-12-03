@@ -1,0 +1,8 @@
+{
+  "meeting_order": ["mar-q1-1111", "kes-weekly-1110", "lead-weekly-1109", "cop-sprint-1106"],
+  "enhanced_by": {"mar-q1-1111": "saved", "kes-weekly-1110": "saved", "lead-weekly-1109": "rules", "cop-sprint-1106": "rules"},
+  "counts": {"mar-q1-1111": [3, 3, 2], "kes-weekly-1110": [3, 4, 2], "lead-weekly-1109": [2, 1, 2], "cop-sprint-1106": [2, 3, 2]},
+  "due_dates": {"I'll have it merged by Friday.": "2026-11-13", "I'll chase IT again today.": "2026-11-10",
+                "by end of day tomorrow": "2026-11-11", "by Monday": "2026-11-16", "finish by 20 November": "2026-11-20",
+                "by the end of the month": "2026-11-30", "no date here": ""}
+}

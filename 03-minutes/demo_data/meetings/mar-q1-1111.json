@@ -1,0 +1,82 @@
+{
+  "id": "mar-q1-1111",
+  "title": "Marigold Q1 planning",
+  "date": "2026-11-11",
+  "time": "14:00",
+  "account": "Marigold Home Goods",
+  "attendees": [
+    "Priya Shah",
+    "Tom Ellery",
+    "Dana Whitfield"
+  ],
+  "template": "client",
+  "notes": "Budget:\n- Q1 cut confirmed\n- options: lighter retainer?\n\nCatalogue:\n- spring catalogue still on track",
+  "transcript": [
+    {
+      "n": 0,
+      "speaker": "Priya Shah",
+      "text": "Thanks Dana. Let's talk about Q1.",
+      "t": 4.0
+    },
+    {
+      "n": 1,
+      "speaker": "Dana Whitfield",
+      "text": "The budget cut is confirmed. We can do $8,000 a month from January instead of $12,000.",
+      "t": 9.3
+    },
+    {
+      "n": 2,
+      "speaker": "Priya Shah",
+      "text": "That's workable if we drop the product page refresh and protect the spring catalogue.",
+      "t": 18.5
+    },
+    {
+      "n": 3,
+      "speaker": "Dana Whitfield",
+      "text": "Agreed. The catalogue is the priority. Let's park the product page refresh until April.",
+      "t": 26.8
+    },
+    {
+      "n": 4,
+      "speaker": "Tom Ellery",
+      "text": "The final catalogue layouts are on track for 20 November.",
+      "t": 35.2
+    },
+    {
+      "n": 5,
+      "speaker": "Dana Whitfield",
+      "text": "My one concern is photography. Our photographer might slip into December.",
+      "t": 42.1
+    },
+    {
+      "n": 6,
+      "speaker": "Priya Shah",
+      "text": "That would push the print date. Can you confirm the photography dates by Monday?",
+      "t": 49.3
+    },
+    {
+      "n": 7,
+      "speaker": "Dana Whitfield",
+      "text": "Yes, I'll confirm the photography dates by Monday.",
+      "t": 57.7
+    },
+    {
+      "n": 8,
+      "speaker": "Priya Shah",
+      "text": "I'll send a revised Q1 proposal at $8,000 a month by Friday.",
+      "t": 63.8
+    },
+    {
+      "n": 9,
+      "speaker": "Tom Ellery",
+      "text": "I'll update the delivery plan to drop the product page work.",
+      "t": 71.4
+    },
+    {
+      "n": 10,
+      "speaker": "Dana Whitfield",
+      "text": "Perfect. We're assuming print still happens in the first week of February.",
+      "t": 78.6
+    }
+  ]
+}

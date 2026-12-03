@@ -1,0 +1,64 @@
+{
+  "id": "cop-sprint-1106",
+  "title": "Copperline sprint review",
+  "date": "2026-11-06",
+  "time": "15:00",
+  "account": "Copperline Fitness",
+  "attendees": [
+    "Aditya",
+    "Sam Okafor",
+    "Jess Romero"
+  ],
+  "template": "sprint",
+  "notes": "Shipped:\n- class booking v2\n\nProblems:\n- double charge bug?",
+  "transcript": [
+    {
+      "n": 0,
+      "speaker": "Jess Romero",
+      "text": "The new class booking flow looks great. Members like it.",
+      "t": 4.0
+    },
+    {
+      "n": 1,
+      "speaker": "Sam Okafor",
+      "text": "Booking v2 shipped on Tuesday with the waitlist.",
+      "t": 10.8
+    },
+    {
+      "n": 2,
+      "speaker": "Jess Romero",
+      "text": "One problem: a few members were charged twice for the same class.",
+      "t": 16.9
+    },
+    {
+      "n": 3,
+      "speaker": "Sam Okafor",
+      "text": "That's a bug in the payment retry. I'll fix the double charge by Monday.",
+      "t": 24.5
+    },
+    {
+      "n": 4,
+      "speaker": "Jess Romero",
+      "text": "Can you also refund the affected members?",
+      "t": 32.9
+    },
+    {
+      "n": 5,
+      "speaker": "Aditya",
+      "text": "Yes, we'll send you the list of affected members by end of day tomorrow so your team can refund them.",
+      "t": 38.6
+    },
+    {
+      "n": 6,
+      "speaker": "Jess Romero",
+      "text": "Thanks. We're worried about reviews if it happens again.",
+      "t": 49.3
+    },
+    {
+      "n": 7,
+      "speaker": "Aditya",
+      "text": "Let's add a payment test to every release going forward.",
+      "t": 55.8
+    }
+  ]
+}
