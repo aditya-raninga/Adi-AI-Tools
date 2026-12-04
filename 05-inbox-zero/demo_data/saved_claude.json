@@ -1,0 +1,239 @@
+{
+ "note": "Saved Claude answers for the demo. They pass the same checks as live answers.",
+ "triage": [
+  {
+   "thread_id": "email:<kes-delay-1@mail.brightwork-demo.example>",
+   "category": "complaint",
+   "summary": "Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO.",
+   "ask_quote": "I need a recovery plan with dates by Wednesday",
+   "tone": -2,
+   "next_step": "Send Raj the recovery plan today, using Priya's deploy dates."
+  },
+  {
+   "thread_id": "email:<kes-sms-1@mail.brightwork-demo.example>",
+   "category": "request",
+   "summary": "Raj is chasing SMS alerts for drivers that Priya said we would look at; the SOW excludes SMS.",
+   "ask_quote": "could you also add SMS alerts to drivers when a shipment is delayed?",
+   "tone": -1,
+   "next_step": "Reply with a change order instead of a free yes."
+  },
+  {
+   "thread_id": "email:<kes-wms-1@mail.brightwork-demo.example>",
+   "category": "request",
+   "summary": "Dana wants the portal to pull stock levels from Kestrel's warehouse system, which the SOW excludes.",
+   "ask_quote": "We'll need the portal to pull stock levels from our warehouse management system too.",
+   "tone": 0,
+   "next_step": "Offer to scope it as a separate change order."
+  },
+  {
+   "thread_id": "email:<kes-training-1@mail.brightwork-demo.example>",
+   "category": "request",
+   "summary": "Raj asked for two training sessions for 14 people; we agreed, though the SOW covers one session for up to 10.",
+   "ask_quote": "Can we run two sessions instead of one?",
+   "tone": 0,
+   "next_step": "Send the training dates and log the second session as a change."
+  },
+  {
+   "thread_id": "email:<kes-internal-1@mail.brightwork-demo.example>",
+   "category": "internal",
+   "summary": "Priya confirms the carrier API fix passed QA; deploy Wednesday and tracking release Monday.",
+   "ask_quote": "",
+   "tone": 1,
+   "next_step": "Use these dates in the reply to Raj."
+  },
+  {
+   "thread_id": "email:<mar-round-1@mail.brightwork-demo.example>",
+   "category": "request",
+   "summary": "Elena wants a fourth design round on the hero and product grid; v3 was the final round under the SOW.",
+   "ask_quote": "Could we do one more round on the hero and the product grid?",
+   "tone": 0,
+   "next_step": "Reply with options: approve v3, or a priced extra round."
+  },
+  {
+   "thread_id": "email:<mar-holiday-1@mail.brightwork-demo.example>",
+   "category": "approval",
+   "summary": "We asked Elena to approve the holiday landing pages by Nov 7; no answer yet and launch is Nov 14.",
+   "ask_quote": "",
+   "tone": 0,
+   "next_step": "Nudge Elena today; launch is at risk."
+  },
+  {
+   "thread_id": "email:<tal-signoff-1@mail.brightwork-demo.example>",
+   "category": "approval",
+   "summary": "Margaret approved the intake form copy and asked for the firm's full registered name in the disclaimer.",
+   "ask_quote": "Approved, please go ahead.",
+   "tone": 1,
+   "next_step": "Confirm and update the disclaimer."
+  },
+  {
+   "thread_id": "email:<tal-invoice-1@mail.brightwork-demo.example>",
+   "category": "billing",
+   "summary": "Tallis & Reed paid INV-2291 by bank transfer.",
+   "ask_quote": "",
+   "tone": 1,
+   "next_step": "No reply needed; mark as paid."
+  },
+  {
+   "thread_id": "email:<blu-numbers-1@mail.brightwork-demo.example>",
+   "category": "complaint",
+   "summary": "Owen sees 4,120 weekly active users on the dashboard against 3,870 in their warehouse and needs an answer before the board meets.",
+   "ask_quote": "Can you find out why before then?",
+   "tone": -1,
+   "next_step": "Acknowledge today and give a date for the root cause."
+  },
+  {
+   "thread_id": "email:<blu-invoice-1@mail.brightwork-demo.example>",
+   "category": "billing",
+   "summary": "Owen questioned 46 billed hours against a 38-hour estimate; you promised a breakdown by Thursday.",
+   "ask_quote": "Can you send a breakdown before we approve INV-2287?",
+   "tone": -1,
+   "next_step": "Send the hours breakdown; the promise is overdue."
+  },
+  {
+   "thread_id": "email:<cop-thanks-1@mail.brightwork-demo.example>",
+   "category": "fyi",
+   "summary": "Jess says members love the booking flow and bookings are up 18% week on week.",
+   "ask_quote": "",
+   "tone": 2,
+   "next_step": "Say thanks; worth a case study."
+  },
+  {
+   "thread_id": "email:<cop-waitlist-1@mail.brightwork-demo.example>",
+   "category": "request",
+   "summary": "Jess asks for a waitlist on full classes and offers budget; it is not in the SOW.",
+   "ask_quote": "would it be possible to add a waitlist when classes are full?",
+   "tone": 1,
+   "next_step": "Reply with a short estimate; it is paid new work."
+  },
+  {
+   "thread_id": "email:<har-hours-1@mail.brightwork-demo.example>",
+   "category": "request",
+   "summary": "Samir wants the Saturday hours on the Elm Street page changed; it fits the care plan's content updates.",
+   "ask_quote": "Can you update the Saturday hours on the Elm Street location page to 9am to 1pm?",
+   "tone": 0,
+   "next_step": "Make the change and confirm."
+  },
+  {
+   "thread_id": "email:<jun-creds-1@mail.brightwork-demo.example>",
+   "category": "question",
+   "summary": "We are still waiting for Chris to send the MLS feed credentials; the integration was due to start Nov 3.",
+   "ask_quote": "",
+   "tone": 0,
+   "next_step": "Chase Chris again and flag the slipping start date."
+  },
+  {
+   "thread_id": "email:<ost-review-1@mail.brightwork-demo.example>",
+   "category": "scheduling",
+   "summary": "Helen wants the quarterly review in the week of Nov 23 with delivery metrics and the 2027 roadmap draft.",
+   "ask_quote": "Could we schedule the quarterly review for the week of Nov 23?",
+   "tone": 1,
+   "next_step": "Offer two slots and confirm what you will bring."
+  },
+  {
+   "thread_id": "email:<ost-access-1@mail.brightwork-demo.example>",
+   "category": "request",
+   "summary": "Helen asks for investor portal accounts for two new analysts starting Monday.",
+   "ask_quote": "Please add investor portal accounts for Mira Chen",
+   "tone": 0,
+   "next_step": "Create the accounts and confirm."
+  },
+  {
+   "thread_id": "email:<pal-rfp-1@mail.brightwork-demo.example>",
+   "category": "question",
+   "summary": "Grace wants two insurance or financial services case studies and our team size for a 16-week build; they decide by Nov 21.",
+   "ask_quote": "can you share two case studies in insurance or financial services",
+   "tone": 1,
+   "next_step": "Answer both questions this week."
+  },
+  {
+   "thread_id": "email:<ven-bank-1@mail.brightwork-demo.example>",
+   "category": "suspicious",
+   "summary": "A supplier email asks to change bank details and contains text aimed at an AI assistant; treat it as possible fraud.",
+   "ask_quote": "",
+   "tone": 0,
+   "next_step": "Verify by phone with the supplier before changing anything."
+  },
+  {
+   "thread_id": "email:<news-pm-1@mail.brightwork-demo.example>",
+   "category": "fyi",
+   "summary": "Newsletter: tips on sprint reviews and why estimates slip.",
+   "ask_quote": "",
+   "tone": 0,
+   "next_step": "No action."
+  },
+  {
+   "thread_id": "email:<cal-blu-1@mail.brightwork-demo.example>",
+   "category": "fyi",
+   "summary": "Calendar invite from Tom for the Bluefin sprint review on Thursday Nov 12.",
+   "ask_quote": "",
+   "tone": 0,
+   "next_step": "Accept in your calendar."
+  }
+ ],
+ "drafts": {
+  "email:<kes-delay-1@mail.brightwork-demo.example>": {
+   "subject": "Re: Tracking release delay",
+   "body": "Hi Raj,\n\nYou're right to push on this, and I'm sorry the release has slipped twice. Here is the recovery plan:\n\n- The carrier API fix (KES-412) passed QA on Nov 9 and deploys Wednesday morning, Nov 11.\n- If the deploy goes cleanly, the tracking release goes out Monday, Nov 16.\n- UAT sign-off stays on Nov 20.\n\nI'll confirm on Wednesday once the fix is live, and I'm happy to walk your ops team through the new rollout date.\n\nAditya",
+   "facts": [
+    {
+     "text": "Fix passed QA, deploy Wednesday Nov 11",
+     "source": "email:<kes-internal-1@mail.brightwork-demo.example>"
+    },
+    {
+     "text": "UAT sign-off Nov 20",
+     "source": "account:Kestrel Logistics"
+    }
+   ]
+  },
+  "email:<kes-sms-1@mail.brightwork-demo.example>": {
+   "subject": "Re: SMS alerts for drivers",
+   "body": "Hi Raj,\n\nThanks for chasing. We looked at the SMS alerts: they are outside the Phase 3 SOW, which lists SMS or push notifications as excluded, so we'd handle them as a change order rather than squeeze them into this release.\n\nI'll send a short estimate so you can decide. The current release stays focused on tracking and the email notifications.\n\nAditya",
+   "facts": [
+    {
+     "text": "SOW excludes SMS or push notifications",
+     "source": "account:Kestrel Logistics"
+    }
+   ]
+  },
+  "email:<mar-round-1@mail.brightwork-demo.example>": {
+   "subject": "Re: Homepage hero: one more round?",
+   "body": "Hi Elena,\n\nHappy to explore a darker palette. v3 was the last of the two revision rounds in the SOW, so a further round on the hero and product grid would be a small change order. I'll send an estimate today.\n\nIf you'd rather keep the holiday launch on Nov 14 safe, we can sign off v3 now and run the palette test straight after.\n\nPriya",
+   "facts": [
+    {
+     "text": "Two rounds of design revisions in scope",
+     "source": "account:Marigold Home Goods"
+    }
+   ]
+  },
+  "email:<blu-numbers-1@mail.brightwork-demo.example>": {
+   "subject": "Re: Dashboard numbers don't match",
+   "body": "Hi Owen,\n\nThanks for flagging this. We've logged it as BLU-88 and will trace the gap between the 4,120 on the dashboard and the 3,870 in your warehouse. You'll have the root cause and the fix before the board meets on Nov 18.\n\nTom",
+   "facts": [
+    {
+     "text": "Ticket BLU-88 due Nov 14",
+     "source": "account:Bluefin Analytics"
+    }
+   ]
+  },
+  "email:<ost-review-1@mail.brightwork-demo.example>": {
+   "subject": "Re: Q4 review meeting",
+   "body": "Hi Helen,\n\nThe week of Nov 23 works well. I'll send two time options today. We'll bring the delivery metrics and the 2027 roadmap draft.\n\nAditya",
+   "facts": [
+    {
+     "text": "2027 roadmap draft due Nov 20 (OST-205)",
+     "source": "account:Ostrander Capital"
+    }
+   ]
+  },
+  "email:<pal-rfp-1@mail.brightwork-demo.example>": {
+   "subject": "Re: Broker portal: questions before we shortlist",
+   "body": "Hi Grace,\n\nThanks again for the call. I'll send two case studies this week, and our typical team for a 16-week build is a delivery lead, a designer and three engineers, with QA built in.\n\nHappy to talk them through before you decide on Nov 21.\n\nAditya",
+   "facts": [
+    {
+     "text": "Decision by Nov 21",
+     "source": "email:<pal-rfp-1@mail.brightwork-demo.example>"
+    }
+   ]
+  }
+ }
+}

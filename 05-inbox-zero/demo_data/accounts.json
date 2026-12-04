@@ -1,0 +1,414 @@
+{
+ "accounts": [
+  {
+   "name": "Kestrel Logistics",
+   "kind": "client",
+   "domains": [
+    "kestrel-logistics.example"
+   ],
+   "monthly_value": 18000,
+   "lead": "Aditya",
+   "contacts": [
+    {
+     "name": "Raj Patel",
+     "email": "raj.patel@kestrel-logistics.example",
+     "role": "VP Operations"
+    },
+    {
+     "name": "Dana Whitfield",
+     "email": "dana.whitfield@kestrel-logistics.example",
+     "role": "IT Manager"
+    }
+   ],
+   "project": {
+    "name": "Customer Portal Phase 3",
+    "status": "At risk",
+    "health": 46,
+    "budget_used_pct": 82,
+    "next_milestone": {
+     "name": "UAT sign-off",
+     "date": "2026-11-20"
+    },
+    "note": "The shipment tracking release slipped after the carrier API change; the fix passed QA on Nov 9."
+   },
+   "sow": {
+    "title": "Kestrel Portal Phase 3 SOW (signed)",
+    "in_scope": [
+     "Shipment tracking dashboard for desktop browsers",
+     "Email notifications for four shipment events",
+     "Two rounds of design revisions",
+     "One training session for up to 10 users"
+    ],
+    "exclusions": [
+     "SMS or push notifications",
+     "Integration with the warehouse management system",
+     "Native mobile apps",
+     "Support after the two-week launch window"
+    ]
+   },
+   "tickets": [
+    {
+     "id": "KES-412",
+     "title": "Carrier API v2 migration",
+     "status": "Ready to deploy",
+     "due": "2026-11-11"
+    },
+    {
+     "id": "KES-418",
+     "title": "Delay notification email template",
+     "status": "In progress",
+     "due": "2026-11-13"
+    },
+    {
+     "id": "KES-421",
+     "title": "UAT test scripts",
+     "status": "To do",
+     "due": "2026-11-17"
+    }
+   ]
+  },
+  {
+   "name": "Marigold Home Goods",
+   "kind": "client",
+   "domains": [
+    "marigoldhome.example"
+   ],
+   "monthly_value": 12000,
+   "lead": "Priya Shah",
+   "contacts": [
+    {
+     "name": "Elena Ruiz",
+     "email": "elena.ruiz@marigoldhome.example",
+     "role": "Head of E-commerce"
+    }
+   ],
+   "project": {
+    "name": "Product Pages Phase 2",
+    "status": "Watch",
+    "health": 66,
+    "budget_used_pct": 71,
+    "next_milestone": {
+     "name": "Holiday landing pages live",
+     "date": "2026-11-14"
+    },
+    "note": "Design v3 delivered Nov 6. Holiday pages waiting for client approval."
+   },
+   "sow": {
+    "title": "Marigold Product Pages Phase 2 SOW",
+    "in_scope": [
+     "Homepage and product grid redesign",
+     "Two rounds of design revisions",
+     "Three holiday landing pages"
+    ],
+    "exclusions": [
+     "Photography and product shoots",
+     "Copywriting for product descriptions"
+    ]
+   },
+   "tickets": [
+    {
+     "id": "MAR-77",
+     "title": "Holiday landing pages build",
+     "status": "In review",
+     "due": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "name": "Tallis & Reed LLP",
+   "kind": "client",
+   "domains": [
+    "tallisreed.example"
+   ],
+   "monthly_value": 9500,
+   "lead": "Aditya",
+   "contacts": [
+    {
+     "name": "Margaret Okafor",
+     "email": "margaret.okafor@tallisreed.example",
+     "role": "Practice Director"
+    }
+   ],
+   "project": {
+    "name": "Client Intake Portal",
+    "status": "On track",
+    "health": 84,
+    "budget_used_pct": 55,
+    "next_milestone": {
+     "name": "Intake form go-live",
+     "date": "2026-11-18"
+    },
+    "note": "Copy approved; build on schedule."
+   },
+   "sow": {
+    "title": "Tallis & Reed Intake Portal SOW",
+    "in_scope": [
+     "Online intake form with conflict check",
+     "Form copy and disclaimer text"
+    ],
+    "exclusions": [
+     "Integration with the practice management system"
+    ]
+   },
+   "tickets": [
+    {
+     "id": "TAL-31",
+     "title": "Intake form build",
+     "status": "In progress",
+     "due": "2026-11-16"
+    }
+   ]
+  },
+  {
+   "name": "Bluefin Analytics",
+   "kind": "client",
+   "domains": [
+    "bluefin-analytics.example"
+   ],
+   "monthly_value": 14000,
+   "lead": "Tom Ellery",
+   "contacts": [
+    {
+     "name": "Owen Marsh",
+     "email": "owen.marsh@bluefin-analytics.example",
+     "role": "Chief of Staff"
+    }
+   ],
+   "project": {
+    "name": "Board Dashboard",
+    "status": "Watch",
+    "health": 62,
+    "budget_used_pct": 88,
+    "next_milestone": {
+     "name": "Board pack data freeze",
+     "date": "2026-11-16"
+    },
+    "note": "October ran 8 hours over the estimate."
+   },
+   "sow": {
+    "title": "Bluefin Board Dashboard SOW",
+    "in_scope": [
+     "Board dashboard build, and fixes when dashboard numbers are wrong",
+     "Monthly hours report"
+    ],
+    "exclusions": [
+     "Data warehouse changes"
+    ]
+   },
+   "tickets": [
+    {
+     "id": "BLU-88",
+     "title": "Weekly active users mismatch",
+     "status": "To do",
+     "due": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "name": "Copperline Fitness",
+   "kind": "client",
+   "domains": [
+    "copperlinefit.example"
+   ],
+   "monthly_value": 6500,
+   "lead": "Aditya",
+   "contacts": [
+    {
+     "name": "Jess Moreno",
+     "email": "jess.moreno@copperlinefit.example",
+     "role": "Head of Member Experience"
+    }
+   ],
+   "project": {
+    "name": "Class Booking App",
+    "status": "On track",
+    "health": 88,
+    "budget_used_pct": 60,
+    "next_milestone": {
+     "name": "Release 2",
+     "date": "2026-12-04"
+    },
+    "note": "Booking flow launched Oct 30."
+   },
+   "sow": {
+    "title": "Copperline Booking App SOW",
+    "in_scope": [
+     "Class booking flow",
+     "Booking reminder emails"
+    ],
+    "exclusions": [
+     "Payments and membership billing"
+    ]
+   },
+   "tickets": [
+    {
+     "id": "COP-140",
+     "title": "Release 2 planning",
+     "status": "To do",
+     "due": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "name": "Harbor & Pine Dental Group",
+   "kind": "client",
+   "domains": [
+    "harborpine.example"
+   ],
+   "monthly_value": 7500,
+   "lead": "Priya Shah",
+   "contacts": [
+    {
+     "name": "Samir Haddad",
+     "email": "samir.haddad@harborpine.example",
+     "role": "Practice Owner"
+    }
+   ],
+   "project": {
+    "name": "Website Care Plan",
+    "status": "On track",
+    "health": 90,
+    "budget_used_pct": 40,
+    "next_milestone": {
+     "name": "Monthly care report",
+     "date": "2026-11-30"
+    },
+    "note": "Two of four content updates used this month."
+   },
+   "sow": {
+    "title": "Harbor & Pine Care Plan",
+    "in_scope": [
+     "Up to four content updates per month, such as opening hours and staff bios",
+     "Uptime monitoring"
+    ],
+    "exclusions": [
+     "Redesigns and new templates"
+    ]
+   },
+   "tickets": []
+  },
+  {
+   "name": "Juniper Lane Realty",
+   "kind": "client",
+   "domains": [
+    "juniperlane.example"
+   ],
+   "monthly_value": 5000,
+   "lead": "Tom Ellery",
+   "contacts": [
+    {
+     "name": "Chris Albright",
+     "email": "chris.albright@juniperlane.example",
+     "role": "Operations Lead"
+    }
+   ],
+   "project": {
+    "name": "Listings Feed",
+    "status": "Blocked",
+    "health": 58,
+    "budget_used_pct": 30,
+    "next_milestone": {
+     "name": "Feed integration start",
+     "date": "2026-11-03"
+    },
+    "note": "Waiting on MLS feed credentials from the client."
+   },
+   "sow": {
+    "title": "Juniper Lane Listings Feed SOW",
+    "in_scope": [
+     "MLS listings feed integration",
+     "Listing search page"
+    ],
+    "exclusions": [
+     "CRM migration"
+    ]
+   },
+   "tickets": [
+    {
+     "id": "JUN-9",
+     "title": "MLS feed credentials",
+     "status": "Blocked",
+     "due": "2026-11-03"
+    }
+   ]
+  },
+  {
+   "name": "Ostrander Capital",
+   "kind": "client",
+   "domains": [
+    "ostrandercap.example"
+   ],
+   "monthly_value": 16000,
+   "lead": "Aditya",
+   "contacts": [
+    {
+     "name": "Helen Brandt",
+     "email": "helen.brandt@ostrandercap.example",
+     "role": "COO"
+    }
+   ],
+   "project": {
+    "name": "Investor Portal",
+    "status": "On track",
+    "health": 86,
+    "budget_used_pct": 64,
+    "next_milestone": {
+     "name": "Q4 review",
+     "date": "2026-11-25"
+    },
+    "note": "Uptime 99.98% in October."
+   },
+   "sow": {
+    "title": "Ostrander Investor Portal SOW",
+    "in_scope": [
+     "Adding and removing investor portal user accounts",
+     "Quarterly delivery review"
+    ],
+    "exclusions": [
+     "Fund accounting integrations"
+    ]
+   },
+   "tickets": [
+    {
+     "id": "OST-205",
+     "title": "2027 roadmap draft",
+     "status": "In progress",
+     "due": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "name": "Pallas Insurance",
+   "kind": "prospect",
+   "domains": [
+    "pallasins.example"
+   ],
+   "monthly_value": null,
+   "lead": "Aditya",
+   "contacts": [
+    {
+     "name": "Grace Lin",
+     "email": "grace.lin@pallasins.example",
+     "role": "Head of Distribution"
+    }
+   ],
+   "project": {
+    "name": "Broker Portal (proposal)",
+    "status": "Proposal",
+    "health": null,
+    "budget_used_pct": null,
+    "next_milestone": {
+     "name": "Shortlist decision",
+     "date": "2026-11-21"
+    },
+    "note": "16-week build proposed."
+   },
+   "sow": {
+    "title": "",
+    "in_scope": [],
+    "exclusions": []
+   },
+   "tickets": []
+  }
+ ]
+}

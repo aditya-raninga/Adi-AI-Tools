@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**4 tools available. 27 more coming.**
+**5 tools available. 26 more coming.**
 
-## Start with Client Call Intel : Tool 4
+## Start with Inbox Zero : Tool 5
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/04-client-call-intel
+cd Adi-AI-Tools/05-inbox-zero
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Client Call Intel's complete guide →](04-client-call-intel/HOW_TO_USE.md)
+[Open Inbox Zero's complete guide →](05-inbox-zero/HOW_TO_USE.md)
 
 ## The tools
 
@@ -26,6 +26,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 2 | [Call Compass](02-call-compass/HOW_TO_USE.md) | A live call co-pilot: client tickets, promises, risks and budget on your screen as the client speaks, with suggested next lines. |
 | 3 | [Minutes](03-minutes/HOW_TO_USE.md) | AI meeting notes that become decisions, owners, draft Jira tickets and RAID log updates before the call ends. |
 | 4 | [Client Call Intel](04-client-call-intel/HOW_TO_USE.md) | Every client delivery call scored for risk, sentiment, commitments and scope requests, trended per account. |
+| 5 | [Inbox Zero](05-inbox-zero/HOW_TO_USE.md) | An AI client inbox: triage by account risk, drafted replies with project context, scope creep flagged inside emails. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -51,6 +52,8 @@ Call Compass's demo, account import, transcript workflow, Ask, pop-out and wrap-
 Minutes has also been checked in Chrome: note enhancement, source links, Jira and RAID downloads, ticket rejection, Ask, new transcripts and note-save timing. Its live Anthropic calls, microphone recognition, external calendar feeds, Jira import compatibility and Windows setup remain unverified.
 
 Client Call Intel has been checked in Chrome: call filters, scorecards, account trends, coaching, trackers, search, Ask citations, transcript imports and restart persistence. Live Claude calls, real recording-platform exports and Windows setup remain unverified. Its scores are rule-based indicators for human review.
+
+Inbox Zero has been checked in Chrome: account selection, drafts and edits, scope warnings, Done and Snooze, command navigation, suspicious-email warnings, CSV import and restart persistence. Live Claude, Google sign-in, Gmail fetches, third-party mailbox exports and Windows setup remain unverified. Its risk and scope checks are heuristics for human review. It never sends mail or changes your mailbox.
 
 ## Tools are the easy part
 

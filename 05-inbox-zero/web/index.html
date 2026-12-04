@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbox Zero</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="app" class="app">
+  <aside class="rail" aria-label="Splits and accounts">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="3.2"/><path d="M10.5 16.5 L14.5 20.5 L21.5 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><div class="brand-name">Inbox Zero</div><div class="brand-sub" id="brandSub">client inbox</div></div>
+    </div>
+    <nav id="splits" class="splits"></nav>
+    <div class="rail-head">Accounts <span class="hint">by risk</span></div>
+    <div id="accounts" class="accounts"></div>
+    <div class="rail-foot">
+      <div id="aiPill" class="pill"></div>
+      <div id="sources" class="sources"></div>
+      <button id="importBtn" class="ghost small" type="button">Import mail</button>
+    </div>
+  </aside>
+
+  <section class="listcol">
+    <header class="topbar">
+      <button id="cmdBtn" class="cmd" type="button"><span class="ico">⌕</span><span>Search or run a command</span><kbd>⌘K</kbd></button>
+      <button id="refreshBtn" class="icon-btn" type="button" title="Refresh">↻</button>
+    </header>
+    <div id="stats" class="stats"></div>
+    <div class="listhead"><h1 id="splitTitle">Priority</h1><span id="splitHint" class="muted"></span></div>
+    <div id="list" class="list" role="listbox" aria-label="Threads"></div>
+  </section>
+
+  <main id="reader" class="reader" aria-live="polite">
+    <div class="empty-state"><div class="big">✓</div><p>Select a thread. Press <kbd>?</kbd> for shortcuts.</p></div>
+  </main>
+
+  <aside id="context" class="context" aria-label="Account context"></aside>
+</div>
+
+<div id="palette" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Command bar">
+  <div class="palette">
+    <input id="paletteInput" type="text" placeholder="Search threads, accounts, or type a command…" autocomplete="off" spellcheck="false">
+    <div id="paletteList" class="palette-list"></div>
+    <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>↵</kbd> run</span><span><kbd>esc</kbd> close</span></div>
+  </div>
+</div>
+
+<div id="help" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Keyboard shortcuts">
+  <div class="sheet">
+    <h2>Keyboard shortcuts</h2>
+    <div class="keys">
+      <div><kbd>j</kbd> / <kbd>k</kbd><span>next / previous thread</span></div>
+      <div><kbd>e</kbd><span>mark done (local only)</span></div>
+      <div><kbd>h</kbd><span>snooze</span></div>
+      <div><kbd>r</kbd><span>draft a reply</span></div>
+      <div><kbd>f</kbd><span>remind me if no reply</span></div>
+      <div><kbd>u</kbd><span>back to inbox (undo done/snooze)</span></div>
+      <div><kbd>1</kbd>–<kbd>8</kbd><span>switch split</span></div>
+      <div><kbd>⌘K</kbd> or <kbd>/</kbd><span>command bar and search</span></div>
+      <div><kbd>c</kbd><span>copy the draft</span></div>
+      <div><kbd>esc</kbd><span>close</span></div>
+    </div>
+    <p class="muted">Nothing here sends email or changes your mailbox. Done and snooze are kept on this computer.</p>
+    <button class="primary" type="button" data-close>Got it</button>
+  </div>
+</div>
+
+<div id="snooze" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Snooze">
+  <div class="sheet narrow">
+    <h2>Snooze until…</h2>
+    <div class="snooze-opts">
+      <button type="button" data-until="later"><b>Later today</b><span>+4 hours</span><kbd>1</kbd></button>
+      <button type="button" data-until="tomorrow"><b>Tomorrow</b><span>9:00</span><kbd>2</kbd></button>
+      <button type="button" data-until="monday"><b>Next Monday</b><span>9:00</span><kbd>3</kbd></button>
+      <button type="button" data-until="next_week"><b>In a week</b><span>9:00</span><kbd>4</kbd></button>
+    </div>
+  </div>
+</div>
+
+<div id="importDlg" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Import mail">
+  <div class="sheet narrow">
+    <h2>Import mail</h2>
+    <p class="muted">An .mbox export (Google Takeout, Apple Mail, Thunderbird) or a CSV in the template's format. It is saved to my_data/ on this computer.</p>
+    <input id="importFile" type="file" accept=".mbox,.csv,text/csv">
+    <p><a href="/templates/messages_template.csv">Download the CSV template</a> · <a href="/templates/accounts_template.json">accounts template</a></p>
+    <div id="importMsg" class="muted"></div>
+    <button class="ghost" type="button" data-close>Close</button>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>

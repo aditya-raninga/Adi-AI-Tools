@@ -1,0 +1,3 @@
+thread_id,date,from_name,from_email,to,subject,body
+quote-123,2026-11-09 16:40,Jordan Client,jordan@clientco.example,you@youragency.com,Website launch date,"Hi, could you confirm the launch date? Thanks, Jordan"
+quote-123,2026-11-09 17:05,You,you@youragency.com,jordan@clientco.example,Re: Website launch date,"Hi Jordan, we'll confirm by Friday."

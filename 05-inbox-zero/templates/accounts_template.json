@@ -1,0 +1,18 @@
+{
+ "accounts": [
+  {
+   "name": "Example Client Co",
+   "kind": "client",
+   "domains": ["clientco.example"],
+   "monthly_value": 10000,
+   "lead": "Your Name",
+   "contacts": [{"name": "Jordan Client", "email": "jordan@clientco.example", "role": "Marketing Director"}],
+   "project": {"name": "Website rebuild", "status": "On track", "health": 80, "budget_used_pct": 40,
+               "next_milestone": {"name": "Launch", "date": "2026-12-01"}, "note": "Anything the reply drafter should know."},
+   "sow": {"title": "Website rebuild SOW", "in_scope": ["Five page templates", "Two rounds of design revisions"],
+           "exclusions": ["Copywriting", "Photography"]},
+   "tickets": [{"id": "WEB-12", "title": "Homepage build", "status": "In progress", "due": "2026-11-20"}]
+  },
+  {"name": "Example Prospect Ltd", "kind": "prospect", "domains": ["prospect.example"], "project": {"name": "Proposal", "status": "Proposal"}}
+ ]
+}
