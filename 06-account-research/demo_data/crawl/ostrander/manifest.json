@@ -1,0 +1,18 @@
+{
+ "https://www.ostrandercap.example/": {
+  "file": "home.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.ostrandercap.example/firm": {
+  "file": "firm.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.ostrandercap.example/news": {
+  "file": "news.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.privatedebtnews.example/2026/10/ostrander-investor-reporting": {
+  "file": "privatedebtnews.html",
+  "fetched": "2026-11-09"
+ }
+}

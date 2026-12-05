@@ -1,0 +1,30 @@
+{
+ "https://www.pallasins.example/": {
+  "file": "home.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.pallasins.example/about": {
+  "file": "about.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.pallasins.example/leadership": {
+  "file": "leadership.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.pallasins.example/news": {
+  "file": "news.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.pallasins.example/careers": {
+  "file": "careers.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.insurancewire.example/2026/11/insurers-race-to-digitise-broker-channels": {
+  "file": "insurancewire.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.brokerreviews.example/insurers/pallas-insurance": {
+  "file": "brokerreviews.html",
+  "fetched": "2026-11-09"
+ }
+}

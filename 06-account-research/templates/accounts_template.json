@@ -1,0 +1,7 @@
+{
+ "accounts": [
+  {"name": "Example Prospect Ltd", "slug": "example-prospect-ltd", "kind": "prospect", "website": "https://www.prospect.example/",
+   "contact": "Jordan Lee", "purpose": "Discovery call",
+   "suggested": ["What is Example Prospect focused on right now?", "What has Example Prospect announced recently?"]}
+ ]
+}

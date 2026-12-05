@@ -1,0 +1,3 @@
+Raj is frustrated about the tracking release slipping (email, Nov 9).
+The warehouse system integration is excluded from the Phase 3 SOW: a possible Phase 4.
+Phase 3 UAT sign-off is planned for Nov 20.

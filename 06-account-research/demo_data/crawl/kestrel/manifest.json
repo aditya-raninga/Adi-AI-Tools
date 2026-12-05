@@ -1,0 +1,22 @@
+{
+ "https://www.kestrel-logistics.example/": {
+  "file": "home.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.kestrel-logistics.example/about": {
+  "file": "about.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.kestrel-logistics.example/news": {
+  "file": "news.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.kestrel-logistics.example/careers": {
+  "file": "careers.html",
+  "fetched": "2026-11-09"
+ },
+ "https://www.freightdesk.example/2026/10/kestrel-tracking-peak-season": {
+  "file": "freightdesk.html",
+  "fetched": "2026-11-09"
+ }
+}

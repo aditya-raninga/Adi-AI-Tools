@@ -1,0 +1,43 @@
+{
+ "accounts": [
+  {
+   "name": "Pallas Insurance",
+   "slug": "pallas",
+   "kind": "prospect",
+   "website": "https://www.pallasins.example/",
+   "contact": "Grace Lin",
+   "purpose": "Shortlist call for the broker portal build",
+   "suggested": [
+    "What is Pallas trying to fix for brokers in 2027?",
+    "Who is Grace Lin and what does she own?",
+    "What has Pallas launched recently?",
+    "What are they hiring for, and what does it tell us?"
+   ]
+  },
+  {
+   "name": "Kestrel Logistics",
+   "slug": "kestrel",
+   "kind": "client",
+   "website": "https://www.kestrel-logistics.example/",
+   "contact": "Raj Patel",
+   "purpose": "Recovery call on the tracking release, and Phase 4 planning",
+   "suggested": [
+    "What is Kestrel's biggest operational priority right now?",
+    "Is there a case for the warehouse system integration as a Phase 4?",
+    "What has Kestrel announced since September?"
+   ]
+  },
+  {
+   "name": "Ostrander Capital",
+   "slug": "ostrander",
+   "kind": "client",
+   "website": "https://www.ostrandercap.example/",
+   "contact": "Helen Brandt",
+   "purpose": "Quarterly review and the 2027 roadmap",
+   "suggested": [
+    "What changed at Ostrander this year?",
+    "What does Helen Brandt want from investor reporting?"
+   ]
+  }
+ ]
+}

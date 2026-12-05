@@ -1,0 +1,4 @@
+# Needed only for live Claude. The demo and the evals need nothing beyond Python.
+anthropic>=1.13,<2
+# Optional: read PDF pages.
+pypdf>=4

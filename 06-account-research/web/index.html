@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account Research</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="8.5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M20.5 20.5 L27 27" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><circle cx="14" cy="14" r="2.6" fill="currentColor"/></svg>
+      <div><div class="brand-name">Account Research</div><div class="brand-sub" id="brandSub"></div></div>
+    </div>
+    <button id="newBtn" class="new" type="button"><span>＋ New question</span><kbd>N</kbd></button>
+    <div class="side-head">Accounts</div>
+    <div id="accounts" class="accounts"></div>
+    <button id="addAcctBtn" class="ghost small hidden" type="button">＋ Add account</button>
+    <div class="side-head">History</div>
+    <div id="history" class="history"></div>
+    <div class="side-foot"><div id="aiPill" class="pill"></div><div id="guard" class="guard"></div></div>
+  </aside>
+
+  <main id="main" class="main"></main>
+
+  <aside id="srcPanel" class="srcpanel" aria-label="Sources"></aside>
+</div>
+
+<div id="drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-label="Source">
+  <div class="drawer-in">
+    <div class="drawer-head"><div><div id="dTitle" class="d-title"></div><div id="dMeta" class="d-meta"></div></div><button class="x" type="button" data-close>×</button></div>
+    <div id="dWarn"></div>
+    <div id="dBody" class="d-body"></div>
+  </div>
+</div>
+
+<div id="addDlg" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Add account">
+  <div class="sheet">
+    <h2>Add an account</h2>
+    <p class="muted">The tool reads the website's public pages (about, news, careers, leadership), politely and read-only. Pages behind a login are skipped.</p>
+    <label>Name<input id="aName" type="text" placeholder="Acme Corp"></label>
+    <label>Website<input id="aSite" type="text" placeholder="https://www.acme.example/"></label>
+    <label>Contact (optional)<input id="aContact" type="text" placeholder="Who you are meeting"></label>
+    <label>Purpose (optional)<input id="aPurpose" type="text" placeholder="Discovery call, renewal, QBR..."></label>
+    <label class="row"><input id="aClient" type="checkbox"> Existing client (not a prospect)</label>
+    <div id="aMsg" class="muted"></div>
+    <div class="btns"><button class="primary" type="button" id="aGo">Add and read the website</button><button class="ghost" type="button" data-close>Cancel</button></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>
