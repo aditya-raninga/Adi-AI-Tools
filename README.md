@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**6 tools available. 25 more coming.**
+**7 tools available. 24 more coming.**
 
-## Start with Account Research : Tool 6
+## Start with Velocity : Tool 7
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/06-account-research
+cd Adi-AI-Tools/07-velocity
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Account Research's complete guide →](06-account-research/HOW_TO_USE.md)
+[Open Velocity's complete guide →](07-velocity/HOW_TO_USE.md)
 
 ## The tools
 
@@ -28,6 +28,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 4 | [Client Call Intel](04-client-call-intel/HOW_TO_USE.md) | Every client delivery call scored for risk, sentiment, commitments and scope requests, trended per account. |
 | 5 | [Inbox Zero](05-inbox-zero/HOW_TO_USE.md) | An AI client inbox: triage by account risk, drafted replies with project context, scope creep flagged inside emails. |
 | 6 | [Account Research](06-account-research/HOW_TO_USE.md) | A research agent for clients and prospects: changes, people and priorities, as a cited briefing with questions to ask. |
+| 7 | [Velocity](07-velocity/HOW_TO_USE.md) | A keyboard-first, AI-native issue tracker: type what you want and it creates, grooms, links and prioritises. Imports from Jira. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -57,6 +58,8 @@ Client Call Intel has been checked in Chrome: call filters, scorecards, account 
 Inbox Zero has been checked in Chrome: account selection, drafts and edits, scope warnings, Done and Snooze, command navigation, suspicious-email warnings, CSV import and restart persistence. Live Claude, Google sign-in, Gmail fetches, third-party mailbox exports and Windows setup remain unverified. Its risk and scope checks are heuristics for human review. It never sends mail or changes your mailbox.
 
 Account Research has been checked in Chrome: cited answers, source highlights, follow-ups, briefings, account navigation, delayed-result handling and saved conversation persistence. Live Claude, real website crawling, PDF compatibility, external MCP clients and Windows setup remain unverified. Citations and injection flags support human review; they do not guarantee factual accuracy or complete attack detection.
+
+Velocity has been checked in Chrome: issue navigation and editing, command proposals and Apply, triage, cycle forecasts, project health, grooming and imports/exports. Demo mode ignores configured API keys. Forecasts and duplicate candidates support human review. In-app Velocity JSON import is an issue-field import, not a full backup restore; see the guide for complete file backups. Live Claude, real Jira accounts and importer compatibility, external MCP clients and Windows setup remain unverified.
 
 ## Tools are the easy part
 

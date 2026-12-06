@@ -1,0 +1,4 @@
+Title,Description,Type,Status,Priority,Assignee,Labels,Project,Cycle,Estimate,Due
+Checkout button overlaps footer on small phones,"Steps to reproduce: open checkout on a 375px screen. Expected: the button sits above the footer.",bug,Todo,High,Priya Shah,"bug,frontend",Example Client Website,Cycle 1,2,2026-12-01
+Monthly report export,"Acceptance criteria:
+- [ ] CSV download from the reports page",feature,Backlog,Medium,,backend,Example Client Website,,3,

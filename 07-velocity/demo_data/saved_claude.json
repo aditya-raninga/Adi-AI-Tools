@@ -1,0 +1,220 @@
+{
+ "_note": "Saved Claude answers for the demo (no API key needed). They pass the same validators as live answers.",
+ "grooming": {
+  "summary": "26 open issues have no acceptance criteria and 3 look like duplicates. Close the duplicates first, then add criteria to the issues planned for this cycle.",
+  "duplicates": [
+   {
+    "keep": "BW-133",
+    "close": "BW-161",
+    "reason": "The CFO's request is the CSV export already planned for this cycle."
+   },
+   {
+    "keep": "BW-155",
+    "close": "BW-165",
+    "reason": "Same Safari blank-map bug: the triage report from Raj is the bug Priya is already fixing."
+   },
+   {
+    "keep": "BW-154",
+    "close": "BW-163",
+    "reason": "Both describe the gift card balance lookup failing at checkout; the older issue already has repro steps."
+   }
+  ],
+  "acceptance": [
+   {
+    "id": "BW-157",
+    "criteria": [
+     "The CSV lists every completed delivery from the previous day",
+     "Each row has order id, driver, delivered time and proof link",
+     "Finance can download it without asking the delivery team"
+    ]
+   },
+   {
+    "id": "BW-151",
+    "criteria": [
+     "Customers can add gift wrap at checkout",
+     "Gift wrap adds $4.50 per order to the total",
+     "The order confirmation shows that gift wrap was chosen"
+    ]
+   },
+   {
+    "id": "BW-133",
+    "criteria": [
+     "Finance can download the monthly revenue report as a CSV file",
+     "The CSV opens in a spreadsheet with one row per month"
+    ]
+   },
+   {
+    "id": "BW-153",
+    "criteria": [
+     "Patients choose one of the four clinics before seeing times",
+     "Only the chosen clinic's times are shown",
+     "The chosen clinic is shown on the confirmation step"
+    ]
+   },
+   {
+    "id": "BW-158",
+    "criteria": [
+     "Members can switch class reminders off without switching off marketing notifications",
+     "Members can switch marketing notifications off separately",
+     "The settings are kept after the app restarts"
+    ]
+   },
+   {
+    "id": "BW-121",
+    "criteria": [
+     "Status updates made without signal are queued on the phone",
+     "Queued updates are sent once the driver is back online",
+     "Dispatchers see the updates in the order they happened"
+    ]
+   }
+  ]
+ },
+ "commands": {
+  "plan the kestrel safari fix: a repro task for tom and the fix for priya, both in this cycle": {
+   "reply": "I propose two issues in Cycle 23 for the Safari blank-map bug (BW-155): a repro task for Tom and the fix for Priya, both linked to BW-155.",
+   "ops": [
+    {
+     "op": "create",
+     "ref": "new-1",
+     "fields": {
+      "title": "Reproduce Safari 17 blank map tiles on a clean Mac",
+      "type": "chore",
+      "priority": 1,
+      "assignee": "tom",
+      "project": "kestrel",
+      "cycle": "c23",
+      "estimate": 1,
+      "status": "todo",
+      "labels": [
+       "bug"
+      ]
+     }
+    },
+    {
+     "op": "create",
+     "ref": "new-2",
+     "fields": {
+      "title": "Fallback tile renderer for Safari 17",
+      "type": "bug",
+      "priority": 1,
+      "assignee": "priya",
+      "project": "kestrel",
+      "cycle": "c23",
+      "estimate": 2,
+      "status": "todo",
+      "labels": [
+       "bug",
+       "frontend"
+      ]
+     }
+    },
+    {
+     "op": "link",
+     "from": "new-1",
+     "type": "relates",
+     "to": "BW-155"
+    },
+    {
+     "op": "link",
+     "from": "new-2",
+     "type": "relates",
+     "to": "BW-155"
+    },
+    {
+     "op": "comment",
+     "id": "BW-155",
+     "body": "Split into a repro task (Tom) and the fallback renderer (Priya) for this cycle."
+    }
+   ],
+   "trace": [
+    {
+     "tool": "search_issues",
+     "input": {
+      "query": "kestrel safari"
+     },
+     "error": false
+    },
+    {
+     "tool": "get_issue",
+     "input": {
+      "id": "BW-155"
+     },
+     "error": false
+    },
+    {
+     "tool": "workspace",
+     "input": {},
+     "error": false
+    },
+    {
+     "tool": "propose_create",
+     "input": {
+      "title": "Reproduce Safari 17 blank map tiles on a clean Mac"
+     },
+     "error": false
+    },
+    {
+     "tool": "propose_create",
+     "input": {
+      "title": "Fallback tile renderer for Safari 17"
+     },
+     "error": false
+    },
+    {
+     "tool": "propose_link",
+     "input": {
+      "from_id": "new-1",
+      "to_id": "BW-155"
+     },
+     "error": false
+    },
+    {
+     "tool": "propose_link",
+     "input": {
+      "from_id": "new-2",
+      "to_id": "BW-155"
+     },
+     "error": false
+    },
+    {
+     "tool": "propose_comment",
+     "input": {
+      "id": "BW-155"
+     },
+     "error": false
+    }
+   ]
+  },
+  "triage the copperline double charge: urgent, give it to marcus and pull it into this cycle": {
+   "reply": "BW-166 (members charged twice) is the Copperline double charge. I propose Urgent, Marcus, Cycle 23, status Todo.",
+   "ops": [
+    {
+     "op": "update",
+     "id": "BW-166",
+     "fields": {
+      "priority": 1,
+      "assignee": "marcus",
+      "cycle": "c23",
+      "status": "todo"
+     }
+    }
+   ],
+   "trace": [
+    {
+     "tool": "search_issues",
+     "input": {
+      "query": "copperline charged twice"
+     },
+     "error": false
+    },
+    {
+     "tool": "propose_update",
+     "input": {
+      "id": "BW-166"
+     },
+     "error": false
+    }
+   ]
+  }
+ }
+}

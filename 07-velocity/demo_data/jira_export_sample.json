@@ -1,0 +1,361 @@
+{
+ "site": "ostrander-demo.example",
+ "_note": "A saved Jira search response (fictional) for the import demo.",
+ "issues": [
+  {
+   "key": "OST-12",
+   "fields": {
+    "summary": "Investor login with two-factor authentication",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "priority": {
+     "name": "High"
+    },
+    "assignee": {
+     "displayName": "Hana Ito",
+     "emailAddress": "hana@ostrander-demo.example"
+    },
+    "labels": [
+     "ostrander"
+    ],
+    "duedate": null,
+    "created": "2026-10-28T10:00:00.000+0000",
+    "updated": "2026-11-09T15:00:00.000+0000",
+    "project": {
+     "key": "OST",
+     "name": "Ostrander Investor Portal"
+    },
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Investors sign in with email and a one-time code."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Acceptance criteria:"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "- Code expires after 10 minutes"
+        }
+       ]
+      }
+     ]
+    },
+    "customfield_10016": 5,
+    "customfield_10020": [
+     {
+      "id": 41,
+      "name": "OST Sprint 4",
+      "state": "active",
+      "startDate": "2026-11-04T09:00:00.000Z",
+      "endDate": "2026-11-17T17:00:00.000Z"
+     }
+    ],
+    "issuelinks": []
+   }
+  },
+  {
+   "key": "OST-13",
+   "fields": {
+    "summary": "Quarterly statement PDF download",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "To Do",
+     "statusCategory": {
+      "key": "new"
+     }
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "assignee": {
+     "displayName": "Hana Ito",
+     "emailAddress": "hana@ostrander-demo.example"
+    },
+    "labels": [
+     "ostrander"
+    ],
+    "duedate": null,
+    "created": "2026-10-28T10:00:00.000+0000",
+    "updated": "2026-11-09T15:00:00.000+0000",
+    "project": {
+     "key": "OST",
+     "name": "Ostrander Investor Portal"
+    },
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Investors download their quarterly statements as PDF."
+        }
+       ]
+      }
+     ]
+    },
+    "customfield_10016": 3,
+    "customfield_10020": [
+     {
+      "id": 41,
+      "name": "OST Sprint 4",
+      "state": "active",
+      "startDate": "2026-11-04T09:00:00.000Z",
+      "endDate": "2026-11-17T17:00:00.000Z"
+     }
+    ],
+    "issuelinks": [
+     {
+      "type": {
+       "name": "Blocks",
+       "inward": "is blocked by",
+       "outward": "blocks"
+      },
+      "outwardIssue": {
+       "key": "OST-15"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "key": "OST-14",
+   "fields": {
+    "summary": "Statement totals off by one cent",
+    "issuetype": {
+     "name": "Bug"
+    },
+    "status": {
+     "name": "To Do",
+     "statusCategory": {
+      "key": "new"
+     }
+    },
+    "priority": {
+     "name": "Highest"
+    },
+    "assignee": {
+     "displayName": "Leo Brandt",
+     "emailAddress": "leo@ostrander-demo.example"
+    },
+    "labels": [
+     "ostrander"
+    ],
+    "duedate": null,
+    "created": "2026-10-28T10:00:00.000+0000",
+    "updated": "2026-11-09T15:00:00.000+0000",
+    "project": {
+     "key": "OST",
+     "name": "Ostrander Investor Portal"
+    },
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Totals on the statement page differ by $0.01 from the PDF. Expected: identical totals."
+        }
+       ]
+      }
+     ]
+    },
+    "customfield_10016": 2,
+    "customfield_10020": [
+     {
+      "id": 41,
+      "name": "OST Sprint 4",
+      "state": "active",
+      "startDate": "2026-11-04T09:00:00.000Z",
+      "endDate": "2026-11-17T17:00:00.000Z"
+     }
+    ],
+    "issuelinks": []
+   }
+  },
+  {
+   "key": "OST-15",
+   "fields": {
+    "summary": "Email investors when a new statement is ready",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Backlog",
+     "statusCategory": {
+      "key": "new"
+     }
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "assignee": null,
+    "labels": [
+     "ostrander"
+    ],
+    "duedate": null,
+    "created": "2026-10-28T10:00:00.000+0000",
+    "updated": "2026-11-09T15:00:00.000+0000",
+    "project": {
+     "key": "OST",
+     "name": "Ostrander Investor Portal"
+    },
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Send a notification email when the quarterly statement is published."
+        }
+       ]
+      }
+     ]
+    },
+    "customfield_10016": null,
+    "customfield_10020": [],
+    "issuelinks": []
+   }
+  },
+  {
+   "key": "OST-16",
+   "fields": {
+    "summary": "Capital call notices page",
+    "issuetype": {
+     "name": "Story"
+    },
+    "status": {
+     "name": "Backlog",
+     "statusCategory": {
+      "key": "new"
+     }
+    },
+    "priority": {
+     "name": "Low"
+    },
+    "assignee": null,
+    "labels": [
+     "ostrander"
+    ],
+    "duedate": null,
+    "created": "2026-10-28T10:00:00.000+0000",
+    "updated": "2026-11-09T15:00:00.000+0000",
+    "project": {
+     "key": "OST",
+     "name": "Ostrander Investor Portal"
+    },
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "List capital call notices with due dates and amounts."
+        }
+       ]
+      }
+     ]
+    },
+    "customfield_10016": 5,
+    "customfield_10020": [],
+    "issuelinks": []
+   }
+  },
+  {
+   "key": "OST-11",
+   "fields": {
+    "summary": "Brand colours and typography for the portal",
+    "issuetype": {
+     "name": "Task"
+    },
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "priority": {
+     "name": "Medium"
+    },
+    "assignee": {
+     "displayName": "Leo Brandt",
+     "emailAddress": "leo@ostrander-demo.example"
+    },
+    "labels": [
+     "ostrander"
+    ],
+    "duedate": null,
+    "created": "2026-10-28T10:00:00.000+0000",
+    "updated": "2026-11-09T15:00:00.000+0000",
+    "project": {
+     "key": "OST",
+     "name": "Ostrander Investor Portal"
+    },
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Apply the Ostrander brand kit to the portal shell."
+        }
+       ]
+      }
+     ]
+    },
+    "customfield_10016": 2,
+    "customfield_10020": [
+     {
+      "id": 41,
+      "name": "OST Sprint 4",
+      "state": "active",
+      "startDate": "2026-11-04T09:00:00.000Z",
+      "endDate": "2026-11-17T17:00:00.000Z"
+     }
+    ],
+    "issuelinks": []
+   }
+  }
+ ]
+}
