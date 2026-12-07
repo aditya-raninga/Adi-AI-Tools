@@ -1,0 +1,68 @@
+{
+  "name": "Example plan",
+  "client": "Example client",
+  "start": "2027-01-04",
+  "status_date": "2027-01-04",
+  "holidays": [
+    "2027-04-02"
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "name": "Kick-off",
+      "phase": "Discovery",
+      "duration": 1,
+      "optimistic": 1,
+      "pessimistic": 2,
+      "preds": [],
+      "owner": "Project manager"
+    },
+    {
+      "id": "T2",
+      "name": "Design",
+      "phase": "Design",
+      "duration": 8,
+      "optimistic": 6,
+      "pessimistic": 12,
+      "preds": [
+        {
+          "pred": "T1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Designer"
+    },
+    {
+      "id": "T3",
+      "name": "Build",
+      "phase": "Build",
+      "duration": 15,
+      "optimistic": 12,
+      "pessimistic": 25,
+      "preds": [
+        {
+          "pred": "T2",
+          "type": "SS",
+          "lag": 5
+        }
+      ],
+      "owner": "Developer"
+    },
+    {
+      "id": "T4",
+      "name": "Go-live",
+      "phase": "Launch",
+      "duration": 0,
+      "milestone": true,
+      "preds": [
+        {
+          "pred": "T3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "target": "2027-03-31"
+    }
+  ]
+}

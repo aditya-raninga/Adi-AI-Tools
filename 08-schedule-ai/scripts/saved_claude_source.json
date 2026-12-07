@@ -1,0 +1,72 @@
+{
+  "briefs": {
+    "kestrel-portal": {
+      "headline": "Go-live is planned for Jan 21, a day inside the Jan 22 target, but the simulation gives only a 30% chance of making it; the honest date is Feb 1.",
+      "summary": "There is no slack between the carrier API and go-live: T13, T15, T23, T25, T26 and T29 all sit on the critical path. T13 is still waiting on the TMS vendor's sandbox keys, and its pessimistic estimate is 30 days against a most likely 16. User acceptance testing (T25) can stretch from 10 to 20 days, and Kestrel can only release two testers in February. If nothing changes, commit to Feb 1 rather than Jan 22.",
+      "critical_path": "The date is set by T13 Carrier API integration (critical in 100% of runs), which feeds T15 Shipment detail and live map, then T23 System testing, T25 User acceptance testing and T26 Fixes and retest, ending in T29 Cutover and T30 Go-live. Design is finished, so every remaining day of slip lands straight on go-live.",
+      "risks": [
+        {"task_id": "T13", "why": "Head of the critical path, with a range of 13 to 30 days while the vendor holds back sandbox access.", "quote": "We expect the sandbox keys by the end of next week, no promises."},
+        {"task_id": "T25", "why": "UAT ranges from 8 to 20 days and depends on how many Kestrel testers are free.", "quote": "Kestrel can only release two testers from the dispatch team in February."},
+        {"task_id": "T22", "why": "Off the critical path today, but it waits on T13 and on a clean archive file from Kestrel.", "quote": "We will have a clean file before Christmas."}
+      ],
+      "recommendations": [
+        {"option_id": "fast-T23-T25", "why": "Starting UAT when system testing is half done saves 5 working days, the largest gain on offer, and needs only an agreed test-ready subset of screens."},
+        {"option_id": "fast-T13-T15", "why": "Building the shipment detail screen against the endpoints that already work saves 4 working days without waiting for every API call."}
+      ],
+      "talking_points": [
+        "Design is approved; from here the build and test chain sets the date.",
+        "We need the TMS sandbox keys this week to protect Jan 22.",
+        "Can Kestrel free testers in early January so UAT can overlap system testing?"
+      ]
+    },
+    "marigold-replatform": {
+      "headline": "Go-live has a 62% chance of landing by the Jan 15 target; Jan 20 is the date you can safely commit to.",
+      "summary": "The critical path runs from theme design and build into testing, but T11 ERP stock and order sync is close behind with 1.4 days of float and is critical in 43% of runs. Its estimate stretches to 34 days because the ERP partner only offers a nightly file drop. Testing runs across the Christmas weeks with no float: T18, T19 and T20 are critical in 100% of runs.",
+      "critical_path": "T5 Theme and page templates design and T6 Design approved lead into T8 Theme build, then T18 System and integration testing, T19 User acceptance testing, T20 Fixes and retest, T22 Final migration and DNS cutover and T23 Go-live.",
+      "risks": [
+        {"task_id": "T11", "why": "Near-critical with 1.4 days of float; most likely 18 days, pessimistic 34.", "quote": "Real-time stock is a must for the Christmas range."},
+        {"task_id": "T19", "why": "UAT runs over the holidays and can stretch from 8 to 14 days.", "quote": ""}
+      ],
+      "recommendations": [
+        {"option_id": "fast-T18-T19", "why": "Starting UAT when system testing is half done saves 5 working days, the biggest single gain."},
+        {"option_id": "crash-T18", "why": "A second tester on system testing saves 2 working days and can be combined with the overlap."}
+      ],
+      "talking_points": [
+        "Agree now whether a nightly stock file is acceptable at launch.",
+        "Book the Marigold UAT team for the weeks after Christmas."
+      ]
+    },
+    "tallis-extranet": {
+      "headline": "On track: go-live is planned for Dec 21 with a P85 of Dec 28, comfortably inside the Jan 15 target (100% of simulated futures make it).",
+      "summary": "Discovery is nearly done and every simulated future finishes before the target. The critical path runs through design, T9 Matter updates feed, T12 Security testing and T13 User acceptance testing. T10 Document library has only 1 day of float, so watch it during the build.",
+      "critical_path": "T2 and T3 close discovery into T4 Scope signed off, then T5 Wireframes, T6 Visual design, T9 Matter updates feed, T12 Security testing and penetration test and T13 User acceptance testing lead to T16 Go-live.",
+      "risks": [
+        {"task_id": "T12", "why": "The penetration test ranges from 4 to 9 days and sits right before UAT.", "quote": ""},
+        {"task_id": "T10", "why": "Only 1 day of float; critical in 23% of runs.", "quote": ""}
+      ],
+      "recommendations": [
+        {"option_id": "fast-T12-T13", "why": "Optional: overlapping UAT with the second half of the penetration test saves 2 working days if the partners want the extranet before the holidays."}
+      ],
+      "talking_points": [
+        "We are on track for go-live before Christmas.",
+        "Partners' UAT time is needed in mid-December."
+      ]
+    }
+  },
+  "asks": {
+    "Why is Kestrel's go-live at risk?": {
+      "project": "kestrel-portal",
+      "answer": "Because T13 Carrier API integration is still waiting on sandbox keys and sits at the head of the critical path. System testing (T23), UAT (T25) and fixes (T26) follow with no float, so any slip in T13 moves go-live day for day. The simulation gives a 30% chance of Jan 22; Feb 1 is the P85.",
+      "task_ids": ["T13", "T23", "T25", "T26", "T30"],
+      "trace": []
+    },
+    "What if the carrier API integration takes 10 more days?": {
+      "project": "kestrel-portal",
+      "answer": "T13 is already partly done, so 10 more days of estimate adds 6.5 working days of remaining work. The plan's finish moves from Feb 4 to Feb 12 and the P85 to Feb 25, and T13 stays on the critical path.",
+      "task_ids": ["T13"],
+      "trace": [{"tool": "what_if", "input": {"task_id": "T13", "new_duration_days": 26, "remove_predecessor": ""},
+                 "result": "{\"change\": \"T13 Carrier API integration (TMS): 16 -> 26 days\", \"planned_finish\": \"2027-02-12\", \"planned_finish_before\": \"2027-02-04\", \"working_days_gained\": -6.5, \"p50\": \"2027-02-18\", \"p85\": \"2027-02-25\", \"critical_path\": [\"T13\", \"T15\", \"T23\", \"T25\", \"T26\", \"T27\", \"T29\", \"T30\", \"T31\"]}",
+                 "error": false}]
+    }
+  }
+}

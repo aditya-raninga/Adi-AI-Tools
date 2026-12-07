@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>Schedule AI</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="app" class="shell">
+  <aside class="side">
+    <div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><span>Schedule AI</span></div>
+    <div class="side-actions">
+      <button id="btn-new" class="btn primary wide">+ New plan from brief</button>
+      <button id="btn-import" class="btn ghost wide">Import plan</button>
+    </div>
+    <div class="side-label">Plans</div>
+    <nav id="plan-list" class="plan-list"></nav>
+    <div class="side-foot" id="side-foot"></div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div class="title-block">
+        <div class="eyebrow" id="p-client"></div>
+        <h1 id="p-name">Loading…</h1>
+      </div>
+      <form id="ask-form" class="ask" autocomplete="off">
+        <span class="ask-icon" aria-hidden="true">?</span>
+        <input id="ask-input" type="text" placeholder="Ask the schedule… e.g. what if the carrier API takes 2 weeks longer  (⌘K)" aria-label="Ask the schedule">
+        <span id="ai-badge" class="badge">AI</span>
+      </form>
+      <div class="top-actions">
+        <div class="menu-wrap">
+          <button id="btn-export" class="btn ghost">Export ▾</button>
+          <div id="export-menu" class="menu hidden">
+            <button data-fmt="xml">Microsoft Project XML</button>
+            <button data-fmt="csv">CSV (spreadsheet)</button>
+            <button data-fmt="json">JSON (this tool)</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div id="answer" class="answer hidden"></div>
+    <section id="kpis" class="kpis"></section>
+    <div id="scenario-bar" class="scenario hidden"></div>
+    <nav class="tabs" id="tabs">
+      <button data-tab="gantt" class="on">Gantt</button>
+      <button data-tab="grid">Task grid</button>
+      <button data-tab="risk">Risk &amp; recovery</button>
+      <button data-tab="brief">Schedule brief</button>
+      <span class="tab-tools" id="tab-tools"></span>
+    </nav>
+    <section id="view" class="view"></section>
+  </main>
+  <aside id="drawer" class="drawer hidden" aria-label="Task detail"></aside>
+</div>
+<div id="modal" class="modal hidden"></div>
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>

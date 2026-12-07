@@ -1,0 +1,505 @@
+{
+  "id": "marigold-replatform",
+  "name": "Online store replatform",
+  "client": "Marigold Home Goods",
+  "manager": "Priya Shah",
+  "start": "2026-10-05",
+  "status_date": "2026-11-10",
+  "holidays": [
+    "2026-11-26",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "source": "Demo plan",
+  "description": "Move Marigold's online store to a new commerce platform, with ERP stock sync, the loyalty programme and a migration of 9 years of orders and customers.",
+  "tasks": [
+    {
+      "id": "T1",
+      "name": "Kick-off and platform walkthrough",
+      "phase": "Discovery",
+      "duration": 2,
+      "preds": [],
+      "owner": "Priya Shah",
+      "milestone": false,
+      "done_pct": 100,
+      "optimistic": 2,
+      "pessimistic": 3,
+      "actual_start": "2026-10-05",
+      "actual_finish": "2026-10-06"
+    },
+    {
+      "id": "T2",
+      "name": "Catalogue and checkout requirements",
+      "phase": "Discovery",
+      "duration": 8,
+      "preds": [
+        {
+          "pred": "T1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Priya Shah",
+      "milestone": false,
+      "done_pct": 100,
+      "optimistic": 6,
+      "pessimistic": 11,
+      "actual_start": "2026-10-07",
+      "actual_finish": "2026-10-16"
+    },
+    {
+      "id": "T3",
+      "name": "Integration discovery (ERP, loyalty, payments)",
+      "phase": "Discovery",
+      "duration": 6,
+      "preds": [
+        {
+          "pred": "T2",
+          "type": "SS",
+          "lag": 3
+        }
+      ],
+      "owner": "Tom Ellery",
+      "milestone": false,
+      "done_pct": 100,
+      "optimistic": 5,
+      "pessimistic": 8,
+      "actual_start": "2026-10-12",
+      "actual_finish": "2026-10-19"
+    },
+    {
+      "id": "T4",
+      "name": "Scope signed off",
+      "phase": "Discovery",
+      "duration": 0,
+      "preds": [
+        {
+          "pred": "T2",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Hannah Brooks (Marigold)",
+      "milestone": true,
+      "done_pct": 100,
+      "actual_start": "2026-10-19",
+      "actual_finish": "2026-10-19"
+    },
+    {
+      "id": "T5",
+      "name": "Theme and page templates design",
+      "phase": "Design",
+      "duration": 12,
+      "preds": [
+        {
+          "pred": "T4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Mei Tanaka",
+      "milestone": false,
+      "done_pct": 70,
+      "optimistic": 10,
+      "pessimistic": 16,
+      "actual_start": "2026-10-20"
+    },
+    {
+      "id": "T6",
+      "name": "Design approved",
+      "phase": "Design",
+      "duration": 0,
+      "preds": [
+        {
+          "pred": "T5",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Hannah Brooks (Marigold)",
+      "milestone": true,
+      "done_pct": 0
+    },
+    {
+      "id": "T7",
+      "name": "Store set-up and configuration",
+      "phase": "Build",
+      "duration": 6,
+      "preds": [
+        {
+          "pred": "T4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Sam Okafor",
+      "milestone": false,
+      "done_pct": 100,
+      "optimistic": 5,
+      "pessimistic": 8,
+      "actual_start": "2026-10-20",
+      "actual_finish": "2026-10-27"
+    },
+    {
+      "id": "T8",
+      "name": "Theme build",
+      "phase": "Build",
+      "duration": 14,
+      "preds": [
+        {
+          "pred": "T6",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T7",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Lena Fischer",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 11,
+      "pessimistic": 20
+    },
+    {
+      "id": "T9",
+      "name": "Product catalogue and variants",
+      "phase": "Build",
+      "duration": 8,
+      "preds": [
+        {
+          "pred": "T7",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Sam Okafor",
+      "milestone": false,
+      "done_pct": 50,
+      "optimistic": 6,
+      "pessimistic": 11,
+      "actual_start": "2026-10-28"
+    },
+    {
+      "id": "T10",
+      "name": "Checkout and payments",
+      "phase": "Build",
+      "duration": 7,
+      "preds": [
+        {
+          "pred": "T9",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Sam Okafor",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 6,
+      "pessimistic": 12
+    },
+    {
+      "id": "T11",
+      "name": "ERP stock and order sync",
+      "phase": "Build",
+      "duration": 18,
+      "preds": [
+        {
+          "pred": "T7",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Tom Ellery",
+      "milestone": false,
+      "done_pct": 10,
+      "optimistic": 14,
+      "pessimistic": 34,
+      "actual_start": "2026-11-02",
+      "notes": "Marigold's ERP partner only offers a nightly file drop, not an API. Hannah Brooks: \"Real-time stock is a must for the Christmas range.\""
+    },
+    {
+      "id": "T12",
+      "name": "Loyalty programme integration",
+      "phase": "Build",
+      "duration": 8,
+      "preds": [
+        {
+          "pred": "T7",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Tom Ellery",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 6,
+      "pessimistic": 14
+    },
+    {
+      "id": "T13",
+      "name": "Email and marketing integration",
+      "phase": "Build",
+      "duration": 4,
+      "preds": [
+        {
+          "pred": "T10",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Lena Fischer",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 3,
+      "pessimistic": 6
+    },
+    {
+      "id": "T14",
+      "name": "Data mapping: orders, customers, products",
+      "phase": "Data",
+      "duration": 6,
+      "preds": [
+        {
+          "pred": "T4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Priya Shah",
+      "milestone": false,
+      "done_pct": 100,
+      "optimistic": 5,
+      "pessimistic": 8,
+      "actual_start": "2026-10-20",
+      "actual_finish": "2026-10-27"
+    },
+    {
+      "id": "T15",
+      "name": "Trial migration 1",
+      "phase": "Data",
+      "duration": 5,
+      "preds": [
+        {
+          "pred": "T14",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T9",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Tom Ellery",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 4,
+      "pessimistic": 10
+    },
+    {
+      "id": "T16",
+      "name": "Trial migration 2 and reconciliation",
+      "phase": "Data",
+      "duration": 5,
+      "preds": [
+        {
+          "pred": "T15",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T11",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Tom Ellery",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 4,
+      "pessimistic": 9
+    },
+    {
+      "id": "T17",
+      "name": "SEO redirects and URL mapping",
+      "phase": "Data",
+      "duration": 4,
+      "preds": [
+        {
+          "pred": "T9",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Lena Fischer",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 3,
+      "pessimistic": 6
+    },
+    {
+      "id": "T18",
+      "name": "System and integration testing",
+      "phase": "Test",
+      "duration": 10,
+      "preds": [
+        {
+          "pred": "T8",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T10",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T11",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T12",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T13",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Nadia Rahman",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 8,
+      "pessimistic": 16
+    },
+    {
+      "id": "T19",
+      "name": "User acceptance testing",
+      "phase": "Test",
+      "duration": 8,
+      "preds": [
+        {
+          "pred": "T18",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T16",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Marigold e-commerce team",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 6,
+      "pessimistic": 14
+    },
+    {
+      "id": "T20",
+      "name": "Fixes and retest",
+      "phase": "Test",
+      "duration": 5,
+      "preds": [
+        {
+          "pred": "T19",
+          "type": "FF",
+          "lag": 2
+        }
+      ],
+      "owner": "Sam Okafor",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 4,
+      "pessimistic": 7
+    },
+    {
+      "id": "T21",
+      "name": "UAT signed off",
+      "phase": "Test",
+      "duration": 0,
+      "preds": [
+        {
+          "pred": "T20",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Hannah Brooks (Marigold)",
+      "milestone": true,
+      "done_pct": 0
+    },
+    {
+      "id": "T22",
+      "name": "Final migration and DNS cutover",
+      "phase": "Launch",
+      "duration": 2,
+      "preds": [
+        {
+          "pred": "T21",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T17",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Tom Ellery",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 2,
+      "pessimistic": 4
+    },
+    {
+      "id": "T23",
+      "name": "Go-live",
+      "phase": "Launch",
+      "duration": 0,
+      "preds": [
+        {
+          "pred": "T22",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Hannah Brooks (Marigold)",
+      "milestone": true,
+      "done_pct": 0,
+      "target": "2027-01-15",
+      "baseline_finish": "2027-01-08"
+    },
+    {
+      "id": "T24",
+      "name": "Hypercare",
+      "phase": "Launch",
+      "duration": 10,
+      "preds": [
+        {
+          "pred": "T23",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Priya Shah",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 10,
+      "pessimistic": 10
+    }
+  ]
+}

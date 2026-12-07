@@ -11,5 +11,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 05-inbox-zero | 13/13 | 12/12 | - | - | 7/7 | 4/4 | 4/4 | 6/6 | **55/55** |
 | 06-account-research | 13/13 | 15/15 | - | - | 7/7 | 5/5 | 4/4 | 6/6 | **50/50** |
 | 07-velocity | 13/13 | 13/13 | - | - | 9/9 | 8/8 | 4/4 | 6/6 | **69/69** |
+| 08-schedule-ai | 13/13 | 12/12 | - | 3/3 | 7/7 | 7/7 | 4/4 | 6/6 | **63/63** |
 
-**454/454 checks passed across 7 tools.**
+**517/517 checks passed across 8 tools.**

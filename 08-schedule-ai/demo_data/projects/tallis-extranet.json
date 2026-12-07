@@ -1,0 +1,333 @@
+{
+  "id": "tallis-extranet",
+  "name": "Client extranet",
+  "client": "Tallis & Reed LLP",
+  "manager": "Aditya",
+  "start": "2026-11-02",
+  "status_date": "2026-11-10",
+  "holidays": [
+    "2026-11-26",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "source": "Demo plan",
+  "description": "A secure extranet where Tallis & Reed's clients see matter updates, documents and invoices.",
+  "tasks": [
+    {
+      "id": "T1",
+      "name": "Kick-off",
+      "phase": "Discovery",
+      "duration": 1,
+      "preds": [],
+      "owner": "Aditya",
+      "milestone": false,
+      "done_pct": 100,
+      "optimistic": 1,
+      "pessimistic": 1,
+      "actual_start": "2026-11-02",
+      "actual_finish": "2026-11-02"
+    },
+    {
+      "id": "T2",
+      "name": "Partner and client interviews",
+      "phase": "Discovery",
+      "duration": 5,
+      "preds": [
+        {
+          "pred": "T1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Priya Shah",
+      "milestone": false,
+      "done_pct": 80,
+      "optimistic": 4,
+      "pessimistic": 7,
+      "actual_start": "2026-11-03"
+    },
+    {
+      "id": "T3",
+      "name": "Security and compliance requirements",
+      "phase": "Discovery",
+      "duration": 4,
+      "preds": [
+        {
+          "pred": "T2",
+          "type": "SS",
+          "lag": 1
+        }
+      ],
+      "owner": "Tom Ellery",
+      "milestone": false,
+      "done_pct": 60,
+      "optimistic": 3,
+      "pessimistic": 6,
+      "actual_start": "2026-11-04"
+    },
+    {
+      "id": "T4",
+      "name": "Scope signed off",
+      "phase": "Discovery",
+      "duration": 0,
+      "preds": [
+        {
+          "pred": "T2",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Elena Marsh (Tallis & Reed)",
+      "milestone": true,
+      "done_pct": 0
+    },
+    {
+      "id": "T5",
+      "name": "Wireframes",
+      "phase": "Design",
+      "duration": 6,
+      "preds": [
+        {
+          "pred": "T4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Mei Tanaka",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 5,
+      "pessimistic": 8
+    },
+    {
+      "id": "T6",
+      "name": "Visual design",
+      "phase": "Design",
+      "duration": 5,
+      "preds": [
+        {
+          "pred": "T5",
+          "type": "SS",
+          "lag": 3
+        }
+      ],
+      "owner": "Mei Tanaka",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 4,
+      "pessimistic": 7
+    },
+    {
+      "id": "T7",
+      "name": "Design approved",
+      "phase": "Design",
+      "duration": 0,
+      "preds": [
+        {
+          "pred": "T5",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T6",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Elena Marsh (Tallis & Reed)",
+      "milestone": true,
+      "done_pct": 0
+    },
+    {
+      "id": "T8",
+      "name": "Platform set-up and SSO",
+      "phase": "Build",
+      "duration": 5,
+      "preds": [
+        {
+          "pred": "T4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Sam Okafor",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 4,
+      "pessimistic": 7
+    },
+    {
+      "id": "T9",
+      "name": "Matter updates feed",
+      "phase": "Build",
+      "duration": 8,
+      "preds": [
+        {
+          "pred": "T7",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T8",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Sam Okafor",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 6,
+      "pessimistic": 11
+    },
+    {
+      "id": "T10",
+      "name": "Document library",
+      "phase": "Build",
+      "duration": 7,
+      "preds": [
+        {
+          "pred": "T7",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T8",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Lena Fischer",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 6,
+      "pessimistic": 10
+    },
+    {
+      "id": "T11",
+      "name": "Invoice view (practice management sync)",
+      "phase": "Build",
+      "duration": 6,
+      "preds": [
+        {
+          "pred": "T8",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Tom Ellery",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 5,
+      "pessimistic": 12
+    },
+    {
+      "id": "T12",
+      "name": "Security testing and penetration test",
+      "phase": "Test",
+      "duration": 5,
+      "preds": [
+        {
+          "pred": "T9",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T10",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T11",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Nadia Rahman",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 4,
+      "pessimistic": 9
+    },
+    {
+      "id": "T13",
+      "name": "User acceptance testing",
+      "phase": "Test",
+      "duration": 6,
+      "preds": [
+        {
+          "pred": "T12",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Tallis & Reed partners",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 5,
+      "pessimistic": 8
+    },
+    {
+      "id": "T14",
+      "name": "UAT signed off",
+      "phase": "Test",
+      "duration": 0,
+      "preds": [
+        {
+          "pred": "T13",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Elena Marsh (Tallis & Reed)",
+      "milestone": true,
+      "done_pct": 0
+    },
+    {
+      "id": "T15",
+      "name": "Client onboarding pack",
+      "phase": "Launch",
+      "duration": 3,
+      "preds": [
+        {
+          "pred": "T13",
+          "type": "SS",
+          "lag": 2
+        }
+      ],
+      "owner": "Priya Shah",
+      "milestone": false,
+      "done_pct": 0,
+      "optimistic": 2,
+      "pessimistic": 4
+    },
+    {
+      "id": "T16",
+      "name": "Go-live",
+      "phase": "Launch",
+      "duration": 0,
+      "preds": [
+        {
+          "pred": "T14",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "pred": "T15",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "owner": "Elena Marsh (Tallis & Reed)",
+      "milestone": true,
+      "done_pct": 0,
+      "target": "2027-01-15"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "plans": ["kestrel-portal", "marigold-replatform", "tallis-extranet"],
+  "status": {"kestrel-portal": "red", "marigold-replatform": "amber", "tallis-extranet": "green"},
+  "kestrel_critical_path": ["T13", "T15", "T23", "T25", "T26", "T27", "T29", "T30", "T31"],
+  "kestrel_planned_golive": "2027-01-21",
+  "kestrel_golive_odds_range": [0.2, 0.4],
+  "kestrel_golive_p85": "2027-02-01",
+  "kestrel_top_suggestion": "fast-T23-T25",
+  "marigold_odds_range": [0.5, 0.75],
+  "tallis_odds_min": 0.95,
+  "injection_flags_after_jira": 2
+}

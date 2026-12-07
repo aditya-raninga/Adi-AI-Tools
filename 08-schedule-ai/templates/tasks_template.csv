@@ -1,0 +1,8 @@
+id,name,phase,duration,optimistic,pessimistic,predecessors,owner,milestone,done_pct,actual_start,actual_finish,target,notes
+T1,Kick-off,Discovery,1,1,2,,Project manager,,100,2027-01-04,2027-01-04,,
+T2,Requirements,Discovery,5,4,8,T1,Business analyst,,40,2027-01-05,,,Waiting on the client's process maps
+T3,Scope signed off,Discovery,0,,,T2,Client sponsor,yes,,,,,
+T4,Design,Design,8,6,12,T3,Designer,,,,,,
+T5,Build,Build,15,12,25,T4SS+5,Developer,,,,,,
+T6,Testing,Test,6,5,10,T5,QA lead,,,,,,
+T7,Go-live,Launch,0,,,T6,Client sponsor,yes,,,,2027-03-31,
