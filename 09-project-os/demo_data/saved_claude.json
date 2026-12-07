@@ -1,0 +1,375 @@
+{
+ "_note": "Saved Claude answer for the demo (no API key needed). It passes the same validators as live answers.",
+ "generate": {
+  "prompt": "We build member apps for gyms. Every project goes scoping, design sprint, build sprints, beta with real members, then app store release. The gym owner signs off the design and the beta. We log hours against a fixed budget. When a beta bug is found it goes back to build, and anything stuck for a day should ping me.",
+  "answer": {
+   "name": "Gym member app",
+   "description": "Scoping to app store release, with owner sign-off on design and beta.",
+   "columns": [
+    {
+     "title": "Owner",
+     "type": "person",
+     "options": []
+    },
+    {
+     "title": "Status",
+     "type": "status",
+     "options": [
+      "Not started",
+      "Working on it",
+      "In beta",
+      "Bug found",
+      "Stuck",
+      "Done"
+     ]
+    },
+    {
+     "title": "Due date",
+     "type": "date",
+     "options": []
+    },
+    {
+     "title": "Owner sign-off",
+     "type": "status",
+     "options": [
+      "Not needed",
+      "Pending",
+      "Signed off",
+      "Changes requested"
+     ]
+    },
+    {
+     "title": "Budget hours",
+     "type": "number",
+     "options": []
+    },
+    {
+     "title": "Hours used",
+     "type": "number",
+     "options": []
+    },
+    {
+     "title": "Platform",
+     "type": "dropdown",
+     "options": [
+      "iOS",
+      "Android",
+      "Both"
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Scoping"
+    },
+    {
+     "title": "Design sprint"
+    },
+    {
+     "title": "Build sprints"
+    },
+    {
+     "title": "Beta"
+    },
+    {
+     "title": "App store release"
+    }
+   ],
+   "automations": [
+    {
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Bug found",
+      "group": null
+     },
+     "then": {
+      "type": "move_to_group",
+      "column": null,
+      "value": null,
+      "group": "Build sprints",
+      "person": null,
+      "message": null,
+      "days": null
+     }
+    },
+    {
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Stuck",
+      "group": null
+     },
+     "then": {
+      "type": "notify",
+      "column": null,
+      "value": null,
+      "group": null,
+      "person": "aditya",
+      "message": "{item} on {board} is stuck.",
+      "days": null
+     }
+    },
+    {
+     "when": {
+      "type": "status_change",
+      "column": "Owner sign-off",
+      "to": "Changes requested",
+      "group": null
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Working on it",
+      "group": null,
+      "person": null,
+      "message": null,
+      "days": null
+     }
+    },
+    {
+     "when": {
+      "type": "status_change",
+      "column": "Owner sign-off",
+      "to": "Signed off",
+      "group": null
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Done",
+      "group": null,
+      "person": null,
+      "message": null,
+      "days": null
+     }
+    },
+    {
+     "when": {
+      "type": "date_arrived",
+      "column": "Due date",
+      "to": null,
+      "group": null
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Stuck",
+      "group": null,
+      "person": null,
+      "message": null,
+      "days": null
+     }
+    }
+   ],
+   "raci": [
+    {
+     "deliverable": "Scoping",
+     "R": [
+      "sofia"
+     ],
+     "A": "aditya",
+     "C": [
+      "elena"
+     ],
+     "I": [
+      "tom"
+     ]
+    },
+    {
+     "deliverable": "Design sprint",
+     "R": [
+      "elena"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya"
+     ]
+    },
+    {
+     "deliverable": "Build sprints",
+     "R": [
+      "priya",
+      "marcus"
+     ],
+     "A": "aditya",
+     "C": [
+      "elena"
+     ],
+     "I": [
+      "sofia"
+     ]
+    },
+    {
+     "deliverable": "Beta",
+     "R": [
+      "tom"
+     ],
+     "A": "aditya",
+     "C": [
+      "priya"
+     ],
+     "I": [
+      "sofia"
+     ]
+    },
+    {
+     "deliverable": "App store release",
+     "R": [
+      "priya"
+     ],
+     "A": "aditya",
+     "C": [
+      "tom"
+     ],
+     "I": [
+      "sofia"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "name": "Scoping workshop with the gym owner",
+     "group": "Scoping",
+     "values": [
+      {
+       "column": "Owner",
+       "value": "sofia"
+      },
+      {
+       "column": "Due date",
+       "value": "2026-11-18"
+      },
+      {
+       "column": "Budget hours",
+       "value": 6
+      }
+     ]
+    },
+    {
+     "name": "Feature list and estimate",
+     "group": "Scoping",
+     "values": [
+      {
+       "column": "Owner",
+       "value": "aditya"
+      },
+      {
+       "column": "Due date",
+       "value": "2026-11-20"
+      },
+      {
+       "column": "Budget hours",
+       "value": 4
+      }
+     ]
+    },
+    {
+     "name": "Clickable prototype",
+     "group": "Design sprint",
+     "values": [
+      {
+       "column": "Owner",
+       "value": "elena"
+      },
+      {
+       "column": "Due date",
+       "value": "2026-11-27"
+      },
+      {
+       "column": "Owner sign-off",
+       "value": "Pending"
+      },
+      {
+       "column": "Budget hours",
+       "value": 24
+      }
+     ]
+    },
+    {
+     "name": "Class booking screens",
+     "group": "Build sprints",
+     "values": [
+      {
+       "column": "Owner",
+       "value": "priya"
+      },
+      {
+       "column": "Due date",
+       "value": "2026-12-11"
+      },
+      {
+       "column": "Platform",
+       "value": "Both"
+      },
+      {
+       "column": "Budget hours",
+       "value": 40
+      }
+     ]
+    },
+    {
+     "name": "Membership and payments API",
+     "group": "Build sprints",
+     "values": [
+      {
+       "column": "Owner",
+       "value": "marcus"
+      },
+      {
+       "column": "Due date",
+       "value": "2026-12-11"
+      },
+      {
+       "column": "Budget hours",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "name": "Beta with 20 members",
+     "group": "Beta",
+     "values": [
+      {
+       "column": "Owner",
+       "value": "tom"
+      },
+      {
+       "column": "Due date",
+       "value": "2026-12-18"
+      },
+      {
+       "column": "Owner sign-off",
+       "value": "Pending"
+      },
+      {
+       "column": "Budget hours",
+       "value": 12
+      }
+     ]
+    },
+    {
+     "name": "Store listings and screenshots",
+     "group": "App store release",
+     "values": [
+      {
+       "column": "Owner",
+       "value": "priya"
+      },
+      {
+       "column": "Due date",
+       "value": "2027-01-08"
+      },
+      {
+       "column": "Platform",
+       "value": "Both"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

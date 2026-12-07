@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project OS</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><b>Project OS</b><span class="ws" id="wsName"></span></div>
+  <div class="bar-right">
+    <span id="aiBadge"></span>
+    <button class="icon-btn" id="bellBtn" type="button" title="Notifications"><span>🔔</span><span class="dot" id="bellDot" hidden></span></button>
+    <button class="btn primary" id="newBoardBtn" type="button">+ New board</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="rail" id="rail"></nav>
+  <main class="main" id="main"></main>
+</div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+<div class="overlay" id="modal" hidden></div>
+<div class="toasts" id="toasts"></div>
+<script src="/app.js"></script>
+</body>
+</html>

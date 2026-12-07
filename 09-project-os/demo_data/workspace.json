@@ -1,0 +1,1953 @@
+{
+ "workspace": {
+  "name": "Brightwork Studio",
+  "you": "aditya"
+ },
+ "people": [
+  {
+   "id": "aditya",
+   "name": "Aditya",
+   "email": "aditya@brightwork-demo.example",
+   "role": "Delivery lead"
+  },
+  {
+   "id": "priya",
+   "name": "Priya Shah",
+   "email": "priya@brightwork-demo.example",
+   "role": "Frontend engineer"
+  },
+  {
+   "id": "marcus",
+   "name": "Marcus Chen",
+   "email": "marcus@brightwork-demo.example",
+   "role": "Backend engineer"
+  },
+  {
+   "id": "elena",
+   "name": "Elena Novak",
+   "email": "elena@brightwork-demo.example",
+   "role": "Product designer"
+  },
+  {
+   "id": "tom",
+   "name": "Tom Okafor",
+   "email": "tom@brightwork-demo.example",
+   "role": "QA and full-stack"
+  },
+  {
+   "id": "sofia",
+   "name": "Sofia Reyes",
+   "email": "sofia@brightwork-demo.example",
+   "role": "Account manager"
+  },
+  {
+   "id": "jonah",
+   "name": "Jonah Park",
+   "email": "jonah@brightwork-demo.example",
+   "role": "Data engineer"
+  }
+ ],
+ "boards": [
+  {
+   "id": "kestrel_portal_delivery",
+   "name": "Kestrel Portal Delivery",
+   "client": "Kestrel Logistics",
+   "description": "We run fixed-fee client projects: discovery, design, build, QA and launch. The client approves designs and gives feedback before launch. We track budget hours. Anything past its due date should be flagged.",
+   "source": "template",
+   "created": "2026-11-12T09:00:00+00:00",
+   "next_item": 15,
+   "columns": [
+    {
+     "id": "owner",
+     "title": "Owner",
+     "type": "person"
+    },
+    {
+     "id": "status",
+     "title": "Status",
+     "type": "status",
+     "options": [
+      "Not started",
+      "Working on it",
+      "Waiting on client",
+      "Stuck",
+      "Done"
+     ],
+     "colors": {
+      "Not started": "#9aa3b2",
+      "Working on it": "#f2b33d",
+      "Waiting on client": "#f2b33d",
+      "Stuck": "#e5534b",
+      "Done": "#4cc38a"
+     }
+    },
+    {
+     "id": "due_date",
+     "title": "Due date",
+     "type": "date"
+    },
+    {
+     "id": "client_approval",
+     "title": "Client approval",
+     "type": "status",
+     "options": [
+      "Not needed",
+      "Pending",
+      "Approved",
+      "Changes requested"
+     ],
+     "colors": {
+      "Not needed": "#9aa3b2",
+      "Pending": "#f2b33d",
+      "Approved": "#4cc38a",
+      "Changes requested": "#e5534b"
+     }
+    },
+    {
+     "id": "budget_hours",
+     "title": "Budget hours",
+     "type": "number"
+    },
+    {
+     "id": "hours_used",
+     "title": "Hours used",
+     "type": "number"
+    },
+    {
+     "id": "notes",
+     "title": "Notes",
+     "type": "text"
+    }
+   ],
+   "groups": [
+    {
+     "id": "g1",
+     "title": "Discovery",
+     "color": "#5e9cf5"
+    },
+    {
+     "id": "g2",
+     "title": "Design",
+     "color": "#b07ee8"
+    },
+    {
+     "id": "g3",
+     "title": "Build",
+     "color": "#3cc4c4"
+    },
+    {
+     "id": "g4",
+     "title": "QA",
+     "color": "#e88f4f"
+    },
+    {
+     "id": "g5",
+     "title": "Launch",
+     "color": "#9aa3b2"
+    }
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "name": "Kick-off workshop",
+     "group": "g1",
+     "values": {
+      "status": "Done",
+      "owner": "sofia",
+      "due_date": "2026-09-24",
+      "client_approval": "Approved",
+      "budget_hours": 6,
+      "hours_used": 7
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i2",
+     "name": "Dispatcher interviews",
+     "group": "g1",
+     "values": {
+      "status": "Done",
+      "owner": "elena",
+      "due_date": "2026-09-30",
+      "client_approval": "Not needed",
+      "budget_hours": 12,
+      "hours_used": 10
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i3",
+     "name": "Live map wireframes",
+     "group": "g2",
+     "values": {
+      "status": "Done",
+      "owner": "elena",
+      "due_date": "2026-10-09",
+      "client_approval": "Approved",
+      "budget_hours": 16,
+      "hours_used": 18
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i4",
+     "name": "Proof-of-delivery screens",
+     "group": "g2",
+     "values": {
+      "status": "Done",
+      "owner": "elena",
+      "due_date": "2026-10-16",
+      "client_approval": "Approved",
+      "budget_hours": 12,
+      "hours_used": 12
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i5",
+     "name": "Late-delivery alert design",
+     "group": "g2",
+     "values": {
+      "status": "Waiting on client",
+      "owner": "elena",
+      "due_date": "2026-11-14",
+      "client_approval": "Pending",
+      "budget_hours": 8,
+      "hours_used": 6
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i6",
+     "name": "Driver location ingest",
+     "group": "g3",
+     "values": {
+      "status": "Done",
+      "owner": "marcus",
+      "due_date": "2026-10-02",
+      "budget_hours": 24,
+      "hours_used": 26
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i7",
+     "name": "Live map with driver pins",
+     "group": "g3",
+     "values": {
+      "status": "Done",
+      "owner": "priya",
+      "due_date": "2026-10-20",
+      "budget_hours": 40,
+      "hours_used": 46
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i8",
+     "name": "Safari blank map fix",
+     "group": "g3",
+     "values": {
+      "status": "Stuck",
+      "owner": "priya",
+      "due_date": "2026-11-10",
+      "budget_hours": 6,
+      "hours_used": 11,
+      "notes": "Raj has asked three times."
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-12T09:00:00+00:00",
+     "updates": [
+      {
+       "at": "2026-11-12T09:00:00+00:00",
+       "who": "automation",
+       "column": "Status",
+       "from": "Working on it",
+       "to": "Stuck"
+      }
+     ],
+     "fired_dates": {
+      "2026-11-10": [
+       "r1"
+      ]
+     }
+    },
+    {
+     "id": "i9",
+     "name": "Late-delivery alerts",
+     "group": "g3",
+     "values": {
+      "status": "Working on it",
+      "owner": "marcus",
+      "due_date": "2026-11-17",
+      "budget_hours": 20,
+      "hours_used": 14
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i10",
+     "name": "Daily deliveries export",
+     "group": "g3",
+     "values": {
+      "status": "Not started",
+      "owner": "jonah",
+      "due_date": "2026-11-24",
+      "budget_hours": 10
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i11",
+     "name": "Test plan",
+     "group": "g4",
+     "values": {
+      "status": "Done",
+      "owner": "tom",
+      "due_date": "2026-10-30",
+      "budget_hours": 6,
+      "hours_used": 5
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i12",
+     "name": "Cross-browser testing",
+     "group": "g4",
+     "values": {
+      "status": "Not started",
+      "owner": "tom",
+      "due_date": "2026-11-26",
+      "budget_hours": 12
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i13",
+     "name": "Go-live checklist",
+     "group": "g5",
+     "values": {
+      "status": "Not started",
+      "owner": "aditya",
+      "due_date": "2026-12-01",
+      "budget_hours": 4
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i14",
+     "name": "Launch day",
+     "group": "g5",
+     "values": {
+      "status": "Not started",
+      "owner": "aditya",
+      "due_date": "2026-12-04",
+      "budget_hours": 8
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    }
+   ],
+   "automations": [
+    {
+     "id": "r1",
+     "when": {
+      "type": "date_arrived",
+      "column": "Due date"
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Stuck"
+     },
+     "enabled": true,
+     "runs": 1
+    },
+    {
+     "id": "r2",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Stuck"
+     },
+     "then": {
+      "type": "notify",
+      "person": "owner",
+      "column": "Owner",
+      "message": "{item} is stuck: check what is blocking it."
+     },
+     "enabled": true,
+     "runs": 1
+    },
+    {
+     "id": "r3",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Stuck"
+     },
+     "then": {
+      "type": "notify",
+      "person": "aditya",
+      "column": null,
+      "message": "{item} on {board} is stuck."
+     },
+     "enabled": true,
+     "runs": 1
+    },
+    {
+     "id": "r4",
+     "when": {
+      "type": "status_change",
+      "column": "Client approval",
+      "to": "Changes requested"
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Working on it"
+     },
+     "enabled": true,
+     "runs": 0
+    },
+    {
+     "id": "r5",
+     "when": {
+      "type": "status_change",
+      "column": "Client approval",
+      "to": "Approved"
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Done"
+     },
+     "enabled": true,
+     "runs": 0
+    },
+    {
+     "id": "r6",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Waiting on client"
+     },
+     "then": {
+      "type": "set_date",
+      "column": "Due date",
+      "days": 3
+     },
+     "enabled": true,
+     "runs": 0
+    }
+   ],
+   "raci": [
+    {
+     "deliverable": "Discovery",
+     "R": [
+      "sofia"
+     ],
+     "A": "aditya",
+     "C": [],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Design",
+     "R": [
+      "elena"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Build",
+     "R": [
+      "priya"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "marcus",
+      "elena"
+     ]
+    },
+    {
+     "deliverable": "QA",
+     "R": [
+      "tom"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Launch",
+     "R": [
+      "aditya"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marigold_retainer_november",
+   "name": "Marigold Retainer: November",
+   "client": "Marigold Home Goods",
+   "description": "Monthly retainer: requests come in, we prioritise them, build, client review, and a monthly report. Track hours used against the budget hours. Urgent requests jump the queue.",
+   "source": "template",
+   "created": "2026-11-12T09:00:00+00:00",
+   "next_item": 12,
+   "columns": [
+    {
+     "id": "owner",
+     "title": "Owner",
+     "type": "person"
+    },
+    {
+     "id": "status",
+     "title": "Status",
+     "type": "status",
+     "options": [
+      "Not started",
+      "Working on it",
+      "Waiting on client",
+      "Stuck",
+      "Done"
+     ],
+     "colors": {
+      "Not started": "#9aa3b2",
+      "Working on it": "#f2b33d",
+      "Waiting on client": "#f2b33d",
+      "Stuck": "#e5534b",
+      "Done": "#4cc38a"
+     }
+    },
+    {
+     "id": "due_date",
+     "title": "Due date",
+     "type": "date"
+    },
+    {
+     "id": "client_approval",
+     "title": "Client approval",
+     "type": "status",
+     "options": [
+      "Not needed",
+      "Pending",
+      "Approved",
+      "Changes requested"
+     ],
+     "colors": {
+      "Not needed": "#9aa3b2",
+      "Pending": "#f2b33d",
+      "Approved": "#4cc38a",
+      "Changes requested": "#e5534b"
+     }
+    },
+    {
+     "id": "budget_hours",
+     "title": "Budget hours",
+     "type": "number"
+    },
+    {
+     "id": "hours_used",
+     "title": "Hours used",
+     "type": "number"
+    },
+    {
+     "id": "priority",
+     "title": "Priority",
+     "type": "dropdown",
+     "options": [
+      "High",
+      "Medium",
+      "Low"
+     ],
+     "colors": {
+      "High": "#9aa3b2",
+      "Medium": "#f2b33d",
+      "Low": "#4cc38a"
+     }
+    },
+    {
+     "id": "notes",
+     "title": "Notes",
+     "type": "text"
+    }
+   ],
+   "groups": [
+    {
+     "id": "g1",
+     "title": "Requests",
+     "color": "#5e9cf5"
+    },
+    {
+     "id": "g2",
+     "title": "This week",
+     "color": "#b07ee8"
+    },
+    {
+     "id": "g3",
+     "title": "Client review",
+     "color": "#3cc4c4"
+    },
+    {
+     "id": "g4",
+     "title": "Done this month",
+     "color": "#e88f4f"
+    }
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "name": "Gift guide price filters",
+     "group": "g2",
+     "values": {
+      "status": "Done",
+      "owner": "priya",
+      "due_date": "2026-11-09",
+      "priority": "High",
+      "budget_hours": 6,
+      "hours_used": 6
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i2",
+     "name": "Gift card balance bug at checkout",
+     "group": "g2",
+     "values": {
+      "status": "Stuck",
+      "owner": "priya",
+      "due_date": "2026-11-11",
+      "priority": "High",
+      "budget_hours": 4,
+      "hours_used": 7
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-12T09:00:00+00:00",
+     "updates": [
+      {
+       "at": "2026-11-12T09:00:00+00:00",
+       "who": "automation",
+       "column": "Status",
+       "from": "Working on it",
+       "to": "Stuck"
+      }
+     ],
+     "fired_dates": {
+      "2026-11-11": [
+       "r1"
+      ]
+     }
+    },
+    {
+     "id": "i3",
+     "name": "Checkout speed on mobile",
+     "group": "g2",
+     "values": {
+      "status": "Stuck",
+      "owner": "elena",
+      "due_date": "2026-11-07",
+      "priority": "High",
+      "budget_hours": 8,
+      "hours_used": 12,
+      "notes": "Waiting for the image CDN credentials."
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": [],
+     "fired_dates": {
+      "2026-11-07": [
+       "r1"
+      ]
+     }
+    },
+    {
+     "id": "i4",
+     "name": "Black Friday countdown banner",
+     "group": "g1",
+     "values": {
+      "status": "Not started",
+      "owner": "elena",
+      "due_date": "2026-11-20",
+      "priority": "Medium",
+      "budget_hours": 3
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i5",
+     "name": "Gift wrap option",
+     "group": "g1",
+     "values": {
+      "status": "Not started",
+      "owner": "priya",
+      "due_date": "2026-11-18",
+      "priority": "Medium",
+      "budget_hours": 6
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i6",
+     "name": "Holiday email header images",
+     "group": "g1",
+     "values": {
+      "status": "Not started",
+      "owner": "elena",
+      "due_date": "2026-11-19",
+      "priority": "Low",
+      "budget_hours": 2
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i7",
+     "name": "Wishlist sharing",
+     "group": "g1",
+     "values": {
+      "status": "Not started",
+      "priority": "Low"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i8",
+     "name": "Homepage hero refresh",
+     "group": "g3",
+     "values": {
+      "status": "Waiting on client",
+      "owner": "elena",
+      "due_date": "2026-11-13",
+      "priority": "Medium",
+      "budget_hours": 4,
+      "hours_used": 4
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i9",
+     "name": "Store locator copy",
+     "group": "g3",
+     "values": {
+      "status": "Stuck",
+      "owner": "sofia",
+      "due_date": "2026-11-10",
+      "priority": "Low",
+      "budget_hours": 1,
+      "hours_used": 1
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-12T09:00:00+00:00",
+     "updates": [
+      {
+       "at": "2026-11-12T09:00:00+00:00",
+       "who": "automation",
+       "column": "Status",
+       "from": "Waiting on client",
+       "to": "Stuck"
+      }
+     ],
+     "fired_dates": {
+      "2026-11-10": [
+       "r1"
+      ]
+     }
+    },
+    {
+     "id": "i10",
+     "name": "October performance report",
+     "group": "g4",
+     "values": {
+      "status": "Done",
+      "owner": "jonah",
+      "due_date": "2026-11-05",
+      "priority": "Medium",
+      "budget_hours": 4,
+      "hours_used": 3
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i11",
+     "name": "Promo code bulk upload",
+     "group": "g4",
+     "values": {
+      "status": "Done",
+      "owner": "marcus",
+      "due_date": "2026-11-04",
+      "priority": "High",
+      "budget_hours": 3,
+      "hours_used": 2
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    }
+   ],
+   "automations": [
+    {
+     "id": "r1",
+     "when": {
+      "type": "date_arrived",
+      "column": "Due date"
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Stuck"
+     },
+     "enabled": true,
+     "runs": 3
+    },
+    {
+     "id": "r2",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Stuck"
+     },
+     "then": {
+      "type": "notify",
+      "person": "owner",
+      "column": "Owner",
+      "message": "{item} is stuck: check what is blocking it."
+     },
+     "enabled": true,
+     "runs": 2
+    },
+    {
+     "id": "r3",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Stuck"
+     },
+     "then": {
+      "type": "notify",
+      "person": "aditya",
+      "column": null,
+      "message": "{item} on {board} is stuck."
+     },
+     "enabled": true,
+     "runs": 2
+    },
+    {
+     "id": "r4",
+     "when": {
+      "type": "status_change",
+      "column": "Client approval",
+      "to": "Changes requested"
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Working on it"
+     },
+     "enabled": true,
+     "runs": 0
+    },
+    {
+     "id": "r5",
+     "when": {
+      "type": "status_change",
+      "column": "Client approval",
+      "to": "Approved"
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Done"
+     },
+     "enabled": true,
+     "runs": 0
+    },
+    {
+     "id": "r6",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Waiting on client"
+     },
+     "then": {
+      "type": "set_date",
+      "column": "Due date",
+      "days": 3
+     },
+     "enabled": true,
+     "runs": 0
+    }
+   ],
+   "raci": [
+    {
+     "deliverable": "Requests",
+     "R": [
+      "priya"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "marcus",
+      "elena"
+     ]
+    },
+    {
+     "deliverable": "This week",
+     "R": [
+      "marcus"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "elena"
+     ]
+    },
+    {
+     "deliverable": "Client review",
+     "R": [
+      "sofia"
+     ],
+     "A": "aditya",
+     "C": [],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Done this month",
+     "R": [
+      "tom"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "harbor_pine_website_launch",
+   "name": "Harbor & Pine Website Launch",
+   "client": "Harbor & Pine Dental Group",
+   "description": "Website launch: strategy, content, design, build, testing, go-live, then handover and training. Client sign-off on content and design.",
+   "source": "template",
+   "created": "2026-11-12T09:00:00+00:00",
+   "next_item": 12,
+   "columns": [
+    {
+     "id": "owner",
+     "title": "Owner",
+     "type": "person"
+    },
+    {
+     "id": "status",
+     "title": "Status",
+     "type": "status",
+     "options": [
+      "Not started",
+      "Working on it",
+      "Waiting on client",
+      "Stuck",
+      "Done"
+     ],
+     "colors": {
+      "Not started": "#9aa3b2",
+      "Working on it": "#f2b33d",
+      "Waiting on client": "#f2b33d",
+      "Stuck": "#e5534b",
+      "Done": "#4cc38a"
+     }
+    },
+    {
+     "id": "due_date",
+     "title": "Due date",
+     "type": "date"
+    },
+    {
+     "id": "client_approval",
+     "title": "Client approval",
+     "type": "status",
+     "options": [
+      "Not needed",
+      "Pending",
+      "Approved",
+      "Changes requested"
+     ],
+     "colors": {
+      "Not needed": "#9aa3b2",
+      "Pending": "#f2b33d",
+      "Approved": "#4cc38a",
+      "Changes requested": "#e5534b"
+     }
+    },
+    {
+     "id": "notes",
+     "title": "Notes",
+     "type": "text"
+    }
+   ],
+   "groups": [
+    {
+     "id": "g1",
+     "title": "Strategy",
+     "color": "#5e9cf5"
+    },
+    {
+     "id": "g2",
+     "title": "Content",
+     "color": "#b07ee8"
+    },
+    {
+     "id": "g3",
+     "title": "Design",
+     "color": "#3cc4c4"
+    },
+    {
+     "id": "g4",
+     "title": "Build",
+     "color": "#e88f4f"
+    },
+    {
+     "id": "g5",
+     "title": "QA",
+     "color": "#9aa3b2"
+    },
+    {
+     "id": "g6",
+     "title": "Launch",
+     "color": "#f2b33d"
+    },
+    {
+     "id": "g7",
+     "title": "Handover",
+     "color": "#4cc38a"
+    }
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "name": "Booking goals and success measures",
+     "group": "g1",
+     "values": {
+      "status": "Done",
+      "owner": "sofia",
+      "due_date": "2026-10-20",
+      "client_approval": "Approved"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i2",
+     "name": "Clinic content inventory",
+     "group": "g2",
+     "values": {
+      "status": "Done",
+      "owner": "sofia",
+      "due_date": "2026-10-28",
+      "client_approval": "Approved"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i3",
+     "name": "Treatment page copy",
+     "group": "g2",
+     "values": {
+      "status": "Stuck",
+      "owner": "sofia",
+      "due_date": "2026-11-11",
+      "client_approval": "Changes requested",
+      "notes": "Dr. Lin wants the implant page rewritten."
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-12T09:00:00+00:00",
+     "updates": [
+      {
+       "at": "2026-11-12T09:00:00+00:00",
+       "who": "automation",
+       "column": "Status",
+       "from": "Waiting on client",
+       "to": "Stuck"
+      }
+     ],
+     "fired_dates": {
+      "2026-11-11": [
+       "r1"
+      ]
+     }
+    },
+    {
+     "id": "i4",
+     "name": "Booking flow design",
+     "group": "g3",
+     "values": {
+      "status": "Done",
+      "owner": "elena",
+      "due_date": "2026-11-03",
+      "client_approval": "Approved"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i5",
+     "name": "Clinic picker design",
+     "group": "g3",
+     "values": {
+      "status": "Working on it",
+      "owner": "elena",
+      "due_date": "2026-11-14",
+      "client_approval": "Pending"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i6",
+     "name": "Practice system calendar sync",
+     "group": "g4",
+     "values": {
+      "status": "Working on it",
+      "owner": "marcus",
+      "due_date": "2026-11-28"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i7",
+     "name": "Booking front end",
+     "group": "g4",
+     "values": {
+      "status": "Not started",
+      "owner": "priya",
+      "due_date": "2026-12-05"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i8",
+     "name": "Insurance details capture",
+     "group": "g4",
+     "values": {
+      "status": "Not started",
+      "owner": "marcus",
+      "due_date": "2026-12-08"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i9",
+     "name": "Accessibility audit",
+     "group": "g5",
+     "values": {
+      "status": "Not started",
+      "owner": "tom",
+      "due_date": "2026-12-15"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i10",
+     "name": "Go-live",
+     "group": "g6",
+     "values": {
+      "status": "Not started",
+      "owner": "aditya",
+      "due_date": "2027-01-20"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i11",
+     "name": "Front desk training",
+     "group": "g7",
+     "values": {
+      "status": "Not started",
+      "owner": "sofia",
+      "due_date": "2027-01-27"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    }
+   ],
+   "automations": [
+    {
+     "id": "r1",
+     "when": {
+      "type": "date_arrived",
+      "column": "Due date"
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Stuck"
+     },
+     "enabled": true,
+     "runs": 1
+    },
+    {
+     "id": "r2",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Stuck"
+     },
+     "then": {
+      "type": "notify",
+      "person": "owner",
+      "column": "Owner",
+      "message": "{item} is stuck: check what is blocking it."
+     },
+     "enabled": true,
+     "runs": 1
+    },
+    {
+     "id": "r3",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Stuck"
+     },
+     "then": {
+      "type": "notify",
+      "person": "aditya",
+      "column": null,
+      "message": "{item} on {board} is stuck."
+     },
+     "enabled": true,
+     "runs": 1
+    },
+    {
+     "id": "r4",
+     "when": {
+      "type": "status_change",
+      "column": "Client approval",
+      "to": "Changes requested"
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Working on it"
+     },
+     "enabled": true,
+     "runs": 0
+    },
+    {
+     "id": "r5",
+     "when": {
+      "type": "status_change",
+      "column": "Client approval",
+      "to": "Approved"
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Done"
+     },
+     "enabled": true,
+     "runs": 0
+    },
+    {
+     "id": "r6",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Waiting on client"
+     },
+     "then": {
+      "type": "set_date",
+      "column": "Due date",
+      "days": 3
+     },
+     "enabled": true,
+     "runs": 0
+    }
+   ],
+   "raci": [
+    {
+     "deliverable": "Strategy",
+     "R": [
+      "aditya"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Content",
+     "R": [
+      "sofia"
+     ],
+     "A": "aditya",
+     "C": [],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Design",
+     "R": [
+      "elena"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Build",
+     "R": [
+      "priya"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "marcus",
+      "elena"
+     ]
+    },
+    {
+     "deliverable": "QA",
+     "R": [
+      "tom"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Launch",
+     "R": [
+      "aditya"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Handover",
+     "R": [
+      "sofia"
+     ],
+     "A": "aditya",
+     "C": [],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pallas_insurance_onboarding",
+   "name": "Pallas Insurance Onboarding",
+   "client": "Pallas Insurance",
+   "description": "Client onboarding: discovery and access requests, kick-off, strategy and the first report. Waiting on client is common.",
+   "source": "template",
+   "created": "2026-11-12T09:00:00+00:00",
+   "next_item": 7,
+   "columns": [
+    {
+     "id": "owner",
+     "title": "Owner",
+     "type": "person"
+    },
+    {
+     "id": "status",
+     "title": "Status",
+     "type": "status",
+     "options": [
+      "Not started",
+      "Working on it",
+      "Waiting on client",
+      "Stuck",
+      "Done"
+     ],
+     "colors": {
+      "Not started": "#9aa3b2",
+      "Working on it": "#f2b33d",
+      "Waiting on client": "#f2b33d",
+      "Stuck": "#e5534b",
+      "Done": "#4cc38a"
+     }
+    },
+    {
+     "id": "due_date",
+     "title": "Due date",
+     "type": "date"
+    },
+    {
+     "id": "notes",
+     "title": "Notes",
+     "type": "text"
+    }
+   ],
+   "groups": [
+    {
+     "id": "g1",
+     "title": "Discovery",
+     "color": "#5e9cf5"
+    },
+    {
+     "id": "g2",
+     "title": "Strategy",
+     "color": "#b07ee8"
+    },
+    {
+     "id": "g3",
+     "title": "Reporting",
+     "color": "#3cc4c4"
+    }
+   ],
+   "items": [
+    {
+     "id": "i1",
+     "name": "Signed proposal and SOW filed",
+     "group": "g1",
+     "values": {
+      "status": "Done",
+      "owner": "sofia",
+      "due_date": "2026-11-03"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i2",
+     "name": "Access to analytics and CMS",
+     "group": "g1",
+     "values": {
+      "status": "Stuck",
+      "owner": "sofia",
+      "due_date": "2026-11-09",
+      "notes": "IT ticket raised with Pallas on Nov 4."
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-12T09:00:00+00:00",
+     "updates": [
+      {
+       "at": "2026-11-12T09:00:00+00:00",
+       "who": "automation",
+       "column": "Status",
+       "from": "Waiting on client",
+       "to": "Stuck"
+      }
+     ],
+     "fired_dates": {
+      "2026-11-09": [
+       "r1"
+      ]
+     }
+    },
+    {
+     "id": "i3",
+     "name": "Kick-off meeting",
+     "group": "g1",
+     "values": {
+      "status": "Done",
+      "owner": "aditya",
+      "due_date": "2026-11-06"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i4",
+     "name": "Stakeholder map",
+     "group": "g2",
+     "values": {
+      "status": "Working on it",
+      "owner": "sofia",
+      "due_date": "2026-11-13"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i5",
+     "name": "First 90 days plan",
+     "group": "g2",
+     "values": {
+      "status": "Not started",
+      "owner": "aditya",
+      "due_date": "2026-11-20"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    },
+    {
+     "id": "i6",
+     "name": "Baseline quote-funnel report",
+     "group": "g3",
+     "values": {
+      "status": "Not started",
+      "owner": "jonah",
+      "due_date": "2026-11-27"
+     },
+     "created": "2026-10-01T09:00:00+00:00",
+     "updated": "2026-11-10T16:00:00+00:00",
+     "updates": []
+    }
+   ],
+   "automations": [
+    {
+     "id": "r1",
+     "when": {
+      "type": "date_arrived",
+      "column": "Due date"
+     },
+     "then": {
+      "type": "set_status",
+      "column": "Status",
+      "value": "Stuck"
+     },
+     "enabled": true,
+     "runs": 1
+    },
+    {
+     "id": "r2",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Stuck"
+     },
+     "then": {
+      "type": "notify",
+      "person": "owner",
+      "column": "Owner",
+      "message": "{item} is stuck: check what is blocking it."
+     },
+     "enabled": true,
+     "runs": 1
+    },
+    {
+     "id": "r3",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Stuck"
+     },
+     "then": {
+      "type": "notify",
+      "person": "aditya",
+      "column": null,
+      "message": "{item} on {board} is stuck."
+     },
+     "enabled": true,
+     "runs": 1
+    },
+    {
+     "id": "r4",
+     "when": {
+      "type": "status_change",
+      "column": "Status",
+      "to": "Waiting on client"
+     },
+     "then": {
+      "type": "set_date",
+      "column": "Due date",
+      "days": 3
+     },
+     "enabled": true,
+     "runs": 0
+    }
+   ],
+   "raci": [
+    {
+     "deliverable": "Discovery",
+     "R": [
+      "sofia"
+     ],
+     "A": "aditya",
+     "C": [],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Strategy",
+     "R": [
+      "aditya"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    },
+    {
+     "deliverable": "Reporting",
+     "R": [
+      "jonah"
+     ],
+     "A": "aditya",
+     "C": [
+      "sofia"
+     ],
+     "I": [
+      "priya",
+      "marcus"
+     ]
+    }
+   ]
+  }
+ ],
+ "notifications": [
+  {
+   "id": "n1",
+   "at": "2026-11-12T09:00:00+00:00",
+   "person": "priya",
+   "board": "kestrel_portal_delivery",
+   "item": "i8",
+   "text": "Safari blank map fix is stuck: check what is blocking it.",
+   "read": false
+  },
+  {
+   "id": "n2",
+   "at": "2026-11-12T09:00:00+00:00",
+   "person": "aditya",
+   "board": "kestrel_portal_delivery",
+   "item": "i8",
+   "text": "Safari blank map fix on Kestrel Portal Delivery is stuck.",
+   "read": false
+  },
+  {
+   "id": "n3",
+   "at": "2026-11-12T09:00:00+00:00",
+   "person": "priya",
+   "board": "marigold_retainer_november",
+   "item": "i2",
+   "text": "Gift card balance bug at checkout is stuck: check what is blocking it.",
+   "read": false
+  },
+  {
+   "id": "n4",
+   "at": "2026-11-12T09:00:00+00:00",
+   "person": "aditya",
+   "board": "marigold_retainer_november",
+   "item": "i2",
+   "text": "Gift card balance bug at checkout on Marigold Retainer: November is stuck.",
+   "read": false
+  },
+  {
+   "id": "n5",
+   "at": "2026-11-12T09:00:00+00:00",
+   "person": "sofia",
+   "board": "marigold_retainer_november",
+   "item": "i9",
+   "text": "Store locator copy is stuck: check what is blocking it.",
+   "read": false
+  },
+  {
+   "id": "n6",
+   "at": "2026-11-12T09:00:00+00:00",
+   "person": "aditya",
+   "board": "marigold_retainer_november",
+   "item": "i9",
+   "text": "Store locator copy on Marigold Retainer: November is stuck.",
+   "read": false
+  },
+  {
+   "id": "n7",
+   "at": "2026-11-12T09:00:00+00:00",
+   "person": "sofia",
+   "board": "harbor_pine_website_launch",
+   "item": "i3",
+   "text": "Treatment page copy is stuck: check what is blocking it.",
+   "read": false
+  },
+  {
+   "id": "n8",
+   "at": "2026-11-12T09:00:00+00:00",
+   "person": "aditya",
+   "board": "harbor_pine_website_launch",
+   "item": "i3",
+   "text": "Treatment page copy on Harbor & Pine Website Launch is stuck.",
+   "read": false
+  },
+  {
+   "id": "n9",
+   "at": "2026-11-12T09:00:00+00:00",
+   "person": "sofia",
+   "board": "pallas_insurance_onboarding",
+   "item": "i2",
+   "text": "Access to analytics and CMS is stuck: check what is blocking it.",
+   "read": false
+  },
+  {
+   "id": "n10",
+   "at": "2026-11-12T09:00:00+00:00",
+   "person": "aditya",
+   "board": "pallas_insurance_onboarding",
+   "item": "i2",
+   "text": "Access to analytics and CMS on Pallas Insurance Onboarding is stuck.",
+   "read": false
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "kestrel_portal_delivery",
+   "item": "i8",
+   "item_name": "Safari blank map fix",
+   "rule": "r2",
+   "rule_text": "When Status changes to Stuck, notify the Owner: “{item} is stuck: check what is blocking it.”.",
+   "result": "notified Priya Shah"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "kestrel_portal_delivery",
+   "item": "i8",
+   "item_name": "Safari blank map fix",
+   "rule": "r3",
+   "rule_text": "When Status changes to Stuck, notify aditya: “{item} on {board} is stuck.”.",
+   "result": "notified Aditya"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "kestrel_portal_delivery",
+   "item": "i8",
+   "item_name": "Safari blank map fix",
+   "rule": "r1",
+   "rule_text": "When Due date arrives and the item is not finished, set Status to Stuck.",
+   "result": "Status set to Stuck"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "marigold_retainer_november",
+   "item": "i2",
+   "item_name": "Gift card balance bug at checkout",
+   "rule": "r2",
+   "rule_text": "When Status changes to Stuck, notify the Owner: “{item} is stuck: check what is blocking it.”.",
+   "result": "notified Priya Shah"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "marigold_retainer_november",
+   "item": "i2",
+   "item_name": "Gift card balance bug at checkout",
+   "rule": "r3",
+   "rule_text": "When Status changes to Stuck, notify aditya: “{item} on {board} is stuck.”.",
+   "result": "notified Aditya"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "marigold_retainer_november",
+   "item": "i2",
+   "item_name": "Gift card balance bug at checkout",
+   "rule": "r1",
+   "rule_text": "When Due date arrives and the item is not finished, set Status to Stuck.",
+   "result": "Status set to Stuck"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "marigold_retainer_november",
+   "item": "i3",
+   "item_name": "Checkout speed on mobile",
+   "rule": "r1",
+   "rule_text": "When Due date arrives and the item is not finished, set Status to Stuck.",
+   "result": "Status set to Stuck"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "marigold_retainer_november",
+   "item": "i9",
+   "item_name": "Store locator copy",
+   "rule": "r2",
+   "rule_text": "When Status changes to Stuck, notify the Owner: “{item} is stuck: check what is blocking it.”.",
+   "result": "notified Sofia Reyes"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "marigold_retainer_november",
+   "item": "i9",
+   "item_name": "Store locator copy",
+   "rule": "r3",
+   "rule_text": "When Status changes to Stuck, notify aditya: “{item} on {board} is stuck.”.",
+   "result": "notified Aditya"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "marigold_retainer_november",
+   "item": "i9",
+   "item_name": "Store locator copy",
+   "rule": "r1",
+   "rule_text": "When Due date arrives and the item is not finished, set Status to Stuck.",
+   "result": "Status set to Stuck"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "harbor_pine_website_launch",
+   "item": "i3",
+   "item_name": "Treatment page copy",
+   "rule": "r2",
+   "rule_text": "When Status changes to Stuck, notify the Owner: “{item} is stuck: check what is blocking it.”.",
+   "result": "notified Sofia Reyes"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "harbor_pine_website_launch",
+   "item": "i3",
+   "item_name": "Treatment page copy",
+   "rule": "r3",
+   "rule_text": "When Status changes to Stuck, notify aditya: “{item} on {board} is stuck.”.",
+   "result": "notified Aditya"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "harbor_pine_website_launch",
+   "item": "i3",
+   "item_name": "Treatment page copy",
+   "rule": "r1",
+   "rule_text": "When Due date arrives and the item is not finished, set Status to Stuck.",
+   "result": "Status set to Stuck"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "pallas_insurance_onboarding",
+   "item": "i2",
+   "item_name": "Access to analytics and CMS",
+   "rule": "r2",
+   "rule_text": "When Status changes to Stuck, notify the Owner: “{item} is stuck: check what is blocking it.”.",
+   "result": "notified Sofia Reyes"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "pallas_insurance_onboarding",
+   "item": "i2",
+   "item_name": "Access to analytics and CMS",
+   "rule": "r3",
+   "rule_text": "When Status changes to Stuck, notify aditya: “{item} on {board} is stuck.”.",
+   "result": "notified Aditya"
+  },
+  {
+   "at": "2026-11-12T09:00:00+00:00",
+   "board": "pallas_insurance_onboarding",
+   "item": "i2",
+   "item_name": "Access to analytics and CMS",
+   "rule": "r1",
+   "rule_text": "When Due date arrives and the item is not finished, set Status to Stuck.",
+   "result": "Status set to Stuck"
+  }
+ ]
+}
