@@ -358,6 +358,12 @@ def release_checks():
             restarted.set_scenario(first, [{"op": "duration", "task": "A", "value": 4}])
             restarted.commit_scenario(first)
             assert ScheduleApp(no_ai=True, out_dir=folder / "out").projects[first].task("A").duration == 4
+            payload["id"] = "x" * 40
+            long_first = app.import_file("plan.json", json.dumps(payload))["id"]
+            long_second = app.import_file("plan.json", json.dumps(payload))["id"]
+            loaded = ScheduleApp(no_ai=True, out_dir=folder / "out")
+            assert long_first in loaded.projects and long_second in loaded.projects
+            assert long_first != long_second
             target = folder / "plans" / "linked.json"
             untouched = folder / "untouched.json"
             untouched.write_text("original")

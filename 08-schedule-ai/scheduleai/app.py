@@ -91,7 +91,8 @@ class ScheduleApp:
             return  # the demo never writes plans; changes live for this session only
         folder = data_dir() / "plans"
         folder.mkdir(parents=True, exist_ok=True)
-        target = folder / f"{sources.slug(p.id)}.json"
+        plan_id = re.sub(r"[^a-z0-9]+", "-", p.id.lower()).strip("-") or "plan"
+        target = folder / f"{plan_id}.json"
         if target.is_symlink():
             raise ValueError("Refusing to overwrite a linked plan file.")
         fd, temporary = tempfile.mkstemp(prefix=".plan-", dir=str(folder))
