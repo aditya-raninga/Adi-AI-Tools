@@ -30,7 +30,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 6 | [Account Research](06-account-research/HOW_TO_USE.md) | A research agent for clients and prospects: changes, people and priorities, as a cited briefing with questions to ask. |
 | 7 | [Velocity](07-velocity/HOW_TO_USE.md) | A keyboard-first, AI-native issue tracker: type what you want and it creates, grooms, links and prioritises. Imports from Jira. |
 | 8 | [Schedule AI](08-schedule-ai/HOW_TO_USE.md) | A plain-English brief becomes a work breakdown, critical path and schedule, with Monte Carlo odds on every date. |
-| 9 | [Project OS](09-project-os/HOW_TO_USE.md) | Describe how you run projects and get boards, workflows, automations and templates you can import anywhere. |
+| 9 | [Project OS](09-project-os/HOW_TO_USE.md) | Describe your project process to generate boards with local automations, RACI and CSV exports. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
