@@ -1,0 +1,35 @@
+{
+ "_note": "Saved Claude briefing for the demo (no API key needed). It passes the same validators as live answers.",
+ "brief": {
+  "headline": "This week does not fit: 2 tasks miss their deadlines and Elena is the bottleneck at 74% of her free time. Fix the design work first; the rest can be rebalanced with the moves below.",
+  "risks": [
+   {
+    "task": "T-7",
+    "why": "It lands Mon Nov 16 14:00, with less than half a day of slack before Mon Nov 16.",
+    "suggestion": "Agree a later date with the client now rather than on the day."
+   },
+   {
+    "task": "T-8",
+    "why": "It lands Wed Nov 18 17:15, with less than half a day of slack before Wed Nov 18.",
+    "suggestion": "Agree a later date with the client now rather than on the day."
+   },
+   {
+    "task": "T-10",
+    "why": "Priya can only finish it Fri Nov 20 09:30, after the Thu Nov 19 deadline.",
+    "suggestion": "Hand it to Jonah Park, who has 9.5 free hours this week."
+   },
+   {
+    "task": "T-11",
+    "why": "Elena can only finish it Thu Nov 19 16:45, after the Tue Nov 17 deadline.",
+    "suggestion": "Elena has 15.8 hours of meetings this week; move the portfolio shoot or the hiring panel to free a block."
+   }
+  ],
+  "moves": [
+   {
+    "task": "T-10",
+    "to_person": "jonah",
+    "why": "Hand it to Jonah Park, who has 9.5 free hours this week."
+   }
+  ]
+ }
+}

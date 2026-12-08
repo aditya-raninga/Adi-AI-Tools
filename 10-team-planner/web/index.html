@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team Planner</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="mark" aria-hidden="true"></span><b>Team Planner</b><span class="ws" id="wsName"></span></div>
+  <div class="quick"><input id="quick" autocomplete="off" placeholder="Add a task in plain English: “Kestrel recovery plan, 3h, by Thursday, Priya, high”"><button class="btn" id="quickBtn" type="button">Add</button></div>
+  <div class="bar-right"><span id="aiBadge"></span><button class="btn" id="ioBtn" type="button">⇅ Calendars &amp; files</button><button class="btn primary" id="replanBtn" type="button">↻ Replan</button></div>
+</header>
+<div class="layout">
+  <aside class="side" id="side"></aside>
+  <main class="main"><div class="cal-top" id="calTop"></div><div class="cal" id="cal"></div></main>
+</div>
+<aside class="drawer" id="drawer" aria-hidden="true"></aside>
+<div class="overlay" id="modal" hidden></div>
+<div class="toasts" id="toasts"></div>
+<script src="/app.js"></script>
+</body>
+</html>

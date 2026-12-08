@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**9 tools available. 22 more coming.**
+**10 tools available. 21 more coming.**
 
-## Start with Project OS : Tool 9
+## Start with Team Planner : Tool 10
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/09-project-os
+cd Adi-AI-Tools/10-team-planner
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Project OS's complete guide →](09-project-os/HOW_TO_USE.md)
+[Open Team Planner's complete guide →](10-team-planner/HOW_TO_USE.md)
 
 ## The tools
 
@@ -31,6 +31,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 7 | [Velocity](07-velocity/HOW_TO_USE.md) | A keyboard-first, AI-native issue tracker: type what you want and it creates, grooms, links and prioritises. Imports from Jira. |
 | 8 | [Schedule AI](08-schedule-ai/HOW_TO_USE.md) | A plain-English brief becomes a work breakdown, critical path and schedule, with Monte Carlo odds on every date. |
 | 9 | [Project OS](09-project-os/HOW_TO_USE.md) | Generate project boards with local automations and RACI, plus opt-in two-way Jira Cloud sync. |
+| 10 | [Team Planner](10-team-planner/HOW_TO_USE.md) | Auto-plans every person's week around deadlines, priorities and meetings, and replans when work slips. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -66,6 +67,8 @@ Velocity has been checked in Chrome: issue navigation and editing, command propo
 Schedule AI has been checked in Chrome: Gantt and task views, what-if and recovery changes, Apply and Discard, schedule questions and briefs, plan generation, imports/exports, navigation races and local restart persistence. Demo mode ignores configured API keys. Forecast percentiles depend on task estimates and exclude resource levelling and correlated risks. Live Claude, real Jira accounts, actual Microsoft Project interchange, external MCP clients and Windows setup remain unverified. Native Primavera XML/XER is unsupported.
 
 Project OS has been checked in Chrome: board generation and preview, editing, approval automations, table/kanban/timeline views, RACI, notifications, imports/exports, delayed navigation and restart persistence. Demo mode ignores configured API keys and disables live Jira sync. Opt-in Jira Cloud sync polls every 30 seconds while running and updates linked issue names, statuses, assignees, due dates and priorities in both directions. Conflicts require a choice; it does not create or delete Jira issues. Sync is tested against a simulated HTTP service, not a real Jira account. Date-based automations run on Run daily check or through MCP; notifications stay inside the app. This is a single-user local workspace. Live Claude, real Jira accounts, Jira/Asana CSV importer compatibility, external MCP clients and Windows setup remain unverified.
+
+Team Planner has been checked in Chrome: whole-team and personal calendars, quick-add preview and confirmation, suggested moves, slips, progress, task completion, imports/exports and restart persistence. Demo mode ignores configured API keys and disables Google connections. Scheduling and risk indicators are computed in code; saved AI answers and rules support the demo. Calendar imports are additive snapshots, not reconciled sync, and Google fetches at most 500 events. Suggested moves do not check skills. This is a single-user local workspace. Live Claude, real Google Calendar, external MCP clients, third-party calendar compatibility and Windows setup remain unverified.
 
 ## Tools are the easy part
 

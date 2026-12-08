@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brightwork demo//Tom's calendar//EN
+BEGIN:VEVENT
+UID:tom-qa-planning@brightwork-demo.example
+DTSTART;TZID=America/Toronto:20261116T140000
+DTEND;TZID=America/Toronto:20261116T153000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TH;COUNT=6
+SUMMARY:Copperline QA planning
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-dentist@brightwork-demo.example
+DTSTART;TZID=America/Toronto:20261117T083000
+DTEND;TZID=America/Toronto:20261117T113000
+SUMMARY:Dentist (out)
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-focus@brightwork-demo.example
+DTSTART;TZID=America/Toronto:20261118T090000
+DTEND;TZID=America/Toronto:20261118T120000
+SUMMARY:Optional: conference talk stream
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-cancelled@brightwork-demo.example
+DTSTART;TZID=America/Toronto:20261119T100000
+DTEND;TZID=America/Toronto:20261119T110000
+SUMMARY:Cancelled vendor demo
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR
