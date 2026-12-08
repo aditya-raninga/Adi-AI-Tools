@@ -1,4 +1,4 @@
-"""Jira Cloud, read-only import. Project OS runs one JQL search with your email and API token and copies the issues
+"""Jira Cloud snapshot import (live two-way sync is in jira_sync.py). Project OS runs one JQL search with your email and API token and copies the issues
 into a local board. It cannot create, edit, move or comment on anything in Jira.
 
 The same normaliser reads a saved Jira search response (JSON) for the file import and the demo.

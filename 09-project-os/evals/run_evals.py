@@ -44,6 +44,7 @@ os.environ["PROJECTOS_DATA_DIR"] = str(Path(TMP) / "data")
 
 import engine_contract  # noqa: E402
 import first_run_checks  # noqa: E402
+import sync_checks  # noqa: E402
 from fake_claude import FakeClaude, text_reply  # noqa: E402
 from projectos import generator, io_formats, jira, server as srv  # noqa: E402
 from projectos.app import ProjectOS  # noqa: E402
@@ -334,7 +335,7 @@ def io_checks() -> List[Tuple[str, Callable[[], None]]]:
         ("Board CSV re-imports into a fresh board without losses", csv_roundtrip),
         ("The CSV template imports", csv_template),
         ("Jira issues become a board grouped by status", jira_as_board),
-        ("The Jira connector only sends GET requests", jira_read_only),
+        ("The one-time Jira snapshot connector only sends GET requests", jira_read_only),
     ]
 
 
@@ -581,6 +582,7 @@ def main() -> int:
     rows += run_suite("guards", guard_checks())
     rows += run_suite("rules", rules_checks())
     rows += run_suite("io", io_checks())
+    rows += run_suite("sync", sync_checks.checks())
     rows += run_suite("server", server_checks())
     rows += run_suite("golden", golden_checks())
     rows += run_suite("mcp", mcp_checks())

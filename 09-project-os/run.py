@@ -67,8 +67,10 @@ def check_setup(args: argparse.Namespace, env: dict) -> None:
             print(f"{warn}my_data/workspace.json is not valid JSON. Restore it from an export.")
     else:
         print(f"{warn}No workspace yet. It is created the first time you run python3 run.py.")
-    print((ok if env.get("JIRA_API_TOKEN") else warn) + ("Jira import token saved (read-only)" if env.get("JIRA_API_TOKEN")
-                                                         else "Jira import not set up (optional): use Import in the app."))
+    print((ok if env.get("JIRA_API_TOKEN") else warn) + ("Jira snapshot-import token saved" if env.get("JIRA_API_TOKEN")
+                                                         else "Jira connection is optional: use Import in the app for snapshots or two-way sync."))
+    if any(k.startswith("PROJECTOS_JIRA_TOKEN_") for k in env):
+        print(f"{ok}Jira live-sync credentials saved (hidden). Check the board sync panel for connection status.")
     print()
 
 
@@ -99,6 +101,7 @@ def main() -> int:
     app.write_latest()
     port = args.port if args.port is not None else app.s.port
     server = make_server(app, port)
+    app.sync.start()
     url = server.url()
     print(f"\n{APP_NAME} is running" + (" on demo data" if args.demo else "") + f" at http://127.0.0.1:{server.port}/")
     if port and server.port != port:
@@ -119,6 +122,7 @@ def main() -> int:
     except KeyboardInterrupt:
         print(f"\nStopping {APP_NAME}...")
     finally:
+        app.sync.stop()
         server.server_close()
     print("Stopped.")
     return 0

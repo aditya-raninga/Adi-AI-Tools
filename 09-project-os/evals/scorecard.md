@@ -1,6 +1,6 @@
 # Eval scorecard: Project OS
 
-64/64 checks passed. Suites: engine, golden, guards, io, mcp, rules, server, setup.
+79/79 checks passed. Suites: engine, golden, guards, io, mcp, rules, server, setup, sync.
 
 | Suite | Check | Result |
 |---|---|---|
@@ -42,7 +42,22 @@
 | io | Board CSV re-imports into a fresh board without losses | pass |
 | io | The CSV template imports | pass |
 | io | Jira issues become a board grouped by status | pass |
-| io | The Jira connector only sends GET requests | pass |
+| io | The one-time Jira snapshot connector only sends GET requests | pass |
+| sync | Jira edits pull without echo writes | pass |
+| sync | Local summary/status/owner/due/priority push and acknowledge | pass |
+| sync | Concurrent edit conflicts require an explicit local choice | pass |
+| sync | Use Jira resolves without an outbound write | pass |
+| sync | Pending local changes survive workspace restart | pass |
+| sync | New Jira issues import once; unavailable issues preserve local data | pass |
+| sync | Pause prevents calls; resume drains pending edits | pass |
+| sync | Stale JQL results cannot undo a confirmed write | pass |
+| sync | A successful write with a failed response is reconciled without duplicate PUT | pass |
+| sync | Unavailable Jira transitions preserve pending local status | pass |
+| sync | Auth/permission/rate-limit errors preserve data and do not expose credentials | pass |
+| sync | Unmapped local owners cannot silently unassign Jira issues | pass |
+| sync | Local edits remain intact during an in-flight pull | pass |
+| sync | Tenant validation, secret permissions, demo isolation and link protections | pass |
+| sync | Background worker automatically sends an edit and stops cleanly | pass |
 | server | Server starts on 127.0.0.1 with a session token | pass |
 | server | Token required (401); foreign Host rejected (421) | pass |
 | server | Saved secrets are never returned | pass |

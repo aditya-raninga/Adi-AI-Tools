@@ -64,7 +64,7 @@
     r.appendChild(h('a', { onclick: openNewBoard }, h('span', null, '+'), h('span', { class: 't' }, 'New board')));
     r.appendChild(h('div', { class: 'h' }, 'Data'));
     r.appendChild(h('a', { class: S.view === 'import' ? 'on' : '', onclick: function () { go('import'); } }, h('span', null, '⇅'), h('span', { class: 't' }, 'Import from Jira or CSV')));
-    var foot = h('div', { class: 'foot' }, 'Automations run on this computer only. Exports are files you upload yourself.');
+    var foot = h('div', { class: 'foot' }, 'Automations run locally. Enabled Jira sync sends linked issue edits to Jira. Exports are files you upload yourself.');
     if (s.injection_flags && s.injection_flags.length) foot.appendChild(h('div', { style: 'margin-top:8px' }, h('span', { class: 'badge warn' }, '⚠ ' + s.injection_flags.length + ' imported item(s) contain AI instructions')));
     r.appendChild(foot);
   }
@@ -130,7 +130,7 @@
     var b = S.board, m = clear($('main'));
     var tabs = [['table', '▤ Table'], ['kanban', '▥ Kanban'], ['timeline', '≡ Timeline'], ['automations', '⚡ Automations (' + b.automations.length + ')'], ['raci', '◫ RACI']];
     m.appendChild(h('div', { class: 'head' }, h('h1', null, b.name, b.client ? h('span', { class: 'badge' }, b.client) : null,
-      b.source === 'jira' ? h('span', { class: 'badge' }, 'Jira copy (read-only import)') : null),
+      b.source === 'jira_sync' ? h('span', { class: 'badge' }, 'Jira two-way sync') : b.source === 'jira' ? h('span', { class: 'badge' }, 'Jira snapshot') : null),
       b.description ? h('p', { class: 'desc' }, b.description) : null,
       h('div', { class: 'tabs' }, tabs.map(function (t) { return h('button', { class: S.tab === t[0] ? 'on' : '', onclick: function () { S.tab = t[0]; renderBoard(); } }, t[1]); }))));
     var tools = h('div', { class: 'tools' });
@@ -149,8 +149,34 @@
     ex.addEventListener('change', function () { if (ex.value) doExport(ex.value); ex.value = ''; });
     tools.appendChild(ex);
     m.appendChild(tools);
+    if (b.jira_sync) m.appendChild(syncPanel(b));
     m.appendChild(h('div', { class: 'body', id: 'boardBody' }));
     renderBody();
+  }
+  function syncPanel(b) {
+    var cfg = b.jira_sync, wrap = h('div', { class: 'card sync-panel', style: 'margin:12px 26px' });
+    var issues = Object.keys(cfg.issues || {}), conflicts = 0;
+    issues.forEach(function (key) { conflicts += Object.keys(cfg.issues[key].conflicts || {}).length; });
+    wrap.appendChild(h('h3', null, 'Jira sync: ' + (cfg.enabled ? 'On' : 'Paused')));
+    wrap.appendChild(h('p', { class: 'desc' }, cfg.site + ' · ' + issues.length + (issues.length === 1 ? ' linked issue' : ' linked issues') + ' · polls every 30 seconds while running. Last poll: ' + (cfg.last_run || 'waiting') + '.'));
+    wrap.appendChild(h('p', { class: 'sub' }, 'Two-way: name, status, owner, due date and priority. New local tasks, groups and RACI stay local. No Jira creation or deletion.'));
+    function control(body) { api('POST', 'sync/board/' + b.id, body).then(function () { toast('Sync settings updated'); if (S.view === b.id) render(); }).catch(function (e) { toast(e.message, true); }); }
+    wrap.appendChild(h('div', { class: 'row' }, h('button', { class: 'btn', disabled: !cfg.enabled, onclick: function () { control({ run: true }); } }, 'Sync now'),
+      h('button', { class: 'btn', onclick: function () { control({ enabled: !cfg.enabled }); } }, cfg.enabled ? 'Pause sync' : 'Resume sync'),
+      h('span', { class: conflicts ? 'badge warn' : 'badge' }, conflicts + (conflicts === 1 ? ' conflict' : ' conflicts'))));
+    if (cfg.error) wrap.appendChild(h('p', { class: 'result err' }, cfg.error));
+    issues.forEach(function (key) {
+      var issue = cfg.issues[key];
+      if (issue.error) wrap.appendChild(h('p', { class: 'result err' }, key + ': ' + issue.error));
+      Object.keys(issue.conflicts || {}).forEach(function (field) {
+        var c = issue.conflicts[field];
+        wrap.appendChild(h('div', { class: 'sync-conflict result err' },
+          h('p', null, key + ' / ' + field + ': local ' + JSON.stringify(c.local) + ' · Jira ' + JSON.stringify(c.jira)),
+          h('button', { class: 'btn', onclick: function () { control({ key: key, field: field, resolve: 'local' }); } }, 'Keep local'),
+          h('button', { class: 'btn', onclick: function () { control({ key: key, field: field, resolve: 'jira' }); } }, 'Use Jira')));
+      });
+    });
+    return wrap;
   }
   function renderBody() {
     var el = clear($('boardBody'));
@@ -174,6 +200,7 @@
   }
   function cellFor(item, c) {
     var v = item.values[c.id];
+    if (c.id === 'jira_key' && item.jira_key && S.board.jira_sync) return h('a', { href: 'https://' + S.board.jira_sync.site + '/browse/' + encodeURIComponent(item.jira_key), target: '_blank', rel: 'noopener noreferrer' }, item.jira_key);
     if (c.type === 'status' || c.type === 'dropdown') {
       var s = h('select', { class: 'pill' + (v ? '' : ' empty'), style: v ? 'background:' + (c.type === 'status' ? colorOf(c, v) : 'var(--panel2);color:var(--text)') : null, 'aria-label': c.title },
         h('option', { value: '' }, '–'), c.options.map(function (o) { return h('option', { value: o }, o); }));
@@ -208,7 +235,7 @@
       gi.forEach(function (it) {
         var name = h('input', { class: 'cell-in name-in', value: it.name, 'aria-label': 'Item name' });
         name.addEventListener('change', function () { setVal(it, 'name', name.value); });
-        var del = h('button', { class: 'del', title: 'Delete item', onclick: function () {
+        var del = h('button', { class: 'del', hidden: !!it.jira_key, title: 'Delete item', onclick: function () {
           if (!confirm('Delete “' + it.name + '”?')) return;
           api('POST', 'item/' + b.id + '/' + it.id, { delete: true }).then(function (r) { S.board = r.board; renderBody(); loadStatus(); });
         } }, '✕');
@@ -416,17 +443,20 @@
   // ------------------------------------------------------------------ import
   function renderImport() {
     var m = clear($('main'));
-    m.appendChild(h('div', { class: 'head' }, h('h1', null, 'Import'), h('p', { class: 'desc' }, 'Bring work in. Jira is read-only: Project OS copies issues into a new board and never writes back.')));
+    m.appendChild(h('div', { class: 'head' }, h('h1', null, 'Import'), h('p', { class: 'desc' }, 'Connect Jira for live two-way sync, import a one-time snapshot, or bring in CSV rows.')));
     var body = h('div', { class: 'body', style: 'padding-top:16px' }); m.appendChild(body);
     var two = h('div', { class: 'two' }); body.appendChild(two);
     var j = S.status.jira || {};
     var site = h('input', { type: 'text', value: j.site || '', placeholder: 'youragency.atlassian.net' }), email = h('input', { type: 'text', value: j.email || '', placeholder: 'you@youragency.com' });
     var token = h('input', { type: 'password', placeholder: j.token_saved ? 'Saved (leave blank to keep)' : 'Jira API token' }), jql = h('input', { type: 'text', placeholder: 'project = KES AND statusCategory != Done' });
+    var mode = h('select', { 'aria-label': 'Jira connection mode' }, h('option', { value: 'sync' }, 'Live two-way sync'), h('option', { value: 'snapshot' }, 'One-time read-only snapshot'));
+    if (S.status.demo) mode.value = 'snapshot';
     var bname = h('input', { type: 'text', placeholder: 'Board name' }), res = h('div', { class: 'result' });
     function show(r) { res.className = 'result ' + (r.ok ? 'ok' : 'err'); res.textContent = r.detail; if (r.ok) loadStatus(); }
-    two.appendChild(h('div', { class: 'card' }, h('h3', null, 'Jira → new board (read-only)'),
+    two.appendChild(h('div', { class: 'card' }, h('h3', null, 'Connect Jira'),
+      h('p', { class: 'desc' }, 'Live sync reads Jira and sends linked issue edits back every 30 seconds while this app runs. Only enable it for a project you are allowed to update. The demo disables live connections.'), mode,
       h('div', { class: 'form' }, h('label', null, 'Jira site', site), h('label', null, 'Your Jira email', email), h('label', null, 'API token (saved to .env, never shown)', token), h('label', null, 'JQL query', jql), h('label', null, 'Board name', bname)),
-      h('div', { class: 'row' }, h('button', { class: 'btn primary', onclick: function () { res.textContent = 'Reading from Jira…'; api('POST', 'import/jira', { site: site.value, email: email.value, token: token.value, jql: jql.value, name: bname.value }).then(show).catch(function (e) { show({ ok: false, detail: e.message }); }); } }, 'Import'),
+      h('div', { class: 'row' }, h('button', { class: 'btn primary', onclick: function () { res.textContent = 'Reading from Jira…'; api('POST', mode.value === 'sync' ? 'sync/connect' : 'import/jira', { site: site.value, email: email.value, token: token.value, jql: jql.value, name: bname.value }).then(show).catch(function (e) { show({ ok: false, detail: e.message }); }); } }, 'Connect Jira'),
         S.status.demo ? h('button', { class: 'btn', onclick: function () { api('POST', 'import/sample', {}).then(show); } }, 'Import the sample Jira export (demo)') : null), res));
     var bsel = h('select', { class: 'btn' }, S.status.boards.map(function (b) { return h('option', { value: b.id }, b.name); }));
     var file = h('input', { type: 'file', accept: '.csv' }), fres = h('div', { class: 'result' });
@@ -472,5 +502,17 @@
       if (nb) openNewBoard();
     }).catch(function (e) { clear($('main')).appendChild(h('div', { class: 'empty' }, 'Could not reach Project OS: ' + e.message)); });
   }
+  setInterval(function () {
+    if (!S.board || !S.board.jira_sync || S.view !== S.board.id || !$('modal').hidden || $('drawer').classList.contains('open')) return;
+    var active = document.activeElement;
+    if (active && /^(INPUT|SELECT|TEXTAREA)$/.test(active.tagName)) return;
+    var view = S.view, epoch = S.epoch;
+    api('GET', 'board/' + view).then(function (b) {
+      if (S.view !== view || S.epoch !== epoch) return;
+      var activeNow = document.activeElement;
+      if (activeNow && /^(INPUT|SELECT|TEXTAREA)$/.test(activeNow.tagName)) return;
+      S.board = b; loadStatus().then(function () { if (S.view === view && S.epoch === epoch) renderBoard(); });
+    }).catch(function (e) { toast(e.message, true); });
+  }, 4000);
   boot();
 })();

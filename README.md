@@ -30,7 +30,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 6 | [Account Research](06-account-research/HOW_TO_USE.md) | A research agent for clients and prospects: changes, people and priorities, as a cited briefing with questions to ask. |
 | 7 | [Velocity](07-velocity/HOW_TO_USE.md) | A keyboard-first, AI-native issue tracker: type what you want and it creates, grooms, links and prioritises. Imports from Jira. |
 | 8 | [Schedule AI](08-schedule-ai/HOW_TO_USE.md) | A plain-English brief becomes a work breakdown, critical path and schedule, with Monte Carlo odds on every date. |
-| 9 | [Project OS](09-project-os/HOW_TO_USE.md) | Describe your project process to generate boards with local automations, RACI and CSV exports. |
+| 9 | [Project OS](09-project-os/HOW_TO_USE.md) | Generate project boards with local automations and RACI, plus opt-in two-way Jira Cloud sync. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -42,7 +42,7 @@ Live Claude needs Python 3.10 or newer, the tool's optional `requirements.txt` d
 
 ## Privacy and control
 
-- The apps run locally and connected business services are read-only. Follow-up emails are drafts for you to review and send.
+- The apps run locally. Connections are read-only except explicitly enabled Project OS two-way Jira sync, which updates linked issue fields. Follow-up emails remain drafts for you to send.
 - With Claude enabled, relevant source text and context are sent to Anthropic. Optional browser speech recognition may send audio to the browser provider. For local transcript processing, use Transcript with `--no-ai`.
 - Tell call participants about AI notes. Call Compass's indicator is local; it is visible to others only when you share that screen.
 - Imported data, transcripts and generated reports stay on disk until you delete them. Protect `my_data/`, `output/` and credentials.
@@ -65,7 +65,7 @@ Velocity has been checked in Chrome: issue navigation and editing, command propo
 
 Schedule AI has been checked in Chrome: Gantt and task views, what-if and recovery changes, Apply and Discard, schedule questions and briefs, plan generation, imports/exports, navigation races and local restart persistence. Demo mode ignores configured API keys. Forecast percentiles depend on task estimates and exclude resource levelling and correlated risks. Live Claude, real Jira accounts, actual Microsoft Project interchange, external MCP clients and Windows setup remain unverified. Native Primavera XML/XER is unsupported.
 
-Project OS has been checked in Chrome: board generation and preview, editing, approval automations, table/kanban/timeline views, RACI, notifications, imports/exports, delayed navigation and restart persistence. Demo mode ignores configured API keys. Date-based rules run on Run daily check or through MCP; notifications stay inside the app. This is a single-user local workspace. Live Claude, real Jira accounts, Jira/Asana CSV importer compatibility, external MCP clients and Windows setup remain unverified.
+Project OS has been checked in Chrome: board generation and preview, editing, approval automations, table/kanban/timeline views, RACI, notifications, imports/exports, delayed navigation and restart persistence. Demo mode ignores configured API keys and disables live Jira sync. Opt-in Jira Cloud sync polls every 30 seconds while running and updates linked issue names, statuses, assignees, due dates and priorities in both directions. Conflicts require a choice; it does not create or delete Jira issues. Sync is tested against a simulated HTTP service, not a real Jira account. Date-based automations run on Run daily check or through MCP; notifications stay inside the app. This is a single-user local workspace. Live Claude, real Jira accounts, Jira/Asana CSV importer compatibility, external MCP clients and Windows setup remain unverified.
 
 ## Tools are the easy part
 

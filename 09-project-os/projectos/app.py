@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 from . import generator, io_formats, jira
+from .jira_sync import JiraSync
 from .boards import Store, describe_rule, is_done, item_done, parse_day, validate_spec
 from .claude_engine import ClaudeError, Engine, GuardLog
 from .config import APP_NAME, DEMO_DIR, DEMO_NOW, MODEL_PRICES, TOOL_DIR, data_dir, load_settings, output_dir
@@ -55,6 +56,7 @@ class ProjectOS:
         self.lock = threading.RLock()
         self.last_check: List[dict] = []
         self._scan()
+        self.sync = JiraSync(self)
 
     def now(self) -> datetime:
         if self.demo:
@@ -73,7 +75,7 @@ class ProjectOS:
         """Imported item names are third-party text: flag any that try to instruct an AI."""
         self.guard = GuardLog()
         for b in self.store.data["boards"]:
-            if b.get("source") in ("jira", "csv"):
+            if b.get("source") in ("jira", "jira_sync", "csv"):
                 for it in b["items"]:
                     self.guard.scan(f"{b['name']} / {it['name'][:40]}", it["name"] + " " + " ".join(str(v) for v in it["values"].values()))
 
@@ -259,6 +261,25 @@ class ProjectOS:
     # ----------------------------------------------------------------------------- HTTP API
 
     def api(self, method: str, parts: List[str], query: Dict[str, str], body: dict) -> Tuple[int, Any]:
+        if parts and parts[0] == "sync":
+            if method != "POST":
+                return 405, {"error": "sync controls require POST"}
+            try:
+                if parts == ["sync", "connect"]:
+                    return 200, self.sync.connect(body)
+                if len(parts) == 3 and parts[1] == "board":
+                    return 200, self.sync.control(parts[2], body)
+            except ValueError as exc:
+                return 400, {"error": str(exc)}
+            return 404, {"error": "unknown sync endpoint"}
+        with self.store.lock:
+            code, result = self._local_api(method, parts, query, body)
+            result = copy.deepcopy(result)
+        if method != "GET":
+            self.sync.wake.set()
+        return code, result
+
+    def _local_api(self, method: str, parts: List[str], query: Dict[str, str], body: dict) -> Tuple[int, Any]:
         head, n = (parts[0] if parts else ""), len(parts)
         st = self.store
         if method == "GET":
@@ -284,6 +305,10 @@ class ProjectOS:
             return (200, {"ok": True, "item": it}) if it else (400, {"error": "; ".join(errs)})
         if head == "item" and n == 3:
             bid, iid = parts[1], parts[2]
+            board = st.board(bid)
+            linked = st.item(board, iid) if board else None
+            if linked and linked.get("jira_key") and (body.get("delete") or body.get("column") == "jira_key"):
+                return 400, {"error": "Linked Jira items cannot be deleted or re-keyed locally. Pause sync to stop updates; delete in Jira if appropriate."}
             if body.get("delete"):
                 errs = st.delete_item(bid, iid)
             elif "group" in body:

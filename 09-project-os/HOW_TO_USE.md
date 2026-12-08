@@ -4,7 +4,7 @@
 
 Project OS is a work OS that runs on your own computer. Describe how you run projects in a sentence or two ("discovery, design, build, QA, launch; the client signs off designs; we track hours; flag anything late") and it builds the board for you: the stages as groups, the columns you need, automations, a RACI and starter items. You review it before it is created.
 
-Then you run the work there: a colourful table you edit in place, a kanban you drag cards across, a timeline, a dashboard of every board and person, and automations that run locally ("when the client approves, mark it Done"; "when a due date passes, mark it Stuck and tell the owner"). When you need the work somewhere else, export a CSV laid out for Jira's or Asana's importer, a spreadsheet CSV, or JSON. Project OS never writes to another system.
+Then you run the work there: a colourful table you edit in place, a kanban you drag cards across, a timeline, a dashboard of every board and person, and automations that run locally ("when the client approves, mark it Done"; "when a due date passes, mark it Stuck and tell the owner"). When you need the work somewhere else, export a CSV laid out for Jira's or Asana's importer, a spreadsheet CSV, or JSON. You can also opt into live two-way Jira Cloud sync for linked issues.
 
 Headline features:
 
@@ -13,7 +13,8 @@ Headline features:
 - **Automations engine, run locally.** Triggers: status changes, item created, date arrives, person assigned. Actions: set status, move to group, assign, notify, set a date. A builder to add your own, an on/off switch per rule and a log of every run. Loops are stopped automatically.
 - **RACI per board**, editable by clicking cells (one Accountable person per row is enforced).
 - **Dashboard and notifications**: progress, stuck and overdue work per board, workload per person, and a notification inbox fed by your automations.
-- **Import and export**: Jira issues (read-only) become a new board; CSV into any board; exports for Jira, Asana, spreadsheets and JSON.
+- **Jira live sync**: opt-in two-way updates for linked issue names, statuses, assignees, due dates and priorities, with conflicts shown for review.
+- **Import and export**: one-time Jira snapshots; CSV into any board; exports for Jira, Asana, spreadsheets and JSON.
 
 ## Try the demo
 
@@ -49,7 +50,19 @@ This is a single-user local app. It has no hosted collaboration, access controls
 
 ## Connect your systems
 
-**Jira (read-only).** In **Import**, enter your Jira site, your email, an API token (id.atlassian.com > Security > API tokens) and a JQL query. Project OS runs that search and creates a new board from the issues, grouped by status. The token is saved to `.env`, readable only by you, and never shown again. Nothing is written to Jira.
+**Jira Cloud live two-way sync.** Open **Import**, choose **Live two-way sync**, enter your `yourteam.atlassian.net` site, Jira email, API token and JQL query, then click **Connect Jira**. A new connected board appears in the sidebar. Use a query scoped to the project you want, such as `project = BW`. Your Jira account needs permission to browse/edit issues, assign people and transition issues as appropriate.
+
+Once enabled, Project OS polls about every 30 seconds while `run.py` is running, and wakes the sync worker after local edits. On the connected board, use **Sync now**, **Pause sync** or **Resume sync**. The sync panel shows the last poll, connection errors and unresolved conflicts. Restarting the app resumes enabled connections and pending changes. Closing the browser does not stop the running server; stopping the terminal process does. The demo disables live sync even when tokens exist.
+
+The fields synced both ways are issue name (Jira summary), status, owner (Jira assignee), due date and priority. Jira statuses use available workflow transitions; blocked transitions remain pending and show an error. People are matched by Jira account ID, not display name. Only people brought in with a Jira account mapping can be assigned back to Jira; an unmapped local person never silently clears the Jira assignee. Clearing a mapped owner deliberately unassigns the issue.
+
+New matching Jira issues are added once. Existing linked issues keep syncing if they later leave the JQL results, as long as you still have access. An inaccessible/deleted Jira issue shows an error and its local data is preserved. New local-only tasks are not created in Jira. Local groups, RACI, notes, hours and custom fields are not synced. No issue creation or deletion is sent to Jira, and linked items cannot be deleted or re-keyed in the app. This connector targets Jira Cloud tenant sites, not Jira Data Center, scoped-token gateway URLs or MS Project.
+
+A saved baseline detects when the same field has changed in both places. Conflicting values stay visible until you choose **Keep local** or **Use Jira**; non-conflicting fields continue syncing. Before sending a change, the connector reads the issue again. Jira edits and status transitions are separate requests, not a single transaction, and there is no atomic compare-and-swap guarantee against edits made during the request itself. Review the sync panel when people edit both systems at once. Failed or uncertain writes stay pending and are checked against Jira before retrying.
+
+Connection settings, issue links and sync baselines are stored in `my_data/workspace.json`; include that file in your backup. Tokens are stored in `.env` with mode 600, bound to the tenant and email, and never returned by the API. Rotating a token can be done by updating its `PROJECTOS_JIRA_TOKEN_...` entry in `.env` while the app is stopped, then restarting it. Enable this connection only for data you are permitted to send to and update in Jira.
+
+**Jira snapshots.** Choose **One-time read-only snapshot** in the same form to copy issues into a new board without enabling ongoing sync. Snapshot credentials use the existing `JIRA_API_TOKEN` setting. CSV/Jira/Asana export files are still uploaded manually.
 
 **Moving work out.** Use **Export** on any board: "Jira CSV importer" (Summary, Issue Type, Status, Assignee, Due Date, Labels, Description), "Asana CSV importer" (Name, Section/Column, Assignee, Due Date, Notes), "Board CSV" (one column per board column, for spreadsheets or another work OS's importer) or JSON. You upload the file yourself.
 
@@ -82,7 +95,7 @@ python3 evals/run_evals.py
 
 Offline and free. It checks the shared Claude engine against a scripted fake, feeds Project OS deliberately broken boards from "Claude" (unknown columns, options, groups and people, invented triggers, past dates) and confirms each is caught or repaired, tests the automation engine (cascades, loop protection, the daily check), the imports and exports, the web server's security, a full demo session through the HTTP API, the MCP server and the first-run prompt. Results are in `evals/scorecard.md`.
 
-Browser validation covers generation and preview, board editing, approval automations, views, RACI, notifications, imports/exports, delayed navigation and restart persistence. Live Claude calls, real Jira accounts, Jira/Asana CSV importer compatibility, external MCP clients and Windows setup remain unverified. Offline scripted clients do not establish live service compatibility.
+Browser validation covers generation and preview, board editing, approval automations, views, RACI, notifications, imports/exports, delayed navigation and restart persistence. Two-way sync is tested against a simulated Jira HTTP service, including polling, edits in both directions, conflict choices, restart recovery and failures. Real Jira accounts, live Claude, Jira/Asana CSV importer compatibility, external MCP clients and Windows setup remain unverified. Offline scripted clients do not establish live service compatibility.
 
 ## Under the hood (for technical readers)
 
@@ -92,5 +105,6 @@ Browser validation covers generation and preview, board editing, approval automa
 - **Built-in generator**: reads stage words (discovery, design, build, QA, launch, handover...) in the order you wrote them, and practices (approval or sign-off adds a client-approval column and rules; hours or budget adds hour columns; priority adds a priority column), then assigns owners and RACI by role.
 - **Claude generator**: one structured-output call with a strict JSON schema (adaptive thinking, prompt caching through the shared engine). Problems found by the validator go back to Claude once (repair loop); if it still fails, the built-in generator makes the board and the preview says so.
 - **Automations**: rules fire on status changes, new items, assignments, and a daily check for dates that have arrived (once per item, date and rule). Actions can trigger other rules up to three levels deep, which stops loops. Every run is logged; notifications stay in the app.
-- **Imports**: Jira (GET-only JQL search, the same normaliser for saved exports) becomes a board grouped by status; imported text is scanned for instructions aimed at an AI and flagged. CSV rows map by column title.
+- **Jira**: snapshot imports use GET-only JQL search. Opt-in live sync uses Jira Cloud v3 search, individual issue reads, issue edits and workflow transitions. Polling and baseline reconciliation are in `projectos/jira_sync.py`; no third-party sync package is required.
+- **Imports**: imported text is scanned for instructions aimed at an AI and flagged. CSV rows map by column title.
 - **Demo data**: fictional, built deterministically by `scripts/build_demo_data.py`, including a saved Claude answer that passes the same validators as a live one.
