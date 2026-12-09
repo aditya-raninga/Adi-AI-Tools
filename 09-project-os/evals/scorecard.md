@@ -1,6 +1,6 @@
 # Eval scorecard: Project OS
 
-79/79 checks passed. Suites: engine, golden, guards, io, mcp, rules, server, setup, sync.
+93/93 checks passed. Suites: accountability, engine, golden, guards, io, mcp, rules, server, setup, sync.
 
 | Suite | Check | Result |
 |---|---|---|
@@ -58,6 +58,20 @@
 | sync | Local edits remain intact during an in-flight pull | pass |
 | sync | Tenant validation, secret permissions, demo isolation and link protections | pass |
 | sync | Background worker automatically sends an edit and stops cleanly | pass |
+| accountability | Every task is flagged when a board has no RACI | pass |
+| accountability | Matching group RACI covers tasks; task Owner does not imply Accountable | pass |
+| accountability | Explicit assignment, clear and inherit resolve or expose gaps immediately | pass |
+| accountability | Task-specific RACI takes precedence and invalid A is not hidden by group coverage | pass |
+| accountability | Conflicting RACI rows and removed team members are flagged | pass |
+| accountability | Moving and adding tasks to an uncovered group creates gaps | pass |
+| accountability | CSV imports and empty teams are audited | pass |
+| accountability | Imported Jira tasks without RACI are flagged and can be assigned locally | pass |
+| accountability | Task accountability does not change Jira sync field projections | pass |
+| accountability | Overrides survive restart and JSON exports include accountable/RACI people | pass |
+| accountability | Bad assignments and unknown tasks are rejected without mutation | pass |
+| accountability | Dashboard/latest reports audit completed tasks and expose gap counts | pass |
+| accountability | Correcting a RACI assignment also refreshes the saved gap report | pass |
+| accountability | Board specs reject unknown people and retain an explicit unassigned task | pass |
 | server | Server starts on 127.0.0.1 with a session token | pass |
 | server | Token required (401); foreign Host rejected (421) | pass |
 | server | Saved secrets are never returned | pass |

@@ -130,6 +130,8 @@ def validate_spec(spec: dict, people: List[str]) -> List[str]:
                 if x not in people:
                     p.append(f"{where}: '{x}' in {role} is not on the team")
     for n, it in enumerate(spec.get("items") or []):
+        if "accountable" in it and it["accountable"] is not None and it["accountable"] not in people:
+            p.append(f"item {n + 1}: Accountable must be a team member or null")
         if (it.get("group") or "").lower() not in gl:
             p.append(f"item {n + 1} '{it.get('name')}': group '{it.get('group')}' does not exist")
         for k, v in (it.get("values") or {}).items():
@@ -261,8 +263,10 @@ class Store:
                                          "runs": 0})
             self.data["boards"].append(b)
             for it in spec.get("items") or []:
-                self.add_item(b["id"], it["name"], it["group"], it.get("values") or {}, run_rules=False, save=False,
+                added, _ = self.add_item(b["id"], it["name"], it["group"], it.get("values") or {}, run_rules=False, save=False,
                               created=it.get("created"))
+                if added is not None and "accountable" in it:
+                    added["accountable"] = it["accountable"]
             if save:
                 self.save()
         return b, []

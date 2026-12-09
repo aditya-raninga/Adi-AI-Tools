@@ -82,6 +82,12 @@ def write_export(store: Store, b: dict, fmt: str, folder: Path, stamp: str) -> P
     elif fmt == "json":
         people = {p["id"]: p for p in store.data["people"]}
         used = {it["values"].get(c["id"]) for it in b["items"] for c in b["columns"] if c["type"] == "person"}
+        used.update(it.get("accountable") for it in b["items"] if isinstance(it.get("accountable"), str))
+        for row in b.get("raci", []):
+            if isinstance(row.get("A"), str):
+                used.add(row["A"])
+            for role in ("R", "C", "I"):
+                used.update(row.get(role, []))
         path, blob = folder / f"{base}.json", json.dumps({"board": b, "people": [people[x] for x in used if x in people]}, ensure_ascii=False, indent=1)
     else:
         raise ValueError("format must be one of " + ", ".join(FORMATS))

@@ -45,6 +45,7 @@ os.environ["PROJECTOS_DATA_DIR"] = str(Path(TMP) / "data")
 import engine_contract  # noqa: E402
 import first_run_checks  # noqa: E402
 import sync_checks  # noqa: E402
+import accountability_checks  # noqa: E402
 from fake_claude import FakeClaude, text_reply  # noqa: E402
 from projectos import generator, io_formats, jira, server as srv  # noqa: E402
 from projectos.app import ProjectOS  # noqa: E402
@@ -451,7 +452,7 @@ def golden_checks() -> List[Tuple[str, Callable[[], None]]]:
         st = call("status")
         assert st["demo"] and st["ai"] == "saved" and st["unread"] == 10 and len(st["boards"]) == 4
         t = call("dashboard")["totals"]
-        assert t == {"boards": 4, "items": 42, "done": 15, "stuck": 6, "overdue": 6, "automations": 22, "rule_runs": 16}, t
+        assert t == {"boards": 4, "items": 42, "done": 15, "stuck": 6, "overdue": 6, "automations": 22, "rule_runs": 16, "accountability_gaps": 0}, t
         top = call("dashboard")["overdue"][0]
         assert top["name"] == "Checkout speed on mobile" and top["days"] == 5, top
 
@@ -583,6 +584,7 @@ def main() -> int:
     rows += run_suite("rules", rules_checks())
     rows += run_suite("io", io_checks())
     rows += run_suite("sync", sync_checks.checks())
+    rows += run_suite("accountability", accountability_checks.checks(demo_app, KES, Path(TMP)))
     rows += run_suite("server", server_checks())
     rows += run_suite("golden", golden_checks())
     rows += run_suite("mcp", mcp_checks())

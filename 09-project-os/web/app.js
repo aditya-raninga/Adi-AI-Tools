@@ -4,7 +4,7 @@
   'use strict';
   var TOKEN_KEY = 'projectos.session';
   var AV = ['#ff9f80', '#7fb0ff', '#7ee0b0', '#c9a0ff', '#ffd36e', '#6fdde0', '#ff8fb1', '#b6e36a'];
-  var S = { token: '', status: null, view: 'home', board: null, tab: 'table', q: '', dash: null, collapsed: {}, gen: null, genBusy: false, epoch: 0 };
+  var S = { token: '', status: null, view: 'home', board: null, tab: 'table', q: '', dash: null, collapsed: {}, gen: null, genBusy: false, gapsOnly: false, epoch: 0 };
 
   function $(id) { return document.getElementById(id); }
   function h(tag, props) {
@@ -68,7 +68,7 @@
     if (s.injection_flags && s.injection_flags.length) foot.appendChild(h('div', { style: 'margin-top:8px' }, h('span', { class: 'badge warn' }, '⚠ ' + s.injection_flags.length + ' imported item(s) contain AI instructions')));
     r.appendChild(foot);
   }
-  function go(v) { var changed = S.view !== v; S.epoch++; S.view = v; if (changed) { S.tab = 'table'; S.q = ''; } S.board = null; renderShell(); render(); $('main').scrollTop = 0; }
+  function go(v) { var changed = S.view !== v; S.epoch++; S.view = v; if (changed) { S.tab = 'table'; S.q = ''; S.gapsOnly = false; } S.board = null; renderShell(); render(); $('main').scrollTop = 0; }
   function render() {
     if (S.view === 'home') return renderHome();
     if (S.view === 'import') return renderImport();
@@ -120,6 +120,13 @@
           h('span', { class: 'late' }, o.days + 'd late')));
       });
       right.appendChild(od);
+      var gaps = d.accountability_gaps || [], audit = h('div', { class: 'card accountability-audit', style: 'margin-top:14px' }, h('h3', null, 'Accountability gaps', h('span', { class: 'r' }, String(gaps.length))));
+      if (!gaps.length) audit.appendChild(h('p', { class: 'desc' }, 'Every task has an Accountable person through a task assignment or matching RACI row.'));
+      gaps.slice(0, 10).forEach(function (gap) {
+        audit.appendChild(h('button', { class: 'btn', style: 'display:block;text-align:left;width:100%;margin:6px 0', onclick: function () { go(gap.board); S.gapsOnly = true; } }, gap.name + ' · ' + gap.board_name));
+      });
+      if (gaps.length > 10) audit.appendChild(h('p', { class: 'sub' }, 'Showing 10 of ' + gaps.length + '. Open a board to review all tasks.'));
+      right.appendChild(audit);
       two.appendChild(right);
     });
   }
@@ -138,11 +145,16 @@
       var q = h('input', { type: 'search', placeholder: 'Search items…', value: S.q });
       q.addEventListener('input', function () { S.q = q.value; renderBody(); });
       tools.appendChild(q);
+      var gapsOnly = h('input', { type: 'checkbox', style: 'width:auto', 'aria-label': 'Only accountability gaps' });
+      gapsOnly.checked = S.gapsOnly;
+      gapsOnly.addEventListener('change', function () { S.gapsOnly = gapsOnly.checked; renderBody(); });
+      tools.appendChild(h('label', { style: 'display:flex;gap:6px;align-items:center;font-size:12px' }, gapsOnly, 'Only accountability gaps'));
     }
     tools.appendChild(h('span', { class: 'sp' }));
     var sum = b.summary;
     tools.appendChild(h('span', { class: 'chips' }, h('span', { class: 'chip' }, sum.pct + '% done'), sum.stuck ? h('span', { class: 'chip bad' }, sum.stuck + ' stuck') : null,
       sum.overdue ? h('span', { class: 'chip bad' }, sum.overdue + ' overdue') : null));
+    tools.appendChild(h('span', { id: 'accountabilityCount', class: 'chip' + (sum.accountability_gaps ? ' bad' : '') }, sum.accountability_gaps + ' accountability gap' + (sum.accountability_gaps === 1 ? '' : 's')));
     tools.appendChild(h('button', { class: 'btn', onclick: runCheck, title: 'Fire date-based automations now' }, '⚡ Run daily check'));
     var ex = h('select', { class: 'btn', 'aria-label': 'Export' }, h('option', { value: '' }, '⇩ Export…'), h('option', { value: 'board_csv' }, 'Board CSV'),
       h('option', { value: 'jira_csv' }, 'Jira CSV importer'), h('option', { value: 'asana_csv' }, 'Asana CSV importer'), h('option', { value: 'json' }, 'Full board JSON'));
@@ -179,6 +191,8 @@
     return wrap;
   }
   function renderBody() {
+    var count = $('accountabilityCount');
+    if (count) { count.textContent = S.board.summary.accountability_gaps + ' accountability gap' + (S.board.summary.accountability_gaps === 1 ? '' : 's'); count.className = 'chip' + (S.board.summary.accountability_gaps ? ' bad' : ''); }
     var el = clear($('boardBody'));
     if (S.tab === 'table') return renderTable(el);
     if (S.tab === 'kanban') return renderKanban(el);
@@ -188,7 +202,7 @@
   }
   function visibleItems() {
     var q = S.q.toLowerCase();
-    return S.board.items.filter(function (i) { return !q || i.name.toLowerCase().indexOf(q) >= 0; });
+    return S.board.items.filter(function (i) { return (!q || i.name.toLowerCase().indexOf(q) >= 0) && (!S.gapsOnly || (i.accountability && i.accountability.issue)); });
   }
   function setVal(item, col, value) {
     var bid = S.board.id, epoch = S.epoch, before = S.board.log.length;
@@ -197,6 +211,25 @@
       S.board = r.board; renderBody(); loadStatus();
       if (r.board.log.length > before) toast('⚡ ' + r.board.log[0].rule_text + ' → ' + r.board.log[0].result);
     }).catch(function (e) { toast(e.message, true); if (S.view === bid && S.epoch === epoch) renderBody(); });
+  }
+  function accountableControl(item) {
+    var a = item.accountability, inherited = !Object.prototype.hasOwnProperty.call(item, 'accountable');
+    var who = a.person ? ((person(a.person) || {}).name || a.person) : 'unassigned';
+    var select = h('select', { class: 'btn', 'aria-label': 'Accountable for ' + item.name, title: a.detail },
+      h('option', { value: '__inherit__' }, 'Use RACI' + (inherited ? ' (' + who + ')' : '')),
+      h('option', { value: '' }, 'Unassigned'), people().map(function (p) { return h('option', { value: p.id }, p.name); }));
+    if (!inherited && item.accountable && !person(item.accountable)) select.appendChild(h('option', { value: '__invalid__', disabled: true }, 'Invalid assignment'));
+    select.value = inherited ? '__inherit__' : item.accountable ? (person(item.accountable) ? item.accountable : '__invalid__') : '';
+    select.addEventListener('change', function () {
+      var bid = S.board.id, epoch = S.epoch;
+      var body = select.value === '__inherit__' ? { inherit: true } : { person: select.value || null };
+      api('POST', 'accountability/' + bid + '/' + item.id, body).then(function (r) {
+        if (S.view !== bid || S.epoch !== epoch) { loadStatus(); return; }
+        S.board = r.board; renderBody(); loadStatus();
+      }).catch(function (e) { toast(e.message, true); if (S.view === bid && S.epoch === epoch) renderBody(); });
+    });
+    return h('div', { 'data-accountability-source': a.source, style: 'display:flex;flex-direction:column;gap:4px;padding:4px' }, select,
+      h('span', { class: a.issue ? 'late' : 'sub', title: a.detail }, a.issue ? 'Needs Accountable' : a.source === 'task' ? 'Task assignment' : a.source === 'raci_task' ? 'From task RACI' : 'From group RACI'));
   }
   function cellFor(item, c) {
     var v = item.values[c.id];
@@ -229,8 +262,8 @@
         S.collapsed[key] ? '▸' : '▾', g.title, h('span', { class: 'cnt' }, gi.length + ' items')));
       el.appendChild(sec);
       if (S.collapsed[key]) return;
-      var cols = [h('col', { style: 'width:34%' })].concat(b.columns.map(function (c) { return h('col', { style: 'width:' + (c.type === 'text' ? 18 : c.type === 'person' ? 7 : 11) + '%' }); }));
-      var tbl = h('table', { class: 'tbl' }, h('colgroup', null, cols), h('thead', null, h('tr', null, h('th', null, 'Item'), b.columns.map(function (c) { return h('th', null, c.title); }))));
+      var cols = [h('col', { style: 'width:28%' }), h('col', { style: 'width:190px' })].concat(b.columns.map(function (c) { return h('col', { style: 'width:' + (c.type === 'text' ? 18 : c.type === 'person' ? 7 : 11) + '%' }); }));
+      var tbl = h('table', { class: 'tbl' }, h('colgroup', null, cols), h('thead', null, h('tr', null, h('th', null, 'Item'), h('th', null, 'Accountable'), b.columns.map(function (c) { return h('th', null, c.title); }))));
       var tb = h('tbody');
       gi.forEach(function (it) {
         var name = h('input', { class: 'cell-in name-in', value: it.name, 'aria-label': 'Item name' });
@@ -239,14 +272,14 @@
           if (!confirm('Delete “' + it.name + '”?')) return;
           api('POST', 'item/' + b.id + '/' + it.id, { delete: true }).then(function (r) { S.board = r.board; renderBody(); loadStatus(); });
         } }, '✕');
-        tb.appendChild(h('tr', null, h('td', { style: 'border-left-color:' + g.color }, h('div', { style: 'display:flex' }, name, del)), b.columns.map(function (c) { return h('td', null, cellFor(it, c)); })));
+        tb.appendChild(h('tr', null, h('td', { style: 'border-left-color:' + g.color }, h('div', { style: 'display:flex' }, name, del)), h('td', null, accountableControl(it)), b.columns.map(function (c) { return h('td', null, cellFor(it, c)); })));
       });
       var addIn = h('input', { placeholder: '+ Add item' });
       addIn.addEventListener('keydown', function (e) {
         if (e.key !== 'Enter' || !addIn.value.trim()) return;
         api('POST', 'item/' + b.id, { name: addIn.value, group: g.title }).then(function () { toast('Item added'); render(); loadStatus(); }).catch(function (er) { toast(er.message, true); });
       });
-      tb.appendChild(h('tr', { class: 'add-row' }, h('td', { style: 'border-left-color:' + g.color, colspan: String(b.columns.length + 1) }, addIn)));
+      tb.appendChild(h('tr', { class: 'add-row' }, h('td', { style: 'border-left-color:' + g.color, colspan: String(b.columns.length + 2) }, addIn)));
       tbl.appendChild(tb); sec.appendChild(tbl);
     });
   }
@@ -265,7 +298,7 @@
       items.forEach(function (it) {
         var g = b.groups.filter(function (x) { return x.id === it.group; })[0];
         var due = dc ? it.values[dc.id] : null;
-        var card = h('div', { class: 'kcard', draggable: 'true' }, h('div', { class: 'g', style: 'color:' + (g ? g.color : '') }, g ? g.title : ''), h('div', null, it.name),
+        var card = h('div', { class: 'kcard', draggable: 'true' }, h('div', { class: 'g', style: 'color:' + (g ? g.color : '') }, g ? g.title : ''), h('div', null, it.name), it.accountability.issue ? h('span', { class: 'chip bad' }, 'Needs Accountable') : null,
           h('div', { class: 'm' }, oc ? avatar(it.values[oc.id]) : null, due ? h('span', { class: due < today() && !isDone(opt) ? 'late' : '' }, fmt(due)) : null));
         card.addEventListener('dragstart', function (e) { e.dataTransfer.setData('text/plain', it.id); });
         body.appendChild(card);
@@ -299,7 +332,7 @@
         var v = it.values[dc.id], st = sc ? it.values[sc.id] : '';
         var track = h('div', { class: 'tl-track' }, h('div', { class: 'tl-today', style: 'left:' + x(today()) + 'px;opacity:.35' }),
           h('div', { class: 'tl-bar', title: st + ' · ' + fmt(v), style: 'left:' + (x(v) - 5 / span * W) + 'px;width:' + (5 / span * W) + 'px;background:' + (sc ? colorOf(sc, st) : 'var(--info)') }));
-        tl.appendChild(h('div', { class: 'tl-row', style: grid }, h('div', { class: 'tl-name' }, it.name), track));
+        tl.appendChild(h('div', { class: 'tl-row', style: grid }, h('div', { class: 'tl-name' }, it.name, it.accountability.issue ? h('span', { class: 'late' }, ' · Needs Accountable') : null), track));
       });
     });
     el.appendChild(tl);
@@ -362,6 +395,11 @@
   }
   function renderRaci(el) {
     var b = S.board;
+    var audit = h('div', { class: 'card task-accountability', style: 'margin-bottom:20px' }, h('h3', null, 'Task accountability'),
+      h('p', { class: 'desc' }, 'Every task is checked, including completed and imported tasks. Assign a person here, explicitly leave a gap, or inherit from an exactly matching task/group RACI deliverable.'));
+    var at = h('table', { class: 'tbl' }, h('thead', null, h('tr', null, h('th', null, 'Task'), h('th', null, 'Accountable')))), ab = h('tbody');
+    b.items.forEach(function (it) { ab.appendChild(h('tr', { 'data-accountability-issue': it.accountability.issue || '' }, h('td', null, it.name), h('td', null, accountableControl(it)))); });
+    at.appendChild(ab); audit.appendChild(at); el.appendChild(audit);
     el.appendChild(h('div', { class: 'legend' }, h('span', null, h('b', { class: 'role-R' }, 'R'), ' Responsible: does the work'), h('span', null, h('b', { class: 'role-A' }, 'A'), ' Accountable: one per row, signs it off'),
       h('span', null, h('b', { class: 'role-C' }, 'C'), ' Consulted'), h('span', null, h('b', { class: 'role-I' }, 'I'), ' Informed'), h('span', null, 'Click a cell to cycle.')));
     if (!b.raci.length) { el.appendChild(h('div', { class: 'empty' }, 'No RACI for this board.')); return; }

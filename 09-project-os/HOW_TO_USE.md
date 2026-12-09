@@ -11,6 +11,7 @@ Headline features:
 - **Board generator.** Plain English in, a full board out (Claude when you have a key; a built-in generator otherwise). Every board is checked before it is created: no unknown columns, options, groups or people.
 - **Table, kanban and timeline views**, with status pills, owners, dates and numbers you edit in place.
 - **Automations engine, run locally.** Triggers: status changes, item created, date arrives, person assigned. Actions: set status, move to group, assign, notify, set a date. A builder to add your own, an on/off switch per rule and a log of every run. Loops are stopped automatically.
+- **Task accountability checks** flag missing, invalid or conflicting Accountable assignments across every task. Assign a person per task or inherit from a matching RACI row.
 - **RACI per board**, editable by clicking cells (one Accountable person per row is enforced).
 - **Dashboard and notifications**: progress, stuck and overdue work per board, workload per person, and a notification inbox fed by your automations.
 - **Jira live sync**: opt-in two-way updates for linked issue names, statuses, assignees, due dates and priorities, with conflicts shown for review.
@@ -34,6 +35,7 @@ Things to try:
 - **+ New board**: the box is pre-filled with a description of how a gym-app project runs. Press **Generate board**, look at the preview, then **Create this board**. Set an item's Status to "Bug found" and watch the automation move it back to Build sprints.
 - On **Kestrel Portal Delivery**, set "Late-delivery alert design" Client approval to **Approved**: its Status turns Done by itself.
 - Open the **Automations** tab and add a rule with the builder; open **RACI** and click a cell.
+- In the table, set a task's **Accountable** dropdown to **Unassigned**. It is flagged immediately. Use **Only accountability gaps** to focus on unresolved tasks, then assign a teammate or choose **Use RACI** to restore inherited coverage.
 - Click the bell for notifications; open **Import** and import the sample Jira export.
 
 The demo resets each time you start it and ignores configured Claude API keys. Its matching example brief replays a saved Claude answer; other briefs use the built-in generator. No live AI call is made in demo mode.
@@ -47,6 +49,21 @@ People on the team come from imports (Jira assignees) or can be added to `my_dat
 Back up the complete `my_data/workspace.json` file while the app is stopped. Board JSON exports are reference files, not full workspace backups, and the app does not import them. CSV import adds items and may drop cell values that do not fit the destination column type. Review imported rows before relying on them.
 
 This is a single-user local app. It has no hosted collaboration, access controls or in-app team editor. Notifications appear inside Project OS, not in email or chat. Status and assignment rules run on edits; date-based rules run when you press **Run daily check** (or call `run_project_os` through MCP), not on a background schedule. Timeline bars show the five days leading to each due date, not estimated task durations or dependency scheduling.
+
+## Find tasks without an Accountable person
+
+Every task is checked, including completed tasks, imported tasks and boards with no RACI. The table has an **Accountable** selector and a visible **Needs Accountable** warning for unresolved tasks. The board shows a gap count and an **Only accountability gaps** filter. Kanban and timeline views also mark gaps; the dashboard lists gaps across boards. The **RACI** tab includes a task-level audit and assignment controls even when its formal RACI matrix is empty.
+
+The resolution order is explicit and conservative:
+
+1. A task-level assignment takes precedence. **Unassigned** explicitly leaves the task flagged, even when its group has an Accountable person.
+2. **Use RACI** first checks for a RACI deliverable whose name exactly matches the task name, ignoring case and surrounding spaces.
+3. If there is no task match, it checks for a RACI deliverable matching the task's group name in the same way.
+4. Missing coverage, an Accountable person who is not on the team, or matching rows that disagree are flagged. Task Owner/Responsible is never assumed to be Accountable. The UI labels whether coverage comes from the task or RACI.
+
+Choose a teammate in the task selector to resolve a gap, or correct the matching RACI row. Rechecking is automatic when you edit, add, rename or move tasks. A recorded assignment does not mean the person has accepted accountability; confirm that with the team. This is a local coverage check, not an AI judgment of whether the assignment is appropriate.
+
+Assignments persist in `my_data/workspace.json` and board JSON exports. CSV exports/imports do not preserve task-level overrides; review imported tasks and assign them in the app. New JSON board specs can include an optional `accountable` team-member ID (or `null` for an explicit gap) on each item. These assignments stay local and are not sent to Jira. `GET /api/accountability` and `output/latest.json` include the gap report, and MCP summaries expose gap counts.
 
 ## Connect your systems
 

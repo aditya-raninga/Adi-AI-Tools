@@ -11,6 +11,7 @@ from typing import Any, Dict, List, Optional, Tuple
 
 from . import generator, io_formats, jira
 from .jira_sync import JiraSync
+from . import accountability
 from .boards import Store, describe_rule, is_done, item_done, parse_day, validate_spec
 from .claude_engine import ClaudeError, Engine, GuardLog
 from .config import APP_NAME, DEMO_DIR, DEMO_NOW, MODEL_PRICES, TOOL_DIR, data_dir, load_settings, output_dir
@@ -98,7 +99,8 @@ class ProjectOS:
                       and not item_done(self.store, b, i))
         return {"id": b["id"], "name": b["name"], "client": b.get("client", ""), "items": len(b["items"]), "done": done,
                 "pct": round(100 * done / len(b["items"])) if b["items"] else 0, "stuck": stuck, "overdue": overdue,
-                "automations": len(b["automations"]), "source": b.get("source", "")}
+                "automations": len(b["automations"]), "source": b.get("source", ""),
+                "accountability_gaps": len(accountability.gaps(self.store.data["people"], b))}
 
     def dashboard(self) -> dict:
         today = self.now().date()
@@ -124,12 +126,13 @@ class ProjectOS:
                 if late:
                     overdue_items.append({"board": b["id"], "board_name": b["name"], "item": it["id"], "name": it["name"], "due": d.isoformat(),
                                           "days": (today - d).days, "owner": owner, "status": st})
-        return {"boards": boards, "workload": sorted(load.values(), key=lambda r: -r["open"]), "status_mix": status_mix,
+        gaps = [gap for board in self.store.data["boards"] for gap in accountability.gaps(self.store.data["people"], board)]
+        return {"accountability_gaps": gaps, "boards": boards, "workload": sorted(load.values(), key=lambda r: -r["open"]), "status_mix": status_mix,
                 "overdue": sorted(overdue_items, key=lambda x: -x["days"]),
                 "recent": [dict(x, board_name=next((b["name"] for b in self.store.data["boards"] if b["id"] == x["board"]), ""))
                            for x in self.store.data["log"][-8:][::-1]],
                 "totals": {"boards": len(boards), "items": sum(b["items"] for b in boards), "done": sum(b["done"] for b in boards),
-                           "stuck": sum(b["stuck"] for b in boards), "overdue": len(overdue_items),
+                           "stuck": sum(b["stuck"] for b in boards), "overdue": len(overdue_items), "accountability_gaps": len(gaps),
                            "automations": sum(b["automations"] for b in boards), "rule_runs": len(self.store.data["log"])}}
 
     def board_view(self, bid: str) -> Optional[dict]:
@@ -139,6 +142,8 @@ class ProjectOS:
         names = {p["id"]: p["name"] for p in self.store.data["people"]}
         out = dict(b)
         out["automations"] = [dict(r, text=describe_rule(r, names)) for r in b["automations"]]
+        out["items"] = [dict(it, accountability=accountability.resolve(self.store.data["people"], b, it)) for it in b["items"]]
+        out["accountability_gaps"] = accountability.gaps(self.store.data["people"], b)
         out["summary"] = self.board_summary(b)
         out["log"] = [x for x in self.store.data["log"] if x["board"] == bid][-60:][::-1]
         return out
@@ -157,7 +162,7 @@ class ProjectOS:
         d = self.dashboard()
         latest = {"tool": APP_NAME, "generated_at": self.now().replace(microsecond=0).isoformat(), "demo": self.demo, "ai": self.ai_mode(),
                   "workspace": self.store.data["workspace"]["name"], "totals": d["totals"], "boards": d["boards"], "workload": d["workload"],
-                  "overdue": d["overdue"][:50],
+                  "overdue": d["overdue"][:50], "accountability_gaps": d["accountability_gaps"],
                   "automations": [{"board": b["name"], "rule": describe_rule(r, {p["id"]: p["name"] for p in self.store.data["people"]}),
                                    "enabled": r.get("enabled", True), "runs": r.get("runs", 0)} for b in self.store.data["boards"] for r in b["automations"]],
                   "notifications": self.store.data["notifications"][-50:],
@@ -285,6 +290,8 @@ class ProjectOS:
         if method == "GET":
             if head == "status" and n == 1:
                 return 200, self.status()
+            if head == "accountability" and n == 1:
+                return 200, {"gaps": self.dashboard()["accountability_gaps"]}
             if head == "dashboard" and n == 1:
                 return 200, self.dashboard()
             if head == "board" and n == 2:
@@ -318,6 +325,27 @@ class ProjectOS:
             if not errs:
                 self.write_latest()
             return (200, {"ok": True, "board": self.board_view(bid)}) if not errs else (400, {"error": "; ".join(errs)})
+        if head == "accountability" and n == 3:
+            board = st.board(parts[1])
+            item = st.item(board, parts[2]) if board else None
+            if item is None:
+                return 404, {"error": "task not found"}
+            inherit = body.get("inherit") is True
+            if inherit and "person" in body:
+                return 400, {"error": "choose either a task assignment or RACI inheritance"}
+            if not inherit:
+                if "person" not in body:
+                    return 400, {"error": "provide a team member, null to clear, or inherit: true"}
+                person = body["person"]
+                if person is not None and (not isinstance(person, str) or person not in st.people_ids()):
+                    return 400, {"error": "Accountable must be a team member, or null to leave unassigned"}
+                item["accountable"] = person
+            else:
+                item.pop("accountable", None)
+            item["updated"] = st.now_iso()
+            st.save()
+            self.write_latest()
+            return 200, {"ok": True, "board": self.board_view(board["id"])}
         if head == "automation" and n == 2:
             if "enabled" in body:
                 b = st.board(parts[1])
@@ -354,6 +382,7 @@ class ProjectOS:
                 return 400, {"error": "each row needs at least one Responsible person"}
             b["raci"][index] = row
             st.save()
+            self.write_latest()
             return 200, {"ok": True}
         if head == "check" and n == 1:
             self.last_check = st.daily_check()
