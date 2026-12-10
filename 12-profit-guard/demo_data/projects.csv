@@ -1,0 +1,10 @@
+id,name,client,type,fee,quoted_hours,rate,start,end,percent_complete,margin_floor,pm
+P1,Kestrel Portal Phase 3,Kestrel Logistics,fixed,48000,300,,2026-08-03,2026-11-27,,,Tom Okafor
+P2,Tallis & Reed website rebuild,Tallis & Reed LLP,fixed,28000,200,,2026-08-24,2026-11-20,,,Maya Chen
+P3,Copperline app v2,Copperline Fitness,fixed,42000,300,,2026-07-27,2026-12-18,68%,,Tom Okafor
+P4,Harbor & Pine care retainer,Harbor & Pine Dental Group,retainer,6200,50,,2026-01-01,,,,Tom Okafor
+P5,Bluefin growth retainer,Bluefin Analytics,retainer,12000,90,,2026-03-01,,,,Maya Chen
+P6,Juniper Lane listings site,Juniper Lane Realty,tm,18000,,150,2026-09-07,2026-11-30,,45%,Maya Chen
+P7,Ostrander investor portal,Ostrander Capital,fixed,60000,380,,2026-08-10,2026-12-11,70%,,Tom Okafor
+P8,Marigold holiday campaign,Marigold Home Goods,fixed,14000,110,,2026-10-05,2026-11-20,,,Priya Nair
+P9,Internal: admin and sales,Brightwork Studio,internal,,,,,,,,

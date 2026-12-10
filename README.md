@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**11 tools available. 20 more coming.**
+**12 tools available. 19 more coming.**
 
-## Start with Capacity Guardian : Tool 11
+## Start with Profit Guard : Tool 12
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/11-capacity-guardian
+cd Adi-AI-Tools/12-profit-guard
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Capacity Guardian's complete guide →](11-capacity-guardian/HOW_TO_USE.md)
+[Open Profit Guard's complete guide →](12-profit-guard/HOW_TO_USE.md)
 
 ## The tools
 
@@ -33,6 +33,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 9 | [Project OS](09-project-os/HOW_TO_USE.md) | Generate project boards with task accountability checks, local automations, RACI and opt-in two-way Jira Cloud sync. |
 | 10 | [Team Planner](10-team-planner/HOW_TO_USE.md) | Auto-plans every person's week around deadlines, priorities and meetings, and replans when work slips. |
 | 11 | [Capacity Guardian](11-capacity-guardian/HOW_TO_USE.md) | Resource planning with a real optimiser: who is overloaded, when, and the cheapest rebalance. |
+| 12 | [Profit Guard](12-profit-guard/HOW_TO_USE.md) | Professional services control: budget burn, margin leaks, unbilled scope and forecast margin per project. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -72,6 +73,8 @@ Project OS has been checked in Chrome: board generation and preview, editing, ap
 Team Planner has been checked in Chrome: whole-team and personal calendars, quick-add preview and confirmation, suggested moves, slips, progress, task completion, imports/exports and restart persistence. Demo mode ignores configured API keys and disables Google connections. Scheduling and risk indicators are computed in code; saved AI answers and rules support the demo. Calendar imports are additive snapshots, not reconciled sync, and Google fetches at most 500 events. Suggested moves do not check skills. This is a single-user local workspace. Live Claude, real Google Calendar, external MCP clients, third-party calendar compatibility and Windows setup remain unverified.
 
 Capacity Guardian has been checked in Chrome: capacity grid and role filters, cell details, bookings, time off, rebalance preview, Apply and Undo, projects, Ask, brief, imports/exports and local restart persistence. Demo mode ignores configured Claude keys and uses fictional Float fixtures. Applied moves avoid recipient leave. The optimiser solves weeks sequentially using configured roles and costs, not a globally optimal twelve-week plan. Float imports replace the local snapshot; CSV exports contain bookings only. Review moves before applying. Live Claude, real Float accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
+
+Profit Guard has been checked in Chrome: portfolio filters, project details, what-if scenarios, change-order states, draft and CSV exports, utilisation, invoicing, Ask, imports, delayed navigation and restart persistence. Demo mode ignores configured API keys and disables timesheet connections. Forecast percentiles are model scenarios, not calibrated profit probabilities; leak categories can overlap, and invoicing is an earned-value estimate requiring review. CSV imports replace a category. Live Claude, real Harvest/Clockify accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
 
 ## Tools are the easy part
 

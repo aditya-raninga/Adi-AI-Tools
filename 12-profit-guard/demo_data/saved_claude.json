@@ -1,0 +1,323 @@
+{
+ "note": "Claude's answers on the demo data, saved so the demo runs without an API key. They pass the same checks as live answers.",
+ "scope": {
+  "P1": {
+   "requests": [
+    {
+     "message_id": "M01",
+     "quote": "Could you also add SMS alerts to drivers when a delivery is running more than 30 minutes late?",
+     "what": "SMS delay alerts to drivers",
+     "in_scope": false,
+     "sow_quote": "SMS, email or push notifications are out of scope for Phase 3",
+     "role": "Lead Developer",
+     "size": "L",
+     "entry_ids": [
+      "T0273",
+      "T0274",
+      "T0290",
+      "T0315",
+      "T0338",
+      "T0383",
+      "T0384",
+      "T0385",
+      "T0426",
+      "T0428",
+      "T0429",
+      "T0468",
+      "T0498",
+      "T0549",
+      "T0596",
+      "T0597",
+      "T0651",
+      "T0682",
+      "T0722",
+      "T0787"
+     ]
+    },
+    {
+     "message_id": "M02",
+     "quote": "can we get wireframes for a driver-facing portal too?",
+     "what": "Driver portal wireframes",
+     "in_scope": false,
+     "sow_quote": "The driver-facing app or portal is not part of this phase",
+     "role": "Designer",
+     "size": "M",
+     "entry_ids": [
+      "T0299",
+      "T0300",
+      "T0337",
+      "T0363",
+      "T0453",
+      "T0491",
+      "T0509",
+      "T0539",
+      "T0570",
+      "T0609",
+      "T0652",
+      "T0693",
+      "T0723",
+      "T0741",
+      "T0788"
+     ]
+    },
+    {
+     "message_id": "M03",
+     "quote": "The dispatch team would like an extra CSV export of late deliveries by depot, every morning.",
+     "what": "Daily late-deliveries export by depot",
+     "in_scope": false,
+     "sow_quote": "Additional dashboard views or exports beyond those listed in section 1",
+     "role": "Developer",
+     "size": "S",
+     "entry_ids": [
+      "T0550",
+      "T0571",
+      "T0630",
+      "T0684",
+      "T0685",
+      "T0711",
+      "T0789"
+     ]
+    },
+    {
+     "message_id": "M04",
+     "quote": "Raj asked for an additional dashboard view for the COO showing on-time rate by region.",
+     "what": "COO dashboard view: on-time rate by region",
+     "in_scope": false,
+     "sow_quote": "Additional dashboard views or exports beyond those listed in section 1",
+     "role": "Developer",
+     "size": "M",
+     "entry_ids": []
+    },
+    {
+     "message_id": "M05",
+     "quote": "Can you confirm the route map will show live vehicle positions as per the plan?",
+     "what": "Live vehicle positions on the route map",
+     "in_scope": true,
+     "sow_quote": "Live route map showing vehicle positions, refreshed every 60 seconds",
+     "role": "Developer",
+     "size": "S",
+     "entry_ids": []
+    }
+   ]
+  },
+  "P2": {
+   "requests": [
+    {
+     "message_id": "M06",
+     "quote": "Could you also add the two new partners' profiles?",
+     "what": "Profiles for the two new partners",
+     "in_scope": true,
+     "sow_quote": "Up to 40 attorney profiles built from the profile template",
+     "role": "Developer",
+     "size": "XS",
+     "entry_ids": []
+    },
+    {
+     "message_id": "M07",
+     "quote": "we would like a Spanish version of the practice-area pages for our Miami office",
+     "what": "Spanish version of the practice-area pages",
+     "in_scope": false,
+     "sow_quote": "Translation or multilingual versions of the site",
+     "role": "Developer",
+     "size": "L",
+     "entry_ids": []
+    }
+   ]
+  },
+  "P4": {
+   "requests": [
+    {
+     "message_id": "M11",
+     "quote": "Could you also set up the new online booking page for the Pine Street clinic?",
+     "what": "Online booking page for the Pine Street clinic",
+     "in_scope": false,
+     "sow_quote": "New pages, integrations or third-party booking tools are quoted separately",
+     "role": "Developer",
+     "size": "M",
+     "entry_ids": [
+      "T0615",
+      "T0622",
+      "T0667",
+      "T0715",
+      "T0745",
+      "T0778"
+     ]
+    },
+    {
+     "message_id": "M11",
+     "quote": "we'd love a quick refresh of the hygiene services page",
+     "what": "Hygiene services page refresh",
+     "in_scope": true,
+     "sow_quote": "Content and design updates to existing pages",
+     "role": "Designer",
+     "size": "S",
+     "entry_ids": []
+    }
+   ]
+  },
+  "P8": {
+   "requests": [
+    {
+     "message_id": "M09",
+     "quote": "Could you also build three gift-guide landing pages (for him, for her, for the home)?",
+     "what": "Three gift-guide landing pages",
+     "in_scope": false,
+     "sow_quote": "Website pages and landing pages are out of scope",
+     "role": "Designer",
+     "size": "L",
+     "entry_ids": []
+    },
+    {
+     "message_id": "M10",
+     "quote": "Please make sure the email banners come in both sizes we discussed.",
+     "what": "Email banners in both sizes",
+     "in_scope": true,
+     "sow_quote": "Email banners in two sizes (600px and 1200px)",
+     "role": "Designer",
+     "size": "XS",
+     "entry_ids": []
+    }
+   ]
+  }
+ },
+ "leaks": {
+  "P1": {
+   "cause": "scope_creep",
+   "headline": "Kestrel is absorbing three client requests the SOW excludes, and it shows in the margin.",
+   "explanation": "Hours have run past the 300 quoted while SMS alerts, driver portal wireframes and an extra export were built without change orders. The P50 margin is 27% against a 35% floor, with $21,621 of that work unbilled.",
+   "evidence": [
+    {
+     "entry_id": "T0274",
+     "quote": "SMS delay alerts prototype - client request from Dana"
+    },
+    {
+     "entry_id": "T0299",
+     "quote": "Driver portal wireframes (requested by Raj, not in SOW)"
+    },
+    {
+     "entry_id": "T0550",
+     "quote": "Extra CSV export for dispatch team - client request"
+    }
+   ],
+   "action": "Send Raj the change order this week, covering the delivered work and the COO view before it starts."
+  },
+  "P2": {
+   "cause": "rework",
+   "headline": "Tallis & Reed's margin is going into redoing approved work.",
+   "explanation": "Rework entries add up to 115 hours ($7,492 at cost): the homepage was redone twice and the bios are on a fourth revision round, while the SOW covers two rounds. P50 margin is 27% against a 35% floor.",
+   "evidence": [
+    {
+     "entry_id": "T0392",
+     "quote": "Redo homepage after partner feedback"
+    },
+    {
+     "entry_id": "T0376",
+     "quote": "Revisions round 4 on attorney bios"
+    },
+    {
+     "entry_id": "T0403",
+     "quote": "Fix contact form again - broken after CMS update"
+    }
+   ],
+   "action": "Agree a sign-off step with the partners and quote further revision rounds as the SOW allows."
+  },
+  "P6": {
+   "cause": "write_offs",
+   "headline": "Juniper Lane is losing billable hours to our own fixes.",
+   "explanation": "26.5 hours were logged as non-billable on a time-and-materials project, worth $3,975. P50 margin is 43% against a 45% floor.",
+   "evidence": [
+    {
+     "entry_id": "T0425",
+     "quote": "Fixing staging deploy - our mistake, not billing"
+    },
+    {
+     "entry_id": "T0270",
+     "quote": "Bug fix on our side after the import broke - not billing"
+    }
+   ],
+   "action": "Review the write-offs with Ben and add a staging check before listing imports."
+  },
+  "P3": {
+   "cause": "underquoting",
+   "headline": "Copperline is on track for the fee but has little room left.",
+   "explanation": "At 68% complete the forecast is 314 hours against 300 quoted, so the P50 margin is 38% and the P10 is 35%.",
+   "evidence": [
+    {
+     "entry_id": "T0091",
+     "quote": "Booking flow edge cases took longer than estimated"
+    }
+   ],
+   "action": "Re-plan the remaining sprints with Copperline and protect the contract developer's hours."
+  },
+  "P4": {
+   "cause": "over_servicing",
+   "headline": "Harbor & Pine is getting more hours than its retainer pays for.",
+   "explanation": "Hours are over the 50-hour monthly cap and the new booking page was built inside the retainer, though the agreement says new pages are quoted separately. P50 margin this month is 39% against a 35% floor.",
+   "evidence": [
+    {
+     "entry_id": "T0622",
+     "quote": "Online booking page for Pine Street clinic"
+    },
+    {
+     "entry_id": "T0615",
+     "quote": "Online booking page: calendar integration"
+    }
+   ],
+   "action": "Raise the booking page as a change order and agree a cap top-up with Mei before next month."
+  }
+ },
+ "drafts": {
+  "P1": {
+   "subject": "Kestrel Portal Phase 3: change order for your recent requests",
+   "body": "Hi Dana,\n\nThank you for the recent requests on Kestrel Portal Phase 3. We are glad to help with them. Before we go further, here is how they sit against the scope we signed:\n\n- SMS delay alerts to drivers. You asked: \"Could you also add SMS alerts to drivers when a delivery is running more than 30 minutes late?\" Our SOW says: \"SMS, email or push notifications are out of scope for Phase 3\". We have already delivered this (63.75 hours), so we would like to bill it: $11,156.\n- Driver portal wireframes. You asked: \"can we get wireframes for a driver-facing portal too?\" Our SOW says: \"The driver-facing app or portal is not part of this phase\". We have already delivered this (51.5 hours), so we would like to bill it: $7,210.\n- Daily late-deliveries export by depot. You asked: \"The dispatch team would like an extra CSV export of late deliveries by depot, every morning.\" Our SOW says: \"Additional dashboard views or exports beyond those listed in section 1\". We have already delivered this (23.25 hours), so we would like to bill it: $3,255.\n- COO dashboard view: on-time rate by region. You asked: \"Raj asked for an additional dashboard view for the COO showing on-time rate by region.\" Our SOW says: \"Additional dashboard views or exports beyond those listed in section 1\". Estimate: 16 hours, $2,240.\n\nTotal for approval: $23,861.\n\nIf you are happy with this, a quick reply approving it is all we need, and we will add it to the next invoice. Happy to walk through any of it on our next call.\n\nBest regards,\nAditya\nBrightwork Studio",
+   "items": [
+    {
+     "request_id": "CO-6A129",
+     "price": 11156
+    },
+    {
+     "request_id": "CO-F272B",
+     "price": 7210
+    },
+    {
+     "request_id": "CO-326E0",
+     "price": 3255
+    },
+    {
+     "request_id": "CO-D7FC7",
+     "price": 2240
+    }
+   ]
+  },
+  "P2": {
+   "subject": "Tallis & Reed website rebuild: change order for your recent requests",
+   "body": "Hi Hannah,\n\nThank you for the recent requests on Tallis & Reed website rebuild. We are glad to help with them. Before we go further, here is how they sit against the scope we signed:\n\n- Spanish version of the practice-area pages. You asked: \"we would like a Spanish version of the practice-area pages for our Miami office\" Our SOW says: \"Translation or multilingual versions of the site\". Estimate: 32 hours, $4,480.\n\nTotal for approval: $4,480.\n\nIf you are happy with this, a quick reply approving it is all we need, and we will add it to the next invoice. Happy to walk through any of it on our next call.\n\nBest regards,\nAditya\nBrightwork Studio",
+   "items": [
+    {
+     "request_id": "CO-4C484",
+     "price": 4480
+    }
+   ]
+  },
+  "P4": {
+   "subject": "Harbor & Pine care retainer: change order for your recent requests",
+   "body": "Hi Mei,\n\nThank you for the recent requests on Harbor & Pine care retainer. We are glad to help with them. Before we go further, here is how they sit against the scope we signed:\n\n- Online booking page for the Pine Street clinic. You asked: \"Could you also set up the new online booking page for the Pine Street clinic?\" Our SOW says: \"New pages, integrations or third-party booking tools are quoted separately\". We have already delivered this (19.25 hours), so we would like to bill it: $2,695.\n\nTotal for approval: $2,695.\n\nIf you are happy with this, a quick reply approving it is all we need, and we will add it to the next invoice. Happy to walk through any of it on our next call.\n\nBest regards,\nAditya\nBrightwork Studio",
+   "items": [
+    {
+     "request_id": "CO-919C8",
+     "price": 2695
+    }
+   ]
+  },
+  "P8": {
+   "subject": "Marigold holiday campaign: change order for your recent requests",
+   "body": "Hi Nina,\n\nThank you for the recent requests on Marigold holiday campaign. We are glad to help with them. Before we go further, here is how they sit against the scope we signed:\n\n- Three gift-guide landing pages. You asked: \"Could you also build three gift-guide landing pages (for him, for her, for the home)?\" Our SOW says: \"Website pages and landing pages are out of scope\". Estimate: 32 hours, $4,480.\n\nTotal for approval: $4,480.\n\nIf you are happy with this, a quick reply approving it is all we need, and we will add it to the next invoice. Happy to walk through any of it on our next call.\n\nBest regards,\nAditya\nBrightwork Studio",
+   "items": [
+    {
+     "request_id": "CO-42A18",
+     "price": 4480
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,3 @@
+id,date,person,project,hours,billable,task,notes
+T0001,2026-11-02,Team Member,P1,3.5,yes,Build,Homepage build
+T0002,2026-11-02,Your Name,P1,1,no,Account,Fix after our own deploy mistake

@@ -1,0 +1,4 @@
+id,name,client,type,fee,quoted_hours,rate,start,end,percent_complete,margin_floor,pm
+P1,Website rebuild,Example Client,fixed,30000,200,,2026-09-01,2026-12-15,,35%,Your Name
+P2,Care retainer,Another Client,retainer,5000,40,,2026-01-01,,,,Your Name
+P3,Support work,Third Client,tm,20000,,150,2026-10-01,2026-12-31,,,Your Name

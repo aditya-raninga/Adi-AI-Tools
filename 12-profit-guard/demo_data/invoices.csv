@@ -1,0 +1,29 @@
+number,date,client,project,amount,status
+1100,2026-01-01,Harbor & Pine Dental Group,P4,6200,paid
+1101,2026-02-01,Harbor & Pine Dental Group,P4,6200,paid
+1102,2026-03-01,Harbor & Pine Dental Group,P4,6200,paid
+1110,2026-03-01,Bluefin Analytics,P5,12000,paid
+1103,2026-04-01,Harbor & Pine Dental Group,P4,6200,paid
+1111,2026-04-01,Bluefin Analytics,P5,12000,paid
+1104,2026-05-01,Harbor & Pine Dental Group,P4,6200,paid
+1112,2026-05-01,Bluefin Analytics,P5,12000,paid
+1105,2026-06-01,Harbor & Pine Dental Group,P4,6200,paid
+1113,2026-06-01,Bluefin Analytics,P5,12000,paid
+1106,2026-07-01,Harbor & Pine Dental Group,P4,6200,paid
+1114,2026-07-01,Bluefin Analytics,P5,12000,paid
+1001,2026-07-29,Copperline Fitness,P3,12600,paid
+1107,2026-08-01,Harbor & Pine Dental Group,P4,6200,paid
+1115,2026-08-01,Bluefin Analytics,P5,12000,paid
+1003,2026-08-05,Kestrel Logistics,P1,14400,paid
+1004,2026-08-12,Ostrander Capital,P7,18000,paid
+1006,2026-08-26,Tallis & Reed LLP,P2,8400,paid
+1108,2026-09-01,Harbor & Pine Dental Group,P4,6200,paid
+1116,2026-09-01,Bluefin Analytics,P5,12000,paid
+1012,2026-09-30,Copperline Fitness,P3,12600,paid
+1013,2026-10-01,Kestrel Logistics,P1,14400,paid
+1109,2026-10-01,Harbor & Pine Dental Group,P4,6200,paid
+1117,2026-10-01,Bluefin Analytics,P5,12000,paid
+1118,2026-10-02,Juniper Lane Realty,P6,6075,paid
+1018,2026-10-06,Marigold Home Goods,P8,7000,paid
+1019,2026-10-15,Ostrander Capital,P7,18000,paid
+1119,2026-11-03,Juniper Lane Realty,P6,7125,paid

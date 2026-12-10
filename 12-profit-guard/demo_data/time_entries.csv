@@ -1,0 +1,811 @@
+id,date,person,project,hours,billable,task,notes
+T0001,2026-07-06,Tom Okafor,P4,2.0,yes,Content,Monthly content updates
+T0002,2026-07-06,Ben Carter,P5,3.0,yes,Strategy,Paid search optimisation
+T0003,2026-07-07,Ana Ruiz,P4,2.0,yes,Content,Monthly content updates
+T0004,2026-07-07,Ben Carter,P4,2.0,yes,Account,Monthly check-in with Mei
+T0005,2026-07-07,Priya Nair,P5,3.25,yes,Strategy,Monthly growth report
+T0006,2026-07-08,Priya Nair,P5,3.25,yes,Build,Landing page A/B test build
+T0007,2026-07-09,Ben Carter,P4,2.0,yes,Design,Seasonal banner refresh
+T0008,2026-07-09,Ben Carter,P5,3.0,yes,Strategy,Monthly growth report
+T0009,2026-07-10,Ana Ruiz,P4,2.0,yes,Build,Plugin and security updates
+T0010,2026-07-10,Maya Chen,P5,4.0,yes,Account,Fortnightly call with Bluefin
+T0011,2026-07-10,Priya Nair,P5,3.25,yes,Strategy,Experiment backlog review
+T0012,2026-07-10,Ana Ruiz,P9,2.0,no,Internal,Sales: Pallas Insurance proposal
+T0013,2026-07-10,Ben Carter,P9,2.0,no,Internal,Team meeting
+T0014,2026-07-10,Grace Liu,P9,4.0,no,Internal,Admin and timesheets
+T0015,2026-07-10,Leo Brandt,P9,3.0,no,Internal,Hiring interviews
+T0016,2026-07-10,Maya Chen,P9,10.0,no,Internal,Sales: Pallas Insurance proposal
+T0017,2026-07-10,Priya Nair,P9,5.0,no,Internal,Admin and timesheets
+T0018,2026-07-10,Sofia Marquez,P9,1.0,no,Internal,Internal tooling
+T0019,2026-07-10,Tom Okafor,P9,7.0,no,Internal,Team meeting
+T0020,2026-07-13,Tom Okafor,P4,2.5,yes,Build,Plugin and security updates
+T0021,2026-07-13,Ben Carter,P5,2.5,yes,Strategy,Paid search optimisation
+T0022,2026-07-13,Priya Nair,P5,4.25,yes,Build,Landing page A/B test build
+T0023,2026-07-14,Ana Ruiz,P4,2.5,yes,Build,Plugin and security updates
+T0024,2026-07-14,Ben Carter,P4,2.5,yes,Content,Monthly content updates
+T0025,2026-07-15,Priya Nair,P5,4.25,yes,Strategy,Experiment backlog review
+T0026,2026-07-16,Ben Carter,P4,2.5,yes,Account,Monthly check-in with Mei
+T0027,2026-07-16,Ben Carter,P5,2.5,yes,Strategy,Monthly growth report
+T0028,2026-07-17,Ana Ruiz,P4,2.5,yes,Design,Seasonal banner refresh
+T0029,2026-07-17,Maya Chen,P5,3.5,yes,Account,Fortnightly call with Bluefin
+T0030,2026-07-17,Ana Ruiz,P9,2.0,no,Internal,Hiring interviews
+T0031,2026-07-17,Ben Carter,P9,2.0,no,Internal,Internal tooling
+T0032,2026-07-17,Grace Liu,P9,4.0,no,Internal,Sales: Pallas Insurance proposal
+T0033,2026-07-17,Leo Brandt,P9,3.0,no,Internal,Team meeting
+T0034,2026-07-17,Maya Chen,P9,10.0,no,Internal,Hiring interviews
+T0035,2026-07-17,Priya Nair,P9,5.0,no,Internal,Sales: Pallas Insurance proposal
+T0036,2026-07-17,Sofia Marquez,P9,1.0,no,Internal,Admin and timesheets
+T0037,2026-07-17,Tom Okafor,P9,7.0,no,Internal,Internal tooling
+T0038,2026-07-20,Tom Okafor,P4,2.0,yes,Design,Seasonal banner refresh
+T0039,2026-07-20,Ben Carter,P5,2.5,yes,Strategy,Paid search optimisation
+T0040,2026-07-20,Priya Nair,P5,4.0,yes,Build,Landing page A/B test build
+T0041,2026-07-21,Ana Ruiz,P4,2.0,yes,Design,Seasonal banner refresh
+T0042,2026-07-21,Ben Carter,P4,2.0,yes,Build,Plugin and security updates
+T0043,2026-07-22,Priya Nair,P5,4.0,yes,Strategy,Experiment backlog review
+T0044,2026-07-23,Ben Carter,P4,2.0,yes,Content,Monthly content updates
+T0045,2026-07-23,Ben Carter,P5,2.5,yes,Strategy,Monthly growth report
+T0046,2026-07-24,Ana Ruiz,P4,2.0,yes,Account,Monthly check-in with Mei
+T0047,2026-07-24,Maya Chen,P5,3.25,yes,Account,Fortnightly call with Bluefin
+T0048,2026-07-24,Ana Ruiz,P9,2.0,no,Internal,Team meeting
+T0049,2026-07-24,Ben Carter,P9,2.0,no,Internal,Admin and timesheets
+T0050,2026-07-24,Grace Liu,P9,4.0,no,Internal,Hiring interviews
+T0051,2026-07-24,Leo Brandt,P9,3.0,no,Internal,Internal tooling
+T0052,2026-07-24,Maya Chen,P9,10.0,no,Internal,Team meeting
+T0053,2026-07-24,Priya Nair,P9,5.0,no,Internal,Hiring interviews
+T0054,2026-07-24,Sofia Marquez,P9,1.0,no,Internal,Sales: Pallas Insurance proposal
+T0055,2026-07-24,Tom Okafor,P9,7.0,no,Internal,Admin and timesheets
+T0056,2026-07-27,Maya Chen,P5,3.75,yes,Strategy,Paid search optimisation
+T0057,2026-07-27,Priya Nair,P5,3.0,yes,Build,Landing page A/B test build
+T0058,2026-07-28,Sofia Marquez,P3,3.0,yes,Build,Workout logging API
+T0059,2026-07-28,Ana Ruiz,P4,3.75,yes,Account,Monthly check-in with Mei
+T0060,2026-07-28,Ben Carter,P5,2.75,yes,Strategy,Monthly growth report
+T0061,2026-07-29,Ben Carter,P4,3.75,yes,Content,Monthly content updates
+T0062,2026-07-29,Priya Nair,P5,3.0,yes,Strategy,Experiment backlog review
+T0063,2026-07-30,Leo Brandt,P3,3.75,yes,Design,Member app screens
+T0064,2026-07-30,Tom Okafor,P4,2.0,yes,Build,Plugin and security updates
+T0065,2026-07-30,Priya Nair,P5,3.0,yes,Account,Fortnightly call with Bluefin
+T0066,2026-07-31,Ana Ruiz,P3,2.5,yes,Build,Push notification service
+T0067,2026-07-31,Sofia Marquez,P3,3.0,yes,Build,Class booking flow
+T0068,2026-07-31,Ben Carter,P5,2.75,yes,Strategy,Experiment backlog review
+T0069,2026-07-31,Ana Ruiz,P9,2.0,no,Internal,Internal tooling
+T0070,2026-07-31,Ben Carter,P9,2.0,no,Internal,Sales: Pallas Insurance proposal
+T0071,2026-07-31,Grace Liu,P9,4.0,no,Internal,Team meeting
+T0072,2026-07-31,Leo Brandt,P9,3.0,no,Internal,Admin and timesheets
+T0073,2026-07-31,Maya Chen,P9,10.0,no,Internal,Internal tooling
+T0074,2026-07-31,Priya Nair,P9,5.0,no,Internal,Team meeting
+T0075,2026-07-31,Sofia Marquez,P9,1.0,no,Internal,Hiring interviews
+T0076,2026-07-31,Tom Okafor,P9,7.0,no,Internal,Sales: Pallas Insurance proposal
+T0077,2026-08-03,Ana Ruiz,P1,2.75,yes,Build,Delay flags logic
+T0078,2026-08-03,Sofia Marquez,P3,3.25,yes,Build,Payments integration
+T0079,2026-08-03,Ben Carter,P4,3.75,yes,Account,Monthly check-in with Mei
+T0080,2026-08-03,Ben Carter,P5,2.75,yes,Build,Landing page A/B test build
+T0081,2026-08-04,Ben Carter,P1,2.75,yes,PM,Sprint planning with Dana
+T0082,2026-08-04,Leo Brandt,P1,3.25,yes,Build,Live map: route layer
+T0083,2026-08-04,Tom Okafor,P1,2.0,yes,QA,Test plan for dispatch overview
+T0084,2026-08-04,Tom Okafor,P4,2.0,yes,Content,Monthly content updates
+T0085,2026-08-04,Maya Chen,P5,3.75,yes,Strategy,Monthly growth report
+T0086,2026-08-04,Priya Nair,P5,3.25,yes,Account,Fortnightly call with Bluefin
+T0087,2026-08-05,Grace Liu,P1,2.0,yes,Build,Live map: route layer
+T0088,2026-08-05,Leo Brandt,P3,3.75,yes,Design,Trainer dashboard screens
+T0089,2026-08-05,Ben Carter,P5,2.75,yes,Strategy,Experiment backlog review
+T0090,2026-08-06,Ben Carter,P1,2.75,yes,Design,Design: dashboard filters
+T0091,2026-08-06,Ana Ruiz,P3,2.5,yes,Build,Booking flow edge cases took longer than estimated
+T0092,2026-08-06,Sofia Marquez,P3,3.25,yes,Build,Offline sync for workouts
+T0093,2026-08-06,Priya Nair,P5,3.25,yes,Build,Landing page A/B test build
+T0094,2026-08-07,Leo Brandt,P1,3.25,yes,Build,Dashboard sprint 2 build
+T0095,2026-08-07,Ana Ruiz,P4,3.75,yes,Design,Seasonal banner refresh
+T0096,2026-08-07,Priya Nair,P5,3.25,yes,Strategy,Paid search optimisation
+T0097,2026-08-07,Ana Ruiz,P9,2.0,no,Internal,Admin and timesheets
+T0098,2026-08-07,Ben Carter,P9,2.0,no,Internal,Hiring interviews
+T0099,2026-08-07,Grace Liu,P9,4.0,no,Internal,Internal tooling
+T0100,2026-08-07,Leo Brandt,P9,3.0,no,Internal,Sales: Pallas Insurance proposal
+T0101,2026-08-07,Maya Chen,P9,10.0,no,Internal,Admin and timesheets
+T0102,2026-08-07,Priya Nair,P9,5.0,no,Internal,Internal tooling
+T0103,2026-08-07,Sofia Marquez,P9,1.0,no,Internal,Team meeting
+T0104,2026-08-07,Tom Okafor,P9,7.0,no,Internal,Hiring interviews
+T0105,2026-08-10,Ben Carter,P1,2.75,yes,PM,Sprint planning with Dana
+T0106,2026-08-10,Ana Ruiz,P4,2.5,yes,Design,Seasonal banner refresh
+T0107,2026-08-10,Ben Carter,P5,2.25,yes,Build,Landing page A/B test build
+T0108,2026-08-10,Priya Nair,P7,2.25,yes,PM,Weekly status with Ostrander
+T0109,2026-08-11,Leo Brandt,P1,3.25,yes,Design,Design: dashboard filters
+T0110,2026-08-11,Leo Brandt,P3,2.25,yes,Design,Member app screens
+T0111,2026-08-11,Tom Okafor,P4,2.5,yes,Build,Plugin and security updates
+T0112,2026-08-11,Maya Chen,P5,3.0,yes,Strategy,Monthly growth report
+T0113,2026-08-11,Leo Brandt,P7,3.25,yes,Build,Investor login and permissions
+T0114,2026-08-11,Sofia Marquez,P7,2.25,yes,QA,Security test pass
+T0115,2026-08-12,Ana Ruiz,P1,2.75,yes,QA,Test plan for dispatch overview
+T0116,2026-08-12,Sofia Marquez,P3,3.75,yes,Build,Class booking flow
+T0117,2026-08-12,Ana Ruiz,P4,2.5,yes,Build,Plugin and security updates
+T0118,2026-08-12,Ben Carter,P4,2.5,yes,Content,Monthly content updates
+T0119,2026-08-12,Ben Carter,P5,2.25,yes,Strategy,Experiment backlog review
+T0120,2026-08-12,Priya Nair,P5,4.0,yes,Strategy,Paid search optimisation
+T0121,2026-08-12,Grace Liu,P7,3.25,yes,Build,Investor login and permissions
+T0122,2026-08-13,Ben Carter,P1,2.75,yes,Build,Delay flags logic
+T0123,2026-08-13,Leo Brandt,P1,3.25,yes,Build,Dashboard sprint 2 build
+T0124,2026-08-13,Tom Okafor,P1,1.75,yes,Build,Live map: route layer
+T0125,2026-08-13,Ana Ruiz,P3,3.0,yes,Build,Payments integration
+T0126,2026-08-13,Priya Nair,P7,2.25,yes,Build,Quarterly statement generator
+T0127,2026-08-13,Sofia Marquez,P7,2.25,yes,Strategy,Reporting requirements workshop
+T0128,2026-08-13,Tom Okafor,P7,3.25,yes,Build,Document vault
+T0129,2026-08-14,Grace Liu,P1,1.75,yes,Build,Dashboard sprint 2 build
+T0130,2026-08-14,Leo Brandt,P3,2.25,yes,Build,Push notification service
+T0131,2026-08-14,Sofia Marquez,P3,3.75,yes,Build,Workout logging API
+T0132,2026-08-14,Ben Carter,P4,2.5,yes,Account,Monthly check-in with Mei
+T0133,2026-08-14,Priya Nair,P5,4.0,yes,Account,Fortnightly call with Bluefin
+T0134,2026-08-14,Leo Brandt,P7,3.25,yes,Build,Document vault
+T0135,2026-08-14,Ana Ruiz,P9,2.0,no,Internal,Sales: Pallas Insurance proposal
+T0136,2026-08-14,Ben Carter,P9,2.0,no,Internal,Team meeting
+T0137,2026-08-14,Grace Liu,P9,4.0,no,Internal,Admin and timesheets
+T0138,2026-08-14,Leo Brandt,P9,3.0,no,Internal,Hiring interviews
+T0139,2026-08-14,Maya Chen,P9,10.0,no,Internal,Sales: Pallas Insurance proposal
+T0140,2026-08-14,Priya Nair,P9,5.0,no,Internal,Admin and timesheets
+T0141,2026-08-14,Sofia Marquez,P9,1.0,no,Internal,Internal tooling
+T0142,2026-08-14,Tom Okafor,P9,7.0,no,Internal,Team meeting
+T0143,2026-08-17,Ben Carter,P1,3.25,yes,QA,Test plan for dispatch overview
+T0144,2026-08-17,Leo Brandt,P1,3.75,yes,Design,Design: dashboard filters
+T0145,2026-08-17,Tom Okafor,P1,2.25,yes,Build,Dashboard sprint 2 build
+T0146,2026-08-17,Ana Ruiz,P4,2.25,yes,Account,Monthly check-in with Mei
+T0147,2026-08-17,Ben Carter,P5,2.25,yes,Build,Landing page A/B test build
+T0148,2026-08-18,Grace Liu,P1,2.25,yes,Design,Design: dashboard filters
+T0149,2026-08-18,Leo Brandt,P3,2.5,yes,Build,Booking flow edge cases took longer than estimated
+T0150,2026-08-18,Tom Okafor,P4,2.25,yes,Design,Seasonal banner refresh
+T0151,2026-08-18,Maya Chen,P5,3.0,yes,Strategy,Monthly growth report
+T0152,2026-08-18,Sofia Marquez,P7,3.75,yes,PM,Weekly status with Ostrander
+T0153,2026-08-19,Ben Carter,P1,3.25,yes,Build,Delay flags logic
+T0154,2026-08-19,Sofia Marquez,P3,4.0,yes,Design,Trainer dashboard screens
+T0155,2026-08-19,Ana Ruiz,P4,2.25,yes,Design,Seasonal banner refresh
+T0156,2026-08-19,Ben Carter,P4,2.25,yes,Build,Plugin and security updates
+T0157,2026-08-19,Ben Carter,P5,2.25,yes,Strategy,Experiment backlog review
+T0158,2026-08-19,Priya Nair,P5,3.75,yes,Strategy,Paid search optimisation
+T0159,2026-08-19,Leo Brandt,P7,2.75,yes,QA,Security test pass
+T0160,2026-08-19,Priya Nair,P7,3.75,yes,Build,Quarterly statement generator
+T0161,2026-08-20,Leo Brandt,P1,3.75,yes,PM,Sprint planning with Dana
+T0162,2026-08-20,Ana Ruiz,P3,3.25,yes,Build,Class booking flow
+T0163,2026-08-20,Grace Liu,P7,2.75,yes,Build,Investor login and permissions
+T0164,2026-08-21,Ana Ruiz,P1,3.25,yes,Build,Live map: route layer
+T0165,2026-08-21,Leo Brandt,P3,2.5,yes,Build,Workout logging API
+T0166,2026-08-21,Sofia Marquez,P3,4.0,yes,Build,Offline sync for workouts
+T0167,2026-08-21,Ben Carter,P4,2.25,yes,Content,Monthly content updates
+T0168,2026-08-21,Priya Nair,P5,3.75,yes,Account,Fortnightly call with Bluefin
+T0169,2026-08-21,Leo Brandt,P7,2.75,yes,Strategy,Reporting requirements workshop
+T0170,2026-08-21,Tom Okafor,P7,2.75,yes,Build,Document vault
+T0171,2026-08-21,Ana Ruiz,P9,2.0,no,Internal,Hiring interviews
+T0172,2026-08-21,Ben Carter,P9,2.0,no,Internal,Internal tooling
+T0173,2026-08-21,Grace Liu,P9,4.0,no,Internal,Sales: Pallas Insurance proposal
+T0174,2026-08-21,Leo Brandt,P9,3.0,no,Internal,Team meeting
+T0175,2026-08-21,Maya Chen,P9,10.0,no,Internal,Hiring interviews
+T0176,2026-08-21,Priya Nair,P9,5.0,no,Internal,Sales: Pallas Insurance proposal
+T0177,2026-08-21,Sofia Marquez,P9,1.0,no,Internal,Admin and timesheets
+T0178,2026-08-21,Tom Okafor,P9,7.0,no,Internal,Internal tooling
+T0179,2026-08-24,Leo Brandt,P1,3.75,yes,Build,Delay flags logic
+T0180,2026-08-24,Maya Chen,P2,1.5,yes,Account,Client review call
+T0181,2026-08-24,Ana Ruiz,P4,2.5,yes,Content,Monthly content updates
+T0182,2026-08-24,Priya Nair,P5,3.25,yes,Strategy,Monthly growth report
+T0183,2026-08-24,Leo Brandt,P7,2.75,yes,Strategy,Reporting requirements workshop
+T0184,2026-08-24,Tom Okafor,P7,2.75,yes,Build,Document vault
+T0185,2026-08-25,Ana Ruiz,P1,3.25,yes,Build,Dashboard sprint 2 build
+T0186,2026-08-25,Ana Ruiz,P2,3.25,yes,Design,Homepage design
+T0187,2026-08-25,Ben Carter,P2,2.75,yes,Build,Practice-area page build
+T0188,2026-08-25,Grace Liu,P2,2.5,yes,Design,Homepage design
+T0189,2026-08-25,Leo Brandt,P3,2.25,yes,Build,Payments integration
+T0190,2026-08-25,Tom Okafor,P4,2.5,yes,Account,Monthly check-in with Mei
+T0191,2026-08-25,Ben Carter,P5,2.75,yes,Account,Fortnightly call with Bluefin
+T0192,2026-08-26,Ben Carter,P1,3.25,yes,Build,Live map: route layer
+T0193,2026-08-26,Leo Brandt,P1,3.75,yes,PM,Sprint planning with Dana
+T0194,2026-08-26,Tom Okafor,P1,2.25,yes,Design,Design: dashboard filters
+T0195,2026-08-26,Sofia Marquez,P3,3.75,yes,Build,Push notification service
+T0196,2026-08-26,Ana Ruiz,P4,2.5,yes,Account,Monthly check-in with Mei
+T0197,2026-08-26,Ben Carter,P4,2.5,yes,Design,Seasonal banner refresh
+T0198,2026-08-26,Maya Chen,P5,3.75,yes,Strategy,Experiment backlog review
+T0199,2026-08-26,Priya Nair,P5,3.25,yes,Strategy,Paid search optimisation
+T0200,2026-08-26,Sofia Marquez,P7,3.75,yes,PM,Weekly status with Ostrander
+T0201,2026-08-27,Grace Liu,P1,2.25,yes,PM,Sprint planning with Dana
+T0202,2026-08-27,Ben Carter,P2,2.75,yes,Build,CMS setup
+T0203,2026-08-27,Ana Ruiz,P3,3.0,yes,Design,Trainer dashboard screens
+T0204,2026-08-27,Ben Carter,P5,2.75,yes,Build,Landing page A/B test build
+T0205,2026-08-27,Leo Brandt,P7,2.75,yes,QA,Security test pass
+T0206,2026-08-27,Priya Nair,P7,3.75,yes,Build,Quarterly statement generator
+T0207,2026-08-28,Ben Carter,P1,3.25,yes,QA,Test plan for dispatch overview
+T0208,2026-08-28,Ana Ruiz,P2,3.25,yes,Build,Attorney profile template
+T0209,2026-08-28,Leo Brandt,P3,2.25,yes,Build,Offline sync for workouts
+T0210,2026-08-28,Sofia Marquez,P3,3.75,yes,Design,Member app screens
+T0211,2026-08-28,Ben Carter,P4,2.5,yes,Build,Plugin and security updates
+T0212,2026-08-28,Priya Nair,P5,3.25,yes,Account,Fortnightly call with Bluefin
+T0213,2026-08-28,Grace Liu,P7,2.75,yes,Build,Investor login and permissions
+T0214,2026-08-28,Ana Ruiz,P9,2.0,no,Internal,Team meeting
+T0215,2026-08-28,Ben Carter,P9,2.0,no,Internal,Admin and timesheets
+T0216,2026-08-28,Grace Liu,P9,4.0,no,Internal,Hiring interviews
+T0217,2026-08-28,Leo Brandt,P9,3.0,no,Internal,Internal tooling
+T0218,2026-08-28,Maya Chen,P9,10.0,no,Internal,Team meeting
+T0219,2026-08-28,Priya Nair,P9,5.0,no,Internal,Hiring interviews
+T0220,2026-08-28,Sofia Marquez,P9,1.0,no,Internal,Sales: Pallas Insurance proposal
+T0221,2026-08-28,Tom Okafor,P9,7.0,no,Internal,Admin and timesheets
+T0222,2026-08-31,Grace Liu,P1,2.25,yes,Build,Delay flags logic
+T0223,2026-08-31,Ana Ruiz,P2,3.25,yes,Build,CMS setup
+T0224,2026-08-31,Ana Ruiz,P4,2.0,yes,Build,Plugin and security updates
+T0225,2026-08-31,Ben Carter,P5,3.0,yes,Strategy,Paid search optimisation
+T0226,2026-08-31,Priya Nair,P5,3.5,yes,Strategy,Paid search optimisation
+T0227,2026-08-31,Grace Liu,P7,2.75,yes,Build,Investor login and permissions
+T0228,2026-09-01,Ben Carter,P1,3.25,yes,Build,Live map: route layer
+T0229,2026-09-01,Maya Chen,P2,1.75,yes,Design,Homepage design
+T0230,2026-09-01,Leo Brandt,P3,2.0,yes,Build,Class booking flow
+T0231,2026-09-01,Tom Okafor,P4,2.0,yes,Content,Monthly content updates
+T0232,2026-09-01,Maya Chen,P5,2.0,yes,Account,Fortnightly call with Bluefin
+T0233,2026-09-01,Priya Nair,P5,3.5,yes,Strategy,Experiment backlog review
+T0234,2026-09-01,Leo Brandt,P7,2.75,yes,Strategy,Reporting requirements workshop
+T0235,2026-09-01,Tom Okafor,P7,2.75,yes,Build,Document vault
+T0236,2026-09-02,Leo Brandt,P1,3.75,yes,QA,Test plan for dispatch overview
+T0237,2026-09-02,Ana Ruiz,P2,3.25,yes,Build,Attorney profile template
+T0238,2026-09-02,Ben Carter,P2,2.75,yes,Account,Client review call
+T0239,2026-09-02,Grace Liu,P2,2.5,yes,Build,Attorney profile template
+T0240,2026-09-02,Sofia Marquez,P3,3.5,yes,Build,Workout logging API
+T0241,2026-09-02,Ana Ruiz,P4,2.0,yes,Content,Monthly content updates
+T0242,2026-09-02,Ben Carter,P4,2.0,yes,Account,Monthly check-in with Mei
+T0243,2026-09-03,Ana Ruiz,P1,3.25,yes,Design,Design: dashboard filters
+T0244,2026-09-03,Ana Ruiz,P3,2.75,yes,Build,Push notification service
+T0245,2026-09-03,Ben Carter,P5,3.0,yes,Strategy,Monthly growth report
+T0246,2026-09-03,Maya Chen,P5,2.0,yes,Build,Landing page A/B test build
+T0247,2026-09-03,Priya Nair,P5,3.5,yes,Strategy,Monthly growth report
+T0248,2026-09-03,Sofia Marquez,P7,3.75,yes,PM,Weekly status with Ostrander
+T0249,2026-09-04,Ben Carter,P1,3.25,yes,Build,Dashboard sprint 2 build
+T0250,2026-09-04,Leo Brandt,P1,3.75,yes,Build,Delay flags logic
+T0251,2026-09-04,Tom Okafor,P1,2.25,yes,PM,Sprint planning with Dana
+T0252,2026-09-04,Ben Carter,P2,2.75,yes,Build,Practice-area page build
+T0253,2026-09-04,Leo Brandt,P3,2.0,yes,Design,Member app screens
+T0254,2026-09-04,Sofia Marquez,P3,3.5,yes,Build,Booking flow edge cases took longer than estimated
+T0255,2026-09-04,Ben Carter,P4,2.0,yes,Design,Seasonal banner refresh
+T0256,2026-09-04,Leo Brandt,P7,2.75,yes,QA,Security test pass
+T0257,2026-09-04,Priya Nair,P7,3.75,yes,Build,Quarterly statement generator
+T0258,2026-09-04,Ana Ruiz,P9,2.0,no,Internal,Internal tooling
+T0259,2026-09-04,Ben Carter,P9,2.0,no,Internal,Sales: Pallas Insurance proposal
+T0260,2026-09-04,Grace Liu,P9,4.0,no,Internal,Team meeting
+T0261,2026-09-04,Leo Brandt,P9,3.0,no,Internal,Admin and timesheets
+T0262,2026-09-04,Maya Chen,P9,10.0,no,Internal,Internal tooling
+T0263,2026-09-04,Priya Nair,P9,5.0,no,Internal,Team meeting
+T0264,2026-09-04,Sofia Marquez,P9,1.0,no,Internal,Hiring interviews
+T0265,2026-09-04,Tom Okafor,P9,7.0,no,Internal,Sales: Pallas Insurance proposal
+T0266,2026-09-07,Ben Carter,P2,2.5,yes,Account,Client review call
+T0267,2026-09-07,Ana Ruiz,P4,2.5,yes,Design,Seasonal banner refresh
+T0268,2026-09-07,Ben Carter,P5,2.25,yes,Strategy,Paid search optimisation
+T0269,2026-09-07,Priya Nair,P5,4.0,yes,Build,Landing page A/B test build
+T0270,2026-09-07,Grace Liu,P6,3.0,no,Build,Bug fix on our side after the import broke - not billing
+T0271,2026-09-07,Leo Brandt,P7,2.5,yes,QA,Security test pass
+T0272,2026-09-07,Priya Nair,P7,3.5,yes,Build,Quarterly statement generator
+T0273,2026-09-08,Ana Ruiz,P1,2.25,yes,Build,SMS delay alerts: carrier integration
+T0274,2026-09-08,Leo Brandt,P1,3.5,yes,Build,SMS delay alerts prototype - client request from Dana
+T0275,2026-09-08,Ana Ruiz,P2,2.75,yes,Build,Practice-area page build
+T0276,2026-09-08,Leo Brandt,P3,2.25,yes,Design,Trainer dashboard screens
+T0277,2026-09-08,Tom Okafor,P4,2.5,yes,Build,Plugin and security updates
+T0278,2026-09-08,Ana Ruiz,P6,2.25,yes,QA,Listing import QA
+T0279,2026-09-08,Ben Carter,P6,4.0,yes,Build,Listing search filters
+T0280,2026-09-08,Grace Liu,P7,2.5,yes,Build,Investor login and permissions
+T0281,2026-09-09,Ben Carter,P1,4.5,yes,PM,Sprint review and client call
+T0282,2026-09-09,Leo Brandt,P1,3.5,yes,Build,Dashboard sprint 3 build
+T0283,2026-09-09,Maya Chen,P2,1.5,yes,Build,Attorney profile template
+T0284,2026-09-09,Sofia Marquez,P3,4.0,yes,Build,Offline sync for workouts
+T0285,2026-09-09,Ana Ruiz,P4,2.5,yes,Build,Plugin and security updates
+T0286,2026-09-09,Ben Carter,P4,2.5,yes,Content,Monthly content updates
+T0287,2026-09-09,Priya Nair,P5,4.0,yes,Strategy,Experiment backlog review
+T0288,2026-09-09,Leo Brandt,P7,2.5,yes,Strategy,Reporting requirements workshop
+T0289,2026-09-09,Tom Okafor,P7,2.5,yes,Build,Document vault
+T0290,2026-09-10,Tom Okafor,P1,3.0,yes,Build,SMS delay alerts prototype - client request from Dana
+T0291,2026-09-10,Ana Ruiz,P2,2.75,yes,Build,CMS setup
+T0292,2026-09-10,Ben Carter,P2,2.5,yes,Design,Homepage design
+T0293,2026-09-10,Grace Liu,P2,2.0,yes,Build,CMS setup
+T0294,2026-09-10,Ana Ruiz,P3,3.25,yes,Build,Workout logging API
+T0295,2026-09-10,Ben Carter,P5,2.25,yes,Strategy,Monthly growth report
+T0296,2026-09-10,Ana Ruiz,P6,2.25,yes,Build,Map view for listings
+T0297,2026-09-11,Ana Ruiz,P1,2.25,yes,QA,Regression test: depot performance view
+T0298,2026-09-11,Ben Carter,P1,4.5,yes,Build,Weekly export feature
+T0299,2026-09-11,Grace Liu,P1,3.0,yes,Design,"Driver portal wireframes (requested by Raj, not in SOW)"
+T0300,2026-09-11,Leo Brandt,P1,3.5,yes,Design,"Driver portal wireframes (requested by Raj, not in SOW)"
+T0301,2026-09-11,Leo Brandt,P3,2.25,yes,Build,Booking flow edge cases took longer than estimated
+T0302,2026-09-11,Sofia Marquez,P3,4.0,yes,Build,Payments integration
+T0303,2026-09-11,Ben Carter,P4,2.5,yes,Account,Monthly check-in with Mei
+T0304,2026-09-11,Maya Chen,P5,3.25,yes,Account,Fortnightly call with Bluefin
+T0305,2026-09-11,Ben Carter,P6,4.0,yes,Design,Listing page design
+T0306,2026-09-11,Sofia Marquez,P7,3.5,yes,PM,Weekly status with Ostrander
+T0307,2026-09-11,Ana Ruiz,P9,2.0,no,Internal,Admin and timesheets
+T0308,2026-09-11,Ben Carter,P9,2.0,no,Internal,Hiring interviews
+T0309,2026-09-11,Grace Liu,P9,4.0,no,Internal,Internal tooling
+T0310,2026-09-11,Leo Brandt,P9,3.0,no,Internal,Sales: Pallas Insurance proposal
+T0311,2026-09-11,Maya Chen,P9,10.0,no,Internal,Admin and timesheets
+T0312,2026-09-11,Priya Nair,P9,5.0,no,Internal,Internal tooling
+T0313,2026-09-11,Sofia Marquez,P9,1.0,no,Internal,Team meeting
+T0314,2026-09-11,Tom Okafor,P9,7.0,no,Internal,Hiring interviews
+T0315,2026-09-14,Ana Ruiz,P1,2.0,yes,Build,SMS delay alerts prototype - client request from Dana
+T0316,2026-09-14,Leo Brandt,P1,3.25,yes,Build,Dashboard sprint 3 build
+T0317,2026-09-14,Ben Carter,P5,2.25,yes,Strategy,Paid search optimisation
+T0318,2026-09-14,Priya Nair,P5,4.0,yes,Build,Landing page A/B test build
+T0319,2026-09-14,Grace Liu,P6,2.75,no,Build,Re-running listing import we broke - write off
+T0320,2026-09-14,Priya Nair,P7,2.0,yes,Build,Document vault
+T0321,2026-09-14,Sofia Marquez,P7,2.0,yes,PM,Weekly status with Ostrander
+T0322,2026-09-14,Tom Okafor,P7,3.0,yes,QA,Security test pass
+T0323,2026-09-15,Ben Carter,P1,4.25,yes,QA,Regression test: depot performance view
+T0324,2026-09-15,Leo Brandt,P1,3.25,yes,PM,Sprint review and client call
+T0325,2026-09-15,Ben Carter,P2,2.75,yes,Design,Homepage design
+T0326,2026-09-15,Leo Brandt,P3,3.75,yes,Build,Push notification service
+T0327,2026-09-15,Ana Ruiz,P6,2.25,yes,QA,Listing import QA
+T0328,2026-09-15,Ben Carter,P6,3.5,yes,Build,Listing search filters
+T0329,2026-09-15,Leo Brandt,P7,3.0,yes,QA,Security test pass
+T0330,2026-09-16,Tom Okafor,P1,2.75,yes,Build,Dashboard sprint 3 build
+T0331,2026-09-16,Ana Ruiz,P2,3.0,yes,Account,Client review call
+T0332,2026-09-16,Ana Ruiz,P3,2.5,yes,Build,Payments integration
+T0333,2026-09-16,Sofia Marquez,P3,3.0,yes,Design,Member app screens
+T0334,2026-09-16,Ana Ruiz,P4,4.0,yes,Design,Seasonal banner refresh
+T0335,2026-09-16,Priya Nair,P5,4.0,yes,Strategy,Experiment backlog review
+T0336,2026-09-16,Priya Nair,P7,2.0,yes,Build,Investor login and permissions
+T0337,2026-09-17,Ana Ruiz,P1,2.0,yes,Design,"Driver portal wireframes (requested by Raj, not in SOW)"
+T0338,2026-09-17,Ben Carter,P1,4.25,yes,Build,SMS delay alerts: carrier integration
+T0339,2026-09-17,Grace Liu,P1,2.75,yes,Build,Weekly export feature
+T0340,2026-09-17,Leo Brandt,P1,3.25,yes,Build,Weekly export feature
+T0341,2026-09-17,Maya Chen,P2,1.5,yes,Build,CMS setup
+T0342,2026-09-17,Ben Carter,P4,4.0,yes,Account,Monthly check-in with Mei
+T0343,2026-09-17,Ben Carter,P5,2.25,yes,Strategy,Monthly growth report
+T0344,2026-09-17,Ana Ruiz,P6,2.25,yes,Build,Map view for listings
+T0345,2026-09-17,Leo Brandt,P7,3.0,yes,Strategy,Reporting requirements workshop
+T0346,2026-09-17,Sofia Marquez,P7,2.0,yes,Build,Quarterly statement generator
+T0347,2026-09-18,Ana Ruiz,P2,3.0,yes,Build,Practice-area page build
+T0348,2026-09-18,Ben Carter,P2,2.75,yes,Build,Attorney profile template
+T0349,2026-09-18,Grace Liu,P2,2.25,yes,Build,Practice-area page build
+T0350,2026-09-18,Sofia Marquez,P3,3.0,yes,Build,Class booking flow
+T0351,2026-09-18,Tom Okafor,P4,2.0,yes,Content,Monthly content updates
+T0352,2026-09-18,Maya Chen,P5,3.25,yes,Account,Fortnightly call with Bluefin
+T0353,2026-09-18,Ben Carter,P6,3.5,yes,Design,Listing page design
+T0354,2026-09-18,Grace Liu,P7,3.0,yes,Strategy,Reporting requirements workshop
+T0355,2026-09-18,Ana Ruiz,P9,2.0,no,Internal,Sales: Pallas Insurance proposal
+T0356,2026-09-18,Ben Carter,P9,2.0,no,Internal,Team meeting
+T0357,2026-09-18,Grace Liu,P9,4.0,no,Internal,Admin and timesheets
+T0358,2026-09-18,Leo Brandt,P9,3.0,no,Internal,Hiring interviews
+T0359,2026-09-18,Maya Chen,P9,10.0,no,Internal,Sales: Pallas Insurance proposal
+T0360,2026-09-18,Priya Nair,P9,5.0,no,Internal,Admin and timesheets
+T0361,2026-09-18,Sofia Marquez,P9,1.0,no,Internal,Internal tooling
+T0362,2026-09-18,Tom Okafor,P9,7.0,no,Internal,Team meeting
+T0363,2026-09-21,Ben Carter,P1,4.5,yes,Design,"Driver portal wireframes (requested by Raj, not in SOW)"
+T0364,2026-09-21,Leo Brandt,P1,3.5,yes,QA,Regression test: depot performance view
+T0365,2026-09-21,Ana Ruiz,P2,4.0,yes,Account,Client review call with the partners
+T0366,2026-09-21,Grace Liu,P2,2.25,yes,Build,Contact forms build
+T0367,2026-09-21,Leo Brandt,P3,2.25,yes,Build,Booking flow edge cases took longer than estimated
+T0368,2026-09-21,Ana Ruiz,P4,2.0,yes,Build,Plugin and security updates
+T0369,2026-09-21,Ben Carter,P4,2.0,yes,Content,Monthly content updates
+T0370,2026-09-21,Maya Chen,P5,4.0,yes,Strategy,Paid search optimisation
+T0371,2026-09-21,Priya Nair,P5,3.25,yes,Build,Landing page A/B test build
+T0372,2026-09-21,Priya Nair,P7,2.0,yes,Strategy,Reporting requirements workshop
+T0373,2026-09-22,Tom Okafor,P1,3.0,yes,PM,Sprint review and client call
+T0374,2026-09-22,Ana Ruiz,P2,4.0,yes,Build,Attorney profiles: import 38 bios
+T0375,2026-09-22,Ben Carter,P2,3.5,yes,Design,Rework practice-area page layout (v3)
+T0376,2026-09-22,Maya Chen,P2,3.0,yes,Design,Revisions round 4 on attorney bios
+T0377,2026-09-22,Sofia Marquez,P3,3.5,yes,Design,Trainer dashboard screens
+T0378,2026-09-22,Ben Carter,P5,3.0,yes,Strategy,Monthly growth report
+T0379,2026-09-22,Ben Carter,P6,3.25,yes,Build,Listing search filters
+T0380,2026-09-22,Leo Brandt,P7,3.25,yes,PM,Weekly status with Ostrander
+T0381,2026-09-22,Sofia Marquez,P7,2.0,yes,Build,Document vault
+T0382,2026-09-23,Ana Ruiz,P1,2.25,yes,Build,Weekly export feature
+T0383,2026-09-23,Ben Carter,P1,4.5,yes,Build,SMS delay alerts prototype - client request from Dana
+T0384,2026-09-23,Grace Liu,P1,3.0,yes,Build,SMS delay alerts: carrier integration
+T0385,2026-09-23,Leo Brandt,P1,3.5,yes,Build,SMS delay alerts: carrier integration
+T0386,2026-09-23,Grace Liu,P2,2.25,yes,Design,Homepage hero redo - second time
+T0387,2026-09-23,Ana Ruiz,P3,2.75,yes,Build,Class booking flow
+T0388,2026-09-23,Ben Carter,P4,2.0,yes,Account,Monthly check-in with Mei
+T0389,2026-09-23,Priya Nair,P5,3.25,yes,Strategy,Experiment backlog review
+T0390,2026-09-23,Grace Liu,P7,3.25,yes,PM,Weekly status with Ostrander
+T0391,2026-09-24,Ana Ruiz,P2,4.0,yes,QA,Cross-browser testing
+T0392,2026-09-24,Ben Carter,P2,3.5,yes,Design,Redo homepage after partner feedback
+T0393,2026-09-24,Leo Brandt,P3,2.25,yes,Build,Workout logging API
+T0394,2026-09-24,Sofia Marquez,P3,3.5,yes,Build,Offline sync for workouts
+T0395,2026-09-24,Ana Ruiz,P4,2.0,yes,Design,Seasonal banner refresh
+T0396,2026-09-24,Priya Nair,P5,3.25,yes,Account,Fortnightly call with Bluefin
+T0397,2026-09-24,Ana Ruiz,P6,3.75,yes,Build,Map view for listings
+T0398,2026-09-24,Priya Nair,P7,2.0,yes,QA,Security test pass
+T0399,2026-09-24,Sofia Marquez,P7,2.0,yes,Build,Investor login and permissions
+T0400,2026-09-24,Tom Okafor,P7,3.25,yes,Build,Quarterly statement generator
+T0401,2026-09-25,Ana Ruiz,P1,2.25,yes,Build,Dashboard sprint 3 build
+T0402,2026-09-25,Leo Brandt,P1,3.5,yes,PM,Sprint review and client call
+T0403,2026-09-25,Ben Carter,P2,3.5,yes,Build,Fix contact form again - broken after CMS update
+T0404,2026-09-25,Tom Okafor,P4,2.0,yes,Build,Plugin and security updates
+T0405,2026-09-25,Ben Carter,P5,3.0,yes,Strategy,Experiment backlog review
+T0406,2026-09-25,Ben Carter,P6,3.25,yes,Design,Listing page design
+T0407,2026-09-25,Grace Liu,P6,2.5,yes,QA,Listing import QA
+T0408,2026-09-25,Leo Brandt,P7,3.25,yes,Build,Quarterly statement generator
+T0409,2026-09-25,Ana Ruiz,P9,2.0,no,Internal,Hiring interviews
+T0410,2026-09-25,Ben Carter,P9,2.0,no,Internal,Internal tooling
+T0411,2026-09-25,Grace Liu,P9,4.0,no,Internal,Sales: Pallas Insurance proposal
+T0412,2026-09-25,Leo Brandt,P9,3.0,no,Internal,Team meeting
+T0413,2026-09-25,Maya Chen,P9,10.0,no,Internal,Hiring interviews
+T0414,2026-09-25,Priya Nair,P9,5.0,no,Internal,Sales: Pallas Insurance proposal
+T0415,2026-09-25,Sofia Marquez,P9,1.0,no,Internal,Admin and timesheets
+T0416,2026-09-25,Tom Okafor,P9,7.0,no,Internal,Internal tooling
+T0417,2026-09-28,Tom Okafor,P1,2.75,yes,QA,Regression test: depot performance view
+T0418,2026-09-28,Ana Ruiz,P2,3.75,yes,Build,Attorney profiles: import 38 bios
+T0419,2026-09-28,Ben Carter,P2,3.25,yes,Design,Rework practice-area page layout (v3)
+T0420,2026-09-28,Maya Chen,P2,2.75,yes,Design,Revisions round 4 on attorney bios
+T0421,2026-09-28,Leo Brandt,P3,2.0,yes,Build,Payments integration
+T0422,2026-09-28,Ana Ruiz,P4,2.25,yes,Design,Seasonal banner refresh
+T0423,2026-09-28,Ben Carter,P4,2.25,yes,Build,Plugin and security updates
+T0424,2026-09-28,Maya Chen,P5,3.0,yes,Strategy,Paid search optimisation
+T0425,2026-09-28,Ben Carter,P6,3.25,no,Build,"Fixing staging deploy - our mistake, not billing"
+T0426,2026-09-29,Ana Ruiz,P1,2.25,yes,Build,SMS delay alerts: carrier integration
+T0427,2026-09-29,Ben Carter,P1,4.25,yes,Build,Dashboard sprint 3 build
+T0428,2026-09-29,Grace Liu,P1,2.75,yes,Build,SMS delay alerts prototype - client request from Dana
+T0429,2026-09-29,Leo Brandt,P1,3.25,yes,Build,SMS delay alerts prototype - client request from Dana
+T0430,2026-09-29,Grace Liu,P2,2.0,yes,Design,Homepage hero redo - second time
+T0431,2026-09-29,Sofia Marquez,P3,3.5,yes,Build,Push notification service
+T0432,2026-09-29,Ben Carter,P5,2.25,yes,Strategy,Monthly growth report
+T0433,2026-09-29,Priya Nair,P5,3.75,yes,Account,Fortnightly call with Bluefin
+T0434,2026-09-29,Sofia Marquez,P7,4.0,yes,Strategy,Reporting requirements workshop
+T0435,2026-09-30,Ana Ruiz,P2,3.75,yes,QA,Cross-browser testing
+T0436,2026-09-30,Ben Carter,P2,3.25,yes,Design,Redo homepage after partner feedback
+T0437,2026-09-30,Ana Ruiz,P3,2.75,yes,Design,Trainer dashboard screens
+T0438,2026-09-30,Ben Carter,P4,2.25,yes,Content,Monthly content updates
+T0439,2026-09-30,Ana Ruiz,P6,3.75,yes,Design,Listing page design
+T0440,2026-09-30,Leo Brandt,P7,3.0,yes,Build,Document vault
+T0441,2026-09-30,Priya Nair,P7,4.0,yes,QA,Security test pass
+T0442,2026-10-01,Ana Ruiz,P1,2.25,yes,PM,Sprint review and client call
+T0443,2026-10-01,Leo Brandt,P1,3.25,yes,QA,Regression test: depot performance view
+T0444,2026-10-01,Ben Carter,P2,3.25,yes,Build,Fix contact form again - broken after CMS update
+T0445,2026-10-01,Leo Brandt,P3,2.0,yes,Build,Offline sync for workouts
+T0446,2026-10-01,Sofia Marquez,P3,3.5,yes,Design,Member app screens
+T0447,2026-10-01,Ana Ruiz,P4,2.25,yes,Account,Monthly check-in with Mei
+T0448,2026-10-01,Priya Nair,P5,3.75,yes,Build,Landing page A/B test build
+T0449,2026-10-01,Ben Carter,P6,3.25,yes,Build,Listing search filters
+T0450,2026-10-01,Grace Liu,P6,2.5,yes,Build,Map view for listings
+T0451,2026-10-01,Grace Liu,P7,3.0,yes,PM,Weekly status with Ostrander
+T0452,2026-10-02,Ben Carter,P1,4.25,yes,Build,Weekly export feature
+T0453,2026-10-02,Leo Brandt,P1,3.25,yes,Design,"Driver portal wireframes (requested by Raj, not in SOW)"
+T0454,2026-10-02,Ana Ruiz,P2,3.75,yes,Account,Client review call with the partners
+T0455,2026-10-02,Grace Liu,P2,2.0,yes,Build,Contact forms build
+T0456,2026-10-02,Tom Okafor,P4,2.25,yes,Design,Seasonal banner refresh
+T0457,2026-10-02,Ben Carter,P5,2.25,yes,Strategy,Experiment backlog review
+T0458,2026-10-02,Leo Brandt,P7,3.0,yes,Build,Investor login and permissions
+T0459,2026-10-02,Tom Okafor,P7,3.0,yes,Build,Quarterly statement generator
+T0460,2026-10-02,Ana Ruiz,P9,2.0,no,Internal,Team meeting
+T0461,2026-10-02,Ben Carter,P9,2.0,no,Internal,Admin and timesheets
+T0462,2026-10-02,Grace Liu,P9,4.0,no,Internal,Hiring interviews
+T0463,2026-10-02,Leo Brandt,P9,3.0,no,Internal,Internal tooling
+T0464,2026-10-02,Maya Chen,P9,10.0,no,Internal,Team meeting
+T0465,2026-10-02,Priya Nair,P9,5.0,no,Internal,Hiring interviews
+T0466,2026-10-02,Sofia Marquez,P9,1.0,no,Internal,Sales: Pallas Insurance proposal
+T0467,2026-10-02,Tom Okafor,P9,7.0,no,Internal,Admin and timesheets
+T0468,2026-10-05,Ana Ruiz,P1,2.25,yes,Build,SMS delay alerts prototype - client request from Dana
+T0469,2026-10-05,Ben Carter,P1,4.5,yes,PM,Sprint review and client call
+T0470,2026-10-05,Grace Liu,P1,3.0,yes,Build,Dashboard sprint 3 build
+T0471,2026-10-05,Leo Brandt,P1,3.5,yes,Build,Dashboard sprint 3 build
+T0472,2026-10-05,Grace Liu,P2,2.5,yes,Design,Homepage hero redo - second time
+T0473,2026-10-05,Leo Brandt,P3,3.75,yes,Build,Class booking flow
+T0474,2026-10-05,Ana Ruiz,P4,2.0,yes,Account,Monthly check-in with Mei
+T0475,2026-10-05,Ben Carter,P4,2.0,yes,Design,Seasonal banner refresh
+T0476,2026-10-05,Leo Brandt,P7,3.0,yes,Build,Investor login and permissions
+T0477,2026-10-05,Sofia Marquez,P7,2.0,yes,QA,Security test pass
+T0478,2026-10-05,Maya Chen,P8,3.0,yes,Strategy,Holiday email sequence copy
+T0479,2026-10-06,Ana Ruiz,P2,4.5,yes,QA,Cross-browser testing
+T0480,2026-10-06,Ben Carter,P2,4.0,yes,Design,Redo homepage after partner feedback
+T0481,2026-10-06,Ana Ruiz,P3,2.5,yes,Design,Member app screens
+T0482,2026-10-06,Sofia Marquez,P3,3.0,yes,Build,Workout logging API
+T0483,2026-10-06,Ben Carter,P5,3.0,yes,Account,Fortnightly call with Bluefin
+T0484,2026-10-06,Maya Chen,P5,2.0,yes,Strategy,Monthly growth report
+T0485,2026-10-06,Priya Nair,P5,3.5,yes,Account,Fortnightly call with Bluefin
+T0486,2026-10-06,Ana Ruiz,P6,2.25,yes,Build,Listing search filters
+T0487,2026-10-06,Grace Liu,P7,3.0,yes,Build,Investor login and permissions
+T0488,2026-10-06,Ana Ruiz,P8,3.0,yes,Account,Concept review with Nina
+T0489,2026-10-06,Priya Nair,P8,3.0,yes,Strategy,Campaign concepts
+T0490,2026-10-07,Ana Ruiz,P1,2.25,yes,QA,Regression test: depot performance view
+T0491,2026-10-07,Leo Brandt,P1,3.5,yes,Design,"Driver portal wireframes (requested by Raj, not in SOW)"
+T0492,2026-10-07,Ben Carter,P2,4.0,yes,Build,Fix contact form again - broken after CMS update
+T0493,2026-10-07,Ben Carter,P4,2.0,yes,Build,Plugin and security updates
+T0494,2026-10-07,Ben Carter,P6,3.75,no,Build,Bug fix on our side after the import broke - not billing
+T0495,2026-10-07,Priya Nair,P7,2.0,yes,Build,Quarterly statement generator
+T0496,2026-10-07,Sofia Marquez,P7,2.0,yes,Strategy,Reporting requirements workshop
+T0497,2026-10-07,Tom Okafor,P7,3.0,yes,Build,Document vault
+T0498,2026-10-08,Ben Carter,P1,4.5,yes,Build,SMS delay alerts: carrier integration
+T0499,2026-10-08,Leo Brandt,P1,3.5,yes,Build,Weekly export feature
+T0500,2026-10-08,Ana Ruiz,P2,4.5,yes,Account,Client review call with the partners
+T0501,2026-10-08,Grace Liu,P2,2.5,yes,Build,Contact forms build
+T0502,2026-10-08,Sofia Marquez,P3,3.0,yes,Build,Booking flow edge cases took longer than estimated
+T0503,2026-10-08,Ana Ruiz,P4,2.0,yes,Content,Monthly content updates
+T0504,2026-10-08,Ben Carter,P5,3.0,yes,Build,Landing page A/B test build
+T0505,2026-10-08,Priya Nair,P5,3.5,yes,Build,Landing page A/B test build
+T0506,2026-10-08,Grace Liu,P6,3.0,yes,Build,Map view for listings
+T0507,2026-10-08,Leo Brandt,P7,3.0,yes,Build,Document vault
+T0508,2026-10-08,Ana Ruiz,P8,3.0,yes,Design,Social assets
+T0509,2026-10-09,Tom Okafor,P1,3.0,yes,Design,"Driver portal wireframes (requested by Raj, not in SOW)"
+T0510,2026-10-09,Ana Ruiz,P2,4.5,yes,Build,Attorney profiles: import 38 bios
+T0511,2026-10-09,Ben Carter,P2,4.0,yes,Design,Rework practice-area page layout (v3)
+T0512,2026-10-09,Maya Chen,P2,3.5,yes,Design,Revisions round 4 on attorney bios
+T0513,2026-10-09,Tom Okafor,P4,2.0,yes,Account,Monthly check-in with Mei
+T0514,2026-10-09,Maya Chen,P5,2.0,yes,Strategy,Experiment backlog review
+T0515,2026-10-09,Priya Nair,P5,3.5,yes,Strategy,Paid search optimisation
+T0516,2026-10-09,Ana Ruiz,P6,2.25,yes,Design,Listing page design
+T0517,2026-10-09,Ben Carter,P6,3.75,yes,QA,Listing import QA
+T0518,2026-10-09,Priya Nair,P7,2.0,yes,PM,Weekly status with Ostrander
+T0519,2026-10-09,Priya Nair,P8,3.0,yes,Design,Email banners
+T0520,2026-10-09,Ana Ruiz,P9,2.0,no,Internal,Internal tooling
+T0521,2026-10-09,Ben Carter,P9,2.0,no,Internal,Sales: Pallas Insurance proposal
+T0522,2026-10-09,Grace Liu,P9,4.0,no,Internal,Team meeting
+T0523,2026-10-09,Leo Brandt,P9,3.0,no,Internal,Admin and timesheets
+T0524,2026-10-09,Maya Chen,P9,10.0,no,Internal,Internal tooling
+T0525,2026-10-09,Priya Nair,P9,5.0,no,Internal,Team meeting
+T0526,2026-10-09,Sofia Marquez,P9,1.0,no,Internal,Hiring interviews
+T0527,2026-10-09,Tom Okafor,P9,7.0,no,Internal,Sales: Pallas Insurance proposal
+T0528,2026-10-12,Ana Ruiz,P1,3.0,yes,PM,Hours summary for Raj
+T0529,2026-10-12,Ben Carter,P1,4.0,yes,Build,Fixing dashboard bugs from sprint 4 feedback
+T0530,2026-10-12,Ana Ruiz,P2,3.75,yes,QA,Cross-browser testing
+T0531,2026-10-12,Ben Carter,P2,3.25,yes,Design,Redo homepage after partner feedback
+T0532,2026-10-12,Sofia Marquez,P3,3.75,yes,Build,Payments integration
+T0533,2026-10-12,Ana Ruiz,P4,4.0,yes,Content,Monthly content updates
+T0534,2026-10-12,Priya Nair,P5,3.0,yes,Strategy,Paid search optimisation
+T0535,2026-10-12,Priya Nair,P7,2.25,yes,Build,Document vault
+T0536,2026-10-12,Sofia Marquez,P7,2.25,yes,PM,Weekly status with Ostrander
+T0537,2026-10-12,Tom Okafor,P7,3.25,yes,QA,Security test pass
+T0538,2026-10-12,Maya Chen,P8,3.0,yes,Strategy,Holiday email sequence copy
+T0539,2026-10-13,Grace Liu,P1,2.0,yes,Design,Driver portal wireframes v2 after Raj's comments
+T0540,2026-10-13,Leo Brandt,P1,4.75,yes,PM,Hours summary for Raj
+T0541,2026-10-13,Ben Carter,P2,3.25,yes,Build,Fix contact form again - broken after CMS update
+T0542,2026-10-13,Ana Ruiz,P3,3.0,yes,Build,Booking flow edge cases took longer than estimated
+T0543,2026-10-13,Ben Carter,P4,4.0,yes,Build,Plugin and security updates
+T0544,2026-10-13,Priya Nair,P5,3.0,yes,Strategy,Experiment backlog review
+T0545,2026-10-13,Ana Ruiz,P6,2.25,yes,Build,Listing search filters
+T0546,2026-10-13,Leo Brandt,P7,3.25,yes,QA,Security test pass
+T0547,2026-10-13,Ana Ruiz,P8,3.0,yes,Account,Concept review with Nina
+T0548,2026-10-13,Priya Nair,P8,3.0,yes,Strategy,Campaign concepts
+T0549,2026-10-14,Ana Ruiz,P1,3.0,yes,Build,SMS delay alerts: retry and opt-out handling
+T0550,2026-10-14,Ben Carter,P1,4.0,yes,Build,Extra CSV export for dispatch team - client request
+T0551,2026-10-14,Leo Brandt,P1,4.75,yes,QA,Release testing sprint 5
+T0552,2026-10-14,Tom Okafor,P1,2.0,yes,QA,Release testing sprint 5
+T0553,2026-10-14,Ana Ruiz,P2,3.75,yes,Account,Client review call with the partners
+T0554,2026-10-14,Grace Liu,P2,2.0,yes,Build,Contact forms build
+T0555,2026-10-14,Leo Brandt,P3,2.25,yes,Design,Trainer dashboard screens
+T0556,2026-10-14,Sofia Marquez,P3,3.75,yes,Build,Push notification service
+T0557,2026-10-14,Tom Okafor,P4,2.0,yes,Design,Seasonal banner refresh
+T0558,2026-10-14,Ben Carter,P5,2.75,yes,Strategy,Paid search optimisation
+T0559,2026-10-14,Ben Carter,P6,3.75,no,Build,Re-running listing import we broke - write off
+T0560,2026-10-14,Priya Nair,P7,2.25,yes,Build,Investor login and permissions
+T0561,2026-10-15,Ana Ruiz,P2,3.75,yes,Build,Attorney profiles: import 38 bios
+T0562,2026-10-15,Ben Carter,P2,3.25,yes,Design,Rework practice-area page layout (v3)
+T0563,2026-10-15,Maya Chen,P2,2.75,yes,Design,Revisions round 4 on attorney bios
+T0564,2026-10-15,Maya Chen,P5,3.5,yes,Build,Landing page A/B test build
+T0565,2026-10-15,Priya Nair,P5,3.0,yes,Strategy,Monthly growth report
+T0566,2026-10-15,Grace Liu,P6,3.0,yes,Build,Map view for listings
+T0567,2026-10-15,Leo Brandt,P7,3.25,yes,Strategy,Reporting requirements workshop
+T0568,2026-10-15,Sofia Marquez,P7,2.25,yes,Build,Quarterly statement generator
+T0569,2026-10-15,Ana Ruiz,P8,3.0,yes,Design,Social assets
+T0570,2026-10-16,Ben Carter,P1,4.0,yes,Design,Driver portal wireframes v2 after Raj's comments
+T0571,2026-10-16,Grace Liu,P1,2.0,yes,Build,Extra CSV export for dispatch team - client request
+T0572,2026-10-16,Leo Brandt,P1,4.75,yes,Build,Sprint 5 build: depot drill-down
+T0573,2026-10-16,Tom Okafor,P1,2.0,yes,Build,Sprint 5 build: depot drill-down
+T0574,2026-10-16,Grace Liu,P2,2.0,yes,Design,Homepage hero redo - second time
+T0575,2026-10-16,Leo Brandt,P3,2.25,yes,Build,Offline sync for workouts
+T0576,2026-10-16,Ben Carter,P5,2.75,yes,Account,Fortnightly call with Bluefin
+T0577,2026-10-16,Ana Ruiz,P6,2.25,yes,Design,Listing page design
+T0578,2026-10-16,Ben Carter,P6,3.75,yes,QA,Listing import QA
+T0579,2026-10-16,Grace Liu,P7,3.25,yes,Strategy,Reporting requirements workshop
+T0580,2026-10-16,Priya Nair,P8,3.0,yes,Design,Email banners
+T0581,2026-10-16,Ana Ruiz,P9,2.0,no,Internal,Admin and timesheets
+T0582,2026-10-16,Ben Carter,P9,2.0,no,Internal,Hiring interviews
+T0583,2026-10-16,Grace Liu,P9,4.0,no,Internal,Internal tooling
+T0584,2026-10-16,Leo Brandt,P9,3.0,no,Internal,Sales: Pallas Insurance proposal
+T0585,2026-10-16,Maya Chen,P9,10.0,no,Internal,Admin and timesheets
+T0586,2026-10-16,Priya Nair,P9,5.0,no,Internal,Internal tooling
+T0587,2026-10-16,Sofia Marquez,P9,1.0,no,Internal,Team meeting
+T0588,2026-10-16,Tom Okafor,P9,7.0,no,Internal,Hiring interviews
+T0589,2026-10-19,Ben Carter,P2,3.75,yes,Build,Fix contact form again - broken after CMS update
+T0590,2026-10-19,Sofia Marquez,P3,3.75,yes,Build,Class booking flow
+T0591,2026-10-19,Ben Carter,P4,3.75,yes,Build,Plugin and security updates
+T0592,2026-10-19,Priya Nair,P7,2.25,yes,Strategy,Reporting requirements workshop
+T0593,2026-10-19,Maya Chen,P8,2.75,yes,Strategy,Holiday email sequence copy
+T0594,2026-10-20,Ben Carter,P1,4.0,yes,Build,Sprint 5 build: depot drill-down
+T0595,2026-10-20,Grace Liu,P1,2.0,yes,QA,Release testing sprint 5
+T0596,2026-10-20,Leo Brandt,P1,4.75,yes,Build,SMS delay alerts: retry and opt-out handling
+T0597,2026-10-20,Tom Okafor,P1,2.0,yes,Build,SMS delay alerts: retry and opt-out handling
+T0598,2026-10-20,Ana Ruiz,P2,4.25,yes,Account,Client review call with the partners
+T0599,2026-10-20,Grace Liu,P2,2.5,yes,Build,Contact forms build
+T0600,2026-10-20,Ana Ruiz,P3,3.0,yes,Build,Payments integration
+T0601,2026-10-20,Ana Ruiz,P4,3.75,yes,Design,Hygiene services page refresh
+T0602,2026-10-20,Priya Nair,P5,4.0,yes,Strategy,Monthly growth report
+T0603,2026-10-20,Ana Ruiz,P6,2.0,yes,Build,Listing search filters
+T0604,2026-10-20,Leo Brandt,P7,3.25,yes,PM,Weekly status with Ostrander
+T0605,2026-10-20,Sofia Marquez,P7,2.25,yes,Build,Document vault
+T0606,2026-10-20,Ana Ruiz,P8,2.75,yes,Account,Concept review with Nina
+T0607,2026-10-20,Priya Nair,P8,2.75,yes,Strategy,Campaign concepts
+T0608,2026-10-21,Ana Ruiz,P1,3.0,yes,Build,Fixing dashboard bugs from sprint 4 feedback
+T0609,2026-10-21,Ben Carter,P1,4.0,yes,Design,Driver portal wireframes v2 after Raj's comments
+T0610,2026-10-21,Ana Ruiz,P2,4.25,yes,Build,Attorney profiles: import 38 bios
+T0611,2026-10-21,Ben Carter,P2,3.75,yes,Design,Rework practice-area page layout (v3)
+T0612,2026-10-21,Maya Chen,P2,3.25,yes,Design,Revisions round 4 on attorney bios
+T0613,2026-10-21,Leo Brandt,P3,2.25,yes,Build,Push notification service
+T0614,2026-10-21,Sofia Marquez,P3,3.75,yes,Build,Workout logging API
+T0615,2026-10-21,Tom Okafor,P4,3.75,yes,Build,Online booking page: calendar integration
+T0616,2026-10-21,Ben Carter,P5,2.5,yes,Strategy,Paid search optimisation
+T0617,2026-10-21,Ben Carter,P6,3.5,no,Build,"Fixing staging deploy - our mistake, not billing"
+T0618,2026-10-21,Grace Liu,P7,3.25,yes,PM,Weekly status with Ostrander
+T0619,2026-10-22,Grace Liu,P1,2.0,yes,Build,Sprint 5 build: depot drill-down
+T0620,2026-10-22,Leo Brandt,P1,4.75,yes,Build,Fixing dashboard bugs from sprint 4 feedback
+T0621,2026-10-22,Grace Liu,P2,2.5,yes,Design,Homepage hero redo - second time
+T0622,2026-10-22,Ana Ruiz,P4,3.75,yes,Build,Online booking page for Pine Street clinic
+T0623,2026-10-22,Ben Carter,P4,3.75,yes,Account,Monthly check-in with Mei
+T0624,2026-10-22,Maya Chen,P5,3.25,yes,Build,Landing page A/B test build
+T0625,2026-10-22,Grace Liu,P6,2.75,yes,Build,Map view for listings
+T0626,2026-10-22,Priya Nair,P7,2.25,yes,QA,Security test pass
+T0627,2026-10-22,Sofia Marquez,P7,2.25,yes,Build,Investor login and permissions
+T0628,2026-10-22,Tom Okafor,P7,3.25,yes,Build,Quarterly statement generator
+T0629,2026-10-22,Ana Ruiz,P8,2.75,yes,Design,Social assets
+T0630,2026-10-23,Ana Ruiz,P1,3.0,yes,Build,Extra CSV export for dispatch team - client request
+T0631,2026-10-23,Ben Carter,P1,4.0,yes,QA,Release testing sprint 5
+T0632,2026-10-23,Leo Brandt,P1,4.75,yes,PM,Hours summary for Raj
+T0633,2026-10-23,Tom Okafor,P1,2.0,yes,PM,Hours summary for Raj
+T0634,2026-10-23,Ana Ruiz,P2,4.25,yes,QA,Cross-browser testing
+T0635,2026-10-23,Ben Carter,P2,3.75,yes,Design,Redo homepage after partner feedback
+T0636,2026-10-23,Leo Brandt,P3,2.25,yes,Design,Member app screens
+T0637,2026-10-23,Ben Carter,P5,2.5,yes,Account,Fortnightly call with Bluefin
+T0638,2026-10-23,Priya Nair,P5,4.0,yes,Strategy,Experiment backlog review
+T0639,2026-10-23,Ana Ruiz,P6,2.0,yes,Design,Listing page design
+T0640,2026-10-23,Ben Carter,P6,3.5,yes,QA,Listing import QA
+T0641,2026-10-23,Leo Brandt,P7,3.25,yes,Build,Quarterly statement generator
+T0642,2026-10-23,Priya Nair,P8,2.75,yes,Design,Email banners
+T0643,2026-10-23,Ana Ruiz,P9,2.0,no,Internal,Sales: Pallas Insurance proposal
+T0644,2026-10-23,Ben Carter,P9,2.0,no,Internal,Team meeting
+T0645,2026-10-23,Grace Liu,P9,4.0,no,Internal,Admin and timesheets
+T0646,2026-10-23,Leo Brandt,P9,3.0,no,Internal,Hiring interviews
+T0647,2026-10-23,Maya Chen,P9,10.0,no,Internal,Sales: Pallas Insurance proposal
+T0648,2026-10-23,Priya Nair,P9,5.0,no,Internal,Admin and timesheets
+T0649,2026-10-23,Sofia Marquez,P9,1.0,no,Internal,Internal tooling
+T0650,2026-10-23,Tom Okafor,P9,7.0,no,Internal,Team meeting
+T0651,2026-10-26,Grace Liu,P1,2.25,yes,Build,SMS delay alerts: retry and opt-out handling
+T0652,2026-10-26,Leo Brandt,P1,5.25,yes,Design,Driver portal wireframes v2 after Raj's comments
+T0653,2026-10-26,Ana Ruiz,P2,3.5,yes,Account,Client review call with the partners
+T0654,2026-10-26,Ana Ruiz,P3,2.5,yes,Build,Workout logging API
+T0655,2026-10-26,Sofia Marquez,P3,3.0,yes,Design,Trainer dashboard screens
+T0656,2026-10-26,Ben Carter,P4,3.25,yes,Design,Hygiene services page refresh
+T0657,2026-10-26,Ben Carter,P5,2.75,yes,Strategy,Paid search optimisation
+T0658,2026-10-26,Grace Liu,P7,3.5,yes,Build,Investor login and permissions
+T0659,2026-10-26,Maya Chen,P8,2.75,yes,Strategy,Holiday email sequence copy
+T0660,2026-10-27,Ana Ruiz,P1,3.5,yes,QA,Release testing sprint 5
+T0661,2026-10-27,Ben Carter,P1,4.5,yes,PM,Hours summary for Raj
+T0662,2026-10-27,Leo Brandt,P1,5.25,yes,Build,Fixing dashboard bugs from sprint 4 feedback
+T0663,2026-10-27,Tom Okafor,P1,2.25,yes,Build,Fixing dashboard bugs from sprint 4 feedback
+T0664,2026-10-27,Ana Ruiz,P2,3.5,yes,Build,Attorney profiles: import 38 bios
+T0665,2026-10-27,Ben Carter,P2,3.0,yes,Design,Rework practice-area page layout (v3)
+T0666,2026-10-27,Maya Chen,P2,2.5,yes,Design,Revisions round 4 on attorney bios
+T0667,2026-10-27,Ana Ruiz,P4,3.25,yes,Build,Online booking page for Pine Street clinic
+T0668,2026-10-27,Priya Nair,P5,3.0,yes,Strategy,Monthly growth report
+T0669,2026-10-27,Ana Ruiz,P6,3.5,yes,Build,Listing search filters
+T0670,2026-10-27,Priya Nair,P7,2.25,yes,Build,Quarterly statement generator
+T0671,2026-10-27,Sofia Marquez,P7,2.25,yes,Strategy,Reporting requirements workshop
+T0672,2026-10-27,Tom Okafor,P7,3.5,yes,Build,Document vault
+T0673,2026-10-27,Ana Ruiz,P8,2.75,yes,Account,Concept review with Nina
+T0674,2026-10-27,Priya Nair,P8,2.75,yes,Strategy,Campaign concepts
+T0675,2026-10-28,Grace Liu,P2,4.0,yes,Design,Homepage hero redo - second time
+T0676,2026-10-28,Sofia Marquez,P3,3.0,yes,Build,Offline sync for workouts
+T0677,2026-10-28,Tom Okafor,P4,3.25,yes,Account,Monthly check-in with Mei
+T0678,2026-10-28,Priya Nair,P5,3.0,yes,Build,Landing page A/B test build
+T0679,2026-10-28,Ben Carter,P6,3.0,no,Build,Bug fix on our side after the import broke - not billing
+T0680,2026-10-28,Grace Liu,P6,2.5,yes,Design,Listing page design
+T0681,2026-10-28,Leo Brandt,P7,3.5,yes,Build,Document vault
+T0682,2026-10-29,Ben Carter,P1,4.5,yes,Build,SMS delay alerts: retry and opt-out handling
+T0683,2026-10-29,Grace Liu,P1,2.25,yes,PM,Hours summary for Raj
+T0684,2026-10-29,Leo Brandt,P1,5.25,yes,Build,Extra CSV export for dispatch team - client request
+T0685,2026-10-29,Tom Okafor,P1,2.25,yes,Build,Extra CSV export for dispatch team - client request
+T0686,2026-10-29,Ana Ruiz,P2,3.5,yes,QA,Cross-browser testing
+T0687,2026-10-29,Ben Carter,P2,3.0,yes,Design,Redo homepage after partner feedback
+T0688,2026-10-29,Ana Ruiz,P4,3.25,yes,Content,Monthly content updates
+T0689,2026-10-29,Ben Carter,P4,3.25,yes,Build,Plugin and security updates
+T0690,2026-10-29,Ben Carter,P5,2.75,yes,Strategy,Monthly growth report
+T0691,2026-10-29,Priya Nair,P7,2.25,yes,PM,Weekly status with Ostrander
+T0692,2026-10-29,Ana Ruiz,P8,2.75,yes,Design,Social assets
+T0693,2026-10-30,Ana Ruiz,P1,3.5,yes,Design,Driver portal wireframes v2 after Raj's comments
+T0694,2026-10-30,Ben Carter,P1,4.5,yes,Build,Sprint 5 build: depot drill-down
+T0695,2026-10-30,Ben Carter,P2,3.0,yes,Build,Fix contact form again - broken after CMS update
+T0696,2026-10-30,Leo Brandt,P3,3.5,yes,Build,Booking flow edge cases took longer than estimated
+T0697,2026-10-30,Maya Chen,P5,3.75,yes,Account,Fortnightly call with Bluefin
+T0698,2026-10-30,Priya Nair,P5,3.0,yes,Strategy,Experiment backlog review
+T0699,2026-10-30,Ben Carter,P6,3.0,yes,QA,Listing import QA
+T0700,2026-10-30,Leo Brandt,P7,3.5,yes,Build,Investor login and permissions
+T0701,2026-10-30,Sofia Marquez,P7,2.25,yes,QA,Security test pass
+T0702,2026-10-30,Priya Nair,P8,2.75,yes,Design,Email banners
+T0703,2026-10-30,Ana Ruiz,P9,2.0,no,Internal,Hiring interviews
+T0704,2026-10-30,Ben Carter,P9,2.0,no,Internal,Internal tooling
+T0705,2026-10-30,Grace Liu,P9,4.0,no,Internal,Sales: Pallas Insurance proposal
+T0706,2026-10-30,Leo Brandt,P9,3.0,no,Internal,Team meeting
+T0707,2026-10-30,Maya Chen,P9,10.0,no,Internal,Hiring interviews
+T0708,2026-10-30,Priya Nair,P9,5.0,no,Internal,Sales: Pallas Insurance proposal
+T0709,2026-10-30,Sofia Marquez,P9,1.0,no,Internal,Admin and timesheets
+T0710,2026-10-30,Tom Okafor,P9,7.0,no,Internal,Internal tooling
+T0711,2026-11-02,Ben Carter,P1,3.75,yes,Build,Extra CSV export for dispatch team - client request
+T0712,2026-11-02,Leo Brandt,P1,4.5,yes,QA,Release testing sprint 5
+T0713,2026-11-02,Tom Okafor,P1,3.75,yes,QA,Release testing sprint 5
+T0714,2026-11-02,Grace Liu,P2,2.5,yes,Design,Revisions round 4 on attorney bios
+T0715,2026-11-02,Ben Carter,P4,3.0,yes,Build,Online booking page for Pine Street clinic
+T0716,2026-11-02,Ben Carter,P5,2.5,yes,Strategy,Paid search optimisation
+T0717,2026-11-02,Priya Nair,P5,4.25,yes,Build,Landing page A/B test build
+T0718,2026-11-02,Ana Ruiz,P6,2.25,no,Build,Re-running listing import we broke - write off
+T0719,2026-11-02,Leo Brandt,P7,3.25,yes,QA,Security test pass
+T0720,2026-11-02,Maya Chen,P8,2.5,yes,Strategy,Holiday email sequence copy
+T0721,2026-11-03,Ana Ruiz,P1,2.75,yes,Build,Sprint 5 build: depot drill-down
+T0722,2026-11-03,Ben Carter,P1,3.75,yes,Build,SMS delay alerts: retry and opt-out handling
+T0723,2026-11-03,Grace Liu,P1,3.75,yes,Design,Driver portal wireframes v2 after Raj's comments
+T0724,2026-11-03,Ana Ruiz,P2,4.5,yes,Account,Client review call with the partners
+T0725,2026-11-03,Ben Carter,P2,4.0,yes,Build,Attorney profiles: import 38 bios
+T0726,2026-11-03,Sofia Marquez,P3,3.25,yes,Build,Class booking flow
+T0727,2026-11-03,Ana Ruiz,P4,3.0,yes,Content,Monthly content updates
+T0728,2026-11-03,Ben Carter,P6,3.5,yes,QA,Listing import QA
+T0729,2026-11-03,Priya Nair,P7,2.0,yes,Build,Investor login and permissions
+T0730,2026-11-03,Ana Ruiz,P8,2.5,yes,Account,Concept review with Nina
+T0731,2026-11-03,Priya Nair,P8,2.5,yes,Strategy,Campaign concepts
+T0732,2026-11-04,Leo Brandt,P1,4.5,yes,Build,Sprint 5 build: depot drill-down
+T0733,2026-11-04,Ben Carter,P2,4.0,yes,Design,Rework practice-area page layout (v3)
+T0734,2026-11-04,Tom Okafor,P4,3.0,yes,Build,Plugin and security updates
+T0735,2026-11-04,Priya Nair,P5,4.25,yes,Strategy,Experiment backlog review
+T0736,2026-11-04,Grace Liu,P6,2.75,yes,Design,Listing page design
+T0737,2026-11-04,Leo Brandt,P7,3.25,yes,Strategy,Reporting requirements workshop
+T0738,2026-11-04,Sofia Marquez,P7,2.0,yes,Build,Quarterly statement generator
+T0739,2026-11-05,Ana Ruiz,P1,2.75,yes,PM,Hours summary for Raj
+T0740,2026-11-05,Ben Carter,P1,3.75,yes,Build,Fixing dashboard bugs from sprint 4 feedback
+T0741,2026-11-05,Leo Brandt,P1,4.5,yes,Design,Driver portal wireframes v2 after Raj's comments
+T0742,2026-11-05,Ana Ruiz,P2,4.5,yes,Build,Contact forms build
+T0743,2026-11-05,Grace Liu,P2,2.5,yes,Design,Homepage hero redo - second time
+T0744,2026-11-05,Leo Brandt,P3,4.0,yes,Build,Push notification service
+T0745,2026-11-05,Ana Ruiz,P4,3.0,yes,Build,Online booking page: calendar integration
+T0746,2026-11-05,Ben Carter,P4,3.0,yes,Design,Hygiene services page refresh
+T0747,2026-11-05,Ben Carter,P5,2.5,yes,Strategy,Monthly growth report
+T0748,2026-11-05,Ana Ruiz,P6,2.25,yes,Build,Listing search filters
+T0749,2026-11-05,Ben Carter,P6,3.5,yes,Build,Map view for listings
+T0750,2026-11-05,Grace Liu,P7,3.25,yes,Strategy,Reporting requirements workshop
+T0751,2026-11-05,Ana Ruiz,P8,2.5,yes,Design,Social assets
+T0752,2026-11-06,Ana Ruiz,P2,4.5,yes,QA,Cross-browser testing
+T0753,2026-11-06,Ben Carter,P2,4.0,yes,Design,Redo homepage after partner feedback
+T0754,2026-11-06,Maya Chen,P2,3.5,yes,Build,Fix contact form again - broken after CMS update
+T0755,2026-11-06,Ana Ruiz,P3,2.5,yes,Build,Payments integration
+T0756,2026-11-06,Sofia Marquez,P3,3.25,yes,Design,Member app screens
+T0757,2026-11-06,Maya Chen,P5,3.5,yes,Account,Fortnightly call with Bluefin
+T0758,2026-11-06,Priya Nair,P7,2.0,yes,Build,Document vault
+T0759,2026-11-06,Sofia Marquez,P7,2.0,yes,PM,Weekly status with Ostrander
+T0760,2026-11-06,Tom Okafor,P7,3.25,yes,QA,Security test pass
+T0761,2026-11-06,Priya Nair,P8,2.5,yes,Design,Email banners
+T0762,2026-11-06,Ana Ruiz,P9,2.0,no,Internal,Team meeting
+T0763,2026-11-06,Ben Carter,P9,2.0,no,Internal,Admin and timesheets
+T0764,2026-11-06,Grace Liu,P9,4.0,no,Internal,Hiring interviews
+T0765,2026-11-06,Leo Brandt,P9,3.0,no,Internal,Internal tooling
+T0766,2026-11-06,Maya Chen,P9,10.0,no,Internal,Team meeting
+T0767,2026-11-06,Priya Nair,P9,5.0,no,Internal,Hiring interviews
+T0768,2026-11-06,Sofia Marquez,P9,1.0,no,Internal,Sales: Pallas Insurance proposal
+T0769,2026-11-06,Tom Okafor,P9,7.0,no,Internal,Admin and timesheets
+T0770,2026-11-09,Ben Carter,P1,2.5,yes,PM,Hours summary for Raj
+T0771,2026-11-09,Leo Brandt,P1,3.0,yes,Build,Fixing dashboard bugs from sprint 4 feedback
+T0772,2026-11-09,Tom Okafor,P1,1.75,yes,QA,Release testing sprint 5
+T0773,2026-11-09,Ana Ruiz,P2,2.75,yes,Account,Client review call with the partners
+T0774,2026-11-09,Ben Carter,P2,2.25,yes,Build,Attorney profiles: import 38 bios
+T0775,2026-11-09,Grace Liu,P2,2.0,yes,Design,Rework practice-area page layout (v3)
+T0776,2026-11-09,Ana Ruiz,P3,1.0,yes,Build,Booking flow edge cases took longer than estimated
+T0777,2026-11-09,Sofia Marquez,P3,2.5,yes,Build,Offline sync for workouts
+T0778,2026-11-09,Ben Carter,P4,2.5,yes,Build,Online booking page: calendar integration
+T0779,2026-11-09,Ben Carter,P5,1.75,yes,Account,Fortnightly call with Bluefin
+T0780,2026-11-09,Priya Nair,P5,3.0,yes,Strategy,Experiment backlog review
+T0781,2026-11-09,Ana Ruiz,P6,1.75,yes,QA,Listing import QA
+T0782,2026-11-09,Grace Liu,P7,1.25,yes,Build,Document vault
+T0783,2026-11-09,Sofia Marquez,P7,1.75,yes,Build,Quarterly statement generator
+T0784,2026-11-09,Maya Chen,P8,1.0,yes,Design,Social assets
+T0785,2026-11-09,Priya Nair,P8,2.25,yes,Strategy,Campaign concepts
+T0786,2026-11-10,Ana Ruiz,P1,2.5,yes,Build,Sprint 5 build: depot drill-down
+T0787,2026-11-10,Ben Carter,P1,2.5,yes,Build,SMS delay alerts: retry and opt-out handling
+T0788,2026-11-10,Grace Liu,P1,1.75,yes,Design,Driver portal wireframes v2 after Raj's comments
+T0789,2026-11-10,Leo Brandt,P1,3.0,yes,Build,Extra CSV export for dispatch team - client request
+T0790,2026-11-10,Ana Ruiz,P2,2.75,yes,Build,Contact forms build
+T0791,2026-11-10,Ben Carter,P2,2.25,yes,QA,Cross-browser testing
+T0792,2026-11-10,Maya Chen,P2,1.25,yes,Design,Redo homepage after partner feedback
+T0793,2026-11-10,Leo Brandt,P3,1.5,yes,Design,Trainer dashboard screens
+T0794,2026-11-10,Ana Ruiz,P4,2.5,yes,Account,Monthly check-in with Mei
+T0795,2026-11-10,Tom Okafor,P4,1.25,yes,Content,Monthly content updates
+T0796,2026-11-10,Maya Chen,P5,1.25,yes,Build,Landing page A/B test build
+T0797,2026-11-10,Ben Carter,P6,3.0,yes,Build,Map view for listings
+T0798,2026-11-10,Grace Liu,P6,1.25,no,Build,"Fixing staging deploy - our mistake, not billing"
+T0799,2026-11-10,Leo Brandt,P7,2.75,yes,PM,Weekly status with Ostrander
+T0800,2026-11-10,Priya Nair,P7,1.75,yes,Build,Investor login and permissions
+T0801,2026-11-10,Tom Okafor,P7,1.25,yes,Strategy,Reporting requirements workshop
+T0802,2026-11-10,Ana Ruiz,P8,2.25,yes,Design,Email banners
+T0803,2026-11-10,Ana Ruiz,P9,2.0,no,Internal,Internal tooling
+T0804,2026-11-10,Ben Carter,P9,2.0,no,Internal,Sales: Pallas Insurance proposal
+T0805,2026-11-10,Grace Liu,P9,4.0,no,Internal,Team meeting
+T0806,2026-11-10,Leo Brandt,P9,3.0,no,Internal,Admin and timesheets
+T0807,2026-11-10,Maya Chen,P9,10.0,no,Internal,Internal tooling
+T0808,2026-11-10,Priya Nair,P9,5.0,no,Internal,Team meeting
+T0809,2026-11-10,Sofia Marquez,P9,1.0,no,Internal,Hiring interviews
+T0810,2026-11-10,Tom Okafor,P9,7.0,no,Internal,Sales: Pallas Insurance proposal
