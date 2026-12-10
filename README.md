@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**10 tools available. 21 more coming.**
+**11 tools available. 20 more coming.**
 
-## Start with Team Planner : Tool 10
+## Start with Capacity Guardian : Tool 11
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/10-team-planner
+cd Adi-AI-Tools/11-capacity-guardian
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Team Planner's complete guide →](10-team-planner/HOW_TO_USE.md)
+[Open Capacity Guardian's complete guide →](11-capacity-guardian/HOW_TO_USE.md)
 
 ## The tools
 
@@ -32,6 +32,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 8 | [Schedule AI](08-schedule-ai/HOW_TO_USE.md) | A plain-English brief becomes a work breakdown, critical path and schedule, with Monte Carlo odds on every date. |
 | 9 | [Project OS](09-project-os/HOW_TO_USE.md) | Generate project boards with task accountability checks, local automations, RACI and opt-in two-way Jira Cloud sync. |
 | 10 | [Team Planner](10-team-planner/HOW_TO_USE.md) | Auto-plans every person's week around deadlines, priorities and meetings, and replans when work slips. |
+| 11 | [Capacity Guardian](11-capacity-guardian/HOW_TO_USE.md) | Resource planning with a real optimiser: who is overloaded, when, and the cheapest rebalance. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -69,6 +70,8 @@ Schedule AI has been checked in Chrome: Gantt and task views, what-if and recove
 Project OS has been checked in Chrome: board generation and preview, editing, approval automations, table/kanban/timeline views, RACI, notifications, imports/exports, delayed navigation and restart persistence. Task-level accountability checks flag missing, invalid or conflicting assignments, with task overrides, explicit RACI inheritance, a gap filter and dashboard report. Demo mode ignores configured API keys and disables live Jira sync. Opt-in Jira Cloud sync polls every 30 seconds while running and updates linked issue names, statuses, assignees, due dates and priorities in both directions. Conflicts require a choice; it does not create or delete Jira issues. Sync is tested against a simulated HTTP service, not a real Jira account. Date-based automations run on Run daily check or through MCP; notifications stay inside the app. This is a single-user local workspace. Live Claude, real Jira accounts, Jira/Asana CSV importer compatibility, external MCP clients and Windows setup remain unverified.
 
 Team Planner has been checked in Chrome: whole-team and personal calendars, quick-add preview and confirmation, suggested moves, slips, progress, task completion, imports/exports and restart persistence. Demo mode ignores configured API keys and disables Google connections. Scheduling and risk indicators are computed in code; saved AI answers and rules support the demo. Calendar imports are additive snapshots, not reconciled sync, and Google fetches at most 500 events. Suggested moves do not check skills. This is a single-user local workspace. Live Claude, real Google Calendar, external MCP clients, third-party calendar compatibility and Windows setup remain unverified.
+
+Capacity Guardian has been checked in Chrome: capacity grid and role filters, cell details, bookings, time off, rebalance preview, Apply and Undo, projects, Ask, brief, imports/exports and local restart persistence. Demo mode ignores configured Claude keys and uses fictional Float fixtures. Applied moves avoid recipient leave. The optimiser solves weeks sequentially using configured roles and costs, not a globally optimal twelve-week plan. Float imports replace the local snapshot; CSV exports contain bookings only. Review moves before applying. Live Claude, real Float accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
 
 ## Tools are the easy part
 

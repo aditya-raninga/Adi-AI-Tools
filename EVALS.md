@@ -14,5 +14,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 08-schedule-ai | 13/13 | 12/12 | - | 3/3 | 7/7 | 7/7 | 4/4 | 6/6 | **63/63** |
 | 09-project-os | 13/13 | 13/13 | - | - | 7/7 | 8/8 | 4/4 | 6/6 | **93/93** |
 | 10-team-planner | 13/13 | 9/9 | - | - | 6/6 | 7/7 | 4/4 | 6/6 | **67/67** |
+| 11-capacity-guardian | 13/13 | 9/9 | - | - | 6/6 | 7/7 | 4/4 | 6/6 | **54/54** |
 
-**677/677 checks passed across 10 tools.**
+**731/731 checks passed across 11 tools.**

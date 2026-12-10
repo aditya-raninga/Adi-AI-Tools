@@ -1,0 +1,682 @@
+{
+  "name": "Brightwork Studio",
+  "holidays": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "people": [
+    {
+      "id": "mei-tanaka",
+      "name": "Mei Tanaka",
+      "role": "Design",
+      "weekly_hours": 40,
+      "skills": [],
+      "email": "mei@brightwork.example"
+    },
+    {
+      "id": "rosa-vidal",
+      "name": "Rosa Vidal",
+      "role": "Design",
+      "weekly_hours": 40,
+      "skills": [],
+      "email": "rosa@brightwork.example"
+    },
+    {
+      "id": "kai-brennan",
+      "name": "Kai Brennan",
+      "role": "Design",
+      "weekly_hours": 32,
+      "skills": [
+        "Content"
+      ],
+      "email": "kai@brightwork.example"
+    },
+    {
+      "id": "grace-oduya",
+      "name": "Grace Oduya",
+      "role": "Content",
+      "weekly_hours": 40,
+      "skills": [
+        "Design"
+      ],
+      "email": "grace@brightwork.example"
+    },
+    {
+      "id": "tom-ellery",
+      "name": "Tom Ellery",
+      "role": "Development",
+      "weekly_hours": 40,
+      "skills": [],
+      "email": "tom@brightwork.example"
+    },
+    {
+      "id": "sam-okafor",
+      "name": "Sam Okafor",
+      "role": "Development",
+      "weekly_hours": 40,
+      "skills": [],
+      "email": "sam@brightwork.example"
+    },
+    {
+      "id": "lena-fischer",
+      "name": "Lena Fischer",
+      "role": "Development",
+      "weekly_hours": 40,
+      "skills": [
+        "QA"
+      ],
+      "email": "lena@brightwork.example"
+    },
+    {
+      "id": "jonah-reyes",
+      "name": "Jonah Reyes",
+      "role": "Development",
+      "weekly_hours": 40,
+      "skills": [],
+      "email": "jonah@brightwork.example"
+    },
+    {
+      "id": "arjun-mehta",
+      "name": "Arjun Mehta",
+      "role": "Development",
+      "weekly_hours": 24,
+      "skills": [],
+      "email": "arjun@brightwork.example"
+    },
+    {
+      "id": "nadia-rahman",
+      "name": "Nadia Rahman",
+      "role": "QA",
+      "weekly_hours": 40,
+      "skills": [],
+      "email": "nadia@brightwork.example"
+    },
+    {
+      "id": "owen-price",
+      "name": "Owen Price",
+      "role": "QA",
+      "weekly_hours": 40,
+      "skills": [
+        "Development"
+      ],
+      "email": "owen@brightwork.example"
+    },
+    {
+      "id": "priya-shah",
+      "name": "Priya Shah",
+      "role": "Delivery",
+      "weekly_hours": 40,
+      "skills": [],
+      "email": "priya@brightwork.example"
+    },
+    {
+      "id": "theo-lambert",
+      "name": "Theo Lambert",
+      "role": "Delivery",
+      "weekly_hours": 40,
+      "skills": [],
+      "email": "theo@brightwork.example"
+    },
+    {
+      "id": "aditya",
+      "name": "Aditya",
+      "role": "Delivery",
+      "weekly_hours": 40,
+      "skills": [],
+      "email": "aditya@brightwork.example"
+    }
+  ],
+  "projects": [
+    {
+      "id": "kestrel",
+      "name": "Tracking portal",
+      "client": "Kestrel Logistics",
+      "color": "#38bdf8",
+      "priority": "high",
+      "flexible": false,
+      "deadline": "2027-01-22",
+      "tentative": false
+    },
+    {
+      "id": "marigold",
+      "name": "Store replatform",
+      "client": "Marigold Home Goods",
+      "color": "#f472b6",
+      "priority": "high",
+      "flexible": false,
+      "deadline": "2027-01-15",
+      "tentative": false
+    },
+    {
+      "id": "tallis",
+      "name": "Client extranet",
+      "client": "Tallis & Reed LLP",
+      "color": "#a78bfa",
+      "priority": "normal",
+      "flexible": false,
+      "deadline": "2027-01-15",
+      "tentative": false
+    },
+    {
+      "id": "bluefin",
+      "name": "Analytics dashboard",
+      "client": "Bluefin Analytics",
+      "color": "#2dd4bf",
+      "priority": "normal",
+      "flexible": true,
+      "deadline": null,
+      "tentative": false
+    },
+    {
+      "id": "copperline",
+      "name": "Member app",
+      "client": "Copperline Fitness",
+      "color": "#fb923c",
+      "priority": "normal",
+      "flexible": false,
+      "deadline": null,
+      "tentative": true
+    },
+    {
+      "id": "harbor",
+      "name": "Website refresh",
+      "client": "Harbor & Pine Dental Group",
+      "color": "#4ade80",
+      "priority": "low",
+      "flexible": true,
+      "deadline": null,
+      "tentative": false
+    },
+    {
+      "id": "juniper",
+      "name": "CRM rollout",
+      "client": "Juniper Lane Realty",
+      "color": "#facc15",
+      "priority": "normal",
+      "flexible": false,
+      "deadline": null,
+      "tentative": false
+    },
+    {
+      "id": "ostrander",
+      "name": "Investor portal",
+      "client": "Ostrander Capital",
+      "color": "#60a5fa",
+      "priority": "high",
+      "flexible": false,
+      "deadline": "2027-01-29",
+      "tentative": false
+    },
+    {
+      "id": "pallas",
+      "name": "Pitch and discovery",
+      "client": "Pallas Insurance",
+      "color": "#e879f9",
+      "priority": "low",
+      "flexible": true,
+      "deadline": null,
+      "tentative": true
+    },
+    {
+      "id": "internal",
+      "name": "Brightwork website",
+      "client": "",
+      "color": "#94a3b8",
+      "priority": "low",
+      "flexible": true,
+      "deadline": null,
+      "tentative": false
+    }
+  ],
+  "allocations": [
+    {
+      "id": "a1",
+      "person": "tom-ellery",
+      "project": "kestrel",
+      "start": "2026-11-09",
+      "end": "2026-12-18",
+      "hours_per_day": 4,
+      "tentative": false,
+      "note": "Carrier API integration; waiting on the TMS sandbox keys."
+    },
+    {
+      "id": "a2",
+      "person": "tom-ellery",
+      "project": "marigold",
+      "start": "2026-11-09",
+      "end": "2026-12-11",
+      "hours_per_day": 3,
+      "tentative": false,
+      "note": "ERP stock and order sync."
+    },
+    {
+      "id": "a3",
+      "person": "tom-ellery",
+      "project": "ostrander",
+      "start": "2026-11-16",
+      "end": "2026-12-11",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a4",
+      "person": "tom-ellery",
+      "project": "kestrel",
+      "start": "2026-12-21",
+      "end": "2027-01-22",
+      "hours_per_day": 5,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a5",
+      "person": "tom-ellery",
+      "project": "marigold",
+      "start": "2026-12-14",
+      "end": "2027-01-15",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a6",
+      "person": "sam-okafor",
+      "project": "kestrel",
+      "start": "2026-11-09",
+      "end": "2027-01-22",
+      "hours_per_day": 6,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a7",
+      "person": "sam-okafor",
+      "project": "tallis",
+      "start": "2026-11-23",
+      "end": "2026-12-18",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a8",
+      "person": "lena-fischer",
+      "project": "kestrel",
+      "start": "2026-11-09",
+      "end": "2026-12-18",
+      "hours_per_day": 4,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a9",
+      "person": "lena-fischer",
+      "project": "marigold",
+      "start": "2026-11-09",
+      "end": "2026-12-23",
+      "hours_per_day": 4,
+      "tentative": false,
+      "note": "Theme build."
+    },
+    {
+      "id": "a10",
+      "person": "lena-fischer",
+      "project": "internal",
+      "start": "2026-11-30",
+      "end": "2026-12-11",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a11",
+      "person": "jonah-reyes",
+      "project": "tallis",
+      "start": "2026-11-23",
+      "end": "2026-12-18",
+      "hours_per_day": 3,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a12",
+      "person": "jonah-reyes",
+      "project": "bluefin",
+      "start": "2026-11-09",
+      "end": "2026-12-04",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a13",
+      "person": "jonah-reyes",
+      "project": "juniper",
+      "start": "2027-01-04",
+      "end": "2027-01-29",
+      "hours_per_day": 4,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a14",
+      "person": "arjun-mehta",
+      "project": "ostrander",
+      "start": "2026-11-09",
+      "end": "2027-01-29",
+      "hours_per_day": 3,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a15",
+      "person": "mei-tanaka",
+      "project": "marigold",
+      "start": "2026-11-09",
+      "end": "2026-11-20",
+      "hours_per_day": 4,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a16",
+      "person": "mei-tanaka",
+      "project": "kestrel",
+      "start": "2026-11-09",
+      "end": "2026-11-13",
+      "hours_per_day": 1,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a17",
+      "person": "mei-tanaka",
+      "project": "ostrander",
+      "start": "2026-11-09",
+      "end": "2026-12-11",
+      "hours_per_day": 3,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a18",
+      "person": "mei-tanaka",
+      "project": "copperline",
+      "start": "2026-11-23",
+      "end": "2026-12-18",
+      "hours_per_day": 5,
+      "tentative": true,
+      "note": "Member app design sprint, if the SOW is signed."
+    },
+    {
+      "id": "a19",
+      "person": "mei-tanaka",
+      "project": "harbor",
+      "start": "2026-11-16",
+      "end": "2026-12-04",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a20",
+      "person": "rosa-vidal",
+      "project": "marigold",
+      "start": "2026-11-09",
+      "end": "2026-12-04",
+      "hours_per_day": 3,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a21",
+      "person": "rosa-vidal",
+      "project": "tallis",
+      "start": "2026-11-16",
+      "end": "2026-11-27",
+      "hours_per_day": 3,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a22",
+      "person": "kai-brennan",
+      "project": "harbor",
+      "start": "2026-11-09",
+      "end": "2026-12-18",
+      "hours_per_day": 3,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a23",
+      "person": "kai-brennan",
+      "project": "pallas",
+      "start": "2026-11-16",
+      "end": "2026-11-27",
+      "hours_per_day": 2,
+      "tentative": true,
+      "note": ""
+    },
+    {
+      "id": "a24",
+      "person": "grace-oduya",
+      "project": "juniper",
+      "start": "2026-11-09",
+      "end": "2027-01-29",
+      "hours_per_day": 3,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a25",
+      "person": "grace-oduya",
+      "project": "bluefin",
+      "start": "2026-11-09",
+      "end": "2026-12-18",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a26",
+      "person": "grace-oduya",
+      "project": "internal",
+      "start": "2026-11-09",
+      "end": "2026-12-18",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a27",
+      "person": "nadia-rahman",
+      "project": "kestrel",
+      "start": "2026-12-07",
+      "end": "2027-01-22",
+      "hours_per_day": 4,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a28",
+      "person": "nadia-rahman",
+      "project": "marigold",
+      "start": "2026-12-07",
+      "end": "2027-01-15",
+      "hours_per_day": 4,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a29",
+      "person": "nadia-rahman",
+      "project": "tallis",
+      "start": "2026-11-30",
+      "end": "2026-12-18",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": "Penetration test support."
+    },
+    {
+      "id": "a30",
+      "person": "owen-price",
+      "project": "marigold",
+      "start": "2026-11-23",
+      "end": "2026-12-04",
+      "hours_per_day": 4,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a31",
+      "person": "owen-price",
+      "project": "juniper",
+      "start": "2026-12-07",
+      "end": "2027-01-22",
+      "hours_per_day": 3,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a32",
+      "person": "priya-shah",
+      "project": "marigold",
+      "start": "2026-11-09",
+      "end": "2027-01-22",
+      "hours_per_day": 4,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a33",
+      "person": "priya-shah",
+      "project": "kestrel",
+      "start": "2026-11-09",
+      "end": "2027-01-22",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a34",
+      "person": "priya-shah",
+      "project": "juniper",
+      "start": "2026-11-09",
+      "end": "2027-01-22",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a35",
+      "person": "theo-lambert",
+      "project": "tallis",
+      "start": "2026-11-09",
+      "end": "2027-01-15",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a36",
+      "person": "theo-lambert",
+      "project": "bluefin",
+      "start": "2026-11-09",
+      "end": "2027-01-29",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a37",
+      "person": "theo-lambert",
+      "project": "copperline",
+      "start": "2026-11-23",
+      "end": "2027-01-29",
+      "hours_per_day": 2,
+      "tentative": true,
+      "note": ""
+    },
+    {
+      "id": "a38",
+      "person": "theo-lambert",
+      "project": "harbor",
+      "start": "2026-11-09",
+      "end": "2026-12-18",
+      "hours_per_day": 1,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a39",
+      "person": "aditya",
+      "project": "kestrel",
+      "start": "2026-11-09",
+      "end": "2027-01-22",
+      "hours_per_day": 2,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a40",
+      "person": "aditya",
+      "project": "ostrander",
+      "start": "2026-11-09",
+      "end": "2027-01-29",
+      "hours_per_day": 3,
+      "tentative": false,
+      "note": ""
+    },
+    {
+      "id": "a41",
+      "person": "aditya",
+      "project": "pallas",
+      "start": "2026-11-16",
+      "end": "2026-11-27",
+      "hours_per_day": 3,
+      "tentative": true,
+      "note": "Pitch prep."
+    }
+  ],
+  "time_off": [
+    {
+      "id": "o1",
+      "person": "sam-okafor",
+      "start": "2026-12-14",
+      "end": "2026-12-18",
+      "reason": "Leave"
+    },
+    {
+      "id": "o2",
+      "person": "rosa-vidal",
+      "start": "2026-12-21",
+      "end": "2027-01-01",
+      "reason": "Leave"
+    },
+    {
+      "id": "o3",
+      "person": "mei-tanaka",
+      "start": "2027-01-04",
+      "end": "2027-01-08",
+      "reason": "Leave"
+    },
+    {
+      "id": "o4",
+      "person": "priya-shah",
+      "start": "2026-12-28",
+      "end": "2026-12-30",
+      "reason": "Leave"
+    },
+    {
+      "id": "o5",
+      "person": "tom-ellery",
+      "start": "2026-11-27",
+      "end": "2026-11-27",
+      "reason": "Conference"
+    }
+  ]
+}

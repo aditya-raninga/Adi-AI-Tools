@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>Capacity Guardian</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="app" class="shell">
+  <aside class="side">
+    <div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Capacity Guardian</span></div>
+    <div class="side-label">Roles</div>
+    <nav id="roles" class="roles"></nav>
+    <div class="side-label">Alerts</div>
+    <div id="alerts" class="alerts"></div>
+    <div class="side-foot" id="side-foot"></div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div class="title-block"><div class="eyebrow" id="t-sub"></div><h1 id="t-name">Loading…</h1></div>
+      <form id="ask-form" class="ask" autocomplete="off">
+        <span class="ask-icon" aria-hidden="true">?</span>
+        <input id="ask-input" type="text" placeholder="Ask about the team… e.g. who has design capacity the week of Dec 7?  (⌘K)" aria-label="Ask about capacity">
+        <span id="ai-badge" class="badge">AI</span>
+      </form>
+      <div class="top-actions">
+        <button id="btn-undo" class="btn ghost" disabled>Undo</button>
+        <button id="btn-import" class="btn ghost">Import</button>
+        <button id="btn-export" class="btn ghost">Export CSV</button>
+        <button id="btn-add" class="btn primary">+ Booking</button>
+      </div>
+    </header>
+    <div id="answer" class="answer hidden"></div>
+    <section id="kpis" class="kpis"></section>
+    <nav class="tabs" id="tabs">
+      <button data-tab="grid" class="on">Schedule</button>
+      <button data-tab="projects">Projects</button>
+      <button data-tab="rebalance">Rebalance</button>
+      <button data-tab="brief">Brief</button>
+      <span class="tab-tools" id="tab-tools"></span>
+    </nav>
+    <section id="view" class="view"></section>
+  </main>
+  <aside id="drawer" class="drawer hidden" aria-label="Details"></aside>
+</div>
+<div id="modal" class="modal hidden"></div>
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>

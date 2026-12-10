@@ -1,0 +1,13 @@
+{
+  "people": 14,
+  "projects": 10,
+  "overloaded": ["Sam Okafor", "Tom Ellery", "Mei Tanaka", "Priya Shah", "Lena Fischer", "Nadia Rahman"],
+  "tom_peak_week": "2026-11-23",
+  "tom_peak_pct": 140.6,
+  "over_before": 157.0,
+  "over_after": 21.0,
+  "moves": 18,
+  "help_moves": 1,
+  "first_move": {"id": "M1", "kind": "reassign", "person": "mei-tanaka", "to": "kai-brennan", "project": "harbor", "hours": 5.0},
+  "float_injection_flags": 2
+}

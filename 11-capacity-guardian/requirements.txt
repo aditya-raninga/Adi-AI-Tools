@@ -1,0 +1,2 @@
+# Needed only for live Claude (Python 3.10 or newer). The demo, the grid, the rebalance and the evals need nothing.
+anthropic>=1.13,<2

@@ -1,0 +1,64 @@
+{
+  "brief": {
+    "headline": "Six people are over capacity in the next twelve weeks; 17 moves inside the team cut the hours over the limit from 157 to 21, and only Priya's week of Dec 28 still needs outside help.",
+    "summary": "The pressure is in development and design before Christmas: Tom Ellery peaks at 141% in the week of Nov 23 while Jonah Reyes and Arjun Mehta have room, and Mei Tanaka is at 125% while Kai Brennan already works on the Harbor & Pine refresh. Two bookings run straight through approved leave (Sam in the week of Dec 14, Priya in the week of Dec 28), which is where most of the excess comes from. QA is idle now and overloaded from Dec 7, so Owen Price should take part of Nadia's Kestrel testing.",
+    "moves": [
+      {
+        "move_id": "M5",
+        "note": "Arjun already works on the Ostrander investor portal and has exactly 9 spare hours that week.",
+        "message": "Hi Arjun, could you take 9 more hours on the Ostrander investor portal in the week of Nov 23? Tom is over capacity that week."
+      },
+      {
+        "move_id": "M14",
+        "note": "Sam is on leave that week; Jonah has the most spare development time.",
+        "message": "Hi Jonah, Sam is away the week of Dec 14. Could you pick up 15 hours of Kestrel tracking portal work that week? Sam will hand over before he leaves."
+      },
+      {
+        "move_id": "M9",
+        "note": "Owen is new to Kestrel, so pair him with Nadia for the first day.",
+        "message": "Hi Owen, could you take 10 hours of Kestrel testing in the week of Dec 7? Nadia will walk you through the test plan."
+      },
+      {
+        "move_id": "M3",
+        "note": "Kai already designs the Harbor & Pine refresh, so this hand-off is cheap.",
+        "message": "Hi Kai, could you take 7 more hours on the Harbor & Pine website refresh in the week of Nov 23 so Mei can focus on the member app?"
+      },
+      {
+        "move_id": "M11",
+        "note": "The internal website is flexible; pushing it two weeks costs nothing a client sees.",
+        "message": "Hi Lena, let's move 10 hours of Brightwork website work from the week of Dec 7 to the week of Dec 21."
+      },
+      {
+        "move_id": "M18",
+        "note": "No one else in delivery has spare time that week; decide between a freelancer, Aditya covering more, or moving Marigold check-ins.",
+        "message": ""
+      }
+    ],
+    "risks": [
+      "Priya's 18 hours in the week of Dec 28 have no cover inside the team.",
+      "Mei's Member app booking is tentative; if the SOW is signed, design stays tight until Christmas.",
+      "Nadia has 150 spare hours in the next four weeks but is overloaded from Dec 7: QA work could start earlier."
+    ]
+  },
+  "asks": {
+    "Who has development capacity the week of Nov 23?": {
+      "answer": "In the week of Nov 23, Jonah Reyes has 15 spare hours and Arjun Mehta has 9; Tom Ellery is at 141% that week, so he is the one to relieve.",
+      "people": [
+        "Jonah Reyes",
+        "Arjun Mehta",
+        "Tom Ellery"
+      ],
+      "trace": []
+    },
+    "Why is Sam over capacity in December?": {
+      "answer": "Sam is on leave in the week of Dec 14 but still has 40 hours booked on Kestrel and Tallis & Reed that week. The rebalance hands them to Tom Ellery, Jonah Reyes and Arjun Mehta (moves M13 to M16).",
+      "people": [
+        "Sam Okafor",
+        "Tom Ellery",
+        "Jonah Reyes",
+        "Arjun Mehta"
+      ],
+      "trace": []
+    }
+  }
+}
