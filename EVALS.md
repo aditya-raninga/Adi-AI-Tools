@@ -16,5 +16,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 10-team-planner | 13/13 | 9/9 | - | - | 6/6 | 7/7 | 4/4 | 6/6 | **67/67** |
 | 11-capacity-guardian | 13/13 | 9/9 | - | - | 6/6 | 7/7 | 4/4 | 6/6 | **54/54** |
 | 12-profit-guard | 13/13 | 13/13 | - | - | - | 14/14 | 4/4 | 6/6 | **50/50** |
+| 13-auto-time | 13/13 | 10/10 | - | - | - | 14/14 | 4/4 | 6/6 | **47/47** |
 
-**781/781 checks passed across 12 tools.**
+**828/828 checks passed across 13 tools.**

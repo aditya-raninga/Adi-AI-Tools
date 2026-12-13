@@ -1,0 +1,6 @@
+id,name,client,billable,rate,jira_key,repos,domains,keywords
+KES,Kestrel Portal Phase 3,Kestrel Logistics,yes,,KES,kestrel-portal,kestrel-logistics.example,kestrel
+TAL,Tallis & Reed website rebuild,Tallis & Reed LLP,yes,,TAL,tallis-site,tallisreed.example,tallis
+COP,Copperline app v2,Copperline Fitness,yes,,COP,copperline-app,copperline.example,copperline
+MAR,Marigold holiday campaign,Marigold Home Goods,yes,,,,marigoldhome.example,marigold;gift guide
+INT,Internal: admin and team,Brightwork Studio,no,,,,,standup;1:1;team meeting;hiring;all hands

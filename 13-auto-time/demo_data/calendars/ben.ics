@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brightwork demo//EN
+X-WR-CALNAME:ben@brightwork.example
+BEGIN:VEVENT
+UID:ben-1026-0915@demo.example
+DTSTART:20261026T091500
+DTEND:20261026T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1027-0915@demo.example
+DTSTART:20261027T091500
+DTEND:20261027T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1027-1400@demo.example
+DTSTART:20261027T140000
+DTEND:20261027T144500
+SUMMARY:1:1 Ben
+ORGANIZER:mailto:ben@brightwork.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1027-1500@demo.example
+DTSTART:20261027T150000
+DTEND:20261027T163000
+SUMMARY:Pairing session: delay flags
+ORGANIZER:mailto:ben@brightwork.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1028-0915@demo.example
+DTSTART:20261028T091500
+DTEND:20261028T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1029-0915@demo.example
+DTSTART:20261029T091500
+DTEND:20261029T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1030-0915@demo.example
+DTSTART:20261030T091500
+DTEND:20261030T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1030-1300@demo.example
+DTSTART:20261030T130000
+DTEND:20261030T143000
+SUMMARY:Kestrel sprint review
+ORGANIZER:mailto:ben@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1102-0915@demo.example
+DTSTART:20261102T091500
+DTEND:20261102T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1103-0915@demo.example
+DTSTART:20261103T091500
+DTEND:20261103T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1103-1400@demo.example
+DTSTART:20261103T140000
+DTEND:20261103T144500
+SUMMARY:1:1 Ben
+ORGANIZER:mailto:ben@brightwork.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1103-1500@demo.example
+DTSTART:20261103T150000
+DTEND:20261103T163000
+SUMMARY:Pairing session: delay flags
+ORGANIZER:mailto:ben@brightwork.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1104-0915@demo.example
+DTSTART:20261104T091500
+DTEND:20261104T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1105-0915@demo.example
+DTSTART:20261105T091500
+DTEND:20261105T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1106-0915@demo.example
+DTSTART:20261106T091500
+DTEND:20261106T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1106-1300@demo.example
+DTSTART:20261106T130000
+DTEND:20261106T143000
+SUMMARY:Kestrel sprint review
+ORGANIZER:mailto:ben@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1109-0915@demo.example
+DTSTART:20261109T091500
+DTEND:20261109T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1110-0915@demo.example
+DTSTART:20261110T091500
+DTEND:20261110T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1110-1400@demo.example
+DTSTART:20261110T140000
+DTEND:20261110T144500
+SUMMARY:1:1 Ben
+ORGANIZER:mailto:ben@brightwork.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ben-1110-1500@demo.example
+DTSTART:20261110T150000
+DTEND:20261110T163000
+SUMMARY:Pairing session: delay flags
+ORGANIZER:mailto:ben@brightwork.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+END:VCALENDAR

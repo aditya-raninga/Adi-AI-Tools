@@ -1,0 +1,3 @@
+id,name,client,billable,rate,jira_key,repos,domains,keywords
+WEB,Website rebuild,Example Client,yes,,WEB,client-site,exampleclient.example,example client
+INT,Internal,Your Agency,no,,,,,standup;1:1;all hands

@@ -1,0 +1,170 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brightwork demo//EN
+X-WR-CALNAME:leo@brightwork.example
+BEGIN:VEVENT
+UID:leo-1026-0915@demo.example
+DTSTART:20261026T091500
+DTEND:20261026T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1026-1000@demo.example
+DTSTART:20261026T100000
+DTEND:20261026T110000
+SUMMARY:Kestrel sprint planning
+ORGANIZER:mailto:leo@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1027-0915@demo.example
+DTSTART:20261027T091500
+DTEND:20261027T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1028-0915@demo.example
+DTSTART:20261028T091500
+DTEND:20261028T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1028-1400@demo.example
+DTSTART:20261028T140000
+DTEND:20261028T150000
+SUMMARY:Architecture review: booking flow
+ORGANIZER:mailto:leo@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1029-0915@demo.example
+DTSTART:20261029T091500
+DTEND:20261029T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1029-1000@demo.example
+DTSTART:20261029T100000
+DTEND:20261029T110000
+SUMMARY:Kestrel weekly with Dana
+ORGANIZER:mailto:leo@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1030-0915@demo.example
+DTSTART:20261030T091500
+DTEND:20261030T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1030-1300@demo.example
+DTSTART:20261030T130000
+DTEND:20261030T143000
+SUMMARY:Kestrel sprint review
+ORGANIZER:mailto:leo@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1102-0915@demo.example
+DTSTART:20261102T091500
+DTEND:20261102T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1102-1000@demo.example
+DTSTART:20261102T100000
+DTEND:20261102T110000
+SUMMARY:Kestrel sprint planning
+ORGANIZER:mailto:leo@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1103-0915@demo.example
+DTSTART:20261103T091500
+DTEND:20261103T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1104-0915@demo.example
+DTSTART:20261104T091500
+DTEND:20261104T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1104-1400@demo.example
+DTSTART:20261104T140000
+DTEND:20261104T150000
+SUMMARY:Architecture review: booking flow
+ORGANIZER:mailto:leo@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1105-0915@demo.example
+DTSTART:20261105T091500
+DTEND:20261105T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1105-1000@demo.example
+DTSTART:20261105T100000
+DTEND:20261105T110000
+SUMMARY:Kestrel weekly with Dana
+ORGANIZER:mailto:leo@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1106-0915@demo.example
+DTSTART:20261106T091500
+DTEND:20261106T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1106-1300@demo.example
+DTSTART:20261106T130000
+DTEND:20261106T143000
+SUMMARY:Kestrel sprint review
+ORGANIZER:mailto:leo@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1109-0915@demo.example
+DTSTART:20261109T091500
+DTEND:20261109T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1109-1000@demo.example
+DTSTART:20261109T100000
+DTEND:20261109T110000
+SUMMARY:Kestrel sprint planning
+ORGANIZER:mailto:leo@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:leo-1110-0915@demo.example
+DTSTART:20261110T091500
+DTEND:20261110T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:leo@brightwork.example
+END:VEVENT
+END:VCALENDAR

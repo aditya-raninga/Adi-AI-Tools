@@ -1,0 +1,5 @@
+name,email,github,jira_name,role,bill_rate,day_hours
+Leo Brandt,leo@brightwork.example,leobrandt,Leo Brandt,Lead Developer,175,8
+Ben Carter,ben@brightwork.example,bencarter,Ben Carter,Developer,140,8
+Ana Ruiz,ana@brightwork.example,anaruiz,Ana Ruiz,Designer,140,8
+Tom Okafor,tom@brightwork.example,tomokafor,Tom Okafor,Project Manager,150,8

@@ -1,0 +1,269 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brightwork demo//EN
+X-WR-CALNAME:ana@brightwork.example
+BEGIN:VEVENT
+UID:ana-1026-0915@demo.example
+DTSTART:20261026T091500
+DTEND:20261026T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1026-1000@demo.example
+DTSTART:20261026T100000
+DTEND:20261026T123000
+SUMMARY:Focus: Tallis practice-area designs
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1026-1330@demo.example
+DTSTART:20261026T133000
+DTEND:20261026T160000
+SUMMARY:Focus: Marigold email banners
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1027-0915@demo.example
+DTSTART:20261027T091500
+DTEND:20261027T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1027-1000@demo.example
+DTSTART:20261027T100000
+DTEND:20261027T123000
+SUMMARY:Focus: Marigold gift guide concepts
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1027-1330@demo.example
+DTSTART:20261027T133000
+DTEND:20261027T160000
+SUMMARY:Focus: Tallis practice-area designs
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1028-0915@demo.example
+DTSTART:20261028T091500
+DTEND:20261028T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1028-1000@demo.example
+DTSTART:20261028T100000
+DTEND:20261028T123000
+SUMMARY:Focus: Tallis attorney profiles
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1028-1130@demo.example
+DTSTART:20261028T113000
+DTEND:20261028T123000
+SUMMARY:Tallis & Reed design review
+ORGANIZER:mailto:ana@brightwork.example
+ATTENDEE;CN=Hannah:mailto:hannah@tallisreed.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1028-1330@demo.example
+DTSTART:20261028T133000
+DTEND:20261028T160000
+SUMMARY:Focus: Marigold social assets
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1029-0915@demo.example
+DTSTART:20261029T091500
+DTEND:20261029T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1029-1000@demo.example
+DTSTART:20261029T100000
+DTEND:20261029T123000
+SUMMARY:Focus: Marigold email banners
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1029-1330@demo.example
+DTSTART:20261029T133000
+DTEND:20261029T160000
+SUMMARY:Focus: Tallis attorney profiles
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1030-0915@demo.example
+DTSTART:20261030T091500
+DTEND:20261030T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1030-1000@demo.example
+DTSTART:20261030T100000
+DTEND:20261030T123000
+SUMMARY:Focus: Kestrel driver portal screens
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1030-1330@demo.example
+DTSTART:20261030T133000
+DTEND:20261030T160000
+SUMMARY:Focus: Marigold gift guide concepts
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1102-0915@demo.example
+DTSTART:20261102T091500
+DTEND:20261102T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1102-1000@demo.example
+DTSTART:20261102T100000
+DTEND:20261102T123000
+SUMMARY:Focus: Tallis practice-area designs
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1102-1330@demo.example
+DTSTART:20261102T133000
+DTEND:20261102T160000
+SUMMARY:Focus: Marigold email banners
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1103-0915@demo.example
+DTSTART:20261103T091500
+DTEND:20261103T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1103-1000@demo.example
+DTSTART:20261103T100000
+DTEND:20261103T123000
+SUMMARY:Focus: Marigold gift guide concepts
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1103-1330@demo.example
+DTSTART:20261103T133000
+DTEND:20261103T160000
+SUMMARY:Focus: Tallis practice-area designs
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1104-0915@demo.example
+DTSTART:20261104T091500
+DTEND:20261104T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1104-1000@demo.example
+DTSTART:20261104T100000
+DTEND:20261104T123000
+SUMMARY:Focus: Tallis attorney profiles
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1104-1130@demo.example
+DTSTART:20261104T113000
+DTEND:20261104T123000
+SUMMARY:Tallis & Reed design review
+ORGANIZER:mailto:ana@brightwork.example
+ATTENDEE;CN=Hannah:mailto:hannah@tallisreed.example
+ATTENDEE;CN=Tom:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1104-1330@demo.example
+DTSTART:20261104T133000
+DTEND:20261104T160000
+SUMMARY:Focus: Marigold social assets
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1105-0915@demo.example
+DTSTART:20261105T091500
+DTEND:20261105T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1105-1100@demo.example
+DTSTART:20261105T110000
+DTEND:20261105T120000
+SUMMARY:Quick review
+ORGANIZER:mailto:ana@brightwork.example
+ATTENDEE;CN=Nina:mailto:nina@marigoldhome.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1106-0915@demo.example
+DTSTART:20261106T091500
+DTEND:20261106T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1106-1000@demo.example
+DTSTART:20261106T100000
+DTEND:20261106T123000
+SUMMARY:Focus: Kestrel driver portal screens
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1106-1330@demo.example
+DTSTART:20261106T133000
+DTEND:20261106T160000
+SUMMARY:Focus: Marigold gift guide concepts
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1109-0915@demo.example
+DTSTART:20261109T091500
+DTEND:20261109T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1109-1000@demo.example
+DTSTART:20261109T100000
+DTEND:20261109T123000
+SUMMARY:Focus: Tallis practice-area designs
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1109-1330@demo.example
+DTSTART:20261109T133000
+DTEND:20261109T160000
+SUMMARY:Focus: Marigold email banners
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1110-0915@demo.example
+DTSTART:20261110T091500
+DTEND:20261110T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1110-1000@demo.example
+DTSTART:20261110T100000
+DTEND:20261110T123000
+SUMMARY:Focus: Marigold gift guide concepts
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:ana-1110-1330@demo.example
+DTSTART:20261110T133000
+DTEND:20261110T160000
+SUMMARY:Focus: Tallis practice-area designs
+ORGANIZER:mailto:ana@brightwork.example
+END:VEVENT
+END:VCALENDAR

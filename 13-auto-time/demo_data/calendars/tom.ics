@@ -1,0 +1,457 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Brightwork demo//EN
+X-WR-CALNAME:tom@brightwork.example
+BEGIN:VEVENT
+UID:tom-1026-0915@demo.example
+DTSTART:20261026T091500
+DTEND:20261026T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1026-1000@demo.example
+DTSTART:20261026T100000
+DTEND:20261026T110000
+SUMMARY:Kestrel sprint planning
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1026-1130@demo.example
+DTSTART:20261026T113000
+DTEND:20261026T123000
+SUMMARY:Focus: Tallis & Reed content plan
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1026-1400@demo.example
+DTSTART:20261026T140000
+DTEND:20261026T153000
+SUMMARY:Focus: Kestrel scope review
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1026-1600@demo.example
+DTSTART:20261026T160000
+DTEND:20261026T173000
+SUMMARY:Focus: Kestrel change-order pack
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1027-0915@demo.example
+DTSTART:20261027T091500
+DTEND:20261027T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1027-1000@demo.example
+DTSTART:20261027T100000
+DTEND:20261027T110000
+SUMMARY:Tallis & Reed weekly
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Hannah:mailto:hannah@tallisreed.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1027-1400@demo.example
+DTSTART:20261027T140000
+DTEND:20261027T144500
+SUMMARY:1:1 Ben
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1027-1600@demo.example
+DTSTART:20261027T160000
+DTEND:20261027T173000
+SUMMARY:Focus: Copperline re-plan
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1028-0915@demo.example
+DTSTART:20261028T091500
+DTEND:20261028T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1028-1000@demo.example
+DTSTART:20261028T100000
+DTEND:20261028T110000
+SUMMARY:Copperline status call
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Jordan:mailto:jordan@copperline.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1028-1130@demo.example
+DTSTART:20261028T113000
+DTEND:20261028T123000
+SUMMARY:Tallis & Reed design review
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Hannah:mailto:hannah@tallisreed.example
+ATTENDEE;CN=Ana:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1028-1500@demo.example
+DTSTART:20261028T150000
+DTEND:20261028T153000
+SUMMARY:Sync
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1028-1600@demo.example
+DTSTART:20261028T160000
+DTEND:20261028T173000
+SUMMARY:Focus: Tallis & Reed status report
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1029-0915@demo.example
+DTSTART:20261029T091500
+DTEND:20261029T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1029-1000@demo.example
+DTSTART:20261029T100000
+DTEND:20261029T110000
+SUMMARY:Kestrel weekly with Dana
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1029-1130@demo.example
+DTSTART:20261029T113000
+DTEND:20261029T123000
+SUMMARY:Focus: Tallis & Reed content plan
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1029-1400@demo.example
+DTSTART:20261029T140000
+DTEND:20261029T144500
+SUMMARY:1:1 Ben
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1029-1400@demo.example
+DTSTART:20261029T140000
+DTEND:20261029T153000
+SUMMARY:Focus: Copperline sprint prep
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1029-1600@demo.example
+DTSTART:20261029T160000
+DTEND:20261029T173000
+SUMMARY:Focus: Kestrel budget review
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1030-0915@demo.example
+DTSTART:20261030T091500
+DTEND:20261030T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1030-1000@demo.example
+DTSTART:20261030T100000
+DTEND:20261030T110000
+SUMMARY:Marigold campaign check-in
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Nina:mailto:nina@marigoldhome.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1030-1300@demo.example
+DTSTART:20261030T130000
+DTEND:20261030T143000
+SUMMARY:Kestrel sprint review
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1030-1500@demo.example
+DTSTART:20261030T150000
+DTEND:20261030T160000
+SUMMARY:Hiring: developer interviews
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1030-1600@demo.example
+DTSTART:20261030T160000
+DTEND:20261030T173000
+SUMMARY:Focus: Marigold campaign plan
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1102-0915@demo.example
+DTSTART:20261102T091500
+DTEND:20261102T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1102-1000@demo.example
+DTSTART:20261102T100000
+DTEND:20261102T110000
+SUMMARY:Kestrel sprint planning
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1102-1130@demo.example
+DTSTART:20261102T113000
+DTEND:20261102T123000
+SUMMARY:Focus: Tallis & Reed content plan
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1102-1400@demo.example
+DTSTART:20261102T140000
+DTEND:20261102T153000
+SUMMARY:Focus: Kestrel scope review
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1102-1600@demo.example
+DTSTART:20261102T160000
+DTEND:20261102T173000
+SUMMARY:Focus: Kestrel change-order pack
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1103-0915@demo.example
+DTSTART:20261103T091500
+DTEND:20261103T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1103-1000@demo.example
+DTSTART:20261103T100000
+DTEND:20261103T110000
+SUMMARY:Tallis & Reed weekly
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Hannah:mailto:hannah@tallisreed.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1103-1400@demo.example
+DTSTART:20261103T140000
+DTEND:20261103T144500
+SUMMARY:1:1 Ben
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1103-1600@demo.example
+DTSTART:20261103T160000
+DTEND:20261103T173000
+SUMMARY:Focus: Copperline re-plan
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1104-0915@demo.example
+DTSTART:20261104T091500
+DTEND:20261104T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1104-1000@demo.example
+DTSTART:20261104T100000
+DTEND:20261104T110000
+SUMMARY:Copperline status call
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Jordan:mailto:jordan@copperline.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1104-1130@demo.example
+DTSTART:20261104T113000
+DTEND:20261104T123000
+SUMMARY:Tallis & Reed design review
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Hannah:mailto:hannah@tallisreed.example
+ATTENDEE;CN=Ana:mailto:ana@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1104-1500@demo.example
+DTSTART:20261104T150000
+DTEND:20261104T153000
+SUMMARY:Sync
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1104-1600@demo.example
+DTSTART:20261104T160000
+DTEND:20261104T173000
+SUMMARY:Focus: Tallis & Reed status report
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1105-0915@demo.example
+DTSTART:20261105T091500
+DTEND:20261105T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1105-1000@demo.example
+DTSTART:20261105T100000
+DTEND:20261105T110000
+SUMMARY:Kestrel weekly with Dana
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1105-1130@demo.example
+DTSTART:20261105T113000
+DTEND:20261105T123000
+SUMMARY:Focus: Tallis & Reed content plan
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1105-1400@demo.example
+DTSTART:20261105T140000
+DTEND:20261105T144500
+SUMMARY:1:1 Ben
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1105-1400@demo.example
+DTSTART:20261105T140000
+DTEND:20261105T153000
+SUMMARY:Focus: Copperline sprint prep
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1105-1600@demo.example
+DTSTART:20261105T160000
+DTEND:20261105T173000
+SUMMARY:Focus: Kestrel budget review
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1106-0915@demo.example
+DTSTART:20261106T091500
+DTEND:20261106T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1106-1000@demo.example
+DTSTART:20261106T100000
+DTEND:20261106T110000
+SUMMARY:Marigold campaign check-in
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Nina:mailto:nina@marigoldhome.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1106-1300@demo.example
+DTSTART:20261106T130000
+DTEND:20261106T143000
+SUMMARY:Kestrel sprint review
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1106-1500@demo.example
+DTSTART:20261106T150000
+DTEND:20261106T160000
+SUMMARY:Hiring: developer interviews
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1106-1600@demo.example
+DTSTART:20261106T160000
+DTEND:20261106T173000
+SUMMARY:Focus: Marigold campaign plan
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1109-0915@demo.example
+DTSTART:20261109T091500
+DTEND:20261109T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1109-1000@demo.example
+DTSTART:20261109T100000
+DTEND:20261109T110000
+SUMMARY:Kestrel sprint planning
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Dana:mailto:dana@kestrel-logistics.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1109-1130@demo.example
+DTSTART:20261109T113000
+DTEND:20261109T123000
+SUMMARY:Focus: Tallis & Reed content plan
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1109-1400@demo.example
+DTSTART:20261109T140000
+DTEND:20261109T153000
+SUMMARY:Focus: Kestrel scope review
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1109-1600@demo.example
+DTSTART:20261109T160000
+DTEND:20261109T173000
+SUMMARY:Focus: Kestrel change-order pack
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1110-0915@demo.example
+DTSTART:20261110T091500
+DTEND:20261110T093000
+SUMMARY:Team standup
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1110-1000@demo.example
+DTSTART:20261110T100000
+DTEND:20261110T110000
+SUMMARY:Tallis & Reed weekly
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Hannah:mailto:hannah@tallisreed.example
+ATTENDEE;CN=Leo:mailto:leo@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1110-1400@demo.example
+DTSTART:20261110T140000
+DTEND:20261110T144500
+SUMMARY:1:1 Ben
+ORGANIZER:mailto:tom@brightwork.example
+ATTENDEE;CN=Ben:mailto:ben@brightwork.example
+END:VEVENT
+BEGIN:VEVENT
+UID:tom-1110-1600@demo.example
+DTSTART:20261110T160000
+DTEND:20261110T173000
+SUMMARY:Focus: Copperline re-plan
+ORGANIZER:mailto:tom@brightwork.example
+END:VEVENT
+END:VCALENDAR

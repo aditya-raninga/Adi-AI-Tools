@@ -1,0 +1,1006 @@
+{
+ "issues": [
+  {
+   "key": "COP-210",
+   "fields": {
+    "summary": "Class booking edge cases",
+    "project": {
+     "key": "COP"
+    },
+    "comment": {
+     "comments": [
+      {
+       "author": {
+        "displayName": "Tom Okafor",
+        "emailAddress": "tom@brightwork.example"
+       },
+       "created": "2026-10-28T11:10:00.000+0000",
+       "body": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Client confirmed priority after today's call."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "author": {
+        "displayName": "Tom Okafor",
+        "emailAddress": "tom@brightwork.example"
+       },
+       "created": "2026-11-04T11:10:00.000+0000",
+       "body": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Client confirmed priority after today's call."
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-10-27T15:00:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-10T15:00:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "COP-214",
+   "fields": {
+    "summary": "Offline workout sync",
+    "project": {
+     "key": "COP"
+    },
+    "comment": {
+     "comments": []
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-10-29T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-03T15:00:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-05T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "KES-142",
+   "fields": {
+    "summary": "Delay flags API",
+    "project": {
+     "key": "KES"
+    },
+    "comment": {
+     "comments": [
+      {
+       "author": {
+        "displayName": "Tom Okafor",
+        "emailAddress": "tom@brightwork.example"
+       },
+       "created": "2026-10-26T11:10:00.000+0000",
+       "body": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Client confirmed priority after today's call."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "author": {
+        "displayName": "Tom Okafor",
+        "emailAddress": "tom@brightwork.example"
+       },
+       "created": "2026-11-02T11:10:00.000+0000",
+       "body": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Client confirmed priority after today's call."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "author": {
+        "displayName": "Tom Okafor",
+        "emailAddress": "tom@brightwork.example"
+       },
+       "created": "2026-11-09T11:10:00.000+0000",
+       "body": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Client confirmed priority after today's call."
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-10-28T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-10-28T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-10-29T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-10-30T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-02T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-04T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-06T15:00:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-09T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "KES-147",
+   "fields": {
+    "summary": "Depot drill-down view",
+    "project": {
+     "key": "KES"
+    },
+    "comment": {
+     "comments": []
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-10-27T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-10-28T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-02T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-04T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-04T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "KES-151",
+   "fields": {
+    "summary": "Route map clustering",
+    "project": {
+     "key": "KES"
+    },
+    "comment": {
+     "comments": []
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-03T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-06T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-10T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "KES-155",
+   "fields": {
+    "summary": "Weekly export fixes",
+    "project": {
+     "key": "KES"
+    },
+    "comment": {
+     "comments": [
+      {
+       "author": {
+        "displayName": "Tom Okafor",
+        "emailAddress": "tom@brightwork.example"
+       },
+       "created": "2026-10-29T11:10:00.000+0000",
+       "body": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Client confirmed priority after today's call."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "author": {
+        "displayName": "Tom Okafor",
+        "emailAddress": "tom@brightwork.example"
+       },
+       "created": "2026-11-05T11:10:00.000+0000",
+       "body": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Client confirmed priority after today's call."
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-10-26T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-10-26T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-10-30T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-10-30T15:00:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-05T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-06T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Leo Brandt",
+       "emailAddress": "leo@brightwork.example"
+      },
+      "created": "2026-11-09T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "TAL-88",
+   "fields": {
+    "summary": "Practice-area page template",
+    "project": {
+     "key": "TAL"
+    },
+    "comment": {
+     "comments": []
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-10-26T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-10-26T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-10-27T16:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-10-28T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-10-29T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-03T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-03T16:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-09T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-10T16:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "TAL-91",
+   "fields": {
+    "summary": "Attorney profile import",
+    "project": {
+     "key": "TAL"
+    },
+    "comment": {
+     "comments": [
+      {
+       "author": {
+        "displayName": "Tom Okafor",
+        "emailAddress": "tom@brightwork.example"
+       },
+       "created": "2026-10-27T11:10:00.000+0000",
+       "body": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Client confirmed priority after today's call."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "author": {
+        "displayName": "Tom Okafor",
+        "emailAddress": "tom@brightwork.example"
+       },
+       "created": "2026-11-03T11:10:00.000+0000",
+       "body": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Client confirmed priority after today's call."
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "author": {
+        "displayName": "Tom Okafor",
+        "emailAddress": "tom@brightwork.example"
+       },
+       "created": "2026-11-10T11:10:00.000+0000",
+       "body": {
+        "type": "doc",
+        "content": [
+         {
+          "type": "paragraph",
+          "content": [
+           {
+            "type": "text",
+            "text": "Client confirmed priority after today's call."
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-10-27T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-10-29T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-04T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-05T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-09T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "TAL-94",
+   "fields": {
+    "summary": "Contact form validation",
+    "project": {
+     "key": "TAL"
+    },
+    "comment": {
+     "comments": []
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-02T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-02T13:45:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-05T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     },
+     {
+      "author": {
+       "displayName": "Ben Carter",
+       "emailAddress": "ben@brightwork.example"
+      },
+      "created": "2026-11-10T09:55:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "To Do",
+        "toString": "In Progress"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
