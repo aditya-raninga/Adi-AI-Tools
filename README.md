@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**13 tools available. 18 more coming.**
+**14 tools available. 17 more coming.**
 
-## Start with Auto Time : Tool 13
+## Start with Account Health : Tool 14
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/13-auto-time
+cd Adi-AI-Tools/14-account-health
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Auto Time's complete guide →](13-auto-time/HOW_TO_USE.md)
+[Open Account Health's complete guide →](14-account-health/HOW_TO_USE.md)
 
 ## The tools
 
@@ -35,6 +35,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 11 | [Capacity Guardian](11-capacity-guardian/HOW_TO_USE.md) | Resource planning with a real optimiser: who is overloaded, when, and the cheapest rebalance. |
 | 12 | [Profit Guard](12-profit-guard/HOW_TO_USE.md) | Professional services control: budget burn, margin leaks, unbilled scope and forecast margin per project. |
 | 13 | [Auto Time](13-auto-time/HOW_TO_USE.md) | Draft timesheets from calendar, commits and tickets for human review, correction and invoice drafts. |
+| 14 | [Account Health](14-account-health/HOW_TO_USE.md) | Customer success: health scores, churn warnings, single-threaded accounts and save plays. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -78,6 +79,8 @@ Capacity Guardian has been checked in Chrome: capacity grid and role filters, ce
 Profit Guard has been checked in Chrome: portfolio filters, project details, what-if scenarios, change-order states, draft and CSV exports, utilisation, invoicing, Ask, imports, delayed navigation and restart persistence. Demo mode ignores configured API keys and disables timesheet connections. Forecast percentiles are model scenarios, not calibrated profit probabilities; leak categories can overlap, and invoicing is an earned-value estimate requiring review. CSV imports replace a category. Live Claude, real Harvest/Clockify accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
 
 Auto Time has been checked in Chrome: person/week navigation, entry evidence and edits, confirmation and rejection, gaps, team approval, invoice previews and exports, imports and restart persistence. Demo mode ignores configured API keys and disables live connections. Hours from commits and tickets are heuristic estimates, not measured time; overlapping activity can double-count hours. Review before billing. This is a single-user local workspace. CSV imports replace a category; Timesheet CSV exports all people and the full window, including drafts. Live Claude, real Google Calendar/GitHub/Jira accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
+
+Account Health has been checked in Chrome: portfolio filters, account evidence, relationship maps, timelines, Ask citations, save-play checklists, imports, delayed navigation and restart persistence. Demo mode ignores configured Claude keys and disables Slack connection changes. Health and sentiment are rule-based indicators, not calibrated churn probabilities. Revenue at risk is the annual revenue of flagged accounts, not predicted lost revenue. Imports replace supplied categories; JSON and CSV are separate snapshot modes. This is a single-user local workspace. Live Claude, real Slack accounts, third-party export compatibility, external MCP clients and Windows setup remain unverified.
 
 ## Tools are the easy part
 

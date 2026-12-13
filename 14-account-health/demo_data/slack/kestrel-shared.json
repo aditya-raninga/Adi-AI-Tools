@@ -1,0 +1,55 @@
+{
+ "channel": "kestrel-shared",
+ "your_team_id": "TBW001",
+ "users": {
+  "U01RAJ": {
+   "name": "Raj Patel",
+   "team": "TKES01"
+  },
+  "U02LENA": {
+   "name": "Lena Ortiz",
+   "team": "TKES01"
+  },
+  "U03MAYA": {
+   "name": "Maya Chen",
+   "team": "TBW001"
+  }
+ },
+ "messages": [
+  {
+   "type": "message",
+   "user": "U03MAYA",
+   "ts": "1792764300.000000",
+   "text": "Morning <@U01RAJ>, the depot import fix is in testing. We will confirm on Monday.",
+   "team": "TBW001"
+  },
+  {
+   "type": "message",
+   "user": "U01RAJ",
+   "ts": "1793032200.000000",
+   "text": "Monday came and went. Can we get a straight answer on the depot data?",
+   "team": "TKES01"
+  },
+  {
+   "type": "message",
+   "user": "U02LENA",
+   "ts": "1793351400.000000",
+   "text": "FYI the export from the route dashboard is missing the Leeds and Hull depots again.",
+   "team": "TKES01"
+  },
+  {
+   "type": "message",
+   "user": "U03MAYA",
+   "ts": "1793617200.000000",
+   "text": "Thanks Lena, we've reproduced it and Dev has the details.",
+   "team": "TBW001"
+  },
+  {
+   "type": "message",
+   "user": "U01RAJ",
+   "ts": "1794213600.000000",
+   "text": "Frankly this is unacceptable. The route dashboard is late again and my team is frustrated. If this slips past the 20th we will have to review our options.",
+   "team": "TKES01"
+  }
+ ]
+}

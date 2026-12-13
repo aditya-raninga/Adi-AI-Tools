@@ -1,0 +1,164 @@
+{
+ "note": "An example of Claude's answers on the demo data. It passes the same checks as live answers.",
+ "accounts": {
+  "kestrel": {
+   "summary": "Kestrel Logistics is at risk at 48/100, 23 points below its own baseline of 70, and it renews in 66 days. Raj Patel's frustration over the route dashboard has turned into escalation language, while the CFO has gone quiet and two invoices are unpaid.",
+   "risks": [
+    {
+     "text": "Raj is threatening to review options if the route dashboard slips again.",
+     "event_id": "S-kestrel-shared-1794213600000000",
+     "quote": "If this slips past the 20th we will have to review our options."
+    },
+    {
+     "text": "Planners are back on spreadsheets because depots are missing from the dashboard.",
+     "event_id": "E-0726",
+     "quote": "three depots are still missing from the route dashboard and our planners are back on spreadsheets"
+    },
+    {
+     "text": "The Android driver app issue is still open and drivers are chasing Raj.",
+     "event_id": "E-0659",
+     "quote": "Still waiting on a fix, and the drivers are chasing me daily."
+    }
+   ],
+   "play_id": "recovery-plan",
+   "play_reason": "The escalation is about delivery, so a dated recovery plan that Raj can show his team comes before anything else.",
+   "draft": {
+    "contact_id": "C-KES-1",
+    "subject": "Route dashboard: our plan to fix the missing depots",
+    "body": "Hi Raj,\n\nYou are right to be frustrated, and I am sorry the route dashboard is still missing depots. We have reproduced the Leeds and Hull gap and I will send you a recovery plan with owners and dates today, including the Android login fix for your drivers.\n\nCould we walk through it together for 20 minutes this week? I would also like to invite Marcus, so he hears the plan first-hand.\n\nBest,\nAditya"
+   }
+  },
+  "bluefin": {
+   "summary": "Bluefin Analytics is on watch at 69/100 against its own baseline of 83. The work is going well, but almost all contact runs through Sam Okoro, who has just said he is leaving, and the CEO has not been in touch recently.",
+   "risks": [
+    {
+     "text": "Our champion is leaving and the relationship rests on him.",
+     "event_id": "E-0721",
+     "quote": "my last day at Bluefin is November 28"
+    },
+    {
+     "text": "His stand-in has not been close to the roadmap.",
+     "event_id": "E-0721",
+     "quote": "Nina will look after the dashboard work for now, but she hasn't been close to the roadmap."
+    }
+   ],
+   "play_id": "champion-handover",
+   "play_reason": "Sam leaves on November 28, so a handover with Nina and a reconnect with the CEO need to happen while he is still there to introduce us.",
+   "draft": {
+    "contact_id": "C-BLU-1",
+    "subject": "Congratulations, and a smooth handover",
+    "body": "Hi Sam,\n\nCongratulations on the new role, and thank you for everything you have done to make this work a success. Before you go, could we set up a short three-way handover call with Nina, and would you be happy to introduce me to Owen so he has the full picture of the dashboards and the roadmap?\n\nBest,\nAditya"
+   }
+  },
+  "harbor-pine": {
+   "summary": "Harbor & Pine Dental Group is at risk at 36/100 and has gone quiet with the renewal 40 days away. The last word was that budgets are under review, and an invoice is overdue.",
+   "risks": [
+    {
+     "text": "The renewal is on hold while they review budgets.",
+     "event_id": "E-0605",
+     "quote": "We're reviewing budgets for next year, so we'll come back to you on the renewal."
+    }
+   ],
+   "play_id": "exec-reconnect",
+   "play_reason": "With the practice manager quiet and a budget review under way, the decision now sits with the managing partner.",
+   "draft": {
+    "contact_id": "C-HAR-2",
+    "subject": "A quick look back before your renewal",
+    "body": "Hi Alan,\n\nAs you plan next year's budget, I would love to share a one-page summary of what the booking widget and reminder emails have delivered for the practice. Could we find 30 minutes in the next two weeks?\n\nBest,\nAditya"
+   }
+  },
+  "tallis-reed": {
+   "summary": "Tallis & Reed LLP is healthy at 98/100 and the launch landed well. The renewal is 51 days away, so this is the moment to show results while the partners are pleased.",
+   "risks": [],
+   "play_id": "renewal-prep",
+   "play_reason": "The client is happy and the renewal is close, so start it early with proof of value.",
+   "draft": {
+    "contact_id": "C-TAL-1",
+    "subject": "Building on the launch",
+    "body": "Hi Hannah,\n\nThank you for the kind words about the new site. I would like to put together a short summary of results since launch and some ideas for next year before we talk about the renewal. Would a call next week work?\n\nBest,\nAditya"
+   }
+  },
+  "copperline": {
+   "summary": "Copperline Fitness is on watch at 68/100. The relationship is steady but strained by a scope dispute over the class booking flow, and a booking bug is still open.",
+   "risks": [
+    {
+     "text": "The client believes the booking flow change was in scope.",
+     "event_id": "E-0531",
+     "quote": "The class booking flow was in the original scope and we shouldn't be charged extra for it."
+    },
+    {
+     "text": "They want the booking fix live before their January promotion.",
+     "event_id": "E-0685",
+     "quote": "can we get the booking fix live before the January promo?"
+    }
+   ],
+   "play_id": "recovery-plan",
+   "play_reason": "Settling the scope question and dating the booking fix will stop the slow slide in tone.",
+   "draft": {
+    "contact_id": "C-COP-1",
+    "subject": "Booking flow: scope and fix date",
+    "body": "Hi Kim,\n\nThank you for raising the booking flow question. I have gone back to the original scope and would like to walk you through what it says, and agree a date for the mobile booking fix ahead of your January promotion.\n\nBest,\nAditya"
+   }
+  },
+  "ostrander": {
+   "summary": "Ostrander Capital is recovering: 100/100, 10 points above its own baseline of 90. The investor portal turnaround has won back the client, and the COO has passed on his thanks.",
+   "risks": [],
+   "play_id": "renewal-prep",
+   "play_reason": "Keep the momentum going ahead of the renewal.",
+   "draft": {
+    "contact_id": "C-OST-1",
+    "subject": "Thank you, and what is next",
+    "body": "Hi Ruth,\n\nThank you for passing on Victor's message; it meant a lot to the team. Now the portal is stable, shall we plan the next round of improvements together?\n\nBest,\nAditya"
+   }
+  },
+  "marigold": {
+   "summary": "Marigold Home Goods is healthy at 99/100, in line with its own normal, with warm, regular contact across several people.",
+   "risks": [],
+   "play_id": "",
+   "play_reason": "No save play is needed right now.",
+   "draft": {
+    "contact_id": "",
+    "subject": "",
+    "body": ""
+   }
+  },
+  "juniper-lane": {
+   "summary": "Juniper Lane Realty is healthy at 95/100, in line with its own normal, with warm, regular contact across several people.",
+   "risks": [],
+   "play_id": "",
+   "play_reason": "No save play is needed right now.",
+   "draft": {
+    "contact_id": "",
+    "subject": "",
+    "body": ""
+   }
+  }
+ },
+ "ask": [
+  {
+   "question": "Which accounts are at risk of churning?",
+   "answer": "Kestrel Logistics is at risk at 48/100 (ARR $222,000). Harbor & Pine Dental Group is at risk at 36/100 (ARR $74,400). Bluefin Analytics needs attention too: its champion Sam Okoro is leaving.",
+   "citations": [
+    "S-kestrel-shared-1794213600000000",
+    "E-0605",
+    "E-0721"
+   ]
+  },
+  {
+   "question": "Why is Kestrel's health dropping?",
+   "answer": "Kestrel Logistics is at 48/100 against its own baseline of 70. Raj Patel's tone has turned to escalation over the route dashboard missing depots and the Android driver app, the CFO Marcus Bell has gone quiet, and invoices are overdue.",
+   "citations": [
+    "S-kestrel-shared-1794213600000000",
+    "E-0726",
+    "E-0659"
+   ]
+  },
+  {
+   "question": "Who should we talk to at Bluefin now that Sam is leaving?",
+   "answer": "Start with a three-way handover with Sam Okoro and Nina Park before Sam's last day on November 28, and ask Sam to introduce you to the CEO, Owen Brandt, who has not been involved recently.",
+   "citations": [
+    "E-0721"
+   ]
+  }
+ ]
+}
