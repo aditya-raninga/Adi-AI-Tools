@@ -1,0 +1,22 @@
+{
+ "results": [
+  {
+   "id": "101",
+   "firstName": "Maya",
+   "lastName": "Chen",
+   "email": "maya@brightwork-demo.example"
+  },
+  {
+   "id": "102",
+   "firstName": "Jordan",
+   "lastName": "Ellis",
+   "email": "jordan@brightwork-demo.example"
+  },
+  {
+   "id": "103",
+   "firstName": "Priya",
+   "lastName": "Nair",
+   "email": "priya@brightwork-demo.example"
+  }
+ ]
+}

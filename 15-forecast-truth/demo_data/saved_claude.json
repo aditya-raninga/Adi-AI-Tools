@@ -1,0 +1,199 @@
+{
+ "note": "An example of Claude's answers on the demo data. It passes the same checks as live answers.",
+ "deals": {
+  "HS-9001": {
+   "read": "Pallas is called commit at 80%, but the buyer has been silent since procurement took the MSA and the close date has moved twice, so the evidence says 23%. A named procurement contact and a signing date would change that.",
+   "risks": [
+    {
+     "text": "Signature is waiting on a procurement review with no date.",
+     "activity_id": "HA-50025",
+     "quote": "Procurement needs to review the MSA before we can sign."
+    }
+   ],
+   "next_action": "Ask Helen for a 15-minute call with Tom Reyes in procurement to agree the MSA changes and a signing date.",
+   "revive": {
+    "to": "helen.marsh@pallas-insurance.example",
+    "subject": "Making the MSA review easy",
+    "body": "Hi Helen,\n\nTo save your procurement team time, we have marked up our standard MSA with the changes insurers usually ask for. Would it help if I walked Tom through it on a short call? If priorities have shifted on your side, just let me know.\n\nBest,\nMaya"
+   }
+  },
+  "HS-9002": {
+   "read": "Kestrel phase 2 is well supported: the budget is approved and a signature meeting is booked, so the evidence (82%) is close to the claim.",
+   "risks": [],
+   "next_action": "Send Marcus the final order form before the signature meeting.",
+   "revive": {
+    "to": "",
+    "subject": "",
+    "body": ""
+   }
+  },
+  "HS-9003": {
+   "read": "The evidence supports roughly the claimed 80% (real 88%).",
+   "risks": [],
+   "next_action": "Keep the next step on track.",
+   "revive": {
+    "to": "",
+    "subject": "",
+    "body": ""
+   }
+  },
+  "HS-9004": {
+   "read": "Bluefin is claimed at 40% and the evidence agrees today (36%), but the champion is leaving and his successor has not seen the proposal.",
+   "risks": [
+    {
+     "text": "Our champion leaves before the close date.",
+     "activity_id": "HA-50098",
+     "quote": "my last day at Bluefin is November 28"
+    }
+   ],
+   "next_action": "Book a three-way proposal walkthrough with Sam and Nina before Sam leaves.",
+   "revive": {
+    "to": "",
+    "subject": "",
+    "body": ""
+   }
+  },
+  "HS-9005": {
+   "read": "The evidence supports roughly the claimed 60% (real 82%).",
+   "risks": [],
+   "next_action": "Keep the next step on track.",
+   "revive": {
+    "to": "",
+    "subject": "",
+    "body": ""
+   }
+  },
+  "HS-9006": {
+   "read": "Claimed at 40%; the evidence says 11%. Biggest drag: Last heard from the buyer 25 day(s) ago (Hannah Reed, Oct 16).",
+   "risks": [
+    {
+     "text": "Buyer silence",
+     "activity_id": "HA-50141",
+     "quote": "Thanks for the proposal."
+    }
+   ],
+   "next_action": "Re-open the conversation with something useful, then ask for a dated next step.",
+   "revive": {
+    "to": "hannah.reed@tallisreed.example",
+    "subject": "Tallis & Reed LLP: SEO retainer: a quick idea",
+    "body": "Hi Hannah,\n\nI was thinking about Tallis & Reed LLP: SEO retainer and had one idea that could make the first phase smaller and quicker to start. Would a short call be useful, or has the timing changed on your side? Either answer is fine.\n\nBest,\nPriya"
+   }
+  },
+  "HS-9007": {
+   "read": "Claimed at 20%; the evidence says 24%. Biggest drag: 1 buyer person(s) took part in the last 30 days: Kim Alvarez.",
+   "risks": [
+    {
+     "text": "Buyer silence",
+     "activity_id": "HA-50153",
+     "quote": "We need to sort out the booking flow dispute before we can commit to v2, so let's push the decision to late December."
+    }
+   ],
+   "next_action": "Get a second buyer person involved, ideally the budget holder.",
+   "revive": {
+    "to": "",
+    "subject": "",
+    "body": ""
+   }
+  },
+  "HS-9008": {
+   "read": "Harbor & Pine is on hold for a budget review and the buyer has been silent for weeks, so the evidence puts it at 8%, well under the claimed 40%.",
+   "risks": [
+    {
+     "text": "The project is on hold while budgets are reviewed.",
+     "activity_id": "HA-50165",
+     "quote": "We're reviewing budgets for next year, so the portal is on hold for now."
+    }
+   ],
+   "next_action": "Offer a smaller first phase that fits next year's budget, or move the deal out of this quarter.",
+   "revive": {
+    "to": "grace.lee@harborpine.example",
+    "subject": "A smaller first step for the portal",
+    "body": "Hi Grace,\n\nWhile budgets are being set, would a smaller first phase help? Online booking alone could go live in a few weeks and pay for itself. Happy to send a one-page outline, or to pick this up in the new year if that suits better.\n\nBest,\nMaya"
+   }
+  },
+  "HS-9009": {
+   "read": "Claimed at 60%; the evidence says 60%. Biggest drag: 31 days in Negotiation; won deals usually spend about 12.",
+   "risks": [],
+   "next_action": "Find out what is blocking the stage move and remove it.",
+   "revive": {
+    "to": "",
+    "subject": "",
+    "body": ""
+   }
+  },
+  "HS-9012": {
+   "read": "Claimed at 40%; the evidence says 22%. Biggest drag: Next step was due Nov 3 and is overdue: \"Proposal feedback call\".",
+   "risks": [
+    {
+     "text": "Buyer silence",
+     "activity_id": "HA-50215",
+     "quote": "Busy fortnight here."
+    }
+   ],
+   "next_action": "Agree one specific, dated next step with the buyer.",
+   "revive": {
+    "to": "",
+    "subject": "",
+    "body": ""
+   }
+  },
+  "HS-9013": {
+   "read": "Claimed at 10%; the evidence says 25%. Biggest drag: 1 buyer person(s) took part in the last 30 days: Lena Ortiz.",
+   "risks": [],
+   "next_action": "Get a second buyer person involved, ideally the budget holder.",
+   "revive": {
+    "to": "",
+    "subject": "",
+    "body": ""
+   }
+  }
+ },
+ "call_notes": {
+  "headline": "The commit call is $543,000, but the evidence says $472,000 (P50) against a target of $640,000.",
+  "points": [
+   {
+    "text": "Pallas Insurance is the biggest gap: in commit with the buyer silent since procurement took the contract. Ask Maya for a signing date.",
+    "deal_id": "HS-9001"
+   },
+   {
+    "text": "Bluefin's champion is leaving before the close date; ask Jordan who signs after he goes.",
+    "deal_id": "HS-9004"
+   },
+   {
+    "text": "Harbor & Pine is on hold for a budget review; ask whether it belongs in this quarter at all.",
+    "deal_id": "HS-9008"
+   },
+   {
+    "text": "Kestrel phase 2 is solid: budget approved and a signature meeting booked.",
+    "deal_id": "HS-9002"
+   }
+  ]
+ },
+ "ask": [
+  {
+   "question": "Which commit deals are at risk?",
+   "answer": "Pallas Insurance is the main risk: called commit at 80%, the evidence says 23% because the buyer has gone quiet and the close date has slipped twice. Kestrel, Marigold and Juniper Lane are well supported.",
+   "deal_ids": [
+    "HS-9001",
+    "HS-9002",
+    "HS-9003"
+   ]
+  },
+  {
+   "question": "Will we hit the target this quarter?",
+   "answer": "Probably not on current evidence: the P50 is $472,000 against a target of $640,000, while the commit call is $543,000.",
+   "deal_ids": [
+    "HS-9001"
+   ]
+  },
+  {
+   "question": "Which deals have stalled?",
+   "answer": "These deals have had no reply from the buyer for at least two weeks: Pallas Insurance: Claims portal rebuild, Tallis & Reed LLP: SEO retainer, Harbor & Pine Dental Group: Patient portal.",
+   "deal_ids": [
+    "HS-9001",
+    "HS-9006",
+    "HS-9008"
+   ]
+  }
+ ]
+}

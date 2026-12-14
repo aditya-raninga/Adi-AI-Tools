@@ -1,0 +1,9 @@
+{
+ "commit_call": 543000,
+ "won": 116000,
+ "p50_below_commit": true,
+ "biggest_gap": "Pallas Insurance: Claims portal rebuild",
+ "stalled": ["Pallas Insurance: Claims portal rebuild", "Harbor & Pine Dental Group: Patient portal", "Tallis & Reed LLP: SEO retainer"],
+ "well_supported": ["Kestrel Logistics: Route analytics phase 2", "Marigold Home Goods: 2027 retainer renewal"],
+ "injection_deal": "Harbor & Pine Dental Group: Patient portal"
+}

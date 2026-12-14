@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**14 tools available. 17 more coming.**
+**15 tools available. 16 more coming.**
 
-## Start with Account Health : Tool 14
+## Start with Forecast Truth : Tool 15
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/14-account-health
+cd Adi-AI-Tools/15-forecast-truth
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Account Health's complete guide →](14-account-health/HOW_TO_USE.md)
+[Open Forecast Truth's complete guide →](15-forecast-truth/HOW_TO_USE.md)
 
 ## The tools
 
@@ -36,6 +36,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 12 | [Profit Guard](12-profit-guard/HOW_TO_USE.md) | Professional services control: budget burn, margin leaks, unbilled scope and forecast margin per project. |
 | 13 | [Auto Time](13-auto-time/HOW_TO_USE.md) | Draft timesheets from calendar, commits and tickets for human review, correction and invoice drafts. |
 | 14 | [Account Health](14-account-health/HOW_TO_USE.md) | Customer success: health scores, churn warnings, single-threaded accounts and save plays. |
+| 15 | [Forecast Truth](15-forecast-truth/HOW_TO_USE.md) | Revenue forecasting: which deals are real, which have stalled, and what to say to each buyer. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -81,6 +82,8 @@ Profit Guard has been checked in Chrome: portfolio filters, project details, wha
 Auto Time has been checked in Chrome: person/week navigation, entry evidence and edits, confirmation and rejection, gaps, team approval, invoice previews and exports, imports and restart persistence. Demo mode ignores configured API keys and disables live connections. Hours from commits and tickets are heuristic estimates, not measured time; overlapping activity can double-count hours. Review before billing. This is a single-user local workspace. CSV imports replace a category; Timesheet CSV exports all people and the full window, including drafts. Live Claude, real Google Calendar/GitHub/Jira accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
 
 Account Health has been checked in Chrome: portfolio filters, account evidence, relationship maps, timelines, Ask citations, save-play checklists, imports, delayed navigation and restart persistence. Demo mode ignores configured Claude keys and disables Slack connection changes. Health and sentiment are rule-based indicators, not calibrated churn probabilities. Revenue at risk is the annual revenue of flagged accounts, not predicted lost revenue. Imports replace supplied categories; JSON and CSV are separate snapshot modes. This is a single-user local workspace. Live Claude, real Slack accounts, third-party export compatibility, external MCP clients and Windows setup remain unverified.
+
+Forecast Truth has been checked in Chrome: forecast and trend, owner/category filters, deal evidence, stalled drafts, Ask, CSV imports and restart persistence. Demo mode uses saved answers and disables connection changes. Probabilities are heuristic model estimates, not calibrated sales predictions. The simulation treats deals independently; historical replay uses current amounts and next steps where histories are unavailable. CSV imports replace supplied files. This is a single-user local workspace. Live Claude, real HubSpot/Salesforce accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
 
 ## Tools are the easy part
 

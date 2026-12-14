@@ -1,0 +1,66 @@
+{
+ "results": [
+  {
+   "id": "default",
+   "label": "Sales",
+   "stages": [
+    {
+     "id": "discovery",
+     "label": "Discovery",
+     "metadata": {
+      "probability": "0.1",
+      "isClosed": "false"
+     }
+    },
+    {
+     "id": "qualified",
+     "label": "Qualified",
+     "metadata": {
+      "probability": "0.2",
+      "isClosed": "false"
+     }
+    },
+    {
+     "id": "proposal",
+     "label": "Proposal",
+     "metadata": {
+      "probability": "0.4",
+      "isClosed": "false"
+     }
+    },
+    {
+     "id": "negotiation",
+     "label": "Negotiation",
+     "metadata": {
+      "probability": "0.6",
+      "isClosed": "false"
+     }
+    },
+    {
+     "id": "contractsent",
+     "label": "Contract sent",
+     "metadata": {
+      "probability": "0.8",
+      "isClosed": "false"
+     }
+    },
+    {
+     "id": "closedwon",
+     "label": "Closed won",
+     "metadata": {
+      "probability": "1.0",
+      "isClosed": "true"
+     }
+    },
+    {
+     "id": "closedlost",
+     "label": "Closed lost",
+     "metadata": {
+      "probability": "0.0",
+      "isClosed": "true"
+     }
+    }
+   ]
+  }
+ ]
+}

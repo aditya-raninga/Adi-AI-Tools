@@ -1,0 +1,95 @@
+{
+ "results": [
+  {
+   "id": "1",
+   "properties": {
+    "name": "Pallas Insurance",
+    "domain": "pallas-insurance.example"
+   }
+  },
+  {
+   "id": "2",
+   "properties": {
+    "name": "Kestrel Logistics",
+    "domain": "kestrel-logistics.example"
+   }
+  },
+  {
+   "id": "3",
+   "properties": {
+    "name": "Marigold Home Goods",
+    "domain": "marigoldhome.example"
+   }
+  },
+  {
+   "id": "4",
+   "properties": {
+    "name": "Bluefin Analytics",
+    "domain": "bluefin-analytics.example"
+   }
+  },
+  {
+   "id": "5",
+   "properties": {
+    "name": "Ostrander Capital",
+    "domain": "ostrander.example"
+   }
+  },
+  {
+   "id": "6",
+   "properties": {
+    "name": "Tallis & Reed LLP",
+    "domain": "tallisreed.example"
+   }
+  },
+  {
+   "id": "7",
+   "properties": {
+    "name": "Copperline Fitness",
+    "domain": "copperline.example"
+   }
+  },
+  {
+   "id": "8",
+   "properties": {
+    "name": "Harbor & Pine Dental Group",
+    "domain": "harborpine.example"
+   }
+  },
+  {
+   "id": "9",
+   "properties": {
+    "name": "Juniper Lane Realty",
+    "domain": "juniperlane.example"
+   }
+  },
+  {
+   "id": "10",
+   "properties": {
+    "name": "Larkspur Hotels",
+    "domain": "larkspurhotels.example"
+   }
+  },
+  {
+   "id": "11",
+   "properties": {
+    "name": "Fennick Freight",
+    "domain": "fennickfreight.example"
+   }
+  },
+  {
+   "id": "12",
+   "properties": {
+    "name": "Sable & Finch Architects",
+    "domain": "sablefinch.example"
+   }
+  },
+  {
+   "id": "13",
+   "properties": {
+    "name": "Quarry Lane Bakery",
+    "domain": "quarrylane.example"
+   }
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+id,name,company,owner,stage,amount,close_date,created,category,probability,next_step,next_step_date,status,closed_on,contacts,close_date_history,stage_history
+D-1,Website rebuild,Example Client Co,Your Name,Proposal,48000,2026-12-15,2026-09-01,best_case,40,Proposal review call,2026-11-20,open,,alex@exampleclient.example,2026-09-01:2026-11-30; 2026-10-20:2026-12-15,2026-09-01:Qualified; 2026-10-01:Proposal
+D-2,Brand refresh,Another Client Ltd,Your Name,Closed won,30000,2026-08-30,2026-06-01,commit,100,,,won,2026-08-30,sam@anotherclient.example,,2026-06-01:Proposal; 2026-07-15:Negotiation

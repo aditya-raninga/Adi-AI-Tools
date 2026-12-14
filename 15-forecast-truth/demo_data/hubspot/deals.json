@@ -1,0 +1,3102 @@
+{
+ "results": [
+  {
+   "id": "9001",
+   "properties": {
+    "dealname": "Pallas Insurance: Claims portal rebuild",
+    "amount": "185000",
+    "closedate": "2026-12-15T00:00:00Z",
+    "dealstage": "contractsent",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "Follow up on contract",
+    "createdate": "2026-08-10T10:00:00Z",
+    "hs_manual_forecast_category": "COMMIT",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-12-15T00:00:00Z",
+      "timestamp": "2026-11-06T10:00:00Z"
+     },
+     {
+      "value": "2026-11-28T00:00:00Z",
+      "timestamp": "2026-10-15T10:00:00Z"
+     },
+     {
+      "value": "2026-10-31T00:00:00Z",
+      "timestamp": "2026-08-10T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "contractsent",
+      "timestamp": "2026-10-12T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-09-22T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-08-28T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-08-10T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "COMMIT",
+      "timestamp": "2026-10-20T10:00:00Z"
+     },
+     {
+      "value": "BEST_CASE",
+      "timestamp": "2026-09-22T10:00:00Z"
+     },
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-08-10T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "1"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P1"
+      },
+      {
+       "id": "P2"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9002",
+   "properties": {
+    "dealname": "Kestrel Logistics: Route analytics phase 2",
+    "amount": "96000",
+    "closedate": "2026-11-28T00:00:00Z",
+    "dealstage": "negotiation",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "Signature meeting with Marcus Bell",
+    "createdate": "2026-09-01T10:00:00Z",
+    "hs_manual_forecast_category": "COMMIT",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": "2026-11-18T10:00:00Z"
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-11-28T00:00:00Z",
+      "timestamp": "2026-09-01T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "negotiation",
+      "timestamp": "2026-10-21T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-09-20T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-09-01T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "COMMIT",
+      "timestamp": "2026-11-03T10:00:00Z"
+     },
+     {
+      "value": "BEST_CASE",
+      "timestamp": "2026-10-21T10:00:00Z"
+     },
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-09-01T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "2"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P3"
+      },
+      {
+       "id": "P4"
+      },
+      {
+       "id": "P5"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9003",
+   "properties": {
+    "dealname": "Marigold Home Goods: 2027 retainer renewal",
+    "amount": "118000",
+    "closedate": "2026-12-01T00:00:00Z",
+    "dealstage": "contractsent",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "Countersign renewal",
+    "createdate": "2026-09-15T10:00:00Z",
+    "hs_manual_forecast_category": "COMMIT",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": "2026-11-20T10:00:00Z"
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-12-01T00:00:00Z",
+      "timestamp": "2026-09-15T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "contractsent",
+      "timestamp": "2026-11-02T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-10-20T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-09-15T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "COMMIT",
+      "timestamp": "2026-10-27T10:00:00Z"
+     },
+     {
+      "value": "BEST_CASE",
+      "timestamp": "2026-09-15T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "3"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P6"
+      },
+      {
+       "id": "P7"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9004",
+   "properties": {
+    "dealname": "Bluefin Analytics: Data platform add-on",
+    "amount": "64000",
+    "closedate": "2026-12-20T00:00:00Z",
+    "dealstage": "proposal",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "Proposal review with Sam",
+    "createdate": "2026-09-25T10:00:00Z",
+    "hs_manual_forecast_category": "BEST_CASE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": "2026-11-19T10:00:00Z"
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-12-20T00:00:00Z",
+      "timestamp": "2026-09-25T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "proposal",
+      "timestamp": "2026-10-16T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-09-25T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "BEST_CASE",
+      "timestamp": "2026-10-16T10:00:00Z"
+     },
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-09-25T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "4"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P8"
+      },
+      {
+       "id": "P9"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9005",
+   "properties": {
+    "dealname": "Ostrander Capital: Investor portal phase 2",
+    "amount": "72000",
+    "closedate": "2026-12-10T00:00:00Z",
+    "dealstage": "negotiation",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "Legal review call",
+    "createdate": "2026-09-10T10:00:00Z",
+    "hs_manual_forecast_category": "BEST_CASE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": "2026-11-17T10:00:00Z"
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-12-10T00:00:00Z",
+      "timestamp": "2026-09-10T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "negotiation",
+      "timestamp": "2026-10-28T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-09-30T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-09-10T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "BEST_CASE",
+      "timestamp": "2026-10-28T10:00:00Z"
+     },
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-09-10T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "5"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P10"
+      },
+      {
+       "id": "P11"
+      },
+      {
+       "id": "P12"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9006",
+   "properties": {
+    "dealname": "Tallis & Reed LLP: SEO retainer",
+    "amount": "36000",
+    "closedate": "2026-12-18T00:00:00Z",
+    "dealstage": "proposal",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "Follow up",
+    "createdate": "2026-09-05T10:00:00Z",
+    "hs_manual_forecast_category": "BEST_CASE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-12-18T00:00:00Z",
+      "timestamp": "2026-10-25T10:00:00Z"
+     },
+     {
+      "value": "2026-11-30T00:00:00Z",
+      "timestamp": "2026-09-05T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "proposal",
+      "timestamp": "2026-10-01T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-09-05T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "BEST_CASE",
+      "timestamp": "2026-10-01T10:00:00Z"
+     },
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-09-05T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "6"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P13"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9007",
+   "properties": {
+    "dealname": "Copperline Fitness: Member app v2",
+    "amount": "88000",
+    "closedate": "2026-12-22T00:00:00Z",
+    "dealstage": "qualified",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "Scoping workshop",
+    "createdate": "2026-10-01T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": "2026-11-24T10:00:00Z"
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-12-22T00:00:00Z",
+      "timestamp": "2026-11-02T10:00:00Z"
+     },
+     {
+      "value": "2026-12-05T00:00:00Z",
+      "timestamp": "2026-10-01T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "qualified",
+      "timestamp": "2026-10-22T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-10-01T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-10-01T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "7"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P14"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9008",
+   "properties": {
+    "dealname": "Harbor & Pine Dental Group: Patient portal",
+    "amount": "54000",
+    "closedate": "2026-12-30T00:00:00Z",
+    "dealstage": "proposal",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "Check in after budget review",
+    "createdate": "2026-08-20T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-12-30T00:00:00Z",
+      "timestamp": "2026-10-10T10:00:00Z"
+     },
+     {
+      "value": "2026-11-15T00:00:00Z",
+      "timestamp": "2026-08-20T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "proposal",
+      "timestamp": "2026-09-15T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-08-20T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-08-20T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "8"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P15"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9009",
+   "properties": {
+    "dealname": "Juniper Lane Realty: Listings site refresh",
+    "amount": "28000",
+    "closedate": "2026-11-20T00:00:00Z",
+    "dealstage": "negotiation",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "Sign order form",
+    "createdate": "2026-09-20T10:00:00Z",
+    "hs_manual_forecast_category": "COMMIT",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": "2026-11-13T10:00:00Z"
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-11-20T00:00:00Z",
+      "timestamp": "2026-09-20T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "negotiation",
+      "timestamp": "2026-10-10T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-09-20T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "COMMIT",
+      "timestamp": "2026-10-13T10:00:00Z"
+     },
+     {
+      "value": "BEST_CASE",
+      "timestamp": "2026-09-20T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "9"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P16"
+      },
+      {
+       "id": "P17"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9010",
+   "properties": {
+    "dealname": "Larkspur Hotels: Booking engine",
+    "amount": "140000",
+    "closedate": "2027-01-30T00:00:00Z",
+    "dealstage": "discovery",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "Discovery workshop",
+    "createdate": "2026-10-20T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": "2026-11-19T10:00:00Z"
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2027-01-30T00:00:00Z",
+      "timestamp": "2026-10-20T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "discovery",
+      "timestamp": "2026-10-20T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-10-20T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "10"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P18"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9011",
+   "properties": {
+    "dealname": "Fennick Freight: Driver app",
+    "amount": "75000",
+    "closedate": "2027-02-15T00:00:00Z",
+    "dealstage": "qualified",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "Requirements call",
+    "createdate": "2026-10-05T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": "2026-11-16T10:00:00Z"
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2027-02-15T00:00:00Z",
+      "timestamp": "2026-10-05T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "qualified",
+      "timestamp": "2026-10-30T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-10-05T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-10-05T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "11"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9012",
+   "properties": {
+    "dealname": "Sable & Finch Architects: Practice website",
+    "amount": "42000",
+    "closedate": "2026-12-05T00:00:00Z",
+    "dealstage": "proposal",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "Proposal feedback call",
+    "createdate": "2026-09-12T10:00:00Z",
+    "hs_manual_forecast_category": "BEST_CASE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": "2026-11-03T10:00:00Z"
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-12-05T00:00:00Z",
+      "timestamp": "2026-09-12T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "proposal",
+      "timestamp": "2026-10-06T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-09-12T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "BEST_CASE",
+      "timestamp": "2026-10-06T10:00:00Z"
+     },
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-09-12T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "12"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P20"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9013",
+   "properties": {
+    "dealname": "Kestrel Logistics: Data warehouse audit",
+    "amount": "24000",
+    "closedate": "2026-12-31T00:00:00Z",
+    "dealstage": "discovery",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "Intro call",
+    "createdate": "2026-11-06T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "false",
+    "notes_next_activity_date": "2026-11-12T10:00:00Z"
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-12-31T00:00:00Z",
+      "timestamp": "2026-11-06T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "discovery",
+      "timestamp": "2026-11-06T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-11-06T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "2"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P3"
+      },
+      {
+       "id": "P4"
+      },
+      {
+       "id": "P5"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9014",
+   "properties": {
+    "dealname": "Marigold Home Goods: Holiday campaign",
+    "amount": "46000",
+    "closedate": "2026-10-14T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-08-25T10:00:00Z",
+    "hs_manual_forecast_category": "COMMIT",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-10-14T00:00:00Z",
+      "timestamp": "2026-08-25T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-10-14T10:00:00Z"
+     },
+     {
+      "value": "contractsent",
+      "timestamp": "2026-09-18T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-09-06T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-08-25T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "COMMIT",
+      "timestamp": "2026-08-25T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "3"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P6"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9015",
+   "properties": {
+    "dealname": "Juniper Lane Realty: Monthly newsletter",
+    "amount": "12000",
+    "closedate": "2026-10-28T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-09-02T10:00:00Z",
+    "hs_manual_forecast_category": "COMMIT",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-10-28T00:00:00Z",
+      "timestamp": "2026-09-02T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-10-28T10:00:00Z"
+     },
+     {
+      "value": "contractsent",
+      "timestamp": "2026-09-14T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-09-02T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "COMMIT",
+      "timestamp": "2026-09-02T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "9"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P16"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9016",
+   "properties": {
+    "dealname": "Tallis & Reed LLP: Brand refresh",
+    "amount": "58000",
+    "closedate": "2026-11-04T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-08-01T10:00:00Z",
+    "hs_manual_forecast_category": "COMMIT",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-11-04T00:00:00Z",
+      "timestamp": "2026-08-01T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-11-04T10:00:00Z"
+     },
+     {
+      "value": "contractsent",
+      "timestamp": "2026-09-06T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-08-25T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-08-13T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-08-01T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "COMMIT",
+      "timestamp": "2026-08-01T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "6"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P13"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9017",
+   "properties": {
+    "dealname": "Quarry Lane Bakery: Bakery website",
+    "amount": "22000",
+    "closedate": "2026-10-20T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-08-15T10:00:00Z",
+    "hs_manual_forecast_category": "COMMIT",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-10-20T00:00:00Z",
+      "timestamp": "2026-08-15T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-10-20T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-08-27T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-08-15T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "COMMIT",
+      "timestamp": "2026-08-15T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "13"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P21"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9018",
+   "properties": {
+    "dealname": "Bluefin Analytics: Project 01",
+    "amount": "20000",
+    "closedate": "2026-02-19T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-01-05T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-02-19T00:00:00Z",
+      "timestamp": "2026-01-05T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-02-19T10:00:00Z"
+     },
+     {
+      "value": "contractsent",
+      "timestamp": "2026-02-10T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-02-01T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-01-23T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-01-14T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-01-05T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-01-05T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "4"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P8"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9019",
+   "properties": {
+    "dealname": "Copperline Fitness: Project 02",
+    "amount": "25000",
+    "closedate": "2026-03-12T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-01-11T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-03-12T00:00:00Z",
+      "timestamp": "2026-01-11T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-03-12T10:00:00Z"
+     },
+     {
+      "value": "contractsent",
+      "timestamp": "2026-02-28T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-02-16T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-02-04T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-01-23T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-01-11T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-01-11T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "7"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P14"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9020",
+   "properties": {
+    "dealname": "Fennick Freight: Project 03",
+    "amount": "30000",
+    "closedate": "2026-04-02T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-01-17T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-04-02T00:00:00Z",
+      "timestamp": "2026-01-17T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-04-02T10:00:00Z"
+     },
+     {
+      "value": "contractsent",
+      "timestamp": "2026-03-18T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-03-03T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-02-16T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-02-01T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-01-17T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-01-17T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "11"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9021",
+   "properties": {
+    "dealname": "Harbor & Pine Dental Group: Project 04",
+    "amount": "35000",
+    "closedate": "2026-04-23T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-01-23T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-04-23T00:00:00Z",
+      "timestamp": "2026-01-23T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-04-23T10:00:00Z"
+     },
+     {
+      "value": "contractsent",
+      "timestamp": "2026-04-05T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-03-18T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-02-28T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-02-10T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-01-23T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-01-23T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "8"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P15"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9022",
+   "properties": {
+    "dealname": "Juniper Lane Realty: Project 05",
+    "amount": "40000",
+    "closedate": "2026-03-15T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-01-29T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-03-15T00:00:00Z",
+      "timestamp": "2026-01-29T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-03-15T10:00:00Z"
+     },
+     {
+      "value": "contractsent",
+      "timestamp": "2026-03-06T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-02-25T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-02-16T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-02-07T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-01-29T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-01-29T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "9"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P16"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9023",
+   "properties": {
+    "dealname": "Kestrel Logistics: Project 06",
+    "amount": "45000",
+    "closedate": "2026-03-24T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-02-04T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-03-24T00:00:00Z",
+      "timestamp": "2026-02-04T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-03-24T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-03-12T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-02-28T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-02-16T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-02-04T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-02-04T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "2"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P3"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9024",
+   "properties": {
+    "dealname": "Larkspur Hotels: Project 07",
+    "amount": "50000",
+    "closedate": "2026-04-11T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-02-10T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-04-11T00:00:00Z",
+      "timestamp": "2026-02-10T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-04-11T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-03-27T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-03-12T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-02-25T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-02-10T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-02-10T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "10"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P18"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9025",
+   "properties": {
+    "dealname": "Marigold Home Goods: Project 08",
+    "amount": "20000",
+    "closedate": "2026-04-29T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-02-16T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-04-29T00:00:00Z",
+      "timestamp": "2026-02-16T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-04-29T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-04-11T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-03-24T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-03-06T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-02-16T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-02-16T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "3"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P6"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9026",
+   "properties": {
+    "dealname": "Ostrander Capital: Project 09",
+    "amount": "25000",
+    "closedate": "2026-03-30T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-02-22T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-03-30T00:00:00Z",
+      "timestamp": "2026-02-22T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-03-30T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-03-21T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-03-12T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-03-03T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-02-22T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-02-22T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "5"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P10"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9027",
+   "properties": {
+    "dealname": "Pallas Insurance: Project 10",
+    "amount": "30000",
+    "closedate": "2026-04-17T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-02-28T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-04-17T00:00:00Z",
+      "timestamp": "2026-02-28T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-04-17T10:00:00Z"
+     },
+     {
+      "value": "negotiation",
+      "timestamp": "2026-04-05T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-03-24T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-03-12T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-02-28T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-02-28T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "1"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P1"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9028",
+   "properties": {
+    "dealname": "Quarry Lane Bakery: Project 11",
+    "amount": "35000",
+    "closedate": "2026-04-20T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-03-06T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-04-20T00:00:00Z",
+      "timestamp": "2026-03-06T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-04-20T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-04-05T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-03-21T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-03-06T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-03-06T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "13"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P21"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9029",
+   "properties": {
+    "dealname": "Sable & Finch Architects: Project 12",
+    "amount": "40000",
+    "closedate": "2026-05-05T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-03-12T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-05-05T00:00:00Z",
+      "timestamp": "2026-03-12T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-05-05T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-04-17T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-03-30T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-03-12T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-03-12T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "12"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P20"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9030",
+   "properties": {
+    "dealname": "Tallis & Reed LLP: Project 13",
+    "amount": "45000",
+    "closedate": "2026-04-14T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-03-18T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-04-14T00:00:00Z",
+      "timestamp": "2026-03-18T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-04-14T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-04-05T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-03-27T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-03-18T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-03-18T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "6"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P13"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9031",
+   "properties": {
+    "dealname": "Bluefin Analytics: Project 14",
+    "amount": "50000",
+    "closedate": "2026-04-29T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-03-24T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-04-29T00:00:00Z",
+      "timestamp": "2026-03-24T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-04-29T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-04-17T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-04-05T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-03-24T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-03-24T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "4"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P8"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9032",
+   "properties": {
+    "dealname": "Copperline Fitness: Project 15",
+    "amount": "20000",
+    "closedate": "2026-05-14T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-03-30T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-05-14T00:00:00Z",
+      "timestamp": "2026-03-30T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-05-14T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-04-29T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-04-14T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-03-30T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-03-30T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "7"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P14"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9033",
+   "properties": {
+    "dealname": "Fennick Freight: Project 16",
+    "amount": "25000",
+    "closedate": "2026-05-29T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-04-05T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-05-29T00:00:00Z",
+      "timestamp": "2026-04-05T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-05-29T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-05-11T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-04-23T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-04-05T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-04-05T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "11"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9034",
+   "properties": {
+    "dealname": "Harbor & Pine Dental Group: Project 17",
+    "amount": "30000",
+    "closedate": "2026-04-29T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-04-11T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-04-29T00:00:00Z",
+      "timestamp": "2026-04-11T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-04-29T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-04-20T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-04-11T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-04-11T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "8"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P15"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9035",
+   "properties": {
+    "dealname": "Juniper Lane Realty: Project 18",
+    "amount": "35000",
+    "closedate": "2026-05-11T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-04-17T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-05-11T00:00:00Z",
+      "timestamp": "2026-04-17T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-05-11T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-04-29T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-04-17T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-04-17T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "9"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P16"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9036",
+   "properties": {
+    "dealname": "Kestrel Logistics: Project 19",
+    "amount": "40000",
+    "closedate": "2026-05-23T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-04-23T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-05-23T00:00:00Z",
+      "timestamp": "2026-04-23T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-05-23T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-05-08T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-04-23T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-04-23T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "2"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P3"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9037",
+   "properties": {
+    "dealname": "Larkspur Hotels: Project 20",
+    "amount": "45000",
+    "closedate": "2026-06-04T00:00:00Z",
+    "dealstage": "closedwon",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-04-29T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "true",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-06-04T00:00:00Z",
+      "timestamp": "2026-04-29T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedwon",
+      "timestamp": "2026-06-04T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-05-17T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-04-29T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-04-29T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "10"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P18"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9038",
+   "properties": {
+    "dealname": "Marigold Home Goods: Project 21",
+    "amount": "50000",
+    "closedate": "2026-05-14T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-05-05T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-05-14T00:00:00Z",
+      "timestamp": "2026-05-05T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-05-14T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-05-05T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-05-05T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "3"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P6"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9039",
+   "properties": {
+    "dealname": "Ostrander Capital: Project 22",
+    "amount": "20000",
+    "closedate": "2026-05-23T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-05-11T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-05-23T00:00:00Z",
+      "timestamp": "2026-05-11T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-05-23T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-05-11T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-05-11T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "5"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P10"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9040",
+   "properties": {
+    "dealname": "Pallas Insurance: Project 23",
+    "amount": "25000",
+    "closedate": "2026-06-01T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-05-17T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-06-01T00:00:00Z",
+      "timestamp": "2026-05-17T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-06-01T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-05-17T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-05-17T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "1"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P1"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9041",
+   "properties": {
+    "dealname": "Quarry Lane Bakery: Project 24",
+    "amount": "30000",
+    "closedate": "2026-06-10T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-05-23T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-06-10T00:00:00Z",
+      "timestamp": "2026-05-23T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-06-10T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-05-23T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-05-23T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "13"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P21"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9042",
+   "properties": {
+    "dealname": "Sable & Finch Architects: Project 25",
+    "amount": "35000",
+    "closedate": "2026-06-07T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-05-29T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-06-07T00:00:00Z",
+      "timestamp": "2026-05-29T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-06-07T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-05-29T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-05-29T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "12"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P20"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9043",
+   "properties": {
+    "dealname": "Tallis & Reed LLP: Project 26",
+    "amount": "40000",
+    "closedate": "2026-06-16T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-06-04T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-06-16T00:00:00Z",
+      "timestamp": "2026-06-04T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-06-16T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-06-04T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-06-04T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "6"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P13"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9044",
+   "properties": {
+    "dealname": "Bluefin Analytics: Project 27",
+    "amount": "45000",
+    "closedate": "2026-07-10T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-06-10T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-07-10T00:00:00Z",
+      "timestamp": "2026-06-10T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-07-10T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-06-25T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-06-10T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-06-10T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "4"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P8"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9045",
+   "properties": {
+    "dealname": "Copperline Fitness: Project 28",
+    "amount": "50000",
+    "closedate": "2026-07-22T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-06-16T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-07-22T00:00:00Z",
+      "timestamp": "2026-06-16T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-07-22T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-07-04T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-06-16T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-06-16T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "7"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P14"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9046",
+   "properties": {
+    "dealname": "Fennick Freight: Project 29",
+    "amount": "20000",
+    "closedate": "2026-07-01T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-06-22T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-07-01T00:00:00Z",
+      "timestamp": "2026-06-22T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-07-01T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-06-22T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-06-22T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "11"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9047",
+   "properties": {
+    "dealname": "Harbor & Pine Dental Group: Project 30",
+    "amount": "25000",
+    "closedate": "2026-08-03T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "103",
+    "hs_next_step": "",
+    "createdate": "2026-06-28T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-08-03T00:00:00Z",
+      "timestamp": "2026-06-28T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-08-03T10:00:00Z"
+     },
+     {
+      "value": "proposal",
+      "timestamp": "2026-07-22T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-07-10T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-06-28T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-06-28T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "8"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P15"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9048",
+   "properties": {
+    "dealname": "Juniper Lane Realty: Project 31",
+    "amount": "30000",
+    "closedate": "2026-08-03T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "101",
+    "hs_next_step": "",
+    "createdate": "2026-07-04T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-08-03T00:00:00Z",
+      "timestamp": "2026-07-04T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-08-03T10:00:00Z"
+     },
+     {
+      "value": "qualified",
+      "timestamp": "2026-07-19T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-07-04T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-07-04T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "9"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P16"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "9049",
+   "properties": {
+    "dealname": "Kestrel Logistics: Project 32",
+    "amount": "35000",
+    "closedate": "2026-07-28T00:00:00Z",
+    "dealstage": "closedlost",
+    "hubspot_owner_id": "102",
+    "hs_next_step": "",
+    "createdate": "2026-07-10T10:00:00Z",
+    "hs_manual_forecast_category": "PIPELINE",
+    "hs_is_closed_won": "false",
+    "hs_is_closed": "true",
+    "notes_next_activity_date": ""
+   },
+   "propertiesWithHistory": {
+    "closedate": [
+     {
+      "value": "2026-07-28T00:00:00Z",
+      "timestamp": "2026-07-10T10:00:00Z"
+     }
+    ],
+    "dealstage": [
+     {
+      "value": "closedlost",
+      "timestamp": "2026-07-28T10:00:00Z"
+     },
+     {
+      "value": "discovery",
+      "timestamp": "2026-07-10T10:00:00Z"
+     }
+    ],
+    "hs_manual_forecast_category": [
+     {
+      "value": "PIPELINE",
+      "timestamp": "2026-07-10T10:00:00Z"
+     }
+    ]
+   },
+   "associations": {
+    "companies": {
+     "results": [
+      {
+       "id": "2"
+      }
+     ]
+    },
+    "contacts": {
+     "results": [
+      {
+       "id": "P3"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

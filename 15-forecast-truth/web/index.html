@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark light">
+<title>Forecast Truth</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="9" class="mk-bg"/><path class="mk-a" d="M10 27l7-8 5 4 8-11"/><path class="mk-b" d="M10 30h20"/></svg>
+    <div><b>Forecast Truth</b><span id="period"></span></div>
+  </div>
+  <nav class="tabs" id="nav">
+    <button data-view="forecast">Forecast</button>
+    <button data-view="deals">Deals</button>
+    <button data-view="stalled">Stalled <span class="pill" id="nb-stalled"></span></button>
+    <button data-view="import">Import &amp; connect</button>
+  </nav>
+  <form class="ask" id="ask-form" autocomplete="off">
+    <input id="ask-input" maxlength="500" placeholder="Ask: Which commit deals are at risk?" aria-label="Ask a question"><kbd>/</kbd>
+  </form>
+  <div class="mode" id="mode"></div>
+</header>
+<div class="ask-panel" id="ask-panel" hidden></div>
+<main id="view" class="wrap" tabindex="-1"></main>
+<aside class="drawer" id="drawer" hidden aria-label="Deal detail"></aside>
+<div class="scrim" id="scrim" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>
