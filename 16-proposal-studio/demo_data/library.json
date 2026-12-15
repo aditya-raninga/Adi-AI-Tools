@@ -1,0 +1,511 @@
+{
+ "deliverables": [
+  {
+   "id": "design",
+   "name": "UX and visual design",
+   "phase": "Discovery and design",
+   "tier": 1,
+   "keywords": [
+    "design",
+    "flow",
+    "look"
+   ],
+   "description": "User journeys, wireframes and visual design for every screen in scope."
+  },
+  {
+   "id": "booking",
+   "name": "Customer booking web app",
+   "phase": "Build",
+   "tier": 1,
+   "keywords": [
+    "book",
+    "booking",
+    "timetable",
+    "cancel"
+   ],
+   "description": "Customers browse, book and cancel from any phone or computer."
+  },
+  {
+   "id": "waitlist",
+   "name": "Waitlists with automatic promotion",
+   "phase": "Build",
+   "tier": 1,
+   "keywords": [
+    "waitlist"
+   ],
+   "description": "Full sessions take a waitlist; freed spots go to the next person automatically."
+  },
+  {
+   "id": "reminders",
+   "name": "Reminders by email and text",
+   "phase": "Build",
+   "tier": 1,
+   "keywords": [
+    "reminder",
+    "remind"
+   ],
+   "description": "Automatic reminders before each booking, by email and text message."
+  },
+  {
+   "id": "admin",
+   "name": "Admin console",
+   "phase": "Build",
+   "tier": 1,
+   "keywords": [
+    "admin",
+    "managers",
+    "capacity",
+    "instructors"
+   ],
+   "description": "Your staff manage sessions, capacity, people and content themselves."
+  },
+  {
+   "id": "payments",
+   "name": "Payments through your existing provider",
+   "phase": "Build",
+   "tier": 1,
+   "keywords": [
+    "payment",
+    "pay ",
+    "packs"
+   ],
+   "description": "Take payment through the provider you already use."
+  },
+  {
+   "id": "accounts",
+   "name": "Customer accounts and history",
+   "phase": "Build",
+   "tier": 2,
+   "keywords": [
+    "account",
+    "history"
+   ],
+   "description": "Customers see their bookings, purchases and history."
+  },
+  {
+   "id": "noshow",
+   "name": "No-show tracking and late-cancel fees",
+   "phase": "Build",
+   "tier": 2,
+   "keywords": [
+    "no-show",
+    "no-shows",
+    "late cancel"
+   ],
+   "description": "Track no-shows and charge late-cancel fees by your rules."
+  },
+  {
+   "id": "dashboard",
+   "name": "Reporting dashboard",
+   "phase": "Build",
+   "tier": 2,
+   "keywords": [
+    "dashboard",
+    "report",
+    "attendance"
+   ],
+   "description": "Live reporting by location, with the numbers your managers ask for."
+  },
+  {
+   "id": "native",
+   "name": "Native iOS and Android apps",
+   "phase": "Build",
+   "tier": 3,
+   "keywords": [
+    "native"
+   ],
+   "description": "App Store and Google Play apps with the same features as the web app."
+  },
+  {
+   "id": "loyalty",
+   "name": "Loyalty points",
+   "phase": "Build",
+   "tier": 3,
+   "keywords": [
+    "loyalty"
+   ],
+   "description": "Points for visits and referrals, redeemable against purchases."
+  },
+  {
+   "id": "trainer",
+   "name": "Personal trainer booking",
+   "phase": "Build",
+   "tier": 3,
+   "keywords": [
+    "personal trainer",
+    "trainer booking"
+   ],
+   "description": "One-to-one sessions booked against each trainer's availability."
+  },
+  {
+   "id": "integration",
+   "name": "Third-party integration",
+   "phase": "Build",
+   "tier": 2,
+   "keywords": [
+    "integration",
+    "integrate",
+    "crm",
+    "api"
+   ],
+   "description": "A two-way connection to one of your existing systems."
+  },
+  {
+   "id": "portal",
+   "name": "Secure client portal",
+   "phase": "Build",
+   "tier": 1,
+   "keywords": [
+    "portal",
+    "claims",
+    "documents"
+   ],
+   "description": "A secure, signed-in area for your customers to track and upload."
+  },
+  {
+   "id": "website",
+   "name": "Content-managed website",
+   "phase": "Build",
+   "tier": 1,
+   "keywords": [
+    "website",
+    "listings",
+    "pages"
+   ],
+   "description": "A fast website your team edits without a developer."
+  },
+  {
+   "id": "migration",
+   "name": "Data import from your current system",
+   "phase": "Launch",
+   "tier": 1,
+   "keywords": [
+    "import",
+    "export",
+    "csv",
+    "migrate"
+   ],
+   "description": "Move your existing customers and data across safely."
+  },
+  {
+   "id": "launch",
+   "name": "Testing, launch and staff training",
+   "phase": "Launch",
+   "tier": 1,
+   "keywords": [
+    "launch",
+    "training"
+   ],
+   "description": "Full testing, a managed launch and training for your team."
+  }
+ ],
+ "roles": [
+  {
+   "name": "Delivery lead",
+   "rate": 1100,
+   "cost": 550,
+   "people": 1
+  },
+  {
+   "name": "Senior developer",
+   "rate": 1000,
+   "cost": 520,
+   "people": 2
+  },
+  {
+   "name": "Developer",
+   "rate": 800,
+   "cost": 420,
+   "people": 2
+  },
+  {
+   "name": "Designer",
+   "rate": 900,
+   "cost": 450,
+   "people": 1
+  },
+  {
+   "name": "QA engineer",
+   "rate": 700,
+   "cost": 360,
+   "people": 1
+  }
+ ],
+ "past_projects": [
+  {
+   "name": "Kestrel tracking dashboard",
+   "client": "Kestrel Logistics",
+   "estimated": 37,
+   "items": {
+    "design": {
+     "Designer": 6.0,
+     "Senior developer": 1.0
+    },
+    "dashboard": {
+     "Senior developer": 1.0,
+     "Developer": 4.5,
+     "Designer": 2.0,
+     "QA engineer": 1.0
+    },
+    "integration": {
+     "Senior developer": 5.5,
+     "Developer": 3.5,
+     "QA engineer": 1.0
+    },
+    "admin": {
+     "Senior developer": 2.0,
+     "Developer": 5.0,
+     "QA engineer": 1.0
+    },
+    "launch": {
+     "Delivery lead": 2.0,
+     "Developer": 1.0,
+     "QA engineer": 3.5
+    }
+   }
+  },
+  {
+   "name": "Kestrel route analytics",
+   "client": "Kestrel Logistics",
+   "estimated": 34,
+   "items": {
+    "design": {
+     "Designer": 6.5,
+     "Senior developer": 1.0
+    },
+    "dashboard": {
+     "Senior developer": 1.0,
+     "Developer": 3.5,
+     "Designer": 2.0,
+     "QA engineer": 1.0
+    },
+    "integration": {
+     "Senior developer": 5.5,
+     "Developer": 3.5,
+     "QA engineer": 1.0
+    },
+    "migration": {
+     "Developer": 4.0,
+     "QA engineer": 1.0
+    },
+    "launch": {
+     "Delivery lead": 2.5,
+     "Developer": 1.0,
+     "QA engineer": 4.0
+    }
+   }
+  },
+  {
+   "name": "Harbor & Pine patient booking",
+   "client": "Harbor & Pine Dental Group",
+   "estimated": 57,
+   "items": {
+    "design": {
+     "Designer": 6.0,
+     "Senior developer": 1.0
+    },
+    "booking": {
+     "Senior developer": 7.5,
+     "Developer": 10.0,
+     "QA engineer": 2.5
+    },
+    "reminders": {
+     "Developer": 3.0,
+     "QA engineer": 1.0
+    },
+    "admin": {
+     "Senior developer": 2.0,
+     "Developer": 4.5,
+     "QA engineer": 1.0
+    },
+    "payments": {
+     "Senior developer": 4.0,
+     "Developer": 2.0,
+     "QA engineer": 1.0
+    },
+    "accounts": {
+     "Developer": 4.0,
+     "QA engineer": 1.0
+    },
+    "migration": {
+     "Developer": 3.0,
+     "QA engineer": 1.0
+    },
+    "launch": {
+     "Delivery lead": 2.5,
+     "Developer": 1.0,
+     "QA engineer": 4.0
+    }
+   }
+  },
+  {
+   "name": "Juniper Lane website",
+   "client": "Juniper Lane Realty",
+   "estimated": 36,
+   "items": {
+    "design": {
+     "Designer": 7.5,
+     "Senior developer": 1.0
+    },
+    "website": {
+     "Developer": 9.0,
+     "Designer": 4.5,
+     "QA engineer": 2.5
+    },
+    "integration": {
+     "Senior developer": 5.0,
+     "Developer": 3.0,
+     "QA engineer": 1.0
+    },
+    "launch": {
+     "Delivery lead": 2.0,
+     "Developer": 1.0,
+     "QA engineer": 2.5
+    }
+   }
+  },
+  {
+   "name": "Ostrander investor portal",
+   "client": "Ostrander Capital",
+   "estimated": 42,
+   "items": {
+    "design": {
+     "Designer": 7.0,
+     "Senior developer": 1.0
+    },
+    "portal": {
+     "Senior developer": 8.0,
+     "Developer": 10.0,
+     "Designer": 2.0,
+     "QA engineer": 3.0
+    },
+    "accounts": {
+     "Developer": 3.5,
+     "QA engineer": 1.0
+    },
+    "dashboard": {
+     "Senior developer": 1.0,
+     "Developer": 4.0,
+     "Designer": 2.0,
+     "QA engineer": 1.0
+    },
+    "launch": {
+     "Delivery lead": 2.5,
+     "Developer": 1.0,
+     "QA engineer": 3.5
+    }
+   }
+  },
+  {
+   "name": "Marigold click and collect",
+   "client": "Marigold Home Goods",
+   "estimated": 59,
+   "items": {
+    "design": {
+     "Designer": 7.5,
+     "Senior developer": 1.0
+    },
+    "booking": {
+     "Senior developer": 5.5,
+     "Developer": 7.0,
+     "QA engineer": 2.0
+    },
+    "waitlist": {
+     "Senior developer": 2.0,
+     "Developer": 2.0,
+     "QA engineer": 1.0
+    },
+    "reminders": {
+     "Developer": 3.5,
+     "QA engineer": 1.0
+    },
+    "payments": {
+     "Senior developer": 4.5,
+     "Developer": 2.5,
+     "QA engineer": 1.0
+    },
+    "admin": {
+     "Senior developer": 2.5,
+     "Developer": 6.0,
+     "QA engineer": 1.0
+    },
+    "noshow": {
+     "Senior developer": 2.5,
+     "Developer": 4.0,
+     "QA engineer": 1.0
+    },
+    "launch": {
+     "Delivery lead": 2.0,
+     "Developer": 1.0,
+     "QA engineer": 3.0
+    }
+   }
+  },
+  {
+   "name": "Tallis & Reed client portal",
+   "client": "Tallis & Reed LLP",
+   "estimated": 41,
+   "items": {
+    "design": {
+     "Designer": 6.0,
+     "Senior developer": 1.0
+    },
+    "portal": {
+     "Senior developer": 8.0,
+     "Developer": 10.0,
+     "Designer": 2.0,
+     "QA engineer": 3.0
+    },
+    "accounts": {
+     "Developer": 4.0,
+     "QA engineer": 1.0
+    },
+    "migration": {
+     "Developer": 3.5,
+     "QA engineer": 1.0
+    },
+    "launch": {
+     "Delivery lead": 2.0,
+     "Developer": 1.0,
+     "QA engineer": 2.5
+    }
+   }
+  },
+  {
+   "name": "Bluefin member app",
+   "client": "Bluefin Analytics",
+   "estimated": 87,
+   "items": {
+    "design": {
+     "Designer": 6.5,
+     "Senior developer": 1.0
+    },
+    "native": {
+     "Senior developer": 16.5,
+     "Developer": 22.0,
+     "Designer": 6.5,
+     "QA engineer": 9.0
+    },
+    "accounts": {
+     "Developer": 4.5,
+     "QA engineer": 1.0
+    },
+    "loyalty": {
+     "Senior developer": 4.0,
+     "Developer": 6.0,
+     "QA engineer": 2.5
+    },
+    "integration": {
+     "Senior developer": 5.0,
+     "Developer": 3.0,
+     "QA engineer": 1.0
+    },
+    "launch": {
+     "Delivery lead": 2.5,
+     "Developer": 1.0,
+     "QA engineer": 3.5
+    }
+   }
+  }
+ ]
+}

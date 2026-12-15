@@ -1,0 +1,4 @@
+id,name,phase,tier,keywords,description
+design,UX and visual design,Discovery and design,1,design;flow,"User journeys, wireframes and visual design."
+booking,Customer booking web app,Build,1,book;booking;cancel,"Customers book and cancel online."
+launch,"Testing, launch and staff training",Launch,1,launch;training,"Testing, launch and training."

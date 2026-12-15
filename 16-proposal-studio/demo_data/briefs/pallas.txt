@@ -1,0 +1,7 @@
+Email from Helen Marsh, Head of Digital, Pallas Insurance (Sep 2)
+
+We want a secure claims portal where policyholders can start a claim, upload documents and track progress without calling us.
+It has to integrate with our claims system through its API.
+Our adjusters need an admin view to manage claims and documents.
+We need a reporting dashboard for claim volumes and turnaround times.
+We'd want existing open claims imported at launch, and training for the claims team.

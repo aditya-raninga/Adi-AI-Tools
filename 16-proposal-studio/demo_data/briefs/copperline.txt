@@ -1,0 +1,20 @@
+Discovery call with Copperline Fitness, Nov 18 (Jordan Ellis, Jess Romero, Marco Diaz)
+
+Jess Romero: Members still book classes by phone or at the front desk, and our studios lose hours to it every week.
+Jess Romero: We want members to book, cancel and join a waitlist from their phones.
+Marco Diaz: No-shows are our biggest problem. About 18% of booked spots go empty.
+Marco Diaz: If we could cut no-shows by a third, that's real money across 14 studios.
+Jess Romero: Reminders before class would help a lot.
+Jess Romero: We need it to take payment for class packs through our existing payments provider.
+Jess Romero: Studio managers have to be able to set classes, capacity and instructors themselves.
+Marco Diaz: We have to be live by January 11, when the New Year rush starts.
+Marco Diaz: We were thinking somewhere around 60 to 80 thousand.
+Jess Romero: Native apps would be nice to have, but maybe later.
+Jess Romero: Loyalty points and personal trainer booking are things we'd like eventually.
+Jess Romero: A dashboard showing attendance and no-shows by studio would be great.
+Marco Diaz: I sign off anything over 50 thousand, so send the proposal to both of us.
+
+Follow-up notes, Nov 20
+- Jess confirmed 14 studios and about 6,200 active members.
+- Their current booking tool can export members and the class timetable as CSV, so we can import them.
+- Marco asked for a fixed price.

@@ -1,0 +1,115 @@
+{
+ "note": "An example of Claude's draft on the demo brief. It passes the same checks as live answers.",
+ "drafts": {
+  "c5acd93a484dbd9a": {
+   "summary": "Copperline Fitness runs 14 studios where members still book by phone or at the front desk, and about 18% of booked spots go empty. We will give members a simple way to book, cancel and join waitlists from their phones, with reminders and class-pack payments, and give studio managers control of their own timetables. The goal is to win back front-desk hours and cut no-shows by a third.",
+   "approach": "We start with a short design phase with Jess and the studio managers, then build in weekly increments you can try. Members and the timetable are imported from your current tool before launch, and every studio team is trained. Marco and Jess sign off each phase.",
+   "goals": [
+    {
+     "text": "Stop losing front-desk hours to phone bookings.",
+     "quote": "our studios lose hours to it every week"
+    },
+    {
+     "text": "Cut no-shows by a third.",
+     "quote": "If we could cut no-shows by a third, that's real money across 14 studios."
+    },
+    {
+     "text": "Let studio managers run their own timetables.",
+     "quote": "Studio managers have to be able to set classes, capacity and instructors themselves."
+    },
+    {
+     "text": "Be ready for the New Year rush.",
+     "quote": "We have to be live by January 11, when the New Year rush starts."
+    }
+   ],
+   "deliverables": [
+    {
+     "id": "design",
+     "tier": 1,
+     "quote": "We want members to book, cancel and join a waitlist from their phones."
+    },
+    {
+     "id": "booking",
+     "tier": 1,
+     "quote": "We want members to book, cancel and join a waitlist from their phones."
+    },
+    {
+     "id": "waitlist",
+     "tier": 1,
+     "quote": "join a waitlist from their phones"
+    },
+    {
+     "id": "reminders",
+     "tier": 1,
+     "quote": "Reminders before class would help a lot."
+    },
+    {
+     "id": "admin",
+     "tier": 1,
+     "quote": "Studio managers have to be able to set classes, capacity and instructors themselves."
+    },
+    {
+     "id": "payments",
+     "tier": 1,
+     "quote": "We need it to take payment for class packs through our existing payments provider."
+    },
+    {
+     "id": "noshow",
+     "tier": 2,
+     "quote": "No-shows are our biggest problem."
+    },
+    {
+     "id": "dashboard",
+     "tier": 2,
+     "quote": "A dashboard showing attendance and no-shows by studio would be great."
+    },
+    {
+     "id": "accounts",
+     "tier": 2,
+     "quote": "take payment for class packs"
+    },
+    {
+     "id": "native",
+     "tier": 3,
+     "quote": "Native apps would be nice to have, but maybe later."
+    },
+    {
+     "id": "loyalty",
+     "tier": 3,
+     "quote": "Loyalty points and personal trainer booking are things we'd like eventually."
+    },
+    {
+     "id": "trainer",
+     "tier": 3,
+     "quote": "Loyalty points and personal trainer booking are things we'd like eventually."
+    },
+    {
+     "id": "migration",
+     "tier": 1,
+     "quote": "Their current booking tool can export members and the class timetable as CSV, so we can import them."
+    },
+    {
+     "id": "launch",
+     "tier": 1,
+     "quote": "We have to be live by January 11, when the New Year rush starts."
+    }
+   ],
+   "budget": {
+    "low": 60000,
+    "high": 80000,
+    "quote": "We were thinking somewhere around 60 to 80 thousand."
+   },
+   "deadline": {
+    "date": "2027-01-11",
+    "quote": "We have to be live by January 11, when the New Year rush starts."
+   },
+   "assumptions": [
+    "Your payments provider offers an API for class-pack purchases.",
+    "Members and the timetable can be exported from your current tool as CSV.",
+    "Jess is the day-to-day contact and Marco signs off each phase.",
+    "Text-message costs are billed to you by the messaging provider.",
+    "The price is fixed for the option you choose."
+   ]
+  }
+ }
+}

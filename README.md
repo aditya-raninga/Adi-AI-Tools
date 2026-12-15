@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**15 tools available. 16 more coming.**
+**16 tools available. 15 more coming.**
 
-## Start with Forecast Truth : Tool 15
+## Start with Proposal Studio : Tool 16
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/15-forecast-truth
+cd Adi-AI-Tools/16-proposal-studio
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Forecast Truth's complete guide →](15-forecast-truth/HOW_TO_USE.md)
+[Open Proposal Studio's complete guide →](16-proposal-studio/HOW_TO_USE.md)
 
 ## The tools
 
@@ -37,6 +37,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 13 | [Auto Time](13-auto-time/HOW_TO_USE.md) | Draft timesheets from calendar, commits and tickets for human review, correction and invoice drafts. |
 | 14 | [Account Health](14-account-health/HOW_TO_USE.md) | Customer success: health scores, churn warnings, single-threaded accounts and save plays. |
 | 15 | [Forecast Truth](15-forecast-truth/HOW_TO_USE.md) | Revenue forecasting: which deals are real, which have stalled, and what to say to each buyer. |
+| 16 | [Proposal Studio](16-proposal-studio/HOW_TO_USE.md) | Proposals scoped and priced from your own past projects, with good / better / best options. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -84,6 +85,8 @@ Auto Time has been checked in Chrome: person/week navigation, entry evidence and
 Account Health has been checked in Chrome: portfolio filters, account evidence, relationship maps, timelines, Ask citations, save-play checklists, imports, delayed navigation and restart persistence. Demo mode ignores configured Claude keys and disables Slack connection changes. Health and sentiment are rule-based indicators, not calibrated churn probabilities. Revenue at risk is the annual revenue of flagged accounts, not predicted lost revenue. Imports replace supplied categories; JSON and CSV are separate snapshot modes. This is a single-user local workspace. Live Claude, real Slack accounts, third-party export compatibility, external MCP clients and Windows setup remain unverified.
 
 Forecast Truth has been checked in Chrome: forecast and trend, owner/category filters, deal evidence, stalled drafts, Ask, CSV imports and restart persistence. Demo mode uses saved answers and disables connection changes. Probabilities are heuristic model estimates, not calibrated sales predictions. The simulation treats deals independently; historical replay uses current amounts and next steps where histories are unavailable. CSV imports replace supplied files. This is a single-user local workspace. Live Claude, real HubSpot/Salesforce accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
+
+Proposal Studio has been checked in Chrome: draft creation, option and scope edits, pricing basis, section edits, status, HTML and PDF export, imports, delayed navigation and restart persistence. Demo mode ignores configured Claude keys. Prices and dates are estimates from historical medians and configured rates, not guaranteed margins or delivery commitments. CSV imports replace supplied categories and switch away from JSON snapshot mode. This is a single-user local workspace; it does not email or e-sign proposals. Live Claude, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
 
 ## Tools are the easy part
 

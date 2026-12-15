@@ -1,0 +1,8 @@
+{
+ "copperline": {"options": ["Essentials", "Plus", "Complete"], "recommended": "Essentials", "budget": [60000, 80000], "deadline": "2027-01-11",
+                "essentials_fits": [true, true], "plus_fits": [false, false],
+                "tier1": ["design", "booking", "waitlist", "reminders", "admin", "payments", "migration", "launch"], "tier3": ["native", "loyalty", "trainer"],
+                "unpriced": ["Personal trainer booking"]},
+ "contingency_pct": 9,
+ "statuses": {"Copperline Fitness": "draft", "Pallas Insurance": "sent", "Juniper Lane Realty": "won"}
+}

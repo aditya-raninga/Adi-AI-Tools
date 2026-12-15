@@ -1,0 +1,584 @@
+{
+ "P-001-aadc20": {
+  "id": "P-001-aadc20",
+  "title": "Juniper Lane website and listings",
+  "client": "Juniper Lane Realty",
+  "contact": "Chloe Bennett <chloe.bennett@juniperlane.example>",
+  "status": "won",
+  "created": "2026-09-19T10:00:00+00:00",
+  "updated": "2026-09-19T10:00:00+00:00",
+  "brief": "Notes from a call with Chloe Bennett, Owner, Juniper Lane Realty (Sep 18)\n\nWe need a new website for the agency with listings pages our office manager can update.\nListings should come in from our property feed through an integration.\nWe want to be live by October 30 for the autumn market.",
+  "by_claude": false,
+  "notes": [
+   "This demo has a saved Claude draft for the Copperline Fitness brief only; this one used the keyword draft."
+  ],
+  "goals": [
+   {
+    "text": "We need a new website for the agency with listings pages our office manager can update.",
+    "quote": "We need a new website for the agency with listings pages our office manager can update."
+   },
+   {
+    "text": "We want to be live by October 30 for the autumn market.",
+    "quote": "We want to be live by October 30 for the autumn market."
+   }
+  ],
+  "scope": [
+   {
+    "id": "integration",
+    "name": "Third-party integration",
+    "phase": "Build",
+    "tier": 2,
+    "included": true,
+    "description": "A two-way connection to one of your existing systems.",
+    "days": {
+     "Developer": 3.0,
+     "QA engineer": 1.0,
+     "Senior developer": 5.0
+    },
+    "basis": [
+     "Kestrel tracking dashboard",
+     "Kestrel route analytics",
+     "Juniper Lane website",
+     "Bluefin member app"
+    ],
+    "custom_days": false,
+    "quote": "Listings should come in from our property feed through an integration."
+   },
+   {
+    "id": "website",
+    "name": "Content-managed website",
+    "phase": "Build",
+    "tier": 1,
+    "included": true,
+    "description": "A fast website your team edits without a developer.",
+    "days": {
+     "Designer": 4.5,
+     "Developer": 9.0,
+     "QA engineer": 2.5
+    },
+    "basis": [
+     "Juniper Lane website"
+    ],
+    "custom_days": false,
+    "quote": "We need a new website for the agency with listings pages our office manager can update."
+   },
+   {
+    "id": "launch",
+    "name": "Testing, launch and staff training",
+    "phase": "Launch",
+    "tier": 1,
+    "included": true,
+    "description": "Full testing, a managed launch and training for your team.",
+    "days": {
+     "Delivery lead": 2.0,
+     "Developer": 1.0,
+     "QA engineer": 3.5
+    },
+    "basis": [
+     "Kestrel tracking dashboard",
+     "Kestrel route analytics",
+     "Harbor & Pine patient booking",
+     "Juniper Lane website",
+     "Ostrander investor portal",
+     "Marigold click and collect",
+     "Tallis & Reed client portal",
+     "Bluefin member app"
+    ],
+    "custom_days": false,
+    "quote": ""
+   }
+  ],
+  "budget_low": 0.0,
+  "budget_high": 0.0,
+  "budget_quote": "",
+  "deadline": "2027-10-30",
+  "deadline_quote": "We want to be live by October 30 for the autumn market.",
+  "chosen": 1,
+  "sections": {
+   "summary": "Juniper Lane Realty asked us for help with the work described in the brief. We propose a phased project that delivers the essentials first, with clearly priced options for the rest.",
+   "approach": "We start with a short discovery and design phase, build in small increments you can try every week, and finish with testing, launch and training. You will have one named lead throughout.",
+   "assumptions": "- You give us one decision-maker who can sign off each phase.\n- Content and data come from you in the agreed format.\n- Third-party fees (hosting, app stores, payment provider) are billed to you directly.",
+   "terms": "Fees are fixed for the option you choose. We invoice 30% on signature, 40% at the end of the build phase and 30% at launch, payable within 30 days. Changes to scope are quoted before any work starts. This proposal is valid for 30 days."
+  }
+ },
+ "P-002-5a5681": {
+  "id": "P-002-5a5681",
+  "title": "Pallas claims portal",
+  "client": "Pallas Insurance",
+  "contact": "Helen Marsh <helen.marsh@pallas-insurance.example>",
+  "status": "sent",
+  "created": "2026-09-04T15:00:00+00:00",
+  "updated": "2026-09-04T15:00:00+00:00",
+  "brief": "Email from Helen Marsh, Head of Digital, Pallas Insurance (Sep 2)\n\nWe want a secure claims portal where policyholders can start a claim, upload documents and track progress without calling us.\nIt has to integrate with our claims system through its API.\nOur adjusters need an admin view to manage claims and documents.\nWe need a reporting dashboard for claim volumes and turnaround times.\nWe'd want existing open claims imported at launch, and training for the claims team.",
+  "by_claude": false,
+  "notes": [
+   "This demo has a saved Claude draft for the Copperline Fitness brief only; this one used the keyword draft."
+  ],
+  "goals": [
+   {
+    "text": "We want a secure claims portal where policyholders can start a claim, upload documents and track progress without calling us.",
+    "quote": "We want a secure claims portal where policyholders can start a claim, upload documents and track progress without calling us."
+   },
+   {
+    "text": "We need a reporting dashboard for claim volumes and turnaround times.",
+    "quote": "We need a reporting dashboard for claim volumes and turnaround times."
+   }
+  ],
+  "scope": [
+   {
+    "id": "admin",
+    "name": "Admin console",
+    "phase": "Build",
+    "tier": 1,
+    "included": true,
+    "description": "Your staff manage sessions, capacity, people and content themselves.",
+    "days": {
+     "Developer": 5.0,
+     "QA engineer": 1.0,
+     "Senior developer": 2.0
+    },
+    "basis": [
+     "Kestrel tracking dashboard",
+     "Harbor & Pine patient booking",
+     "Marigold click and collect"
+    ],
+    "custom_days": false,
+    "quote": "Our adjusters need an admin view to manage claims and documents."
+   },
+   {
+    "id": "dashboard",
+    "name": "Reporting dashboard",
+    "phase": "Build",
+    "tier": 2,
+    "included": true,
+    "description": "Live reporting by location, with the numbers your managers ask for.",
+    "days": {
+     "Designer": 2.0,
+     "Developer": 4.0,
+     "QA engineer": 1.0,
+     "Senior developer": 1.0
+    },
+    "basis": [
+     "Kestrel tracking dashboard",
+     "Kestrel route analytics",
+     "Ostrander investor portal"
+    ],
+    "custom_days": false,
+    "quote": "We need a reporting dashboard for claim volumes and turnaround times."
+   },
+   {
+    "id": "integration",
+    "name": "Third-party integration",
+    "phase": "Build",
+    "tier": 2,
+    "included": true,
+    "description": "A two-way connection to one of your existing systems.",
+    "days": {
+     "Developer": 3.0,
+     "QA engineer": 1.0,
+     "Senior developer": 5.0
+    },
+    "basis": [
+     "Kestrel tracking dashboard",
+     "Kestrel route analytics",
+     "Juniper Lane website",
+     "Bluefin member app"
+    ],
+    "custom_days": false,
+    "quote": "It has to integrate with our claims system through its API."
+   },
+   {
+    "id": "portal",
+    "name": "Secure client portal",
+    "phase": "Build",
+    "tier": 1,
+    "included": true,
+    "description": "A secure, signed-in area for your customers to track and upload.",
+    "days": {
+     "Designer": 2.0,
+     "Developer": 10.0,
+     "QA engineer": 3.0,
+     "Senior developer": 8.0
+    },
+    "basis": [
+     "Ostrander investor portal",
+     "Tallis & Reed client portal"
+    ],
+    "custom_days": false,
+    "quote": "We want a secure claims portal where policyholders can start a claim, upload documents and track progress without calling us."
+   },
+   {
+    "id": "migration",
+    "name": "Data import from your current system",
+    "phase": "Launch",
+    "tier": 1,
+    "included": true,
+    "description": "Move your existing customers and data across safely.",
+    "days": {
+     "Developer": 3.5,
+     "QA engineer": 1.0
+    },
+    "basis": [
+     "Kestrel route analytics",
+     "Harbor & Pine patient booking",
+     "Tallis & Reed client portal"
+    ],
+    "custom_days": false,
+    "quote": "We'd want existing open claims imported at launch, and training for the claims team."
+   },
+   {
+    "id": "launch",
+    "name": "Testing, launch and staff training",
+    "phase": "Launch",
+    "tier": 1,
+    "included": true,
+    "description": "Full testing, a managed launch and training for your team.",
+    "days": {
+     "Delivery lead": 2.0,
+     "Developer": 1.0,
+     "QA engineer": 3.5
+    },
+    "basis": [
+     "Kestrel tracking dashboard",
+     "Kestrel route analytics",
+     "Harbor & Pine patient booking",
+     "Juniper Lane website",
+     "Ostrander investor portal",
+     "Marigold click and collect",
+     "Tallis & Reed client portal",
+     "Bluefin member app"
+    ],
+    "custom_days": false,
+    "quote": "We'd want existing open claims imported at launch, and training for the claims team."
+   }
+  ],
+  "budget_low": 0.0,
+  "budget_high": 0.0,
+  "budget_quote": "",
+  "deadline": "",
+  "deadline_quote": "",
+  "chosen": 2,
+  "sections": {
+   "summary": "Pallas Insurance asked us for help with the work described in the brief. We propose a phased project that delivers the essentials first, with clearly priced options for the rest.",
+   "approach": "We start with a short discovery and design phase, build in small increments you can try every week, and finish with testing, launch and training. You will have one named lead throughout.",
+   "assumptions": "- You give us one decision-maker who can sign off each phase.\n- Content and data come from you in the agreed format.\n- Third-party fees (hosting, app stores, payment provider) are billed to you directly.",
+   "terms": "Fees are fixed for the option you choose. We invoice 30% on signature, 40% at the end of the build phase and 30% at launch, payable within 30 days. Changes to scope are quoted before any work starts. This proposal is valid for 30 days."
+  }
+ },
+ "P-003-5972d4": {
+  "id": "P-003-5972d4",
+  "title": "Copperline member booking platform",
+  "client": "Copperline Fitness",
+  "contact": "Jess Romero <jess.romero@copperline.example>, Marco Diaz <marco.diaz@copperline.example>",
+  "status": "draft",
+  "created": "2026-11-20T09:00:00+00:00",
+  "updated": "2026-11-20T09:00:00+00:00",
+  "brief": "Discovery call with Copperline Fitness, Nov 18 (Jordan Ellis, Jess Romero, Marco Diaz)\n\nJess Romero: Members still book classes by phone or at the front desk, and our studios lose hours to it every week.\nJess Romero: We want members to book, cancel and join a waitlist from their phones.\nMarco Diaz: No-shows are our biggest problem. About 18% of booked spots go empty.\nMarco Diaz: If we could cut no-shows by a third, that's real money across 14 studios.\nJess Romero: Reminders before class would help a lot.\nJess Romero: We need it to take payment for class packs through our existing payments provider.\nJess Romero: Studio managers have to be able to set classes, capacity and instructors themselves.\nMarco Diaz: We have to be live by January 11, when the New Year rush starts.\nMarco Diaz: We were thinking somewhere around 60 to 80 thousand.\nJess Romero: Native apps would be nice to have, but maybe later.\nJess Romero: Loyalty points and personal trainer booking are things we'd like eventually.\nJess Romero: A dashboard showing attendance and no-shows by studio would be great.\nMarco Diaz: I sign off anything over 50 thousand, so send the proposal to both of us.\n\nFollow-up notes, Nov 20\n- Jess confirmed 14 studios and about 6,200 active members.\n- Their current booking tool can export members and the class timetable as CSV, so we can import them.\n- Marco asked for a fixed price.",
+  "by_claude": true,
+  "notes": [
+   "Personal trainer booking: none of your past projects included it, so enter its days by hand."
+  ],
+  "goals": [
+   {
+    "text": "Stop losing front-desk hours to phone bookings.",
+    "quote": "our studios lose hours to it every week"
+   },
+   {
+    "text": "Cut no-shows by a third.",
+    "quote": "If we could cut no-shows by a third, that's real money across 14 studios."
+   },
+   {
+    "text": "Let studio managers run their own timetables.",
+    "quote": "Studio managers have to be able to set classes, capacity and instructors themselves."
+   },
+   {
+    "text": "Be ready for the New Year rush.",
+    "quote": "We have to be live by January 11, when the New Year rush starts."
+   }
+  ],
+  "scope": [
+   {
+    "id": "design",
+    "name": "UX and visual design",
+    "phase": "Discovery and design",
+    "tier": 1,
+    "included": true,
+    "description": "User journeys, wireframes and visual design for every screen in scope.",
+    "days": {
+     "Designer": 6.5,
+     "Senior developer": 1.0
+    },
+    "basis": [
+     "Kestrel tracking dashboard",
+     "Kestrel route analytics",
+     "Harbor & Pine patient booking",
+     "Juniper Lane website",
+     "Ostrander investor portal",
+     "Marigold click and collect",
+     "Tallis & Reed client portal",
+     "Bluefin member app"
+    ],
+    "custom_days": false,
+    "quote": "We want members to book, cancel and join a waitlist from their phones."
+   },
+   {
+    "id": "booking",
+    "name": "Customer booking web app",
+    "phase": "Build",
+    "tier": 1,
+    "included": true,
+    "description": "Customers browse, book and cancel from any phone or computer.",
+    "days": {
+     "Developer": 8.5,
+     "QA engineer": 2.0,
+     "Senior developer": 6.5
+    },
+    "basis": [
+     "Harbor & Pine patient booking",
+     "Marigold click and collect"
+    ],
+    "custom_days": false,
+    "quote": "We want members to book, cancel and join a waitlist from their phones."
+   },
+   {
+    "id": "waitlist",
+    "name": "Waitlists with automatic promotion",
+    "phase": "Build",
+    "tier": 1,
+    "included": true,
+    "description": "Full sessions take a waitlist; freed spots go to the next person automatically.",
+    "days": {
+     "Developer": 2.0,
+     "QA engineer": 1.0,
+     "Senior developer": 2.0
+    },
+    "basis": [
+     "Marigold click and collect"
+    ],
+    "custom_days": false,
+    "quote": "join a waitlist from their phones"
+   },
+   {
+    "id": "reminders",
+    "name": "Reminders by email and text",
+    "phase": "Build",
+    "tier": 1,
+    "included": true,
+    "description": "Automatic reminders before each booking, by email and text message.",
+    "days": {
+     "Developer": 3.0,
+     "QA engineer": 1.0
+    },
+    "basis": [
+     "Harbor & Pine patient booking",
+     "Marigold click and collect"
+    ],
+    "custom_days": false,
+    "quote": "Reminders before class would help a lot."
+   },
+   {
+    "id": "admin",
+    "name": "Admin console",
+    "phase": "Build",
+    "tier": 1,
+    "included": true,
+    "description": "Your staff manage sessions, capacity, people and content themselves.",
+    "days": {
+     "Developer": 5.0,
+     "QA engineer": 1.0,
+     "Senior developer": 2.0
+    },
+    "basis": [
+     "Kestrel tracking dashboard",
+     "Harbor & Pine patient booking",
+     "Marigold click and collect"
+    ],
+    "custom_days": false,
+    "quote": "Studio managers have to be able to set classes, capacity and instructors themselves."
+   },
+   {
+    "id": "payments",
+    "name": "Payments through your existing provider",
+    "phase": "Build",
+    "tier": 1,
+    "included": true,
+    "description": "Take payment through the provider you already use.",
+    "days": {
+     "Developer": 2.0,
+     "QA engineer": 1.0,
+     "Senior developer": 4.0
+    },
+    "basis": [
+     "Harbor & Pine patient booking",
+     "Marigold click and collect"
+    ],
+    "custom_days": false,
+    "quote": "We need it to take payment for class packs through our existing payments provider."
+   },
+   {
+    "id": "accounts",
+    "name": "Customer accounts and history",
+    "phase": "Build",
+    "tier": 2,
+    "included": true,
+    "description": "Customers see their bookings, purchases and history.",
+    "days": {
+     "Developer": 4.0,
+     "QA engineer": 1.0
+    },
+    "basis": [
+     "Harbor & Pine patient booking",
+     "Ostrander investor portal",
+     "Tallis & Reed client portal",
+     "Bluefin member app"
+    ],
+    "custom_days": false,
+    "quote": "take payment for class packs"
+   },
+   {
+    "id": "noshow",
+    "name": "No-show tracking and late-cancel fees",
+    "phase": "Build",
+    "tier": 2,
+    "included": true,
+    "description": "Track no-shows and charge late-cancel fees by your rules.",
+    "days": {
+     "Developer": 4.0,
+     "QA engineer": 1.0,
+     "Senior developer": 2.5
+    },
+    "basis": [
+     "Marigold click and collect"
+    ],
+    "custom_days": false,
+    "quote": "No-shows are our biggest problem."
+   },
+   {
+    "id": "dashboard",
+    "name": "Reporting dashboard",
+    "phase": "Build",
+    "tier": 2,
+    "included": true,
+    "description": "Live reporting by location, with the numbers your managers ask for.",
+    "days": {
+     "Designer": 2.0,
+     "Developer": 4.0,
+     "QA engineer": 1.0,
+     "Senior developer": 1.0
+    },
+    "basis": [
+     "Kestrel tracking dashboard",
+     "Kestrel route analytics",
+     "Ostrander investor portal"
+    ],
+    "custom_days": false,
+    "quote": "A dashboard showing attendance and no-shows by studio would be great."
+   },
+   {
+    "id": "native",
+    "name": "Native iOS and Android apps",
+    "phase": "Build",
+    "tier": 3,
+    "included": true,
+    "description": "App Store and Google Play apps with the same features as the web app.",
+    "days": {
+     "Designer": 6.5,
+     "Developer": 22.0,
+     "QA engineer": 9.0,
+     "Senior developer": 16.5
+    },
+    "basis": [
+     "Bluefin member app"
+    ],
+    "custom_days": false,
+    "quote": "Native apps would be nice to have, but maybe later."
+   },
+   {
+    "id": "loyalty",
+    "name": "Loyalty points",
+    "phase": "Build",
+    "tier": 3,
+    "included": true,
+    "description": "Points for visits and referrals, redeemable against purchases.",
+    "days": {
+     "Developer": 6.0,
+     "QA engineer": 2.5,
+     "Senior developer": 4.0
+    },
+    "basis": [
+     "Bluefin member app"
+    ],
+    "custom_days": false,
+    "quote": "Loyalty points and personal trainer booking are things we'd like eventually."
+   },
+   {
+    "id": "trainer",
+    "name": "Personal trainer booking",
+    "phase": "Build",
+    "tier": 3,
+    "included": true,
+    "description": "One-to-one sessions booked against each trainer's availability.",
+    "days": {},
+    "basis": [],
+    "custom_days": false,
+    "quote": "Loyalty points and personal trainer booking are things we'd like eventually."
+   },
+   {
+    "id": "migration",
+    "name": "Data import from your current system",
+    "phase": "Launch",
+    "tier": 1,
+    "included": true,
+    "description": "Move your existing customers and data across safely.",
+    "days": {
+     "Developer": 3.5,
+     "QA engineer": 1.0
+    },
+    "basis": [
+     "Kestrel route analytics",
+     "Harbor & Pine patient booking",
+     "Tallis & Reed client portal"
+    ],
+    "custom_days": false,
+    "quote": "Their current booking tool can export members and the class timetable as CSV, so we can import them."
+   },
+   {
+    "id": "launch",
+    "name": "Testing, launch and staff training",
+    "phase": "Launch",
+    "tier": 1,
+    "included": true,
+    "description": "Full testing, a managed launch and training for your team.",
+    "days": {
+     "Delivery lead": 2.0,
+     "Developer": 1.0,
+     "QA engineer": 3.5
+    },
+    "basis": [
+     "Kestrel tracking dashboard",
+     "Kestrel route analytics",
+     "Harbor & Pine patient booking",
+     "Juniper Lane website",
+     "Ostrander investor portal",
+     "Marigold click and collect",
+     "Tallis & Reed client portal",
+     "Bluefin member app"
+    ],
+    "custom_days": false,
+    "quote": "We have to be live by January 11, when the New Year rush starts."
+   }
+  ],
+  "budget_low": 60000.0,
+  "budget_high": 80000.0,
+  "budget_quote": "We were thinking somewhere around 60 to 80 thousand.",
+  "deadline": "2027-01-11",
+  "deadline_quote": "We have to be live by January 11, when the New Year rush starts.",
+  "chosen": 0,
+  "sections": {
+   "summary": "Copperline Fitness runs 14 studios where members still book by phone or at the front desk, and about 18% of booked spots go empty. We will give members a simple way to book, cancel and join waitlists from their phones, with reminders and class-pack payments, and give studio managers control of their own timetables. The goal is to win back front-desk hours and cut no-shows by a third.",
+   "approach": "We start with a short design phase with Jess and the studio managers, then build in weekly increments you can try. Members and the timetable are imported from your current tool before launch, and every studio team is trained. Marco and Jess sign off each phase.",
+   "assumptions": "- Your payments provider offers an API for class-pack purchases.\n- Members and the timetable can be exported from your current tool as CSV.\n- Jess is the day-to-day contact and Marco signs off each phase.\n- Text-message costs are billed to you by the messaging provider.\n- The price is fixed for the option you choose.",
+   "terms": "Fees are fixed for the option you choose. We invoice 30% on signature, 40% at the end of the build phase and 30% at launch, payable within 30 days. Changes to scope are quoted before any work starts. This proposal is valid for 30 days."
+  }
+ }
+}

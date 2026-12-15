@@ -1,0 +1,5 @@
+Notes from a call with Chloe Bennett, Owner, Juniper Lane Realty (Sep 18)
+
+We need a new website for the agency with listings pages our office manager can update.
+Listings should come in from our property feed through an integration.
+We want to be live by October 30 for the autumn market.
