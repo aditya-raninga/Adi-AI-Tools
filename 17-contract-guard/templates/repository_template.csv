@@ -1,0 +1,3 @@
+file,title,client,type,status,owner,contact,contact_email,received,signed,side
+Acme - Master Services Agreement.docx,Master Services Agreement,Acme Widgets,MSA,In review,Your Name,Pat Lee,pat.lee@acme.example,2026-11-01,,supplier
+Acme - SOW 1.docx,Statement of Work 1,Acme Widgets,SOW,Signed,Your Name,Pat Lee,pat.lee@acme.example,,2026-06-01,supplier

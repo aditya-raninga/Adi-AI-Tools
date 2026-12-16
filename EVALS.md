@@ -20,5 +20,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 14-account-health | 13/13 | 13/13 | - | - | 7/7 | 6/6 | 4/4 | 6/6 | **62/62** |
 | 15-forecast-truth | 13/13 | 13/13 | - | - | 5/5 | 4/4 | 3/3 | 6/6 | **57/57** |
 | 16-proposal-studio | 13/13 | 10/10 | - | - | 6/6 | 5/5 | 3/3 | 6/6 | **55/55** |
+| 17-contract-guard | 13/13 | 16/16 | - | - | - | 14/14 | 4/4 | 6/6 | **53/53** |
 
-**1002/1002 checks passed across 16 tools.**
+**1055/1055 checks passed across 17 tools.**

@@ -1,0 +1,13 @@
+{
+ "contracts": 8,
+ "risk": {"c-harbor": 100, "c-pallas": 81, "c-bluefin": 30, "c-kestrel": 0, "c-tallis": 0, "c-marigold": 16},
+ "status": {"c-harbor": "In review", "c-pallas": "Draft", "c-bluefin": "Negotiation", "c-kestrel": "Signed"},
+ "kpis": {"contracts": 8, "in_flight": 3, "signed": 5, "renewals_90": 2, "dates_30": 2},
+ "harbor_must_flag": ["Your liability is unlimited", "before you are paid", "code libraries", "7 days' notice", "Work in progress goes unpaid",
+                      "uncapped indemnity", "75 days", "freeze the whole invoice"],
+ "min_placed_redlines": 10,
+ "first_deadline": ["Copperline Fitness", "2026-12-01", "renewal_notice"],
+ "min_obligations_for_us": 5,
+ "renewing_clients": ["Copperline Fitness", "Marigold Home Goods"],
+ "harbor_rules_only_risk": 100
+}

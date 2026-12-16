@@ -1,0 +1,164 @@
+{
+ "contracts": {
+  "Harbor & Pine - Master Services Agreement.docx": {
+   "chunks": {
+    "clauses 'Master Services Agreement' to 3": {
+     "findings": [
+      {
+       "area": "payment",
+       "rating": "high",
+       "title": "You wait 75 days for every invoice",
+       "quote": "3.2 The Client shall pay each undisputed invoice within 75 days of receipt.",
+       "why": "On a $180,000 project you would carry about $37,000 of unpaid work at any time, and your standard is 30 days.",
+       "original": "within 75 days of receipt",
+       "replacement": "within 30 days of receipt",
+       "ask": "Payment within 30 days of receipt.",
+       "fallback": "60 days, with a deposit up front."
+      },
+      {
+       "area": "payment",
+       "rating": "medium",
+       "title": "A small query can freeze the whole invoice",
+       "quote": "3.3 If the Client disputes any part of an invoice, the Client may withhold payment of the entire invoice until the dispute is resolved.",
+       "why": "A disagreement over one line item would stop all payment for that month.",
+       "original": "the Client may withhold payment of the entire invoice until the dispute is resolved",
+       "replacement": "the Client shall pay the undisputed part on time and the parties will resolve the disputed part promptly",
+       "ask": "Undisputed amounts are paid on time.",
+       "fallback": "Withholding limited to the disputed amount."
+      }
+     ]
+    },
+    "clauses 4 to 7": {
+     "findings": [
+      {
+       "area": "ip",
+       "rating": "high",
+       "title": "The app becomes theirs before you are paid",
+       "quote": "vest in the Client upon creation.",
+       "why": "Once ownership passes on creation you lose your leverage if an invoice goes unpaid.",
+       "original": "vest in the Client upon creation",
+       "replacement": "vest in the Client on payment in full of the fees for them",
+       "ask": "Ownership passes on payment in full.",
+       "fallback": "A licence that ends if invoices go unpaid."
+      },
+      {
+       "area": "ip",
+       "rating": "high",
+       "title": "Your own tools and code libraries would be handed over",
+       "quote": "6.2 The Supplier hereby assigns to the Client all such rights, including in any tools, code libraries and know-how used to create the Deliverables.",
+       "why": "The components you reuse across every client would belong to Harbor & Pine, and reusing them could breach this contract.",
+       "original": "including in any tools, code libraries and know-how used to create the Deliverables",
+       "replacement": "excluding the Supplier's pre-existing tools, code libraries and know-how, which the Supplier keeps and licenses to the Client for use with the Deliverables",
+       "ask": "Pre-existing tools stay yours, with a licence.",
+       "fallback": "List the few components they may own outright."
+      }
+     ]
+    },
+    "clauses 8 to 11": {
+     "findings": [
+      {
+       "area": "warranty",
+       "rating": "medium",
+       "title": "A 12-month warranty for any purpose they choose",
+       "quote": "8.1 The Supplier warrants that the Deliverables will be free from defects for 12 months after acceptance and will be fit for any purpose for which the Client uses them.",
+       "why": "Your standard is 90 days against the agreed specification; this is four times longer and open-ended.",
+       "original": "free from defects for 12 months after acceptance and will be fit for any purpose for which the Client uses them",
+       "replacement": "materially meet the agreed specification for 90 days after acceptance",
+       "ask": "A 90-day warranty against the specification.",
+       "fallback": "Six months against the specification."
+      },
+      {
+       "area": "liability",
+       "rating": "high",
+       "title": "Your liability is unlimited while theirs is capped at 3 months of fees",
+       "quote": "9.2 Nothing in this Agreement limits the Supplier's liability.",
+       "why": "A bug in a patient booking app could lead to claims far larger than the $180,000 fee, with no ceiling for you.",
+       "original": "Nothing in this Agreement limits the Supplier's liability.",
+       "replacement": "Each party's total liability under this Agreement shall not exceed the fees paid or payable in the 12 months before the claim.",
+       "ask": "A mutual cap at 12 months of fees.",
+       "fallback": "A cap at the total contract value."
+      },
+      {
+       "area": "indemnity",
+       "rating": "high",
+       "title": "A one-way, uncapped indemnity for almost any loss",
+       "quote": "10.2 This indemnity is not subject to any limitation of liability.",
+       "why": "Together with clause 10.1 you would cover any loss connected with the project, with no limit.",
+       "original": "This indemnity is not subject to any limitation of liability.",
+       "replacement": "This indemnity is subject to the limitation of liability in clause 9.",
+       "ask": "Bring the indemnity inside the cap and make it mutual.",
+       "fallback": "Limit it to third-party IP claims."
+      },
+      {
+       "area": "termination",
+       "rating": "high",
+       "title": "They can walk away on 7 days' notice",
+       "quote": "11.1 The Client may terminate this Agreement for convenience at any time on 7 days' written notice.",
+       "why": "Your team could be booked for months with the work ending in a week; your standard is 30 days.",
+       "original": "The Client may terminate this Agreement for convenience at any time on 7 days' written notice.",
+       "replacement": "Either party may terminate this Agreement for convenience on 30 days' written notice.",
+       "ask": "30 days' notice, for both sides.",
+       "fallback": "14 days' notice plus a fee for ending early."
+      },
+      {
+       "area": "termination",
+       "rating": "high",
+       "title": "Work in progress goes unpaid if they end it",
+       "quote": "11.3 On termination, the Client shall pay only for Deliverables that have been accepted.",
+       "why": "With acceptance at their sole discretion, months of work could go unpaid.",
+       "original": "the Client shall pay only for Deliverables that have been accepted",
+       "replacement": "the Client shall pay for all Services performed up to the termination date",
+       "ask": "Payment for all work done to the end date.",
+       "fallback": "Payment for work done, at the agreed rates."
+      }
+     ]
+    },
+    "clauses 12 to 'Signed'": {
+     "findings": [
+      {
+       "area": "non_solicit",
+       "rating": "medium",
+       "title": "A one-sided 24-month ban on hiring their staff",
+       "quote": "12.1 During the Term and for 24 months after it ends, the Supplier shall not employ or solicit any employee of the Client.",
+       "why": "It binds only you and is twice your 12-month standard.",
+       "original": "for 24 months after it ends, the Supplier shall not employ or solicit any employee of the Client",
+       "replacement": "for 12 months after it ends, neither party shall solicit any employee of the other who worked on the Services",
+       "ask": "A mutual 12-month non-solicitation.",
+       "fallback": "One-way, but 12 months."
+      },
+      {
+       "area": "other",
+       "rating": "low",
+       "title": "A 48-hour breach notice with no detail on what is personal data",
+       "quote": "13.2 The Supplier shall notify the Client of any personal data breach within 48 hours of becoming aware of it.",
+       "why": "Patient data is sensitive; agree a data processing addendum so roles and security duties are clear.",
+       "original": "",
+       "replacement": "",
+       "ask": "A short data processing addendum.",
+       "fallback": "Keep 48 hours, add the addendum later."
+      }
+     ]
+    }
+   },
+   "wrapup": {
+    "summary": "Harbor & Pine's own Master Services Agreement for the $180,000 patient booking app is heavily one-sided: your liability is unlimited while theirs is capped at 3 months of fees, and the IP, including your own tools, passes on creation. Payment at 75 days and a 7-day exit with payment only for accepted work put your cash at risk.",
+    "missing": [
+     {
+      "area": "termination",
+      "rating": "low",
+      "title": "No right to pause work if invoices go unpaid",
+      "quote": "",
+      "why": "If they stop paying you would have to keep working or risk breaching the contract.",
+      "original": "",
+      "replacement": "If any undisputed invoice is more than 30 days overdue, the Supplier may suspend the Services on written notice until it is paid.",
+      "ask": "A right to pause work when invoices are overdue.",
+      "fallback": ""
+     }
+    ],
+    "email_subject": "Master Services Agreement: a few changes before we sign",
+    "email_body": "Hi Dana,\n\nThanks for sending the Master Services Agreement. We're excited to build the patient booking app with you. Before we sign, there are a few changes we need:\n\n1. Clause 9: a mutual cap on liability at 12 months of fees.\n2. Clause 6: ownership passes on payment in full, and our pre-existing tools stay ours with a licence for you.\n3. Clause 11: 30 days' notice to end for convenience, and payment for all work done up to the end date.\n4. Clause 3: payment within 30 days, with undisputed amounts paid on time.\n5. Clause 10: the indemnity sits inside the liability cap.\n\nWe'd also like to discuss the warranty (clause 8) and the non-solicitation period (clause 12). We're happy with the confidentiality and governing law terms as drafted.\n\nWe've marked up the wording in the attached document. Could we have a short call this week to go through it?"
+   },
+   "failed": []
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "as_of": "2026-11-11",
+ "company": "Brightwork Studio",
+ "contracts": [
+  {
+   "id": "c-harbor",
+   "file": "Harbor & Pine - Master Services Agreement.docx",
+   "title": "Master Services Agreement",
+   "client": "Harbor & Pine Dental Group",
+   "type": "MSA",
+   "status": "In review",
+   "owner": "Jordan Ellis",
+   "received": "2026-11-06",
+   "paper": "theirs",
+   "contact": "Dana Whitfield",
+   "contact_email": "dana.whitfield@harborpine.example"
+  },
+  {
+   "id": "c-pallas",
+   "file": "Pallas Insurance - Master Services Agreement (draft).docx",
+   "title": "Master Services Agreement",
+   "client": "Pallas Insurance",
+   "type": "MSA",
+   "status": "Draft",
+   "owner": "Jordan Ellis",
+   "received": "2026-11-09",
+   "paper": "theirs",
+   "contact": "Victor Lam",
+   "contact_email": "victor.lam@pallasinsurance.example"
+  },
+  {
+   "id": "c-bluefin",
+   "file": "Bluefin Analytics - SOW and Data Processing.docx",
+   "title": "Statement of Work and Data Processing Terms",
+   "client": "Bluefin Analytics",
+   "type": "SOW",
+   "status": "Negotiation",
+   "owner": "Priya Nair",
+   "received": "2026-10-28",
+   "paper": "theirs",
+   "contact": "Sam Okafor",
+   "contact_email": "sam.okafor@bluefin.example"
+  },
+  {
+   "id": "c-kestrel",
+   "file": "Kestrel Logistics - SOW 3.docx",
+   "title": "Statement of Work 3",
+   "client": "Kestrel Logistics",
+   "type": "SOW",
+   "status": "Signed",
+   "owner": "Priya Nair",
+   "signed": "2026-03-02",
+   "paper": "ours",
+   "contact": "Raj Patel",
+   "contact_email": "raj.patel@kestrel.example"
+  },
+  {
+   "id": "c-marigold",
+   "file": "Marigold Home Goods - Retainer Agreement.docx",
+   "title": "Retainer Agreement",
+   "client": "Marigold Home Goods",
+   "type": "Retainer",
+   "status": "Signed",
+   "owner": "Jordan Ellis",
+   "signed": "2026-01-28",
+   "paper": "ours",
+   "contact": "Elena Ruiz",
+   "contact_email": "elena.ruiz@marigold.example"
+  },
+  {
+   "id": "c-copperline",
+   "file": "Copperline Fitness - Website Support Agreement.docx",
+   "title": "Website Support Agreement",
+   "client": "Copperline Fitness",
+   "type": "Support",
+   "status": "Signed",
+   "owner": "Marcus Chen",
+   "signed": "2025-12-19",
+   "paper": "ours",
+   "contact": "Tess Moreau",
+   "contact_email": "tess.moreau@copperline.example"
+  },
+  {
+   "id": "c-tallis",
+   "file": "Tallis & Reed - Mutual NDA.docx",
+   "title": "Mutual Non-Disclosure Agreement",
+   "client": "Tallis & Reed LLP",
+   "type": "NDA",
+   "status": "Signed",
+   "owner": "Jordan Ellis",
+   "signed": "2026-05-10",
+   "paper": "theirs",
+   "contact": "Helen Tallis",
+   "contact_email": "helen.tallis@tallisreed.example"
+  },
+  {
+   "id": "c-ostrander",
+   "file": "Ostrander Capital - Consulting Agreement.docx",
+   "title": "Consulting Agreement",
+   "client": "Ostrander Capital",
+   "type": "Consulting",
+   "status": "Signed",
+   "owner": "Marcus Chen",
+   "signed": "2026-01-15",
+   "paper": "ours",
+   "contact": "Graham Ostrander",
+   "contact_email": "graham@ostrandercap.example"
+  }
+ ]
+}

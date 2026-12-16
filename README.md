@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**16 tools available. 15 more coming.**
+**17 tools available. 14 more coming.**
 
-## Start with Proposal Studio : Tool 16
+## Start with Contract Guard : Tool 17
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/16-proposal-studio
+cd Adi-AI-Tools/17-contract-guard
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Proposal Studio's complete guide →](16-proposal-studio/HOW_TO_USE.md)
+[Open Contract Guard's complete guide →](17-contract-guard/HOW_TO_USE.md)
 
 ## The tools
 
@@ -38,6 +38,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 14 | [Account Health](14-account-health/HOW_TO_USE.md) | Customer success: health scores, churn warnings, single-threaded accounts and save plays. |
 | 15 | [Forecast Truth](15-forecast-truth/HOW_TO_USE.md) | Revenue forecasting: which deals are real, which have stalled, and what to say to each buyer. |
 | 16 | [Proposal Studio](16-proposal-studio/HOW_TO_USE.md) | Proposals scoped and priced from your own past projects, with good / better / best options. |
+| 17 | [Contract Guard](17-contract-guard/HOW_TO_USE.md) | Contract lifecycle: clause risk, Word tracked-change redlines, and obligations tracked after signature. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -87,6 +88,8 @@ Account Health has been checked in Chrome: portfolio filters, account evidence, 
 Forecast Truth has been checked in Chrome: forecast and trend, owner/category filters, deal evidence, stalled drafts, Ask, CSV imports and restart persistence. Demo mode uses saved answers and disables connection changes. Probabilities are heuristic model estimates, not calibrated sales predictions. The simulation treats deals independently; historical replay uses current amounts and next steps where histories are unavailable. CSV imports replace supplied files. This is a single-user local workspace. Live Claude, real HubSpot/Salesforce accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
 
 Proposal Studio has been checked in Chrome: draft creation, option and scope edits, pricing basis, section edits, status, HTML and PDF export, imports, delayed navigation and restart persistence. Demo mode ignores configured Claude keys. Prices and dates are estimates from historical medians and configured rates, not guaranteed margins or delivery commitments. CSV imports replace supplied categories and switch away from JSON snapshot mode. This is a single-user local workspace; it does not email or e-sign proposals. Live Claude, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
+
+Contract Guard has been checked in Chrome: repository filters, source clauses, redline decisions and Word export, draft email, Ask citations, obligation completion, calendar export, playbook re-review, imports, delayed navigation and restart persistence. Demo mode ignores configured Claude keys. Risk scores and proposed clauses support human review, not legal advice or calibrated legal probabilities. Word exports reconstruct text and may not preserve source formatting. Live Claude, real Notion/Confluence accounts, external MCP clients, third-party Word/calendar compatibility and Windows setup remain unverified.
 
 ## Tools are the easy part
 

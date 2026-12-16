@@ -31,7 +31,7 @@ import tempfile
 import time
 import urllib.error
 import urllib.request
-from datetime import date
+from datetime import date, datetime, timezone
 from pathlib import Path
 from typing import Callable, Dict, List, Tuple
 
@@ -61,7 +61,7 @@ SAFARI, SAFARI_DUP, COPPER, HARBOR, SSO, TENANT = "BW-155", "BW-165", "BW-166", 
 
 
 def fresh_store() -> Store:
-    return Store(json.loads(json.dumps(DEMO)))
+    return Store(json.loads(json.dumps(DEMO)), now=lambda: datetime(2026, 11, 11, 12, tzinfo=timezone.utc))
 
 
 def demo_app(**kw) -> Velocity:
