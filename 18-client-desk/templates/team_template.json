@@ -1,0 +1,50 @@
+{
+ "agents": [
+  {
+   "name": "Your Name",
+   "email": "you@youragency.com",
+   "team": "Account management"
+  },
+  {
+   "name": "A Teammate",
+   "email": "teammate@youragency.com",
+   "team": "Engineering"
+  }
+ ],
+ "teams": {
+  "Engineering": "A Teammate",
+  "Design": "Your Name",
+  "Support": "Your Name",
+  "Account management": "Your Name",
+  "Billing": "Your Name"
+ },
+ "business_hours": {
+  "start": 9,
+  "end": 17,
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "sla": {
+  "P1": {
+   "first_response_hours": 1,
+   "resolution_hours": 8
+  },
+  "P2": {
+   "first_response_hours": 4,
+   "resolution_hours": 16
+  },
+  "P3": {
+   "first_response_hours": 8,
+   "resolution_hours": 24
+  },
+  "P4": {
+   "first_response_hours": 16,
+   "resolution_hours": 40
+  }
+ }
+}

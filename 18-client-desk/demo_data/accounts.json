@@ -1,0 +1,307 @@
+{
+ "accounts": [
+  {
+   "name": "Kestrel Logistics",
+   "kind": "client",
+   "domains": [
+    "kestrel-logistics.example"
+   ],
+   "monthly_value": 18000,
+   "lead": "Aditya",
+   "tier": "Premium",
+   "contacts": [
+    {
+     "name": "Raj Patel",
+     "email": "raj.patel@kestrel-logistics.example",
+     "role": "VP Operations"
+    }
+   ],
+   "project": {
+    "name": "Customer Portal Phase 3",
+    "status": "At risk",
+    "next_milestone": {
+     "name": "UAT sign-off",
+     "date": "2026-11-20"
+    }
+   },
+   "sow": {
+    "title": "Kestrel Portal Phase 3 SOW",
+    "in_scope": [
+     "Shipment tracking dashboard for desktop browsers",
+     "Three user roles: admin, dispatcher, customer",
+     "Email notifications for four shipment events"
+    ],
+    "exclusions": [
+     "SMS or push notifications",
+     "Integration with the warehouse management system"
+    ]
+   },
+   "tickets": [
+    {
+     "id": "KES-412",
+     "title": "Carrier API v2 migration",
+     "status": "Ready to deploy"
+    }
+   ]
+  },
+  {
+   "name": "Marigold Home Goods",
+   "kind": "client",
+   "domains": [
+    "marigoldhome.example"
+   ],
+   "monthly_value": 12000,
+   "lead": "Priya Shah",
+   "tier": "Standard",
+   "contacts": [
+    {
+     "name": "Elena Ruiz",
+     "email": "elena.ruiz@marigoldhome.example",
+     "role": "Head of E-commerce"
+    }
+   ],
+   "project": {
+    "name": "Product Pages Phase 2",
+    "status": "Watch",
+    "next_milestone": {
+     "name": "Holiday landing pages live",
+     "date": "2026-11-14"
+    }
+   },
+   "sow": {
+    "title": "Marigold Product Pages Phase 2 SOW",
+    "in_scope": [
+     "Homepage and product grid redesign",
+     "Three holiday landing pages",
+     "Image optimisation for product grid images"
+    ],
+    "exclusions": [
+     "Photography and photo shoots"
+    ]
+   },
+   "tickets": []
+  },
+  {
+   "name": "Tallis & Reed LLP",
+   "kind": "client",
+   "domains": [
+    "tallisreed.example"
+   ],
+   "monthly_value": 9500,
+   "lead": "Aditya",
+   "tier": "Standard",
+   "contacts": [
+    {
+     "name": "Margaret Okafor",
+     "email": "margaret.okafor@tallisreed.example",
+     "role": "Practice Director"
+    }
+   ],
+   "project": {
+    "name": "Client Intake Portal",
+    "status": "On track",
+    "next_milestone": {
+     "name": "Intake form go-live",
+     "date": "2026-11-18"
+    }
+   },
+   "sow": {
+    "title": "Tallis & Reed Intake Portal SOW",
+    "in_scope": [
+     "Online intake form with conflict check",
+     "User accounts and password resets for firm staff"
+    ],
+    "exclusions": [
+     "Integration with the practice management system"
+    ]
+   },
+   "tickets": []
+  },
+  {
+   "name": "Bluefin Analytics",
+   "kind": "client",
+   "domains": [
+    "bluefin-analytics.example"
+   ],
+   "monthly_value": 14000,
+   "lead": "Tom Ellery",
+   "tier": "Premium",
+   "contacts": [
+    {
+     "name": "Owen Marsh",
+     "email": "owen.marsh@bluefin-analytics.example",
+     "role": "Chief of Staff"
+    }
+   ],
+   "project": {
+    "name": "Board Dashboard",
+    "status": "Watch",
+    "next_milestone": {
+     "name": "Board meeting",
+     "date": "2026-11-18"
+    }
+   },
+   "sow": {
+    "title": "Bluefin Board Dashboard SOW",
+    "in_scope": [
+     "Board dashboard build, and fixes when dashboard numbers are wrong",
+     "Monthly hours report"
+    ],
+    "exclusions": [
+     "Data warehouse changes"
+    ]
+   },
+   "tickets": [
+    {
+     "id": "BLU-88",
+     "title": "Weekly active users mismatch",
+     "status": "To do"
+    }
+   ]
+  },
+  {
+   "name": "Copperline Fitness",
+   "kind": "client",
+   "domains": [
+    "copperlinefit.example"
+   ],
+   "monthly_value": 6500,
+   "lead": "Aditya",
+   "tier": "Standard",
+   "contacts": [
+    {
+     "name": "Jess Moreno",
+     "email": "jess.moreno@copperlinefit.example",
+     "role": "Head of Member Experience"
+    }
+   ],
+   "project": {
+    "name": "Class Booking App",
+    "status": "On track",
+    "next_milestone": {
+     "name": "Release 2",
+     "date": "2026-12-04"
+    }
+   },
+   "sow": {
+    "title": "Copperline Booking App SOW",
+    "in_scope": [
+     "Class booking flow",
+     "Booking reminder emails"
+    ],
+    "exclusions": [
+     "Payments and membership billing"
+    ]
+   },
+   "tickets": []
+  },
+  {
+   "name": "Harbor & Pine Dental Group",
+   "kind": "client",
+   "domains": [
+    "harborpine.example"
+   ],
+   "monthly_value": 7500,
+   "lead": "Priya Shah",
+   "tier": "Care plan",
+   "contacts": [
+    {
+     "name": "Samir Haddad",
+     "email": "samir.haddad@harborpine.example",
+     "role": "Practice Owner"
+    }
+   ],
+   "project": {
+    "name": "Website Care Plan",
+    "status": "On track",
+    "next_milestone": {
+     "name": "Monthly care report",
+     "date": "2026-11-30"
+    }
+   },
+   "sow": {
+    "title": "Harbor & Pine Care Plan",
+    "in_scope": [
+     "Up to four content updates per month, such as opening hours and staff bios",
+     "Uptime monitoring"
+    ],
+    "exclusions": [
+     "Redesigns and new templates"
+    ]
+   },
+   "tickets": []
+  },
+  {
+   "name": "Juniper Lane Realty",
+   "kind": "client",
+   "domains": [
+    "juniperlane.example"
+   ],
+   "monthly_value": 5000,
+   "lead": "Tom Ellery",
+   "tier": "Standard",
+   "contacts": [
+    {
+     "name": "Chris Albright",
+     "email": "chris.albright@juniperlane.example",
+     "role": "Operations Lead"
+    }
+   ],
+   "project": {
+    "name": "Listings Feed",
+    "status": "Blocked",
+    "next_milestone": {
+     "name": "Feed integration start",
+     "date": "2026-11-03"
+    }
+   },
+   "sow": {
+    "title": "Juniper Lane Listings Feed SOW",
+    "in_scope": [
+     "MLS listings feed integration",
+     "Listing search page with lead export"
+    ],
+    "exclusions": [
+     "CRM migration"
+    ]
+   },
+   "tickets": []
+  },
+  {
+   "name": "Ostrander Capital",
+   "kind": "client",
+   "domains": [
+    "ostrandercap.example"
+   ],
+   "monthly_value": 16000,
+   "lead": "Aditya",
+   "tier": "Premium",
+   "contacts": [
+    {
+     "name": "Helen Brandt",
+     "email": "helen.brandt@ostrandercap.example",
+     "role": "COO"
+    }
+   ],
+   "project": {
+    "name": "Investor Portal",
+    "status": "On track",
+    "next_milestone": {
+     "name": "Q4 review",
+     "date": "2026-11-25"
+    }
+   },
+   "sow": {
+    "title": "Ostrander Investor Portal SOW",
+    "in_scope": [
+     "Adding and removing investor portal user accounts",
+     "Portal performance fixes"
+    ],
+    "exclusions": [
+     "Fund accounting integrations"
+    ]
+   },
+   "tickets": []
+  }
+ ]
+}

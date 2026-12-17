@@ -1,0 +1,3 @@
+ticket_id,date,from_name,from_email,subject,body,status,channel
+T-100,2026-11-09 10:20,Jordan Client,jordan@clientco.example,Contact form not sending,"Hi, the contact form on the website stopped sending emails this morning. Could you take a look?",new,email
+T-100,2026-11-09 11:05,You,you@youragency.com,Contact form not sending,"Thanks Jordan, looking at it now.",open,email

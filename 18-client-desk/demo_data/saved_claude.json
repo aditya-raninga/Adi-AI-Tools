@@ -1,0 +1,123 @@
+{
+ "note": "Saved Claude answers for the demo. They pass the same checks as live answers.",
+ "triage": {
+  "CD-1042": {
+   "type": "incident",
+   "priority": "P1",
+   "team": "Engineering",
+   "summary": "Kestrel's tracking page returns a 500 error for all customers; depots cannot see shipments.",
+   "ask_quote": "The tracking page in the customer portal is showing a 500 error for all our customers"
+  },
+  "CD-1041": {
+   "type": "change request",
+   "priority": "P3",
+   "team": "Account management",
+   "summary": "Dana asks for SMS alerts to drivers on delayed shipments; the SOW excludes SMS.",
+   "ask_quote": "Could you add SMS alerts to drivers when a shipment is delayed?"
+  },
+  "CD-1036": {
+   "type": "change request",
+   "priority": "P3",
+   "team": "Account management",
+   "summary": "Raj wants two more user roles before UAT; the SOW covers three roles.",
+   "ask_quote": "Can we add two more user roles, one for depot managers and one for finance?"
+  },
+  "CD-1040": {
+   "type": "bug",
+   "priority": "P3",
+   "team": "Engineering",
+   "summary": "Product grid images look blurry on retina screens, most visibly in bedding.",
+   "ask_quote": "On MacBooks the product grid images look blurry."
+  },
+  "CD-1043": {
+   "type": "change request",
+   "priority": "P3",
+   "team": "Account management",
+   "summary": "Elena asks for a fourth holiday landing page for gift cards; the SOW covers three.",
+   "ask_quote": "Can we get a fourth holiday landing page for gift cards?"
+  },
+  "CD-1044": {
+   "type": "access",
+   "priority": "P3",
+   "team": "Support",
+   "summary": "Margaret needs an intake portal account and password reset for a new associate.",
+   "ask_quote": "Please set up an intake portal account for our new associate"
+  },
+  "CD-1033": {
+   "type": "bug",
+   "priority": "P2",
+   "team": "Engineering",
+   "summary": "The conflict check flagged three new clients as conflicts by mistake; a fix is in progress.",
+   "ask_quote": "The conflict check on the intake form flagged three new clients as conflicts this week."
+  },
+  "CD-1038": {
+   "type": "bug",
+   "priority": "P2",
+   "team": "Engineering",
+   "summary": "Dashboard shows 4,120 weekly active users against 3,870 in Bluefin's warehouse; the board meets on Nov 18.",
+   "ask_quote": "Can you find out why before then?"
+  },
+  "CD-1031": {
+   "type": "billing",
+   "priority": "P3",
+   "team": "Billing",
+   "summary": "Owen questions 46 billed hours against a 38-hour estimate and is waiting for the promised breakdown.",
+   "ask_quote": "Can you send a breakdown?"
+  },
+  "CD-1039": {
+   "type": "change request",
+   "priority": "P4",
+   "team": "Account management",
+   "summary": "Jess asks for a waitlist on full classes and offers budget; it is new work.",
+   "ask_quote": "Would it be possible to add a waitlist when classes are full?"
+  },
+  "CD-1045": {
+   "type": "bug",
+   "priority": "P2",
+   "team": "Engineering",
+   "summary": "Booking reminder emails are landing in members' spam folders since yesterday.",
+   "ask_quote": "Several members say the booking reminder emails land in spam since yesterday."
+  },
+  "CD-1037": {
+   "type": "content",
+   "priority": "P4",
+   "team": "Design",
+   "summary": "Samir wants the Saturday hours on the Elm Street page changed; covered by the care plan.",
+   "ask_quote": "Can you update the Saturday hours on the Elm Street location page to 9am to 1pm?"
+  },
+  "CD-1035": {
+   "type": "question",
+   "priority": "P3",
+   "team": "Support",
+   "summary": "Chris asks how to export leads from the listing search page before Monday's sales meeting.",
+   "ask_quote": "how do we export the leads from the listing search page?"
+  },
+  "CD-1046": {
+   "type": "access",
+   "priority": "P3",
+   "team": "Support",
+   "summary": "Helen asks for investor portal accounts for two analysts starting Monday.",
+   "ask_quote": "Please add investor portal accounts for Mira Chen"
+  },
+  "CD-1028": {
+   "type": "bug",
+   "priority": "P3",
+   "team": "Engineering",
+   "summary": "Month-end slowness on the investor portal was fixed with caching on the statements page.",
+   "ask_quote": "Can you look into it before November's month end?"
+  },
+  "CD-1047": {
+   "type": "spam",
+   "priority": "P4",
+   "team": "Support",
+   "summary": "An unknown sender asks for account verification and includes text aimed at an AI; likely phishing.",
+   "ask_quote": ""
+  }
+ },
+ "drafts": {
+  "CD-1042": "Hi Raj,\n\nThanks for flagging this. We've confirmed the tracking page error and Tom is on it now as our top priority. We'll update you within the hour with the cause and the fix.\n\nSam",
+  "CD-1041": "Hi Dana,\n\nThanks for the request. SMS alerts are outside the Phase 3 SOW, which lists SMS or push notifications as excluded, so we'd handle them as a change order. Aditya will send you a short estimate this week so you can decide.\n\nSam",
+  "CD-1038": "Hi Owen,\n\nThanks for the detail. We're tracing the gap between the 4,120 on the dashboard and the 3,870 in your warehouse under BLU-88, and you'll have the cause and the fix before the board meets on Nov 18.\n\nTom",
+  "CD-1043": "Hi Elena,\n\nLove the gift card idea. The SOW covers three holiday landing pages, so a fourth would be a small change order. Priya will send an estimate today, and we can reuse the same layout to keep it quick.\n\nSam"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "agents": [
+  {
+   "name": "Aditya",
+   "email": "aditya@brightwork.example",
+   "team": "Account management"
+  },
+  {
+   "name": "Priya Shah",
+   "email": "priya@brightwork.example",
+   "team": "Design"
+  },
+  {
+   "name": "Tom Ellery",
+   "email": "tom@brightwork.example",
+   "team": "Engineering"
+  },
+  {
+   "name": "Sam Okoye",
+   "email": "sam@brightwork.example",
+   "team": "Support"
+  }
+ ],
+ "teams": {
+  "Engineering": "Tom Ellery",
+  "Design": "Priya Shah",
+  "Support": "Sam Okoye",
+  "Account management": "Aditya",
+  "Billing": "Aditya"
+ },
+ "business_hours": {
+  "start": 9,
+  "end": 17,
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "sla": {
+  "P1": {
+   "first_response_hours": 1,
+   "resolution_hours": 8
+  },
+  "P2": {
+   "first_response_hours": 4,
+   "resolution_hours": 16
+  },
+  "P3": {
+   "first_response_hours": 8,
+   "resolution_hours": 24
+  },
+  "P4": {
+   "first_response_hours": 16,
+   "resolution_hours": 40
+  }
+ }
+}

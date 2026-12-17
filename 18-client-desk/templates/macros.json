@@ -1,0 +1,29 @@
+{
+ "macros": [
+  {
+   "id": "ack",
+   "name": "Acknowledge and set expectations",
+   "body": "Hi {{requester.first}},\n\nThanks for getting in touch. We've logged this as {{ticket.id}} and {{ticket.assignee}} is looking at it. We'll update you within {{sla.first_response}}.\n\n{{agent.name}}"
+  },
+  {
+   "id": "change",
+   "name": "Out of scope: offer a change order",
+   "body": "Hi {{requester.first}},\n\nThanks for the request. It falls outside what we agreed in the SOW ({{scope.clause}}), so we'd handle it as a change order. We'll send a short estimate so you can decide before any work starts.\n\n{{agent.name}}"
+  },
+  {
+   "id": "access",
+   "name": "Account created",
+   "body": "Hi {{requester.first}},\n\nDone: the account is set up and a password reset link has been sent. Let us know if anything doesn't work.\n\n{{agent.name}}"
+  },
+  {
+   "id": "solved",
+   "name": "Solved: confirm with the client",
+   "body": "Hi {{requester.first}},\n\nThis is now fixed. Could you confirm it works on your side? We'll close {{ticket.id}} in two working days if we don't hear back.\n\n{{agent.name}}"
+  },
+  {
+   "id": "info",
+   "name": "Need more information",
+   "body": "Hi {{requester.first}},\n\nTo look into this, could you send a screenshot and the steps that led to it, plus the browser you were using?\n\n{{agent.name}}"
+  }
+ ]
+}

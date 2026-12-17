@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Desk</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="nav">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M5 13 H27" stroke="currentColor" stroke-width="3"/><circle cx="11" cy="19.5" r="2" fill="currentColor"/></svg>
+      <div><div class="brand-name">Client Desk</div><div class="brand-sub" id="brandSub"></div></div>
+    </div>
+    <div class="nav-head">Views</div>
+    <nav id="views" class="views"></nav>
+    <div class="nav-foot"><div id="aiPill" class="pill"></div><div id="guard" class="guardline"></div><div class="muted small">Press <kbd>?</kbd> for shortcuts</div></div>
+  </aside>
+  <section class="queue">
+    <header class="qhead">
+      <div><h1 id="viewTitle">Needs triage</h1><div id="viewSub" class="muted"></div></div>
+      <div class="qtools"><input id="search" type="search" placeholder="Search tickets  ( / )" autocomplete="off"><button id="refreshBtn" class="ghost" type="button" title="Refresh">↻</button></div>
+    </header>
+    <div id="warnings" role="status"></div>
+    <div id="kpis" class="kpis"></div>
+    <div class="tablewrap"><table class="tbl"><thead><tr><th>Pri</th><th>Ticket</th><th>Requester</th><th>Type</th><th>Assignee</th><th>SLA</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+  <aside id="panel" class="panel"></aside>
+</div>
+<div id="help" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Shortcuts">
+  <div class="sheet"><h2>Shortcuts</h2>
+    <div class="keys"><div><kbd>j</kbd>/<kbd>k</kbd> next / previous ticket</div><div><kbd>a</kbd> apply the suggested triage</div><div><kbd>r</kbd> AI reply draft</div>
+      <div><kbd>n</kbd> internal note</div><div><kbd>1</kbd>–<kbd>8</kbd> switch view</div><div><kbd>/</kbd> search</div><div><kbd>esc</kbd> close</div></div>
+    <p class="muted">Nothing here sends a reply or changes another system. Status, assignee and notes are kept on this computer.</p>
+    <button class="primary" type="button" data-close>Got it</button></div>
+</div>
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>
