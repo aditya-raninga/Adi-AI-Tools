@@ -22,5 +22,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 16-proposal-studio | 13/13 | 10/10 | - | - | 6/6 | 5/5 | 3/3 | 6/6 | **55/55** |
 | 17-contract-guard | 13/13 | 16/16 | - | - | - | 14/14 | 4/4 | 6/6 | **53/53** |
 | 18-client-desk | 13/13 | 10/10 | - | - | 7/7 | 4/4 | 4/4 | 6/6 | **55/55** |
+| 19-project-concierge | 13/13 | 19/19 | - | - | - | 11/11 | 4/4 | 6/6 | **53/53** |
 
-**1110/1110 checks passed across 18 tools.**
+**1163/1163 checks passed across 19 tools.**

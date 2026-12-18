@@ -1,0 +1,98 @@
+{
+ "agency": "Your Agency",
+ "pms": {
+  "alex": {
+   "name": "Alex Example",
+   "email": "alex@youragency.com",
+   "role": "Project manager"
+  }
+ },
+ "faq": [
+  {
+   "id": "KB-G1",
+   "title": "Support hours and response times",
+   "text": "Our team works Monday to Friday, 9:00 to 18:00 Eastern time. We reply to every message within one working day, and to anything marked urgent (your live site or app is down) within 2 hours, any day."
+  },
+  {
+   "id": "KB-G2",
+   "title": "How to ask for a change",
+   "text": "Anything not in your statement of work is a change request. Ask here or email your project manager; they will reply with the effect on cost and timeline within 2 working days, and nothing changes until you approve it in writing."
+  }
+ ],
+ "clients": [
+  {
+   "id": "acme",
+   "name": "Acme Widgets",
+   "plan": "Fixed-fee build",
+   "users": [
+    {
+     "id": "u-pat",
+     "name": "Pat Lee",
+     "email": "pat.lee@acme.example",
+     "title": "Product owner"
+    }
+   ],
+   "project": {
+    "id": "P-ACM-1",
+    "name": "Customer portal",
+    "pm": "alex",
+    "phase": "Build: sprint 3 of 8",
+    "status": "On track",
+    "start": "2026-10-01",
+    "end": "2027-03-31",
+    "budget": 90000,
+    "spent_pct": 30,
+    "summary": "One or two sentences your client should read first."
+   },
+   "milestones": [
+    {
+     "id": "M-A1",
+     "title": "Design sign-off",
+     "due": "2026-11-20",
+     "status": "In progress"
+    }
+   ],
+   "tickets": [
+    {
+     "id": "T-1",
+     "title": "Login page typo",
+     "status": "In progress",
+     "updated": "2026-11-10",
+     "type": "Bug",
+     "note": "Fix ships Friday."
+    }
+   ],
+   "invoices": [
+    {
+     "id": "INV-1",
+     "amount": 15000,
+     "issued": "2026-10-31",
+     "due": "2026-11-30",
+     "status": "Open"
+    }
+   ],
+   "meetings": [
+    {
+     "id": "MT-A1",
+     "title": "Weekly check-in",
+     "when": "2026-11-14T15:00",
+     "with": "Alex Example"
+    }
+   ],
+   "updates": [
+    {
+     "id": "U-A1",
+     "date": "2026-11-07",
+     "text": "What happened this week, in plain words."
+    }
+   ],
+   "kb": [
+    {
+     "id": "KB-A1",
+     "title": "What is in your statement of work",
+     "text": "In scope: ... Not in scope: ..."
+    }
+   ]
+  }
+ ]
+}

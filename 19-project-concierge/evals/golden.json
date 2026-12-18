@@ -1,0 +1,4 @@
+{
+ "kpis": {"conversations": 32, "resolution_rate": 89, "resolved": 25, "escalated": 3, "open_escalations": 2, "refused": 4, "blocked": 2, "csat": 95, "clients": 6},
+ "open_escalations": ["Copperline Fitness", "Kestrel Logistics"]
+}

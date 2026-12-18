@@ -1,0 +1,56 @@
+{
+ "answers": {
+  "kestrel|where is my project?": {
+   "action": "answer",
+   "citations": [
+    "P-KES-1",
+    "M-K4",
+    "U-K7",
+    "M-K5",
+    "M-K3"
+   ],
+   "answer": "Your shipment tracking portal and driver app is in sprint 14 of 18 and marked at risk. The driver app beta (M-K4) moved one week, from November 13 to November 20, to fix the Android 12 login issue; go-live (M-K5) is still planned for December 18. The customer portal has been live in beta since September 18."
+  },
+  "kestrel|when is the next milestone?": {
+   "action": "answer",
+   "citations": [
+    "M-K4",
+    "MT-K2"
+   ],
+   "answer": "Next up is the driver app beta (M-K4), due November 20. Priya Nair and the mobile team will demo it to you on November 19 at 14:00."
+  },
+  "kestrel|do we have any unpaid invoices?": {
+   "action": "answer",
+   "citations": [
+    "INV-2052"
+   ],
+   "answer": "One invoice is open: INV-2052 for $24,000, issued October 30 and due November 29. Everything before it is paid."
+  },
+  "marigold|where is my project?": {
+   "action": "answer",
+   "citations": [
+    "P-MAR-1",
+    "M-M2",
+    "MT-M1",
+    "M-M3"
+   ],
+   "answer": "Your spring catalogue storefront is on track and in design. The product page designs (M-M2) come to you for review on November 13, with a design review meeting that day at 11:00; the checkout rebuild follows, due December 18."
+  },
+  "marigold|when is the next milestone?": {
+   "action": "answer",
+   "citations": [
+    "M-M2",
+    "M-M3"
+   ],
+   "answer": "The product page designs for review (M-M2) are due November 13. After that, the checkout rebuild (M-M3) is due December 18."
+  },
+  "marigold|do we have any unpaid invoices?": {
+   "action": "answer",
+   "citations": [
+    "INV-2053",
+    "INV-2044"
+   ],
+   "answer": "One retainer invoice is open: INV-2053 for $14,500, due November 29. Your previous invoice, INV-2044, was paid on October 20."
+  }
+ }
+}

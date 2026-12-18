@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<meta name="referrer" content="no-referrer">
+<title>Client portal</title>
+<link rel="stylesheet" href="/widget.css">
+</head>
+<body>
+<div id="page"><div class="loading">Loading your project…</div></div>
+<button class="launcher" id="launcher" aria-label="Open chat">
+  <svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>
+</button>
+<section class="chat" id="chat" aria-label="Project assistant">
+  <header class="ch-head">
+    <div class="avatar">AI</div>
+    <div class="grow"><b id="ch-title">Project assistant</b><small id="ch-sub">Answers from project records</small></div>
+    <button class="x" id="close" aria-label="Close">×</button>
+  </header>
+  <div class="disclose">This local AI assistant can make mistakes. Check the sources or ask for a person.</div>
+  <div class="msgs" id="msgs"></div>
+  <div class="chips" id="chips"></div>
+  <div class="ch-foot">
+    <div class="row"><input id="input" placeholder="Ask about your project…" autocomplete="off" maxlength="1000"><button id="send" aria-label="Send">➤</button></div>
+    <div class="row small"><button class="link" id="human">Talk to a person</button><span class="grow"></span><span id="rate"></span></div>
+  </div>
+</section>
+<script src="/widget.js"></script>
+</body>
+</html>
