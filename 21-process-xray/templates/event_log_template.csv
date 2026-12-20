@@ -1,0 +1,35 @@
+case_id,activity,timestamp,resource,client,type,priority,summary
+BLU-1001,Backlog,2026-08-28T12:10+00:00,Aditya,Bluefin Analytics,Story,Medium,Extend data pipeline monitor
+BLU-1001,Ready,2026-08-30T02:50+00:00,Aditya,Bluefin Analytics,Story,Medium,Extend data pipeline monitor
+BLU-1001,In Progress,2026-08-30T18:10+00:00,Sam Okafor,Bluefin Analytics,Story,Medium,Extend data pipeline monitor
+BLU-1001,Code Review,2026-08-31T08:50+00:00,Sam Okafor,Bluefin Analytics,Story,Medium,Extend data pipeline monitor
+BLU-1001,QA,2026-09-02T03:00+00:00,Priya Shah,Bluefin Analytics,Story,Medium,Extend data pipeline monitor
+BLU-1001,Client Review,2026-09-03T17:00+00:00,Dana Whitfield,Bluefin Analytics,Story,Medium,Extend data pipeline monitor
+BLU-1001,Done,2026-09-04T21:00+00:00,Nina Brooks,Bluefin Analytics,Story,Medium,Extend data pipeline monitor
+BLU-1002,Backlog,2026-08-28T16:30+00:00,Maya Collins,Bluefin Analytics,Story,High,Add query builder
+BLU-1002,Ready,2026-08-29T13:30+00:00,Maya Collins,Bluefin Analytics,Story,High,Add query builder
+BLU-1002,In Progress,2026-08-30T05:00+00:00,Lena Fischer,Bluefin Analytics,Story,High,Add query builder
+BLU-1002,Code Review,2026-08-31T20:10+00:00,Lena Fischer,Bluefin Analytics,Story,High,Add query builder
+BLU-1002,QA,2026-09-01T01:00+00:00,Tom Ellery,Bluefin Analytics,Story,High,Add query builder
+BLU-1002,Client Review,2026-09-02T15:50+00:00,Jo Park,Bluefin Analytics,Story,High,Add query builder
+BLU-1002,Done,2026-09-03T14:40+00:00,Nina Brooks,Bluefin Analytics,Story,High,Add query builder
+BLU-1003,Backlog,2026-09-16T11:40+00:00,Maya Collins,Bluefin Analytics,Task,Medium,Tidy config for alerts page
+BLU-1003,Ready,2026-09-17T00:50+00:00,Maya Collins,Bluefin Analytics,Task,Medium,Tidy config for alerts page
+BLU-1003,In Progress,2026-09-17T05:40+00:00,Tom Ellery,Bluefin Analytics,Task,Medium,Tidy config for alerts page
+BLU-1003,Code Review,2026-09-19T17:50+00:00,Tom Ellery,Bluefin Analytics,Task,Medium,Tidy config for alerts page
+BLU-1003,QA,2026-09-19T23:00+00:00,Priya Shah,Bluefin Analytics,Task,Medium,Tidy config for alerts page
+BLU-1003,Done,2026-09-21T22:30+00:00,Jo Park,Bluefin Analytics,Task,Medium,Tidy config for alerts page
+BLU-1004,Backlog,2026-08-20T14:00+00:00,Aditya,Bluefin Analytics,Bug,High,Fix broken dashboard export
+BLU-1004,Ready,2026-08-21T05:30+00:00,Aditya,Bluefin Analytics,Bug,High,Fix broken dashboard export
+BLU-1004,In Progress,2026-08-25T02:10+00:00,Priya Shah,Bluefin Analytics,Bug,High,Fix broken dashboard export
+BLU-1004,Code Review,2026-08-27T14:50+00:00,Priya Shah,Bluefin Analytics,Bug,High,Fix broken dashboard export
+BLU-1004,QA,2026-08-29T01:30+00:00,Ana Ruiz,Bluefin Analytics,Bug,High,Fix broken dashboard export
+BLU-1004,Client Review,2026-08-29T17:00+00:00,Dana Whitfield,Bluefin Analytics,Bug,High,Fix broken dashboard export
+BLU-1004,Done,2026-08-30T20:30+00:00,Nina Brooks,Bluefin Analytics,Bug,High,Fix broken dashboard export
+BLU-1005,Backlog,2026-08-25T11:20+00:00,Aditya,Bluefin Analytics,Story,High,Build query builder
+BLU-1005,Ready,2026-08-29T13:20+00:00,Aditya,Bluefin Analytics,Story,High,Build query builder
+BLU-1005,In Progress,2026-08-30T09:40+00:00,Priya Shah,Bluefin Analytics,Story,High,Build query builder
+BLU-1005,Code Review,2026-08-31T00:10+00:00,Priya Shah,Bluefin Analytics,Story,High,Build query builder
+BLU-1005,QA,2026-08-31T08:00+00:00,Ana Ruiz,Bluefin Analytics,Story,High,Build query builder
+BLU-1005,Client Review,2026-08-31T20:00+00:00,Dana Whitfield,Bluefin Analytics,Story,High,Build query builder
+BLU-1005,Done,2026-09-02T05:10+00:00,Nina Brooks,Bluefin Analytics,Story,High,Build query builder

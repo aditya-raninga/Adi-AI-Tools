@@ -1,0 +1,7 @@
+{
+ "summary": {"cases": 356, "closed_cases": 332, "open_cases": 24, "variants": 44, "median_throughput_days": 9.9,
+             "p90_throughput_days": 17.6, "rework_rate": 16.6, "conformance_rate": 75.8},
+ "top_loop_cases": 42,
+ "kestrel_client_review_days": 4.9,
+ "drivers_must_include": [["Kestrel Logistics", "slow"], ["Marigold Home Goods", "rework"], ["Task", "nonconforming"]]
+}

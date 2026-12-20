@@ -1,0 +1,101 @@
+{
+ "ask": [
+  {
+   "answer": "Mostly waiting on the client. Kestrel Logistics tickets sit a median 4.9 days in Client Review, against 1.3 days across all clients, and Kestrel Logistics tickets are slow 50.0% of the time, 2.0 times the overall rate of 25.6%. The slowest ones are listed as evidence.",
+   "cases": [
+    "KES-1038",
+    "KES-1034",
+    "KES-1023"
+   ],
+   "question": "Why are Kestrel tickets so slow?"
+  },
+  {
+   "answer": "59 tickets (16.6%) repeat at least one step. The biggest loop is QA back to In Progress: 42 tickets. Marigold Home Goods is the hotspot with a rework rate of 37.5%.",
+   "cases": [
+    "MAR-1001",
+    "MAR-1008",
+    "MAR-1014"
+   ],
+   "question": "Where does rework happen?"
+  },
+  {
+   "answer": "Blocked appears 35 times across 32 tickets, with a median of 2.0 days each time and 89.2 days in total.",
+   "cases": [
+    "OST-1033",
+    "COP-1007",
+    "TAL-1036"
+   ],
+   "question": "How much time is lost to Blocked?"
+  }
+ ],
+ "explain": {
+  "findings": [
+   {
+    "activity": "Client Review",
+    "detail": "Kestrel Logistics tickets sit a median 4.9 days in Client Review; for the other clients it is between 0.7 and 1.3 days. Across all tickets Client Review takes 18.5% of recorded time, and Kestrel tickets are slow 50.0% of the time against 25.6% overall.",
+    "evidence_cases": [
+     "KES-1038",
+     "KES-1034",
+     "KES-1023"
+    ],
+    "severity": "high",
+    "title": "Kestrel tickets wait on Client Review"
+   },
+   {
+    "activity": "QA",
+    "detail": "42 tickets (11.8% of all cases) were sent back from QA to In Progress. Marigold Home Goods has a rework rate of 37.5%, 2.3 times the overall 16.6%.",
+    "evidence_cases": [
+     "MAR-1001",
+     "MAR-1008",
+     "MAR-1014"
+    ],
+    "severity": "high",
+    "title": "Rework loop: QA back to In Progress"
+   },
+   {
+    "activity": "Code Review",
+    "detail": "7 tickets went straight to QA without Code Review; all of them are Tallis & Reed LLP tickets. Unreviewed code reaching QA is a quality and security risk.",
+    "evidence_cases": [
+     "TAL-1005",
+     "TAL-1018",
+     "TAL-1021"
+    ],
+    "severity": "medium",
+    "title": "Hotfixes skip Code Review"
+   },
+   {
+    "activity": "Client Review",
+    "detail": "23 tickets skipped Client Review, mostly Tasks: 60.0% of Tasks leave the intended flow, against 24.2% overall. If internal tasks never need sign-off, mark Client Review optional for them.",
+    "evidence_cases": [
+     "BLU-1003",
+     "BLU-1031",
+     "BLU-1037"
+    ],
+    "severity": "low",
+    "title": "Tasks bypass Client Review"
+   },
+   {
+    "activity": "",
+    "detail": "75.8% of 356 tickets follow the intended flow end to end. The most common path covers 42.1% of tickets, and there are 44 distinct paths in total.",
+    "evidence_cases": [],
+    "severity": "medium",
+    "title": "Only some tickets follow the intended flow"
+   }
+  ],
+  "headline": "Median ticket takes 9.9 days from Backlog to Done; Client Review and the QA rework loop are the two biggest drags.",
+  "recommendations": [
+   {
+    "action": "Agree a review turnaround with Kestrel Logistics",
+    "why": "Their tickets wait a median 4.9 days for sign-off in Client Review."
+   },
+   {
+    "action": "Add acceptance criteria before work starts on Marigold tickets",
+    "why": "42 tickets bounced from QA back to In Progress."
+   },
+   {
+    "action": "Require a reviewer on hotfixes, even a fast one",
+    "why": "7 tickets skipped Code Review."
+   }
+  ]
+ }
+}
