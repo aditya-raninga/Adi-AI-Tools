@@ -1,0 +1,222 @@
+{
+ "agency": "Brightwork Studio",
+ "team": [
+  {
+   "id": "priya",
+   "name": "Priya Nair",
+   "role": "Delivery lead",
+   "email": "priya@brightwork-demo.example",
+   "slack": "U01PRIYA"
+  },
+  {
+   "id": "marcus",
+   "name": "Marcus Chen",
+   "role": "Engineering manager",
+   "email": "marcus@brightwork-demo.example",
+   "slack": "U02MARCUS"
+  },
+  {
+   "id": "aisha",
+   "name": "Aisha Bello",
+   "role": "Senior backend engineer",
+   "email": "aisha@brightwork-demo.example",
+   "slack": "U03AISHA"
+  },
+  {
+   "id": "tom",
+   "name": "Tom Reyes",
+   "role": "Platform engineer",
+   "email": "tom@brightwork-demo.example",
+   "slack": "U04TOM"
+  },
+  {
+   "id": "jordan",
+   "name": "Jordan Ellis",
+   "role": "Delivery director",
+   "email": "jordan@brightwork-demo.example",
+   "slack": "U05JORDAN"
+  },
+  {
+   "id": "nina",
+   "name": "Nina Park",
+   "role": "Mobile engineer",
+   "email": "nina@brightwork-demo.example",
+   "slack": "U06NINA"
+  }
+ ],
+ "oncall": [
+  {
+   "role": "Primary on-call",
+   "person": "aisha",
+   "from": "2026-11-09",
+   "to": "2026-11-15"
+  },
+  {
+   "role": "Secondary on-call",
+   "person": "tom",
+   "from": "2026-11-09",
+   "to": "2026-11-15"
+  },
+  {
+   "role": "Incident commander pool",
+   "person": "marcus",
+   "from": "2026-11-09",
+   "to": "2026-11-15"
+  },
+  {
+   "role": "Incident commander pool",
+   "person": "priya",
+   "from": "2026-11-09",
+   "to": "2026-11-15"
+  },
+  {
+   "role": "Primary on-call",
+   "person": "tom",
+   "from": "2026-11-16",
+   "to": "2026-11-22"
+  },
+  {
+   "role": "Secondary on-call",
+   "person": "nina",
+   "from": "2026-11-16",
+   "to": "2026-11-22"
+  }
+ ],
+ "services": [
+  {
+   "id": "kes-api",
+   "name": "Shipment tracking API",
+   "client": "Kestrel Logistics",
+   "tier": 1
+  },
+  {
+   "id": "kes-portal",
+   "name": "Customer tracking portal",
+   "client": "Kestrel Logistics",
+   "tier": 1
+  },
+  {
+   "id": "kes-driver",
+   "name": "Driver app (beta)",
+   "client": "Kestrel Logistics",
+   "tier": 2
+  },
+  {
+   "id": "mar-checkout",
+   "name": "Storefront checkout",
+   "client": "Marigold Home Goods",
+   "tier": 1
+  },
+  {
+   "id": "mar-store",
+   "name": "Storefront",
+   "client": "Marigold Home Goods",
+   "tier": 1
+  },
+  {
+   "id": "cop-site",
+   "name": "Website and class timetable",
+   "client": "Copperline Fitness",
+   "tier": 2
+  },
+  {
+   "id": "blu-pipeline",
+   "name": "Data pipeline",
+   "client": "Bluefin Analytics",
+   "tier": 2
+  },
+  {
+   "id": "blu-dash",
+   "name": "Analytics dashboard",
+   "client": "Bluefin Analytics",
+   "tier": 2
+  }
+ ],
+ "client_contacts": {
+  "Kestrel Logistics": "Raj Patel",
+  "Marigold Home Goods": "Elena Ruiz",
+  "Copperline Fitness": "Tess Moreau",
+  "Bluefin Analytics": "Sam Okafor"
+ },
+ "incidents": [
+  {
+   "id": "INC-104",
+   "title": "Shipment tracking API returning errors after release 4.12",
+   "service": "kes-api",
+   "also": [
+    "kes-portal"
+   ],
+   "severity": "SEV1",
+   "status": "Identified",
+   "declared": "2026-11-11T08:49:00Z",
+   "channel": "C104",
+   "impact": "customer-facing outage",
+   "users_affected": "All portal users and the 3 carrier integrations",
+   "roles": {
+    "commander": "marcus",
+    "comms": "priya",
+    "tech": "aisha",
+    "scribe": "tom"
+   }
+  },
+  {
+   "id": "INC-103",
+   "title": "Checkout payment confirmations failing",
+   "service": "mar-checkout",
+   "also": [],
+   "severity": "SEV2",
+   "status": "Resolved",
+   "declared": "2026-11-04T14:18:00Z",
+   "resolved": "2026-11-04T15:02:00Z",
+   "channel": "C103",
+   "impact": "customer-facing degraded",
+   "users_affected": "Shoppers paying by card (orders were taken, confirmations delayed)",
+   "roles": {
+    "commander": "priya",
+    "comms": "jordan",
+    "tech": "tom",
+    "scribe": "nina"
+   }
+  },
+  {
+   "id": "INC-102",
+   "title": "Class timetable showing yesterday's classes",
+   "service": "cop-site",
+   "also": [],
+   "severity": "SEV3",
+   "status": "Resolved",
+   "declared": "2026-10-28T06:55:00Z",
+   "resolved": "2026-10-28T07:40:00Z",
+   "channel": "C102",
+   "impact": "customer-facing degraded",
+   "users_affected": "Members checking the timetable",
+   "roles": {
+    "commander": "marcus",
+    "comms": "marcus",
+    "tech": "tom",
+    "scribe": "tom"
+   }
+  },
+  {
+   "id": "INC-101",
+   "title": "Nightly data pipeline failed; dashboard 1 day stale",
+   "service": "blu-pipeline",
+   "also": [
+    "blu-dash"
+   ],
+   "severity": "SEV3",
+   "status": "Resolved",
+   "declared": "2026-10-14T07:30:00Z",
+   "resolved": "2026-10-14T10:15:00Z",
+   "channel": "C101",
+   "impact": "internal",
+   "users_affected": "Bluefin analysts (dashboard data one day old)",
+   "roles": {
+    "commander": "priya",
+    "comms": "priya",
+    "tech": "aisha",
+    "scribe": "aisha"
+   }
+  }
+ ]
+}

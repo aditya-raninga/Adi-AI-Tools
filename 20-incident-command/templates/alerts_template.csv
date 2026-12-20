@@ -1,0 +1,3 @@
+id,source,service,title,severity,at,value
+AL-1,APM,api,Error rate above 5% on /checkout,critical,2026-11-12 09:00,12% 5xx
+AL-2,Uptime,web,Health check failing in 2 regions,warning,2026-11-12 09:02,2/5 regions

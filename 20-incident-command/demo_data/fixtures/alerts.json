@@ -1,0 +1,94 @@
+{
+ "alerts": [
+  {
+   "id": "AL-9001",
+   "source": "APM",
+   "service": "kes-api",
+   "title": "Error rate above 5% on /v2/shipments",
+   "severity": "critical",
+   "at": "2026-11-11T08:42:00Z",
+   "value": "18% 5xx"
+  },
+  {
+   "id": "AL-9002",
+   "source": "Uptime",
+   "service": "kes-portal",
+   "title": "Tracking portal health check failing (3 of 5 regions)",
+   "severity": "critical",
+   "at": "2026-11-11T08:44:00Z",
+   "value": "3/5 regions"
+  },
+  {
+   "id": "AL-9003",
+   "source": "APM",
+   "service": "kes-api",
+   "title": "p95 latency above 4s",
+   "severity": "warning",
+   "at": "2026-11-11T08:46:00Z",
+   "value": "6.8s p95"
+  },
+  {
+   "id": "AL-9004",
+   "source": "Logs",
+   "service": "kes-api",
+   "title": "Spike in 'connection pool exhausted' errors",
+   "severity": "warning",
+   "at": "2026-11-11T08:51:00Z",
+   "value": "2,140 in 5 min"
+  },
+  {
+   "id": "AL-9005",
+   "source": "APM",
+   "service": "kes-api",
+   "title": "Error rate falling: 4% 5xx",
+   "severity": "info",
+   "at": "2026-11-11T09:48:00Z",
+   "value": "4% 5xx"
+  },
+  {
+   "id": "AL-8801",
+   "source": "Payments",
+   "service": "mar-checkout",
+   "title": "Payment webhook failures above threshold",
+   "severity": "critical",
+   "at": "2026-11-04T14:15:00Z",
+   "value": "62 failed"
+  },
+  {
+   "id": "AL-8802",
+   "source": "APM",
+   "service": "mar-checkout",
+   "title": "Webhook endpoint returning 401",
+   "severity": "critical",
+   "at": "2026-11-04T14:16:00Z",
+   "value": "401 Unauthorized"
+  },
+  {
+   "id": "AL-8803",
+   "source": "Payments",
+   "service": "mar-checkout",
+   "title": "Webhook failures cleared",
+   "severity": "info",
+   "at": "2026-11-04T14:58:00Z",
+   "value": "0 failed"
+  },
+  {
+   "id": "AL-8601",
+   "source": "Synthetic",
+   "service": "cop-site",
+   "title": "Timetable page shows a past date",
+   "severity": "warning",
+   "at": "2026-10-28T06:50:00Z",
+   "value": "date 2026-10-27"
+  },
+  {
+   "id": "AL-8401",
+   "source": "Scheduler",
+   "service": "blu-pipeline",
+   "title": "Nightly load job failed (exit code 137)",
+   "severity": "critical",
+   "at": "2026-10-14T07:20:00Z",
+   "value": "exit 137"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "drafts": {
+  "INC-104": {
+   "status": "Identified",
+   "client_update": "Subject: Shipment tracking: service disruption update\n\nHi Raj,\n\nSince 08:42 UTC today, the shipment tracking API and the tracking portal have been returning errors for many requests, so some drivers and customers cannot see their routes. We have found the cause: a configuration change in this morning's release. We are rolling that release back now; 4 of 6 servers are already on the previous version and the error rate has fallen to 4%.\n\nWe will send the next update by 10:15 UTC, or sooner if service is fully restored.\n\nPriya Nair, Brightwork Studio",
+   "internal_update": "INC-104 (SEV1) update: tracking API 5xx since 08:42 after release 4.12. Cause: 4.12 lowered the DB connection pool from 50 to 5. Decision at 09:09: roll back to 4.11 (Aisha). Rollback at 4 of 6 pods, error rate 4% and falling. IC Marcus, comms Priya. Next client update 10:15."
+  },
+  "INC-103": {
+   "summary": "On November 4, card payment confirmations for Marigold's storefront failed because the payment provider rotated the webhook signing secret and our service still used the old one, so confirmations failed for 47 minutes. Orders were taken throughout; 62 confirmation events were delayed and then replayed. The team acknowledged the first alert within 2 minutes, and the fix was a secret update and a redeploy."
+  }
+ }
+}

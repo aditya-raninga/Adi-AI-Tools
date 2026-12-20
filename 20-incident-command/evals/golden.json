@@ -1,0 +1,8 @@
+{
+ "kpis": {"active": 1, "sev1_active": 1, "mtta": 6, "mttr": 91, "resolved_90d": 3, "open_actions": 5},
+ "order": ["INC-104", "INC-103", "INC-101", "INC-102"],
+ "inc104_key_events": [["08:42", "detected"], ["08:47", "acknowledged"], ["08:49", "declared"], ["09:06", "identified"], ["09:09", "decision"], ["09:52", "mitigated"]],
+ "inc104_metrics": {"tta": 5, "tti": 24, "ttm": 70, "ttr": null, "duration": 83, "alerts": 5, "messages": 12},
+ "inc104_ttr_after_resolve": 83,
+ "kestrel_components": {"kes-api": "major_outage", "kes-portal": "major_outage", "kes-driver": "operational"}
+}

@@ -1,0 +1,66 @@
+{
+ "agency": "Your Agency",
+ "team": [
+  {
+   "id": "alex",
+   "name": "Alex Example",
+   "role": "Engineer",
+   "email": "alex@youragency.com",
+   "slack": "U000ALEX"
+  },
+  {
+   "id": "sam",
+   "name": "Sam Example",
+   "role": "Delivery lead",
+   "email": "sam@youragency.com",
+   "slack": "U000SAM"
+  }
+ ],
+ "oncall": [
+  {
+   "role": "Primary on-call",
+   "person": "alex",
+   "from": "2026-11-09",
+   "to": "2026-11-15"
+  }
+ ],
+ "services": [
+  {
+   "id": "api",
+   "name": "Customer API",
+   "client": "Acme Widgets",
+   "tier": 1
+  },
+  {
+   "id": "web",
+   "name": "Website",
+   "client": "Acme Widgets",
+   "tier": 2
+  }
+ ],
+ "client_contacts": {
+  "Acme Widgets": "Pat Lee"
+ },
+ "incidents": [
+  {
+   "id": "INC-1",
+   "title": "Checkout errors after release",
+   "service": "api",
+   "also": [
+    "web"
+   ],
+   "severity": "SEV1",
+   "status": "Investigating",
+   "declared": "2026-11-12T09:05:00Z",
+   "channel": "",
+   "impact": "customer-facing outage",
+   "users_affected": "Shoppers at checkout",
+   "roles": {
+    "commander": "sam",
+    "comms": "sam",
+    "tech": "alex",
+    "scribe": "alex"
+   }
+  }
+ ]
+}
