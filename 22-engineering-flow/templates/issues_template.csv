@@ -1,0 +1,4 @@
+key,title,team,category,assignee,status,entered_at
+WEB-1,Login page,Team A,Feature,Sam,Ready,2026-09-29 09:00
+WEB-1,Login page,Team A,Feature,Sam,In Progress,2026-10-01 09:00
+WEB-1,Login page,Team A,Feature,Sam,Done,2026-10-03 12:00

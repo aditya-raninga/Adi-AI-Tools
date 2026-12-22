@@ -25,5 +25,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 19-project-concierge | 13/13 | 19/19 | - | - | - | 11/11 | 4/4 | 6/6 | **53/53** |
 | 20-incident-command | 13/13 | 21/21 | - | - | - | 12/12 | 4/4 | 6/6 | **56/56** |
 | 21-process-xray | 13/13 | 11/11 | - | 4/4 | 9/9 | 6/6 | 4/4 | 6/6 | **62/62** |
+| 22-engineering-flow | 13/13 | 11/11 | - | 5/5 | 6/6 | 6/6 | 4/4 | 6/6 | **60/60** |
 
-**1281/1281 checks passed across 21 tools.**
+**1341/1341 checks passed across 22 tools.**

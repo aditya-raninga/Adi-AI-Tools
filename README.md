@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**21 tools available. 10 more coming.**
+**22 tools available. 9 more coming.**
 
-## Start with Process X-Ray : Tool 21
+## Start with Engineering Flow : Tool 22
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/21-process-xray
+cd Adi-AI-Tools/22-engineering-flow
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Process X-Ray's complete guide →](21-process-xray/HOW_TO_USE.md)
+[Open Engineering Flow's complete guide →](22-engineering-flow/HOW_TO_USE.md)
 
 ## The tools
 
@@ -43,6 +43,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 19 | [Project Concierge](19-project-concierge/HOW_TO_USE.md) | Preview client questions, check answers against project records and hand off requests to a PM. |
 | 20 | [Incident Command](20-incident-command/HOW_TO_USE.md) | Combine alerts and Slack messages, draft client updates, preview service status and export an incident review. |
 | 21 | [Process X-Ray](21-process-xray/HOW_TO_USE.md) | Process mining over ticket histories: the real workflow, rework loops, bottlenecks and lost hours. |
+| 22 | [Engineering Flow](22-engineering-flow/HOW_TO_USE.md) | Delivery metrics, PR and Jira waiting time, WIP and completed-issue categories for team review. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -102,6 +103,8 @@ Project Concierge was checked in Chrome with fictional clients, including cited 
 Incident Command was checked in Chrome with fictional alerts and Slack messages, including incident declaration, role changes, client drafts, local status previews, Markdown export, action items and restart persistence. The demo ignores configured credentials and uses saved drafts and rules. This single-user app never pages anyone or publishes updates. Check timeline labels, estimated uptime and drafts before use. Live Claude, real Slack, external MCP clients and Windows setup remain unverified.
 
 Process X-Ray was checked in Chrome with fictional ticket histories: process and duration maps, variants, bottlenecks, conformance, ticket timelines, filters, delayed answers, intended-flow changes, CSV replacement and restart persistence. Demo mode ignores configured credentials and uses saved answers or rules. Elapsed calendar time and configured-flow checks support human review; they do not prove root causes. Jira reads a snapshot of at most 3,000 issues created in the configured window. Live Claude, real Jira, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
+
+Engineering Flow was checked in Chrome with fictional delivery records: DORA-style views, cycle time, waits, WIP, allocation, PR evidence, filters, delayed results, Ask, CSV replacement and restart persistence. Demo mode ignores configured credentials. Bands are simplified reference thresholds; deployment and incident links use time-based heuristics. Allocation counts finished issues, not hours or cost. Numeric checks do not prove root causes. This is a single-user local snapshot. Live Claude, real GitHub/Jira accounts, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
 
 ## Tools are the easy part
 

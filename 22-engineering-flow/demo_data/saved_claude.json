@@ -1,0 +1,92 @@
+{
+ "ask": [
+  {
+   "answer": "Lead time from first commit to production is a median 2.9 days. Most of it is waiting: flow efficiency is 47.1%. The biggest wait is review pickup in Squad Beacon: 32.7 hours median before a first review.",
+   "evidence": [
+    "copperline-app#1011",
+    "copperline-app#1037"
+   ],
+   "question": "Why is our lead time so long?"
+  },
+  {
+   "answer": "copperline-app in Squad Beacon: 18 of its 60 deployments failed or led to an incident. Median time to restore across all teams is 4.3 hours.",
+   "evidence": [
+    "INC-copperline-app-2019",
+    "INC-copperline-app-2018",
+    "INC-copperline-app-2017"
+   ],
+   "question": "Which team has the most production incidents?"
+  },
+  {
+   "answer": "25.8% features, 28.1% bugs, 19.1% tech debt and 27.0% KTLO, across 89 finished issues.",
+   "evidence": [],
+   "question": "How is Squad Cobalt spending its time?"
+  }
+ ],
+ "explain": {
+  "findings": [
+   {
+    "detail": "Median pickup time (PR opened to first review) is 32.7 hours for Squad Beacon, against 2.6 to 3.5 hours for the other squads. It is the largest single stage of their cycle time.",
+    "evidence": [
+     "copperline-app#1011",
+     "copperline-app#1037",
+     "marigold-shop#1005"
+    ],
+    "metric": "pickup",
+    "severity": "high",
+    "title": "Squad Beacon's pull requests wait for a reviewer"
+   },
+   {
+    "detail": "18 of 60 copperline-app deployments in the window led to an incident or failed. Across all teams the change failure rate is 12.5% (Medium).",
+    "evidence": [
+     "INC-copperline-app-2019",
+     "INC-copperline-app-2018",
+     "INC-copperline-app-2017"
+    ],
+    "metric": "change_failure_rate",
+    "severity": "high",
+    "title": "copperline-app breaks production too often"
+   },
+   {
+    "detail": "XL pull requests (1000+ lines) take a median 31.5 hours from open to merge; small ones (under 100 lines) take 14.7 hours.",
+    "evidence": [],
+    "metric": "review",
+    "severity": "medium",
+    "title": "Big pull requests are slow pull requests"
+   },
+   {
+    "detail": "Only 25.8% of Squad Cobalt's finished issues were features; 28.1% were bugs, 19.1% tech debt and 27.0% KTLO.",
+    "evidence": [],
+    "metric": "allocation",
+    "severity": "medium",
+    "title": "Squad Cobalt mostly keeps the lights on"
+   },
+   {
+    "detail": "Sam Okafor has 5 items in progress against a WIP limit of 3; the oldest has been open 5.2 days.",
+    "evidence": [
+     "COP-123",
+     "MAR-130",
+     "COP-131"
+    ],
+    "metric": "wip",
+    "severity": "medium",
+    "title": "Work in progress piles up on one person"
+   }
+  ],
+  "headline": "Lead time is a median 2.9 days (High); most of it is waiting, not working: flow efficiency is 47.1%.",
+  "recommendations": [
+   {
+    "action": "Give Squad Beacon a daily review slot and a second reviewer",
+    "why": "Their PRs wait a median 32.7 hours before anyone looks."
+   },
+   {
+    "action": "Add a smoke test and staged rollout to copperline-app",
+    "why": "18 of 60 of its deployments caused trouble."
+   },
+   {
+    "action": "Let kestrel-portal ship when ready instead of weekly",
+    "why": "Merged kestrel-portal work waits a median 87.0 hours to reach production, against 10.9 hours for bluefin-dash."
+   }
+  ]
+ }
+}

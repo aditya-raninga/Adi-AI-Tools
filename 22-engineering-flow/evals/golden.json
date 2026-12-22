@@ -1,0 +1,10 @@
+{
+ "dora": {"per_week": 25.4, "lead_days": 2.9, "cfr": 12.5, "mttr_hours": 4.3,
+          "bands": {"deploy_frequency": "Elite", "lead_time": "High", "change_failure_rate": "Medium", "time_to_restore": "High"}},
+ "flow_efficiency": 47.1,
+ "counts": {"prs": 235, "deploys": 312, "incidents": 32, "issues_finished": 315},
+ "slowest_pickup_team": "Squad Beacon",
+ "slowest_deploy_team": "Squad Atlas",
+ "ktlo_heavy_team": "Squad Cobalt",
+ "over_wip": ["Sam Okafor"]
+}
