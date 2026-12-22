@@ -1,0 +1,13 @@
+person,role,team,cost_rate,bill_rate,capacity_hours_week
+Priya Shah,Senior developer,Squad Atlas,70,150,40
+Tom Ellery,Developer,Squad Atlas,55,125,40
+Ana Ruiz,Designer,Squad Atlas,60,130,32
+Sam Okafor,Senior developer,Squad Beacon,72,150,40
+Lena Fischer,Developer,Squad Beacon,55,125,40
+Kai Moreno,QA engineer,Squad Beacon,48,110,40
+Marcus Lee,Tech lead,Squad Cobalt,80,170,40
+Ines Varga,Developer,Squad Cobalt,55,125,40
+Ravi Nair,Data engineer,Squad Cobalt,65,140,40
+Maya Collins,Project manager,Delivery,60,140,40
+Dana Whitfield,QA engineer,Delivery,48,110,40
+Aditya,Delivery director,Delivery,90,190,40

@@ -1,0 +1,4 @@
+issue_key,project_id,type,status,priority,assignee,story_points,created,resolved,sprint
+KES-100,P101,Story,Done,Medium,Ana Ruiz,3,2026-08-29,2026-09-05,Sprint 44
+KES-101,P101,Task,Done,Medium,Ana Ruiz,2,2026-08-01,2026-08-19,Sprint 42
+KES-102,P101,Story,Done,Medium,Ana Ruiz,8,2026-08-29,2026-09-09,Sprint 44

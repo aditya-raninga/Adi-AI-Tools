@@ -1,0 +1,10 @@
+{
+ "counts": {"clients": 8, "projects": 10, "issues": 655, "time_entries": 1283, "invoices": 64, "deals": 12, "people": 12},
+ "answers": {
+  "Which clients have the most overdue invoices?": ["Ostrander Capital", 2, 25400.0],
+  "How many bugs are open per project?": ["Member app", 1, 11],
+  "Which deals have gone quiet for 30 days?": ["Pallas Insurance", 2, 280000.0],
+  "How many days do clients take to pay?": ["Tallis & Reed LLP", 1, 66.8]
+ },
+ "dashboard": ["Hours by client, October 2026", "Overdue invoices by client", "Budget used by active project (at bill rates)", "Invoiced per month"]
+}

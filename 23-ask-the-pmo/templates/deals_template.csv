@@ -1,0 +1,4 @@
+deal_id,company,stage,amount,probability,owner,created,expected_close,last_activity,next_step
+D01,Pallas Insurance,Negotiation,280000,60,Aditya,2026-07-14,2026-11-28,2026-09-22,Waiting on their procurement team
+D02,Kestrel Logistics,Proposal,95000,50,Aditya,2026-09-01,2026-12-15,2026-11-04,Phase 2 scope review on Thursday
+D03,Marigold Home Goods,Qualified,40000,30,Maya Collins,2026-10-02,2027-01-31,2026-11-02,Loyalty programme discovery call

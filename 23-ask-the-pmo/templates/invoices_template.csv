@@ -1,0 +1,4 @@
+invoice_id,client_id,project_id,issued,due,amount,paid_date,status
+INV-2601,C01,P101,2026-05-28,2026-06-27,29300.0,2026-07-08,Paid
+INV-2602,C01,P101,2026-06-28,2026-07-28,29600.0,2026-07-30,Paid
+INV-2603,C01,P101,2026-07-28,2026-08-27,30200.0,2026-08-31,Paid

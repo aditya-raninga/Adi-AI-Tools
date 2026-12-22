@@ -1,0 +1,656 @@
+issue_key,project_id,type,status,priority,assignee,story_points,created,resolved,sprint
+KES-100,P101,Story,Done,Medium,Ana Ruiz,3,2026-08-29,2026-09-05,Sprint 44
+KES-101,P101,Task,Done,Medium,Ana Ruiz,2,2026-08-01,2026-08-19,Sprint 42
+KES-102,P101,Story,Done,Medium,Ana Ruiz,8,2026-08-29,2026-09-09,Sprint 44
+KES-103,P101,Bug,To Do,Low,Tom Ellery,5,2026-10-08,,Sprint 47
+KES-104,P101,Story,To Do,High,Tom Ellery,5,2026-11-08,,Sprint 49
+KES-105,P101,Story,Done,Medium,Ana Ruiz,5,2026-10-01,2026-10-22,Sprint 47
+KES-106,P101,Bug,Done,Medium,Dana Whitfield,8,2026-08-10,2026-08-20,Sprint 43
+KES-107,P101,Task,Done,Medium,Dana Whitfield,8,2026-08-19,2026-09-03,Sprint 44
+KES-108,P101,Bug,Done,Medium,Tom Ellery,1,2026-05-09,2026-05-16,
+KES-109,P101,Story,To Do,High,Dana Whitfield,3,2026-09-27,,Sprint 46
+KES-110,P101,Task,Done,Low,Tom Ellery,5,2026-06-21,2026-06-24,
+KES-111,P101,Bug,Done,High,Ana Ruiz,2,2026-05-20,2026-06-04,
+KES-112,P101,Task,Done,High,Priya Shah,1,2026-10-18,2026-10-22,Sprint 48
+KES-113,P101,Task,Done,Medium,Tom Ellery,3,2026-07-13,2026-07-29,Sprint 41
+KES-114,P101,Story,To Do,Medium,Dana Whitfield,3,2026-09-04,,Sprint 45
+KES-115,P101,Story,To Do,High,Dana Whitfield,3,2026-05-06,,
+KES-116,P101,Story,To Do,Medium,Tom Ellery,3,2026-09-01,,Sprint 45
+KES-117,P101,Bug,Done,Medium,Priya Shah,2,2026-05-11,2026-05-15,
+KES-118,P101,Story,Done,Medium,Dana Whitfield,1,2026-07-04,2026-07-23,
+KES-119,P101,Story,Done,Medium,Tom Ellery,2,2026-08-15,2026-08-19,Sprint 43
+KES-120,P101,Story,Done,Low,Dana Whitfield,8,2026-10-11,2026-10-18,Sprint 47
+KES-121,P101,Story,Done,Medium,Ana Ruiz,8,2026-09-24,2026-10-13,Sprint 46
+KES-122,P101,Story,In Progress,Medium,Tom Ellery,3,2026-07-02,,
+KES-123,P101,Story,Done,High,Dana Whitfield,2,2026-09-22,2026-10-12,Sprint 46
+KES-124,P101,Story,Done,Low,Tom Ellery,8,2026-09-27,2026-10-08,Sprint 46
+KES-125,P101,Story,To Do,High,Ana Ruiz,3,2026-06-06,,
+KES-126,P101,Bug,Done,High,Tom Ellery,5,2026-07-24,2026-08-02,Sprint 42
+KES-127,P101,Task,To Do,Medium,Ana Ruiz,1,2026-10-29,,Sprint 49
+KES-128,P101,Story,In Progress,Medium,Tom Ellery,8,2026-10-14,,Sprint 48
+KES-129,P101,Story,Done,Medium,Priya Shah,2,2026-07-05,2026-07-29,
+KES-130,P101,Story,Done,Medium,Dana Whitfield,1,2026-05-29,2026-05-31,
+KES-131,P101,Task,Done,Medium,Ana Ruiz,3,2026-06-04,2026-06-28,
+KES-132,P101,Story,In Review,Medium,Ana Ruiz,8,2026-11-01,,Sprint 49
+KES-133,P101,Story,Done,Medium,Ana Ruiz,1,2026-07-13,2026-07-24,Sprint 41
+KES-134,P101,Bug,To Do,High,Dana Whitfield,2,2026-05-12,,
+KES-135,P101,Bug,Done,Low,Ana Ruiz,8,2026-07-21,2026-07-25,Sprint 42
+KES-136,P101,Story,To Do,Low,Tom Ellery,3,2026-11-06,,Sprint 49
+KES-137,P101,Story,Done,Medium,Priya Shah,1,2026-07-29,2026-07-30,Sprint 42
+KES-138,P101,Story,Done,Low,Dana Whitfield,2,2026-05-04,2026-05-22,
+KES-139,P101,Bug,In Progress,Low,Ana Ruiz,3,2026-09-10,,Sprint 45
+KES-140,P101,Bug,In Review,Medium,Ana Ruiz,5,2026-05-09,,
+KES-141,P101,Bug,Done,High,Dana Whitfield,1,2026-05-11,2026-05-25,
+KES-142,P101,Story,In Review,Medium,Priya Shah,1,2026-07-22,,Sprint 42
+KES-143,P101,Story,In Progress,Low,Priya Shah,2,2026-11-03,,Sprint 49
+KES-144,P101,Story,In Review,Medium,Priya Shah,8,2026-07-03,,
+KES-145,P101,Story,Done,High,Tom Ellery,1,2026-05-12,2026-05-30,
+KES-146,P101,Story,Done,Low,Dana Whitfield,3,2026-09-04,2026-09-09,Sprint 45
+KES-147,P101,Bug,Done,High,Priya Shah,2,2026-09-20,2026-10-07,Sprint 46
+KES-148,P101,Task,To Do,Medium,Tom Ellery,2,2026-08-01,,Sprint 42
+KES-149,P101,Task,Done,High,Tom Ellery,5,2026-06-30,2026-07-24,
+KES-150,P101,Task,In Review,Medium,Ana Ruiz,1,2026-08-28,,Sprint 44
+KES-151,P101,Story,Done,Medium,Tom Ellery,1,2026-09-17,2026-09-18,Sprint 46
+KES-152,P101,Task,Done,Medium,Priya Shah,2,2026-08-02,2026-08-18,Sprint 42
+KES-153,P101,Story,In Review,Medium,Ana Ruiz,3,2026-11-03,,Sprint 49
+KES-154,P101,Story,In Progress,High,Priya Shah,1,2026-05-28,,
+KES-155,P101,Story,Done,Medium,Ana Ruiz,8,2026-07-13,2026-07-29,Sprint 41
+KES-156,P101,Bug,Done,Low,Dana Whitfield,5,2026-06-11,2026-06-28,
+KES-157,P101,Story,Done,Medium,Priya Shah,3,2026-07-17,2026-07-21,Sprint 41
+KES-158,P101,Story,Done,Medium,Ana Ruiz,2,2026-08-26,2026-08-30,Sprint 44
+KES-159,P101,Task,Done,Medium,Dana Whitfield,3,2026-07-27,2026-08-19,Sprint 42
+KES-160,P101,Task,In Review,Medium,Tom Ellery,1,2026-10-17,,Sprint 48
+KES-161,P101,Task,Done,High,Priya Shah,3,2026-08-12,2026-08-14,Sprint 43
+KES-162,P101,Story,Done,Medium,Dana Whitfield,1,2026-07-05,2026-07-21,
+KES-163,P101,Story,To Do,Medium,Dana Whitfield,3,2026-09-22,,Sprint 46
+KES-164,P101,Story,To Do,High,Priya Shah,8,2026-05-29,,
+KES-165,P101,Story,Done,High,Tom Ellery,3,2026-06-13,2026-06-20,
+KES-166,P101,Story,Done,Medium,Tom Ellery,1,2026-08-19,2026-08-31,Sprint 44
+KES-167,P101,Bug,Done,Medium,Dana Whitfield,2,2026-08-03,2026-08-17,Sprint 43
+KES-168,P101,Bug,Done,Low,Ana Ruiz,5,2026-10-12,2026-10-27,Sprint 48
+KES-169,P101,Story,Done,Medium,Dana Whitfield,1,2026-06-16,2026-06-28,
+KES-200,P102,Story,Done,Medium,Tom Ellery,3,2026-06-25,2026-07-01,
+KES-201,P102,Task,Done,Medium,Tom Ellery,1,2026-04-14,2026-04-28,
+KES-202,P102,Task,Done,High,Tom Ellery,5,2026-03-10,2026-04-01,
+KES-203,P102,Task,Done,Medium,Tom Ellery,1,2026-05-22,2026-05-30,
+KES-204,P102,Story,Done,Medium,Tom Ellery,1,2026-02-04,2026-02-26,
+KES-205,P102,Story,Done,Medium,Tom Ellery,8,2026-05-27,2026-06-15,
+KES-206,P102,Story,Done,Low,Tom Ellery,3,2026-06-18,2026-06-21,
+KES-207,P102,Story,Done,Medium,Tom Ellery,5,2026-04-19,2026-04-20,
+KES-208,P102,Task,Done,Medium,Tom Ellery,3,2026-05-22,2026-05-28,
+KES-209,P102,Story,Done,High,Tom Ellery,8,2026-02-20,2026-03-05,
+KES-210,P102,Task,Done,High,Tom Ellery,3,2026-02-21,2026-02-22,
+KES-211,P102,Story,Done,Low,Tom Ellery,1,2026-04-23,2026-05-04,
+KES-212,P102,Story,Done,High,Tom Ellery,5,2026-07-18,2026-08-11,Sprint 41
+KES-213,P102,Story,Done,Medium,Tom Ellery,8,2026-06-26,2026-06-28,
+KES-214,P102,Story,Done,Medium,Tom Ellery,5,2026-06-08,2026-06-26,
+KES-215,P102,Task,Done,Medium,Tom Ellery,5,2026-02-11,2026-02-17,
+KES-216,P102,Story,Done,High,Tom Ellery,3,2026-04-22,2026-04-26,
+KES-217,P102,Story,Done,Low,Tom Ellery,3,2026-04-21,2026-05-11,
+KES-218,P102,Story,Done,Medium,Tom Ellery,5,2026-07-27,2026-08-19,Sprint 42
+KES-219,P102,Task,Done,Low,Tom Ellery,3,2026-05-03,2026-05-14,
+KES-220,P102,Story,Done,High,Tom Ellery,5,2026-03-06,2026-03-07,
+KES-221,P102,Story,Done,Low,Tom Ellery,5,2026-02-21,2026-02-25,
+KES-222,P102,Bug,Done,High,Tom Ellery,3,2026-06-06,2026-06-14,
+KES-223,P102,Story,Done,Medium,Tom Ellery,3,2026-05-09,2026-05-29,
+KES-224,P102,Story,In Progress,Medium,Tom Ellery,2,2026-03-26,,
+KES-225,P102,Story,Done,Medium,Tom Ellery,2,2026-02-28,2026-03-10,
+KES-226,P102,Story,Done,Medium,Tom Ellery,8,2026-05-10,2026-05-16,
+KES-227,P102,Story,Done,Medium,Tom Ellery,5,2026-02-02,2026-02-26,
+KES-228,P102,Story,Done,Medium,Tom Ellery,8,2026-06-22,2026-06-30,
+KES-229,P102,Story,Done,High,Tom Ellery,5,2026-06-24,2026-07-04,
+KES-230,P102,Story,To Do,Medium,Tom Ellery,3,2026-02-07,,
+KES-231,P102,Story,Done,High,Tom Ellery,2,2026-07-22,2026-08-02,Sprint 42
+KES-232,P102,Story,Done,High,Tom Ellery,1,2026-05-14,2026-05-25,
+KES-233,P102,Story,Done,Medium,Tom Ellery,2,2026-07-10,2026-08-01,Sprint 41
+KES-234,P102,Story,Done,Low,Tom Ellery,1,2026-07-18,2026-08-02,Sprint 41
+KES-235,P102,Story,Done,Medium,Tom Ellery,8,2026-06-07,2026-06-12,
+KES-236,P102,Bug,Done,Low,Tom Ellery,1,2026-03-20,2026-04-04,
+KES-237,P102,Story,Done,Low,Tom Ellery,3,2026-04-07,2026-04-21,
+KES-238,P102,Task,In Progress,High,Tom Ellery,1,2026-05-13,,
+KES-239,P102,Bug,Done,Low,Tom Ellery,3,2026-07-27,2026-08-03,Sprint 42
+KES-240,P102,Story,Done,Medium,Tom Ellery,5,2026-04-18,2026-04-28,
+KES-241,P102,Story,Done,Low,Tom Ellery,1,2026-02-25,2026-03-17,
+KES-242,P102,Story,Done,High,Tom Ellery,3,2026-02-10,2026-03-04,
+KES-243,P102,Story,In Progress,Medium,Tom Ellery,3,2026-03-16,,
+KES-244,P102,Story,Done,Low,Tom Ellery,2,2026-06-16,2026-06-27,
+KES-245,P102,Story,Done,Low,Tom Ellery,1,2026-05-20,2026-06-02,
+KES-246,P102,Task,Done,Low,Tom Ellery,8,2026-02-03,2026-02-22,
+KES-247,P102,Bug,Done,High,Tom Ellery,1,2026-07-30,2026-08-07,Sprint 42
+KES-248,P102,Task,Done,High,Tom Ellery,3,2026-02-19,2026-03-04,
+KES-249,P102,Story,Done,Low,Tom Ellery,8,2026-05-13,2026-06-03,
+KES-250,P102,Bug,Done,Medium,Tom Ellery,1,2026-05-05,2026-05-29,
+KES-251,P102,Bug,Done,Low,Tom Ellery,5,2026-06-26,2026-07-17,
+KES-252,P102,Story,Done,Medium,Tom Ellery,2,2026-03-19,2026-03-26,
+KES-253,P102,Story,In Review,Low,Tom Ellery,3,2026-05-10,,
+KES-254,P102,Story,Done,Low,Tom Ellery,5,2026-02-17,2026-02-20,
+KES-255,P102,Story,Done,Medium,Tom Ellery,3,2026-06-04,2026-06-17,
+KES-256,P102,Story,Done,Medium,Tom Ellery,5,2026-03-20,2026-03-21,
+KES-257,P102,Bug,Done,Medium,Tom Ellery,3,2026-07-15,2026-08-05,Sprint 41
+KES-258,P102,Story,Done,Low,Tom Ellery,5,2026-06-15,2026-07-07,
+KES-259,P102,Story,Done,High,Tom Ellery,3,2026-07-20,2026-08-09,Sprint 42
+KES-260,P102,Story,Done,Medium,Tom Ellery,8,2026-02-05,2026-02-12,
+KES-261,P102,Story,Done,Medium,Tom Ellery,3,2026-02-24,2026-02-26,
+KES-262,P102,Bug,Done,Medium,Tom Ellery,2,2026-05-18,2026-06-07,
+KES-263,P102,Bug,Done,High,Tom Ellery,1,2026-02-02,2026-02-05,
+KES-264,P102,Bug,Done,Medium,Tom Ellery,3,2026-03-04,2026-03-09,
+KES-265,P102,Story,Done,Medium,Tom Ellery,3,2026-07-23,2026-08-13,Sprint 42
+KES-266,P102,Story,Done,Medium,Tom Ellery,8,2026-05-01,2026-05-22,
+KES-267,P102,Bug,Done,High,Tom Ellery,8,2026-05-17,2026-05-22,
+KES-268,P102,Story,Done,Medium,Tom Ellery,8,2026-02-27,2026-03-04,
+KES-269,P102,Story,In Progress,Low,Tom Ellery,3,2026-03-07,,
+MAR-100,P201,Story,In Review,Medium,Kai Moreno,3,2026-06-19,,
+MAR-101,P201,Task,Done,Medium,Kai Moreno,3,2026-08-24,2026-09-17,Sprint 44
+MAR-102,P201,Bug,Done,High,Kai Moreno,3,2026-08-28,2026-09-07,Sprint 44
+MAR-103,P201,Task,To Do,Medium,Lena Fischer,3,2026-07-17,,Sprint 41
+MAR-104,P201,Story,Done,High,Kai Moreno,3,2026-07-31,2026-08-06,Sprint 42
+MAR-105,P201,Story,To Do,Medium,Lena Fischer,8,2026-08-13,,Sprint 43
+MAR-106,P201,Story,In Progress,Medium,Kai Moreno,1,2026-06-24,,
+MAR-107,P201,Bug,To Do,Low,Kai Moreno,2,2026-09-09,,Sprint 45
+MAR-108,P201,Story,To Do,Low,Kai Moreno,5,2026-08-23,,Sprint 44
+MAR-109,P201,Task,Done,Medium,Sam Okafor,1,2026-10-10,2026-10-12,Sprint 47
+MAR-110,P201,Story,Done,Low,Lena Fischer,3,2026-07-04,2026-07-23,
+MAR-111,P201,Story,Done,Medium,Sam Okafor,1,2026-07-24,2026-08-17,Sprint 42
+MAR-112,P201,Bug,To Do,Medium,Sam Okafor,8,2026-10-23,,Sprint 48
+MAR-113,P201,Task,Done,High,Lena Fischer,3,2026-10-03,2026-10-26,Sprint 47
+MAR-114,P201,Bug,To Do,High,Sam Okafor,5,2026-08-22,,Sprint 44
+MAR-115,P201,Bug,Done,Low,Sam Okafor,2,2026-09-27,2026-10-19,Sprint 46
+MAR-116,P201,Story,To Do,Medium,Sam Okafor,3,2026-10-21,,Sprint 48
+MAR-117,P201,Story,In Progress,Medium,Sam Okafor,1,2026-11-08,,Sprint 49
+MAR-118,P201,Story,In Progress,Low,Kai Moreno,1,2026-09-14,,Sprint 46
+MAR-119,P201,Story,Done,High,Lena Fischer,5,2026-10-07,2026-10-22,Sprint 47
+MAR-120,P201,Task,To Do,High,Lena Fischer,2,2026-10-27,,Sprint 49
+MAR-121,P201,Story,To Do,Medium,Sam Okafor,8,2026-06-02,,
+MAR-122,P201,Story,To Do,Low,Kai Moreno,3,2026-07-05,,
+MAR-123,P201,Task,In Progress,High,Sam Okafor,1,2026-10-10,,Sprint 47
+MAR-124,P201,Task,Done,Medium,Sam Okafor,1,2026-07-14,2026-07-17,Sprint 41
+MAR-125,P201,Story,Done,Medium,Lena Fischer,5,2026-07-18,2026-08-11,Sprint 41
+MAR-126,P201,Story,Done,Medium,Kai Moreno,1,2026-07-13,2026-07-30,Sprint 41
+MAR-127,P201,Bug,In Progress,Medium,Kai Moreno,5,2026-10-29,,Sprint 49
+MAR-128,P201,Bug,Done,High,Lena Fischer,1,2026-10-23,2026-10-31,Sprint 48
+MAR-129,P201,Bug,In Review,High,Lena Fischer,1,2026-11-03,,Sprint 49
+MAR-130,P201,Bug,To Do,Low,Kai Moreno,5,2026-10-26,,Sprint 49
+MAR-131,P201,Bug,To Do,Medium,Lena Fischer,3,2026-06-02,,
+MAR-132,P201,Story,Done,Medium,Kai Moreno,1,2026-10-20,2026-10-27,Sprint 48
+MAR-133,P201,Story,In Review,Low,Sam Okafor,3,2026-10-05,,Sprint 47
+MAR-134,P201,Task,Done,High,Kai Moreno,8,2026-06-22,2026-06-27,
+MAR-135,P201,Story,Done,High,Sam Okafor,1,2026-09-01,2026-09-19,Sprint 45
+MAR-136,P201,Story,Done,Medium,Sam Okafor,8,2026-08-11,2026-08-30,Sprint 43
+MAR-137,P201,Bug,Done,Low,Sam Okafor,3,2026-08-05,2026-08-29,Sprint 43
+MAR-138,P201,Story,Done,Medium,Kai Moreno,5,2026-08-14,2026-09-07,Sprint 43
+MAR-139,P201,Story,Done,Medium,Kai Moreno,2,2026-08-27,2026-08-31,Sprint 44
+MAR-140,P201,Story,In Progress,Medium,Sam Okafor,8,2026-06-08,,
+MAR-141,P201,Story,Done,Low,Lena Fischer,5,2026-08-16,2026-09-01,Sprint 43
+MAR-142,P201,Story,Done,Medium,Sam Okafor,8,2026-08-18,2026-08-23,Sprint 44
+MAR-143,P201,Story,Done,Medium,Lena Fischer,2,2026-10-18,2026-10-25,Sprint 48
+MAR-144,P201,Bug,In Review,High,Sam Okafor,3,2026-07-17,,Sprint 41
+MAR-145,P201,Story,Done,Medium,Kai Moreno,1,2026-10-26,2026-10-31,Sprint 49
+MAR-146,P201,Bug,To Do,Medium,Sam Okafor,1,2026-08-10,,Sprint 43
+MAR-147,P201,Task,Done,Low,Lena Fischer,8,2026-08-17,2026-08-19,Sprint 44
+MAR-148,P201,Bug,Done,High,Lena Fischer,5,2026-10-19,2026-10-23,Sprint 48
+MAR-149,P201,Story,Done,Low,Sam Okafor,1,2026-06-04,2026-06-13,
+MAR-150,P201,Bug,Done,Medium,Sam Okafor,8,2026-07-08,2026-08-01,Sprint 41
+MAR-151,P201,Story,Done,Low,Lena Fischer,3,2026-10-12,2026-10-14,Sprint 48
+MAR-152,P201,Story,To Do,Medium,Sam Okafor,8,2026-07-29,,Sprint 42
+MAR-153,P201,Story,To Do,Medium,Sam Okafor,3,2026-09-19,,Sprint 46
+MAR-154,P201,Story,Done,Medium,Kai Moreno,8,2026-07-10,2026-07-16,Sprint 41
+MAR-155,P201,Story,Done,Medium,Kai Moreno,5,2026-06-22,2026-07-07,
+MAR-156,P201,Story,Done,Medium,Kai Moreno,2,2026-06-21,2026-07-04,
+MAR-157,P201,Bug,To Do,Low,Kai Moreno,3,2026-10-29,,Sprint 49
+MAR-158,P201,Task,Done,High,Lena Fischer,3,2026-08-21,2026-08-29,Sprint 44
+MAR-159,P201,Story,Done,High,Sam Okafor,3,2026-08-15,2026-08-25,Sprint 43
+MAR-160,P201,Task,Done,Medium,Sam Okafor,3,2026-06-17,2026-07-11,
+MAR-161,P201,Task,In Review,High,Lena Fischer,3,2026-09-10,,Sprint 45
+MAR-162,P201,Story,To Do,High,Kai Moreno,1,2026-10-25,,Sprint 48
+MAR-163,P201,Story,Done,Medium,Lena Fischer,2,2026-09-19,2026-09-22,Sprint 46
+MAR-164,P201,Task,Done,Low,Kai Moreno,8,2026-09-11,2026-09-23,Sprint 45
+MAR-165,P201,Story,Done,High,Sam Okafor,8,2026-08-21,2026-08-25,Sprint 44
+MAR-166,P201,Story,In Progress,Medium,Kai Moreno,2,2026-07-02,,
+MAR-167,P201,Bug,Done,High,Sam Okafor,5,2026-09-16,2026-09-18,Sprint 46
+MAR-168,P201,Story,In Progress,Low,Lena Fischer,8,2026-06-11,,
+MAR-169,P201,Bug,Done,Medium,Lena Fischer,3,2026-08-06,2026-08-13,Sprint 43
+TAL-100,P301,Story,To Do,High,Priya Shah,5,2026-05-18,,
+TAL-101,P301,Story,Done,Medium,Ana Ruiz,2,2026-08-16,2026-09-06,Sprint 43
+TAL-102,P301,Story,Done,Medium,Ana Ruiz,5,2026-08-24,2026-09-04,Sprint 44
+TAL-103,P301,Story,To Do,Medium,Priya Shah,1,2026-05-02,,
+TAL-104,P301,Bug,Done,Low,Priya Shah,5,2026-06-27,2026-07-10,
+TAL-105,P301,Bug,Done,Low,Ana Ruiz,1,2026-09-23,2026-10-12,Sprint 46
+TAL-106,P301,Story,Done,Medium,Ana Ruiz,5,2026-04-22,2026-05-05,
+TAL-107,P301,Story,Done,Low,Priya Shah,2,2026-10-23,2026-10-29,Sprint 48
+TAL-108,P301,Story,To Do,Medium,Priya Shah,8,2026-09-02,,Sprint 45
+TAL-109,P301,Bug,Done,Medium,Ana Ruiz,2,2026-08-25,2026-09-02,Sprint 44
+TAL-110,P301,Bug,Done,Medium,Priya Shah,5,2026-06-02,2026-06-24,
+TAL-111,P301,Story,Done,Low,Ana Ruiz,1,2026-06-24,2026-07-18,
+TAL-112,P301,Task,Done,Medium,Ana Ruiz,1,2026-10-12,2026-10-16,Sprint 48
+TAL-113,P301,Story,Done,Low,Ana Ruiz,5,2026-07-11,2026-07-16,Sprint 41
+TAL-114,P301,Bug,Done,Low,Ana Ruiz,3,2026-09-06,2026-09-27,Sprint 45
+TAL-115,P301,Task,Done,Medium,Priya Shah,5,2026-04-22,2026-05-07,
+TAL-116,P301,Task,Done,High,Ana Ruiz,5,2026-05-09,2026-05-31,
+TAL-117,P301,Story,To Do,Medium,Priya Shah,5,2026-11-07,,Sprint 49
+TAL-118,P301,Task,In Review,Medium,Ana Ruiz,1,2026-11-08,,Sprint 49
+TAL-119,P301,Story,In Progress,Medium,Ana Ruiz,3,2026-07-17,,Sprint 41
+TAL-120,P301,Bug,In Review,Medium,Ana Ruiz,3,2026-08-13,,Sprint 43
+TAL-121,P301,Story,Done,High,Priya Shah,8,2026-05-13,2026-05-23,
+TAL-122,P301,Bug,Done,High,Ana Ruiz,3,2026-04-17,2026-04-20,
+TAL-123,P301,Story,To Do,High,Priya Shah,1,2026-10-22,,Sprint 48
+TAL-124,P301,Bug,Done,Medium,Ana Ruiz,3,2026-06-10,2026-06-11,
+TAL-125,P301,Task,In Progress,Medium,Ana Ruiz,3,2026-05-29,,
+TAL-126,P301,Bug,In Review,High,Priya Shah,2,2026-04-12,,
+TAL-127,P301,Story,Done,Medium,Priya Shah,3,2026-05-23,2026-05-25,
+TAL-128,P301,Story,Done,High,Priya Shah,8,2026-07-28,2026-08-21,Sprint 42
+TAL-129,P301,Story,Done,Low,Priya Shah,2,2026-08-06,2026-08-10,Sprint 43
+TAL-130,P301,Story,To Do,Medium,Priya Shah,5,2026-08-04,,Sprint 43
+TAL-131,P301,Bug,Done,Low,Ana Ruiz,3,2026-08-09,2026-08-19,Sprint 43
+TAL-132,P301,Story,In Review,Medium,Ana Ruiz,3,2026-11-02,,Sprint 49
+TAL-133,P301,Story,Done,Medium,Priya Shah,3,2026-06-16,2026-06-21,
+TAL-134,P301,Story,Done,Medium,Ana Ruiz,3,2026-07-26,2026-08-16,Sprint 42
+TAL-135,P301,Story,Done,Medium,Ana Ruiz,3,2026-09-22,2026-10-06,Sprint 46
+TAL-136,P301,Task,Done,Medium,Priya Shah,1,2026-05-22,2026-06-10,
+TAL-137,P301,Story,Done,Medium,Ana Ruiz,1,2026-09-14,2026-10-08,Sprint 46
+TAL-138,P301,Story,In Review,High,Ana Ruiz,8,2026-11-05,,Sprint 49
+TAL-139,P301,Story,To Do,High,Ana Ruiz,5,2026-05-06,,
+TAL-140,P301,Story,Done,Medium,Priya Shah,1,2026-10-31,2026-11-03,Sprint 49
+TAL-141,P301,Story,Done,High,Priya Shah,3,2026-04-09,2026-05-03,
+TAL-142,P301,Bug,To Do,High,Priya Shah,3,2026-04-26,,
+TAL-143,P301,Story,Done,High,Priya Shah,8,2026-09-05,2026-09-12,Sprint 45
+TAL-144,P301,Story,To Do,Medium,Priya Shah,1,2026-07-13,,Sprint 41
+TAL-145,P301,Story,In Review,Medium,Priya Shah,2,2026-08-01,,Sprint 42
+TAL-146,P301,Story,Done,Medium,Priya Shah,2,2026-06-10,2026-06-25,
+TAL-147,P301,Task,To Do,Medium,Ana Ruiz,3,2026-09-16,,Sprint 46
+TAL-148,P301,Task,Done,Medium,Ana Ruiz,5,2026-11-03,2026-11-07,Sprint 49
+TAL-149,P301,Bug,Done,Low,Priya Shah,8,2026-06-30,2026-07-15,
+TAL-150,P301,Story,Done,Medium,Ana Ruiz,1,2026-06-15,2026-07-02,
+TAL-151,P301,Bug,Done,Medium,Ana Ruiz,1,2026-08-29,2026-09-02,Sprint 44
+TAL-152,P301,Story,Done,Medium,Ana Ruiz,3,2026-07-15,2026-08-08,Sprint 41
+TAL-153,P301,Task,Done,Low,Priya Shah,3,2026-06-27,2026-06-29,
+TAL-154,P301,Story,In Progress,Medium,Ana Ruiz,2,2026-06-01,,
+TAL-155,P301,Story,Done,High,Ana Ruiz,1,2026-04-09,2026-04-18,
+TAL-156,P301,Task,Done,Medium,Ana Ruiz,3,2026-10-17,2026-11-07,Sprint 48
+TAL-157,P301,Task,Done,Low,Priya Shah,5,2026-04-26,2026-05-05,
+TAL-158,P301,Task,In Review,Low,Priya Shah,8,2026-07-19,,Sprint 41
+TAL-159,P301,Task,Done,Low,Ana Ruiz,3,2026-05-22,2026-06-03,
+TAL-160,P301,Story,To Do,Medium,Priya Shah,2,2026-05-03,,
+TAL-161,P301,Story,Done,High,Ana Ruiz,5,2026-08-24,2026-09-15,Sprint 44
+TAL-162,P301,Task,Done,Low,Priya Shah,2,2026-05-06,2026-05-20,
+TAL-163,P301,Story,Done,Medium,Ana Ruiz,8,2026-06-26,2026-07-19,
+TAL-164,P301,Story,Done,Medium,Priya Shah,3,2026-08-02,2026-08-14,Sprint 42
+TAL-165,P301,Story,To Do,Low,Priya Shah,8,2026-05-06,,
+TAL-166,P301,Bug,Done,Low,Priya Shah,2,2026-06-24,2026-07-17,
+TAL-167,P301,Task,Done,Low,Priya Shah,5,2026-05-05,2026-05-14,
+TAL-168,P301,Story,Done,Medium,Ana Ruiz,8,2026-09-21,2026-09-25,Sprint 46
+TAL-169,P301,Bug,Done,Medium,Priya Shah,3,2026-10-07,2026-10-15,Sprint 47
+BLU-100,P401,Story,In Progress,Medium,Ines Varga,2,2026-08-23,,Sprint 44
+BLU-101,P401,Story,Done,High,Ines Varga,3,2026-10-21,2026-10-30,Sprint 48
+BLU-102,P401,Bug,To Do,Low,Ines Varga,1,2026-10-14,,Sprint 48
+BLU-103,P401,Story,Done,Medium,Ravi Nair,3,2026-08-26,2026-09-10,Sprint 44
+BLU-104,P401,Bug,Done,Medium,Marcus Lee,3,2026-09-28,2026-10-12,Sprint 47
+BLU-105,P401,Story,Done,Medium,Ines Varga,8,2026-08-24,2026-09-12,Sprint 44
+BLU-106,P401,Story,Done,Low,Ravi Nair,5,2026-08-01,2026-08-24,Sprint 42
+BLU-107,P401,Task,In Progress,Medium,Ines Varga,3,2026-10-17,,Sprint 48
+BLU-108,P401,Story,Done,High,Marcus Lee,8,2026-10-18,2026-10-24,Sprint 48
+BLU-109,P401,Bug,In Progress,High,Ravi Nair,1,2026-10-30,,Sprint 49
+BLU-110,P401,Story,In Review,Medium,Ravi Nair,2,2026-11-06,,Sprint 49
+BLU-111,P401,Story,Done,Low,Marcus Lee,1,2026-10-05,2026-10-21,Sprint 47
+BLU-112,P401,Task,To Do,Medium,Ravi Nair,3,2026-10-13,,Sprint 48
+BLU-113,P401,Task,Done,Low,Ravi Nair,5,2026-07-19,2026-08-11,Sprint 41
+BLU-114,P401,Story,In Progress,Medium,Marcus Lee,8,2026-09-17,,Sprint 46
+BLU-115,P401,Story,To Do,Medium,Marcus Lee,5,2026-07-28,,Sprint 42
+BLU-116,P401,Story,Done,Medium,Ravi Nair,2,2026-10-06,2026-10-10,Sprint 47
+BLU-117,P401,Task,Done,Low,Ines Varga,3,2026-09-21,2026-10-14,Sprint 46
+BLU-118,P401,Task,To Do,Low,Ines Varga,5,2026-10-17,,Sprint 48
+BLU-119,P401,Bug,In Review,Medium,Marcus Lee,1,2026-10-08,,Sprint 47
+BLU-120,P401,Task,Done,High,Ines Varga,3,2026-09-18,2026-09-25,Sprint 46
+BLU-121,P401,Story,In Review,Medium,Ravi Nair,3,2026-08-17,,Sprint 44
+BLU-122,P401,Bug,In Progress,Medium,Ines Varga,5,2026-10-25,,Sprint 48
+BLU-123,P401,Bug,Done,Medium,Marcus Lee,3,2026-08-06,2026-08-12,Sprint 43
+BLU-124,P401,Story,In Progress,High,Ines Varga,2,2026-07-22,,Sprint 42
+BLU-125,P401,Story,To Do,Medium,Ines Varga,1,2026-08-20,,Sprint 44
+BLU-126,P401,Story,To Do,High,Marcus Lee,8,2026-10-26,,Sprint 49
+BLU-127,P401,Story,To Do,Medium,Ines Varga,8,2026-07-08,,Sprint 41
+BLU-128,P401,Story,Done,Low,Ravi Nair,2,2026-10-12,2026-10-23,Sprint 48
+BLU-129,P401,Story,Done,High,Ravi Nair,2,2026-10-18,2026-10-30,Sprint 48
+BLU-130,P401,Task,In Progress,Low,Ravi Nair,3,2026-10-09,,Sprint 47
+BLU-131,P401,Story,In Progress,High,Marcus Lee,1,2026-08-08,,Sprint 43
+BLU-132,P401,Story,To Do,Medium,Ines Varga,3,2026-11-03,,Sprint 49
+BLU-133,P401,Bug,To Do,Medium,Ravi Nair,3,2026-09-18,,Sprint 46
+BLU-134,P401,Task,To Do,Low,Ravi Nair,8,2026-08-20,,Sprint 44
+BLU-135,P401,Task,To Do,Low,Ines Varga,5,2026-09-02,,Sprint 45
+BLU-136,P401,Bug,To Do,High,Marcus Lee,1,2026-08-27,,Sprint 44
+BLU-137,P401,Task,Done,High,Ravi Nair,1,2026-09-19,2026-10-01,Sprint 46
+BLU-138,P401,Task,Done,Low,Ravi Nair,3,2026-09-17,2026-10-05,Sprint 46
+BLU-139,P401,Task,Done,Medium,Marcus Lee,8,2026-07-30,2026-08-03,Sprint 42
+BLU-140,P401,Story,Done,Medium,Ravi Nair,5,2026-07-21,2026-08-01,Sprint 42
+BLU-141,P401,Story,Done,Medium,Ines Varga,5,2026-09-10,2026-09-19,Sprint 45
+BLU-142,P401,Story,Done,Medium,Marcus Lee,8,2026-08-04,2026-08-11,Sprint 43
+BLU-143,P401,Story,In Review,Low,Ravi Nair,8,2026-08-01,,Sprint 42
+BLU-144,P401,Story,To Do,Low,Ravi Nair,2,2026-11-03,,Sprint 49
+BLU-145,P401,Story,To Do,Medium,Marcus Lee,5,2026-08-11,,Sprint 43
+BLU-146,P401,Story,Done,Low,Marcus Lee,8,2026-07-22,2026-07-24,Sprint 42
+BLU-147,P401,Story,In Review,Medium,Ravi Nair,8,2026-07-19,,Sprint 41
+BLU-148,P401,Story,In Progress,High,Marcus Lee,2,2026-09-19,,Sprint 46
+BLU-149,P401,Story,Done,Low,Ravi Nair,3,2026-09-10,2026-10-02,Sprint 45
+BLU-150,P401,Bug,To Do,Medium,Ines Varga,3,2026-11-07,,Sprint 49
+BLU-151,P401,Bug,Done,Low,Ines Varga,2,2026-07-19,2026-08-08,Sprint 41
+BLU-152,P401,Story,In Progress,Medium,Ines Varga,8,2026-10-23,,Sprint 48
+BLU-153,P401,Task,Done,Medium,Ravi Nair,3,2026-08-25,2026-08-29,Sprint 44
+BLU-154,P401,Bug,In Review,Medium,Marcus Lee,2,2026-07-10,,Sprint 41
+BLU-155,P401,Bug,Done,Medium,Ravi Nair,5,2026-10-07,2026-10-09,Sprint 47
+BLU-156,P401,Bug,Done,Medium,Ines Varga,1,2026-09-26,2026-09-29,Sprint 46
+BLU-157,P401,Bug,To Do,Low,Ravi Nair,1,2026-10-03,,Sprint 47
+BLU-158,P401,Bug,Done,Medium,Marcus Lee,2,2026-08-22,2026-09-07,Sprint 44
+BLU-159,P401,Story,Done,Medium,Ines Varga,8,2026-10-19,2026-10-26,Sprint 48
+BLU-160,P401,Story,Done,Medium,Ravi Nair,8,2026-07-13,2026-08-06,Sprint 41
+BLU-161,P401,Task,Done,Medium,Marcus Lee,3,2026-07-19,2026-07-29,Sprint 41
+BLU-162,P401,Story,Done,Low,Ines Varga,5,2026-10-10,2026-10-31,Sprint 47
+BLU-163,P401,Task,To Do,High,Marcus Lee,5,2026-07-08,,Sprint 41
+BLU-164,P401,Story,To Do,Low,Ines Varga,1,2026-09-24,,Sprint 46
+BLU-165,P401,Story,Done,Low,Marcus Lee,2,2026-07-25,2026-08-09,Sprint 42
+BLU-166,P401,Story,Done,Medium,Marcus Lee,3,2026-08-07,2026-08-28,Sprint 43
+BLU-167,P401,Story,Done,High,Marcus Lee,8,2026-08-19,2026-09-07,Sprint 44
+BLU-168,P401,Task,Done,High,Ines Varga,2,2026-08-26,2026-09-02,Sprint 44
+BLU-169,P401,Story,Done,Medium,Ravi Nair,3,2026-07-26,2026-08-05,Sprint 42
+BLU-200,P402,Story,To Do,Medium,Ravi Nair,2,2026-08-11,,Sprint 43
+BLU-201,P402,Story,Done,High,Ravi Nair,3,2026-05-19,2026-06-11,
+BLU-202,P402,Story,Done,Medium,Ravi Nair,3,2026-09-23,2026-09-27,Sprint 46
+BLU-203,P402,Story,To Do,Medium,Ravi Nair,3,2026-11-05,,Sprint 49
+BLU-204,P402,Story,To Do,Medium,Ravi Nair,2,2026-05-20,,
+BLU-205,P402,Story,In Progress,Low,Ravi Nair,8,2026-04-07,,
+BLU-206,P402,Story,Done,High,Ravi Nair,3,2026-09-19,2026-10-12,Sprint 46
+BLU-207,P402,Bug,To Do,Medium,Ravi Nair,3,2026-08-05,,Sprint 43
+BLU-208,P402,Bug,Done,Low,Ravi Nair,3,2026-04-26,2026-05-01,
+BLU-209,P402,Bug,Done,High,Ravi Nair,2,2026-08-31,2026-09-15,Sprint 45
+BLU-210,P402,Story,To Do,High,Ravi Nair,3,2026-09-23,,Sprint 46
+BLU-211,P402,Story,In Progress,Medium,Ravi Nair,2,2026-04-06,,
+BLU-212,P402,Story,Done,Low,Ravi Nair,3,2026-06-17,2026-07-02,
+BLU-213,P402,Story,To Do,High,Ravi Nair,3,2026-06-23,,
+BLU-214,P402,Story,To Do,Medium,Ravi Nair,8,2026-10-30,,Sprint 49
+BLU-215,P402,Story,In Review,High,Ravi Nair,2,2026-06-28,,
+BLU-216,P402,Bug,To Do,High,Ravi Nair,2,2026-03-02,,
+BLU-217,P402,Bug,Done,Medium,Ravi Nair,3,2026-08-04,2026-08-28,Sprint 43
+BLU-218,P402,Task,To Do,Low,Ravi Nair,2,2026-08-01,,Sprint 42
+BLU-219,P402,Story,Done,Medium,Ravi Nair,3,2026-08-05,2026-08-20,Sprint 43
+BLU-220,P402,Task,Done,Medium,Ravi Nair,8,2026-07-22,2026-07-24,Sprint 42
+BLU-221,P402,Story,Done,Medium,Ravi Nair,5,2026-03-28,2026-04-19,
+BLU-222,P402,Bug,To Do,Medium,Ravi Nair,1,2026-03-09,,
+BLU-223,P402,Story,Done,Low,Ravi Nair,5,2026-07-01,2026-07-03,
+BLU-224,P402,Story,In Progress,Medium,Ravi Nair,5,2026-03-21,,
+COP-100,P501,Bug,Done,Low,Sam Okafor,2,2026-07-21,2026-08-09,Sprint 42
+COP-101,P501,Bug,To Do,Medium,Kai Moreno,3,2026-07-03,,
+COP-102,P501,Bug,Done,High,Kai Moreno,5,2026-03-16,2026-03-18,
+COP-103,P501,Story,In Review,Medium,Sam Okafor,3,2026-11-03,,Sprint 49
+COP-104,P501,Bug,To Do,Medium,Kai Moreno,3,2026-06-06,,
+COP-105,P501,Story,In Review,Medium,Kai Moreno,3,2026-04-27,,
+COP-106,P501,Bug,Done,High,Sam Okafor,3,2026-08-03,2026-08-27,Sprint 43
+COP-107,P501,Bug,Done,Medium,Kai Moreno,1,2026-04-28,2026-05-11,
+COP-108,P501,Task,Done,High,Kai Moreno,3,2026-05-31,2026-06-16,
+COP-109,P501,Task,Done,Medium,Lena Fischer,2,2026-07-11,2026-08-04,Sprint 41
+COP-110,P501,Story,Done,Medium,Lena Fischer,8,2026-10-17,2026-11-02,Sprint 48
+COP-111,P501,Story,Done,High,Lena Fischer,3,2026-10-05,2026-10-08,Sprint 47
+COP-112,P501,Story,Done,Low,Kai Moreno,8,2026-08-31,2026-09-22,Sprint 45
+COP-113,P501,Bug,In Progress,Medium,Kai Moreno,2,2026-09-02,,Sprint 45
+COP-114,P501,Task,Done,Low,Kai Moreno,1,2026-03-09,2026-03-30,
+COP-115,P501,Bug,Done,Medium,Kai Moreno,3,2026-06-09,2026-07-01,
+COP-116,P501,Task,In Progress,Low,Sam Okafor,3,2026-05-19,,
+COP-117,P501,Task,Done,Low,Sam Okafor,8,2026-06-18,2026-07-03,
+COP-118,P501,Task,Done,Medium,Lena Fischer,1,2026-06-20,2026-06-30,
+COP-119,P501,Bug,Done,Medium,Kai Moreno,5,2026-06-14,2026-06-18,
+COP-120,P501,Story,Done,Medium,Lena Fischer,5,2026-05-02,2026-05-15,
+COP-121,P501,Bug,Done,High,Sam Okafor,3,2026-05-20,2026-06-03,
+COP-122,P501,Bug,In Review,Low,Kai Moreno,3,2026-03-31,,
+COP-123,P501,Bug,Done,Low,Sam Okafor,3,2026-09-09,2026-09-12,Sprint 45
+COP-124,P501,Bug,Done,Medium,Sam Okafor,2,2026-06-18,2026-07-05,
+COP-125,P501,Story,Done,Low,Sam Okafor,8,2026-08-15,2026-08-26,Sprint 43
+COP-126,P501,Story,To Do,Medium,Kai Moreno,3,2026-08-24,,Sprint 44
+COP-127,P501,Bug,In Review,High,Kai Moreno,8,2026-04-06,,
+COP-128,P501,Bug,Done,Low,Kai Moreno,3,2026-03-23,2026-04-06,
+COP-129,P501,Story,Done,Low,Kai Moreno,8,2026-10-05,2026-10-29,Sprint 47
+COP-130,P501,Story,To Do,Low,Kai Moreno,2,2026-06-26,,
+COP-131,P501,Story,To Do,High,Kai Moreno,8,2026-06-30,,
+COP-132,P501,Story,Done,Medium,Sam Okafor,3,2026-06-09,2026-06-25,
+COP-133,P501,Bug,Done,High,Lena Fischer,3,2026-09-11,2026-09-25,Sprint 45
+COP-134,P501,Bug,Done,Medium,Sam Okafor,5,2026-09-01,2026-09-13,Sprint 45
+COP-135,P501,Bug,Done,High,Kai Moreno,8,2026-03-18,2026-04-06,
+COP-136,P501,Story,Done,Low,Lena Fischer,1,2026-09-01,2026-09-08,Sprint 45
+COP-137,P501,Task,In Review,Medium,Kai Moreno,2,2026-10-13,,Sprint 48
+COP-138,P501,Story,In Progress,High,Lena Fischer,1,2026-05-14,,
+COP-139,P501,Story,Done,Medium,Kai Moreno,3,2026-07-09,2026-07-21,Sprint 41
+COP-140,P501,Bug,In Progress,High,Sam Okafor,1,2026-05-07,,
+COP-141,P501,Bug,To Do,High,Kai Moreno,5,2026-08-06,,Sprint 43
+COP-142,P501,Task,Done,Medium,Sam Okafor,1,2026-03-11,2026-03-18,
+COP-143,P501,Story,In Progress,Low,Lena Fischer,8,2026-05-20,,
+COP-144,P501,Bug,Done,Medium,Lena Fischer,8,2026-06-27,2026-07-04,
+COP-145,P501,Story,Done,High,Sam Okafor,3,2026-06-30,2026-07-13,
+COP-146,P501,Story,In Review,Low,Kai Moreno,1,2026-03-12,,
+COP-147,P501,Bug,Done,Medium,Kai Moreno,5,2026-03-02,2026-03-21,
+COP-148,P501,Story,Done,High,Lena Fischer,1,2026-10-25,2026-11-04,Sprint 48
+COP-149,P501,Bug,To Do,Low,Sam Okafor,8,2026-03-13,,
+COP-150,P501,Story,Done,Medium,Sam Okafor,2,2026-06-21,2026-06-30,
+COP-151,P501,Task,To Do,Low,Lena Fischer,1,2026-10-19,,Sprint 48
+COP-152,P501,Story,Done,Low,Lena Fischer,8,2026-06-27,2026-07-01,
+COP-153,P501,Bug,In Review,High,Kai Moreno,1,2026-11-03,,Sprint 49
+COP-154,P501,Bug,In Progress,Low,Sam Okafor,2,2026-06-02,,
+COP-155,P501,Bug,Done,Low,Lena Fischer,5,2026-08-17,2026-08-28,Sprint 44
+COP-156,P501,Story,Done,Medium,Lena Fischer,8,2026-07-15,2026-07-30,Sprint 41
+COP-157,P501,Story,Done,High,Lena Fischer,1,2026-08-23,2026-09-15,Sprint 44
+COP-158,P501,Story,Done,Medium,Lena Fischer,1,2026-09-15,2026-09-28,Sprint 46
+COP-159,P501,Story,Done,Medium,Sam Okafor,3,2026-03-02,2026-03-19,
+COP-160,P501,Bug,Done,Medium,Lena Fischer,5,2026-10-26,2026-11-08,Sprint 49
+COP-161,P501,Story,Done,Medium,Sam Okafor,3,2026-07-16,2026-07-24,Sprint 41
+COP-162,P501,Task,Done,Medium,Sam Okafor,2,2026-07-07,2026-07-25,Sprint 41
+COP-163,P501,Story,Done,Medium,Kai Moreno,5,2026-09-06,2026-09-16,Sprint 45
+COP-164,P501,Story,To Do,Medium,Sam Okafor,3,2026-11-06,,Sprint 49
+COP-165,P501,Story,In Review,Low,Kai Moreno,3,2026-09-21,,Sprint 46
+COP-166,P501,Task,Done,High,Lena Fischer,3,2026-03-15,2026-03-28,
+COP-167,P501,Story,Done,Low,Kai Moreno,1,2026-06-18,2026-06-29,
+COP-168,P501,Bug,To Do,High,Sam Okafor,2,2026-10-06,,Sprint 47
+COP-169,P501,Bug,Done,High,Lena Fischer,5,2026-03-17,2026-04-01,
+HPD-100,P601,Task,To Do,Low,Ines Varga,1,2026-09-28,,Sprint 47
+HPD-101,P601,Task,Done,Low,Dana Whitfield,8,2026-08-17,2026-09-06,Sprint 44
+HPD-102,P601,Story,In Review,Medium,Ines Varga,8,2026-08-15,,Sprint 43
+HPD-103,P601,Story,In Review,High,Dana Whitfield,3,2026-05-05,,
+HPD-104,P601,Story,To Do,High,Dana Whitfield,2,2026-07-13,,Sprint 41
+HPD-105,P601,Bug,In Progress,Medium,Dana Whitfield,3,2026-10-21,,Sprint 48
+HPD-106,P601,Story,In Progress,Medium,Ines Varga,3,2026-11-08,,Sprint 49
+HPD-107,P601,Task,Done,Medium,Ines Varga,2,2026-05-14,2026-05-20,
+HPD-108,P601,Story,Done,High,Ines Varga,5,2026-05-21,2026-06-12,
+HPD-109,P601,Story,Done,Medium,Ines Varga,1,2026-09-20,2026-10-01,Sprint 46
+HPD-110,P601,Story,Done,Medium,Dana Whitfield,3,2026-05-06,2026-05-07,
+HPD-111,P601,Story,Done,High,Dana Whitfield,3,2026-09-21,2026-10-04,Sprint 46
+HPD-112,P601,Story,To Do,High,Ines Varga,8,2026-08-27,,Sprint 44
+HPD-113,P601,Task,Done,High,Ines Varga,5,2026-09-18,2026-10-04,Sprint 46
+HPD-114,P601,Task,Done,High,Ines Varga,5,2026-08-04,2026-08-07,Sprint 43
+HPD-115,P601,Story,In Review,High,Dana Whitfield,1,2026-09-24,,Sprint 46
+HPD-116,P601,Story,Done,High,Ines Varga,3,2026-09-04,2026-09-16,Sprint 45
+HPD-117,P601,Story,In Progress,High,Dana Whitfield,8,2026-06-12,,
+HPD-118,P601,Story,Done,Low,Ines Varga,3,2026-07-15,2026-07-18,Sprint 41
+HPD-119,P601,Task,Done,High,Ines Varga,3,2026-06-05,2026-06-12,
+HPD-120,P601,Story,Done,Medium,Dana Whitfield,1,2026-10-16,2026-11-01,Sprint 48
+HPD-121,P601,Task,In Review,High,Dana Whitfield,2,2026-05-21,,
+HPD-122,P601,Bug,In Progress,High,Ines Varga,3,2026-08-20,,Sprint 44
+HPD-123,P601,Task,In Review,Medium,Ines Varga,1,2026-10-06,,Sprint 47
+HPD-124,P601,Bug,To Do,Low,Ines Varga,3,2026-06-06,,
+HPD-125,P601,Story,Done,Medium,Ines Varga,1,2026-10-28,2026-11-07,Sprint 49
+HPD-126,P601,Story,Done,Medium,Dana Whitfield,1,2026-09-23,2026-10-10,Sprint 46
+HPD-127,P601,Story,To Do,Medium,Ines Varga,2,2026-08-20,,Sprint 44
+HPD-128,P601,Story,Done,Low,Ines Varga,8,2026-07-15,2026-08-08,Sprint 41
+HPD-129,P601,Story,Done,Low,Dana Whitfield,3,2026-05-29,2026-06-07,
+HPD-130,P601,Story,To Do,Medium,Ines Varga,3,2026-10-08,,Sprint 47
+HPD-131,P601,Bug,Done,High,Dana Whitfield,3,2026-07-26,2026-08-13,Sprint 42
+HPD-132,P601,Story,To Do,Medium,Ines Varga,3,2026-08-16,,Sprint 43
+HPD-133,P601,Story,In Progress,Medium,Ines Varga,8,2026-10-21,,Sprint 48
+HPD-134,P601,Bug,Done,Medium,Dana Whitfield,3,2026-06-06,2026-06-11,
+HPD-135,P601,Bug,To Do,Low,Dana Whitfield,8,2026-07-10,,Sprint 41
+HPD-136,P601,Story,Done,Medium,Ines Varga,3,2026-06-21,2026-06-27,
+HPD-137,P601,Task,To Do,Medium,Ines Varga,3,2026-08-22,,Sprint 44
+HPD-138,P601,Bug,Done,Medium,Ines Varga,3,2026-11-02,2026-11-08,Sprint 49
+HPD-139,P601,Story,Done,High,Ines Varga,5,2026-07-14,2026-07-15,Sprint 41
+HPD-140,P601,Story,Done,Medium,Dana Whitfield,1,2026-06-14,2026-06-22,
+HPD-141,P601,Story,Done,Medium,Dana Whitfield,5,2026-06-12,2026-06-16,
+HPD-142,P601,Story,In Review,High,Dana Whitfield,3,2026-10-24,,Sprint 48
+HPD-143,P601,Story,Done,High,Dana Whitfield,3,2026-07-28,2026-08-14,Sprint 42
+HPD-144,P601,Story,Done,Medium,Dana Whitfield,2,2026-08-22,2026-09-01,Sprint 44
+HPD-145,P601,Story,Done,Medium,Ines Varga,2,2026-08-26,2026-09-16,Sprint 44
+HPD-146,P601,Bug,Done,Medium,Dana Whitfield,3,2026-05-04,2026-05-10,
+HPD-147,P601,Task,Done,High,Ines Varga,5,2026-10-22,2026-10-26,Sprint 48
+HPD-148,P601,Story,Done,Medium,Dana Whitfield,2,2026-08-01,2026-08-09,Sprint 42
+HPD-149,P601,Story,Done,High,Dana Whitfield,5,2026-10-11,2026-10-17,Sprint 47
+HPD-150,P601,Story,Done,Low,Dana Whitfield,3,2026-09-28,2026-10-22,Sprint 47
+HPD-151,P601,Story,Done,Low,Ines Varga,2,2026-05-10,2026-05-12,
+HPD-152,P601,Story,Done,Medium,Ines Varga,2,2026-06-08,2026-06-10,
+HPD-153,P601,Story,Done,Medium,Dana Whitfield,5,2026-05-12,2026-05-14,
+HPD-154,P601,Bug,In Review,High,Ines Varga,8,2026-11-06,,Sprint 49
+HPD-155,P601,Bug,Done,Medium,Ines Varga,8,2026-08-17,2026-08-26,Sprint 44
+HPD-156,P601,Story,Done,Medium,Dana Whitfield,8,2026-06-12,2026-06-18,
+HPD-157,P601,Story,To Do,Low,Dana Whitfield,3,2026-07-17,,Sprint 41
+HPD-158,P601,Task,To Do,Medium,Ines Varga,5,2026-10-01,,Sprint 47
+HPD-159,P601,Story,Done,High,Dana Whitfield,5,2026-10-29,2026-11-04,Sprint 49
+HPD-160,P601,Bug,Done,Medium,Ines Varga,3,2026-08-07,2026-08-23,Sprint 43
+HPD-161,P601,Task,To Do,High,Ines Varga,1,2026-06-04,,
+HPD-162,P601,Story,Done,High,Ines Varga,3,2026-06-16,2026-06-28,
+HPD-163,P601,Story,To Do,Low,Ines Varga,8,2026-10-21,,Sprint 48
+HPD-164,P601,Story,In Review,Medium,Ines Varga,3,2026-05-26,,
+HPD-165,P601,Task,Done,Medium,Dana Whitfield,8,2026-05-06,2026-05-25,
+HPD-166,P601,Story,Done,Medium,Ines Varga,8,2026-09-07,2026-09-08,Sprint 45
+HPD-167,P601,Task,Done,Low,Dana Whitfield,2,2026-09-18,2026-10-12,Sprint 46
+HPD-168,P601,Bug,Done,Low,Ines Varga,2,2026-08-22,2026-08-28,Sprint 44
+HPD-169,P601,Bug,To Do,High,Dana Whitfield,3,2026-09-27,,Sprint 46
+JUN-100,P701,Story,Done,Medium,Ana Ruiz,5,2026-08-11,2026-08-16,Sprint 43
+JUN-101,P701,Task,To Do,Low,Ana Ruiz,2,2026-07-15,,Sprint 41
+JUN-102,P701,Story,To Do,Medium,Ana Ruiz,2,2026-10-12,,Sprint 48
+JUN-103,P701,Story,Done,Medium,Tom Ellery,8,2026-07-31,2026-08-16,Sprint 42
+JUN-104,P701,Bug,Done,High,Ana Ruiz,1,2026-08-29,2026-09-15,Sprint 44
+JUN-105,P701,Story,In Review,Medium,Ana Ruiz,3,2026-10-26,,Sprint 49
+JUN-106,P701,Story,In Review,Medium,Tom Ellery,3,2026-06-24,,
+JUN-107,P701,Story,Done,High,Tom Ellery,3,2026-06-04,2026-06-11,
+JUN-108,P701,Task,In Review,High,Tom Ellery,2,2026-07-03,,
+JUN-109,P701,Story,In Review,Medium,Tom Ellery,1,2026-08-05,,Sprint 43
+JUN-110,P701,Story,Done,High,Ana Ruiz,2,2026-06-26,2026-07-09,
+JUN-111,P701,Bug,To Do,Medium,Ana Ruiz,3,2026-07-17,,Sprint 41
+JUN-112,P701,Bug,In Progress,Medium,Tom Ellery,3,2026-10-09,,Sprint 47
+JUN-113,P701,Bug,In Progress,High,Tom Ellery,1,2026-06-18,,
+JUN-114,P701,Story,In Progress,Medium,Ana Ruiz,5,2026-07-28,,Sprint 42
+JUN-115,P701,Story,Done,Medium,Ana Ruiz,2,2026-09-09,2026-09-12,Sprint 45
+JUN-116,P701,Story,Done,Low,Ana Ruiz,3,2026-08-10,2026-08-31,Sprint 43
+JUN-117,P701,Story,Done,High,Tom Ellery,1,2026-08-18,2026-09-11,Sprint 44
+JUN-118,P701,Story,In Review,Low,Ana Ruiz,3,2026-07-08,,Sprint 41
+JUN-119,P701,Story,In Progress,Medium,Tom Ellery,2,2026-07-04,,
+JUN-120,P701,Story,Done,High,Ana Ruiz,1,2026-09-21,2026-10-11,Sprint 46
+JUN-121,P701,Story,In Progress,Low,Tom Ellery,2,2026-09-14,,Sprint 46
+JUN-122,P701,Story,In Progress,Medium,Ana Ruiz,8,2026-09-28,,Sprint 47
+JUN-123,P701,Story,Done,High,Tom Ellery,5,2026-06-30,2026-07-17,
+JUN-124,P701,Story,Done,Medium,Tom Ellery,2,2026-10-09,2026-11-01,Sprint 47
+JUN-125,P701,Story,In Progress,Low,Tom Ellery,1,2026-06-20,,
+JUN-126,P701,Bug,In Progress,Medium,Tom Ellery,1,2026-09-02,,Sprint 45
+JUN-127,P701,Story,In Review,Low,Tom Ellery,3,2026-10-30,,Sprint 49
+JUN-128,P701,Task,Done,Medium,Ana Ruiz,5,2026-09-17,2026-09-23,Sprint 46
+JUN-129,P701,Story,In Progress,Medium,Tom Ellery,8,2026-09-01,,Sprint 45
+JUN-130,P701,Bug,Done,Low,Ana Ruiz,3,2026-09-03,2026-09-13,Sprint 45
+JUN-131,P701,Story,To Do,High,Tom Ellery,1,2026-08-27,,Sprint 44
+JUN-132,P701,Story,Done,Medium,Tom Ellery,8,2026-08-08,2026-08-19,Sprint 43
+JUN-133,P701,Story,Done,Medium,Ana Ruiz,3,2026-10-22,2026-11-09,Sprint 48
+JUN-134,P701,Story,Done,Medium,Tom Ellery,2,2026-07-09,2026-07-20,Sprint 41
+JUN-135,P701,Story,Done,Medium,Tom Ellery,8,2026-07-29,2026-08-02,Sprint 42
+JUN-136,P701,Bug,To Do,High,Ana Ruiz,2,2026-10-28,,Sprint 49
+JUN-137,P701,Story,In Review,Medium,Ana Ruiz,3,2026-06-11,,
+JUN-138,P701,Story,To Do,High,Ana Ruiz,5,2026-10-19,,Sprint 48
+JUN-139,P701,Story,Done,High,Tom Ellery,8,2026-06-20,2026-06-29,
+JUN-140,P701,Bug,Done,Medium,Ana Ruiz,3,2026-09-21,2026-10-01,Sprint 46
+JUN-141,P701,Story,Done,Low,Tom Ellery,1,2026-09-22,2026-09-29,Sprint 46
+JUN-142,P701,Story,Done,High,Ana Ruiz,1,2026-09-09,2026-09-27,Sprint 45
+JUN-143,P701,Story,Done,High,Ana Ruiz,1,2026-10-22,2026-11-08,Sprint 48
+JUN-144,P701,Bug,Done,High,Tom Ellery,3,2026-08-30,2026-09-06,Sprint 44
+JUN-145,P701,Story,To Do,Low,Tom Ellery,1,2026-08-01,,Sprint 42
+JUN-146,P701,Story,In Review,Medium,Ana Ruiz,3,2026-10-18,,Sprint 48
+JUN-147,P701,Story,To Do,Medium,Tom Ellery,5,2026-10-16,,Sprint 48
+JUN-148,P701,Story,Done,Medium,Tom Ellery,5,2026-08-03,2026-08-22,Sprint 43
+JUN-149,P701,Bug,Done,High,Tom Ellery,5,2026-08-16,2026-08-26,Sprint 43
+JUN-150,P701,Story,Done,Medium,Ana Ruiz,1,2026-07-01,2026-07-24,
+JUN-151,P701,Story,In Progress,Low,Tom Ellery,5,2026-10-16,,Sprint 48
+JUN-152,P701,Story,To Do,Medium,Tom Ellery,1,2026-08-16,,Sprint 43
+JUN-153,P701,Bug,In Review,Medium,Tom Ellery,2,2026-09-01,,Sprint 45
+JUN-154,P701,Bug,Done,High,Ana Ruiz,5,2026-07-17,2026-07-21,Sprint 41
+JUN-155,P701,Story,In Review,Medium,Ana Ruiz,2,2026-10-11,,Sprint 47
+JUN-156,P701,Story,Done,Medium,Ana Ruiz,5,2026-07-08,2026-07-19,Sprint 41
+JUN-157,P701,Task,To Do,Medium,Ana Ruiz,5,2026-09-28,,Sprint 47
+JUN-158,P701,Story,Done,Medium,Ana Ruiz,2,2026-09-29,2026-10-13,Sprint 47
+JUN-159,P701,Story,To Do,High,Tom Ellery,3,2026-11-01,,Sprint 49
+JUN-160,P701,Story,Done,Medium,Ana Ruiz,3,2026-06-23,2026-07-15,
+JUN-161,P701,Story,To Do,Low,Tom Ellery,8,2026-11-06,,Sprint 49
+JUN-162,P701,Bug,Done,Medium,Tom Ellery,2,2026-06-08,2026-06-16,
+JUN-163,P701,Task,Done,Low,Tom Ellery,5,2026-08-08,2026-08-09,Sprint 43
+JUN-164,P701,Task,To Do,Medium,Ana Ruiz,8,2026-11-01,,Sprint 49
+JUN-165,P701,Story,In Progress,Medium,Tom Ellery,8,2026-08-20,,Sprint 44
+JUN-166,P701,Story,In Progress,High,Tom Ellery,3,2026-10-03,,Sprint 47
+JUN-167,P701,Story,Done,Low,Tom Ellery,8,2026-09-13,2026-09-24,Sprint 45
+JUN-168,P701,Story,Done,Medium,Ana Ruiz,3,2026-06-06,2026-06-18,
+JUN-169,P701,Task,In Review,High,Tom Ellery,2,2026-06-05,,
+OST-100,P801,Task,To Do,Low,Marcus Lee,2,2026-05-14,,
+OST-101,P801,Story,Done,High,Marcus Lee,2,2026-09-08,2026-10-01,Sprint 45
+OST-102,P801,Story,Done,Low,Priya Shah,3,2026-09-01,2026-09-25,Sprint 45
+OST-103,P801,Story,Done,Low,Marcus Lee,3,2026-04-30,2026-05-21,
+OST-104,P801,Task,Done,Medium,Priya Shah,2,2026-07-09,2026-07-30,Sprint 41
+OST-105,P801,Story,Done,High,Priya Shah,3,2026-06-05,2026-06-28,
+OST-106,P801,Story,Done,Low,Priya Shah,1,2026-06-15,2026-07-04,
+OST-107,P801,Bug,Done,Medium,Priya Shah,8,2026-08-12,2026-08-21,Sprint 43
+OST-108,P801,Story,Done,Medium,Marcus Lee,1,2026-06-03,2026-06-24,
+OST-109,P801,Bug,Done,Medium,Priya Shah,8,2026-06-06,2026-06-13,
+OST-110,P801,Story,Done,High,Marcus Lee,8,2026-06-07,2026-06-15,
+OST-111,P801,Bug,Done,Medium,Priya Shah,5,2026-02-21,2026-02-25,
+OST-112,P801,Bug,Done,Low,Marcus Lee,8,2026-08-20,2026-09-13,Sprint 44
+OST-113,P801,Story,Done,Medium,Marcus Lee,5,2026-04-29,2026-05-09,
+OST-114,P801,Story,Done,Medium,Priya Shah,3,2026-07-06,2026-07-15,Sprint 41
+OST-115,P801,Story,Done,Medium,Priya Shah,8,2026-05-22,2026-06-03,
+OST-116,P801,Story,Done,Low,Priya Shah,3,2026-02-17,2026-03-01,
+OST-117,P801,Story,Done,High,Marcus Lee,5,2026-01-30,2026-02-03,
+OST-118,P801,Story,Done,Low,Marcus Lee,3,2026-04-21,2026-05-06,
+OST-119,P801,Story,Done,Medium,Priya Shah,3,2026-01-29,2026-02-14,
+OST-120,P801,Story,Done,Low,Marcus Lee,5,2026-01-06,2026-01-20,
+OST-121,P801,Story,Done,Low,Marcus Lee,2,2026-09-12,2026-10-01,Sprint 45
+OST-122,P801,Story,Done,Medium,Priya Shah,3,2026-09-01,2026-09-21,Sprint 45
+OST-123,P801,Story,Done,Medium,Marcus Lee,3,2026-03-21,2026-04-02,
+OST-124,P801,Story,Done,Low,Marcus Lee,8,2026-06-26,2026-07-11,
+OST-125,P801,Story,Done,High,Priya Shah,1,2026-08-01,2026-08-06,Sprint 42
+OST-126,P801,Story,Done,Low,Priya Shah,2,2026-09-12,2026-09-23,Sprint 45
+OST-127,P801,Story,Done,Medium,Priya Shah,2,2026-05-14,2026-06-04,
+OST-128,P801,Task,Done,Low,Priya Shah,3,2026-03-12,2026-03-30,
+OST-129,P801,Task,Done,Medium,Marcus Lee,2,2026-06-14,2026-07-05,
+OST-130,P801,Task,In Progress,Medium,Marcus Lee,3,2026-02-02,,
+OST-131,P801,Bug,Done,Medium,Marcus Lee,3,2026-01-20,2026-02-02,
+OST-132,P801,Story,Done,Low,Priya Shah,3,2026-08-10,2026-08-26,Sprint 43
+OST-133,P801,Bug,Done,Low,Marcus Lee,2,2026-08-28,2026-09-04,Sprint 44
+OST-134,P801,Story,Done,Medium,Priya Shah,5,2026-01-30,2026-02-13,
+OST-135,P801,Task,Done,High,Marcus Lee,8,2026-02-25,2026-03-05,
+OST-136,P801,Story,Done,Medium,Priya Shah,5,2026-02-04,2026-02-22,
+OST-137,P801,Task,In Review,Medium,Marcus Lee,8,2026-02-27,,
+OST-138,P801,Task,Done,Medium,Marcus Lee,1,2026-05-06,2026-05-13,
+OST-139,P801,Bug,Done,Low,Marcus Lee,1,2026-08-19,2026-09-10,Sprint 44
+OST-140,P801,Story,Done,Medium,Priya Shah,1,2026-07-27,2026-08-12,Sprint 42
+OST-141,P801,Story,Done,Medium,Marcus Lee,8,2026-05-18,2026-05-28,
+OST-142,P801,Story,Done,Low,Priya Shah,2,2026-06-17,2026-07-09,
+OST-143,P801,Story,Done,High,Priya Shah,1,2026-06-12,2026-06-18,
+OST-144,P801,Story,Done,Medium,Marcus Lee,3,2026-02-19,2026-03-10,
+OST-145,P801,Task,Done,Medium,Marcus Lee,1,2026-05-02,2026-05-17,
+OST-146,P801,Task,Done,High,Priya Shah,1,2026-07-26,2026-08-19,Sprint 42
+OST-147,P801,Story,Done,High,Marcus Lee,5,2026-06-03,2026-06-13,
+OST-148,P801,Story,Done,Low,Priya Shah,8,2026-09-11,2026-10-04,Sprint 45
+OST-149,P801,Task,Done,Medium,Priya Shah,2,2026-06-14,2026-07-07,
+OST-150,P801,Bug,Done,High,Priya Shah,1,2026-09-22,2026-09-30,Sprint 46
+OST-151,P801,Story,Done,High,Marcus Lee,2,2026-02-13,2026-02-22,
+OST-152,P801,Story,Done,High,Marcus Lee,3,2026-07-08,2026-07-13,Sprint 41
+OST-153,P801,Story,In Review,High,Priya Shah,1,2026-03-08,,
+OST-154,P801,Bug,Done,Medium,Priya Shah,3,2026-08-30,2026-09-07,Sprint 44
+OST-155,P801,Bug,Done,Low,Priya Shah,3,2026-03-18,2026-04-11,
+OST-156,P801,Task,Done,Medium,Marcus Lee,5,2026-07-17,2026-07-26,Sprint 41
+OST-157,P801,Story,Done,Low,Priya Shah,8,2026-08-26,2026-09-08,Sprint 44
+OST-158,P801,Task,Done,Medium,Marcus Lee,3,2026-02-17,2026-02-23,
+OST-159,P801,Task,Done,Low,Marcus Lee,8,2026-03-24,2026-04-14,
+OST-160,P801,Task,Done,High,Priya Shah,8,2026-09-18,2026-10-01,Sprint 46
+OST-161,P801,Story,Done,Medium,Marcus Lee,1,2026-05-14,2026-05-23,
+OST-162,P801,Story,Done,Medium,Marcus Lee,3,2026-01-20,2026-01-29,
+OST-163,P801,Story,Done,Medium,Marcus Lee,3,2026-06-29,2026-07-16,
+OST-164,P801,Story,Done,Medium,Marcus Lee,3,2026-06-14,2026-06-27,
+OST-165,P801,Story,Done,Low,Marcus Lee,3,2026-03-07,2026-03-09,
+OST-166,P801,Bug,Done,High,Marcus Lee,1,2026-01-12,2026-02-03,
+OST-167,P801,Story,Done,High,Marcus Lee,1,2026-04-12,2026-05-01,
+OST-168,P801,Story,Done,Medium,Priya Shah,3,2026-05-07,2026-05-25,
+OST-169,P801,Bug,Done,Low,Priya Shah,3,2026-03-30,2026-04-05,

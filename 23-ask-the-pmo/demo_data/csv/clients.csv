@@ -1,0 +1,9 @@
+client_id,name,industry,account_manager,monthly_retainer,contract_start,contract_end
+C01,Kestrel Logistics,Logistics,Aditya,18000,2025-03-01,2027-02-28
+C02,Marigold Home Goods,Retail,Maya Collins,12000,2025-06-01,2026-12-31
+C03,Tallis & Reed LLP,Legal,Aditya,9500,2025-01-15,2027-01-14
+C04,Bluefin Analytics,Software,Maya Collins,14000,2025-09-01,2027-08-31
+C05,Copperline Fitness,Fitness,Maya Collins,8000,2026-02-01,2027-01-31
+C06,Harbor & Pine Dental Group,Healthcare,Aditya,6500,2026-04-01,2027-03-31
+C07,Juniper Lane Realty,Real estate,Maya Collins,5500,2026-05-01,2027-04-30
+C08,Ostrander Capital,Finance,Aditya,11000,2025-11-01,2026-10-31

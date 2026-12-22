@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**22 tools available. 9 more coming.**
+**23 tools available. 8 more coming.**
 
-## Start with Engineering Flow : Tool 22
+## Start with Ask the PMO : Tool 23
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/22-engineering-flow
+cd Adi-AI-Tools/23-ask-the-pmo
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Engineering Flow's complete guide →](22-engineering-flow/HOW_TO_USE.md)
+[Open Ask the PMO's complete guide →](23-ask-the-pmo/HOW_TO_USE.md)
 
 ## The tools
 
@@ -44,6 +44,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 20 | [Incident Command](20-incident-command/HOW_TO_USE.md) | Combine alerts and Slack messages, draft client updates, preview service status and export an incident review. |
 | 21 | [Process X-Ray](21-process-xray/HOW_TO_USE.md) | Process mining over ticket histories: the real workflow, rework loops, bottlenecks and lost hours. |
 | 22 | [Engineering Flow](22-engineering-flow/HOW_TO_USE.md) | Delivery metrics, PR and Jira waiting time, WIP and completed-issue categories for team review. |
+| 23 | [Ask the PMO](23-ask-the-pmo/HOW_TO_USE.md) | Explore delivery records with questions, charts, tables, inspectable SQL and pinned queries. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -105,6 +106,8 @@ Incident Command was checked in Chrome with fictional alerts and Slack messages,
 Process X-Ray was checked in Chrome with fictional ticket histories: process and duration maps, variants, bottlenecks, conformance, ticket timelines, filters, delayed answers, intended-flow changes, CSV replacement and restart persistence. Demo mode ignores configured credentials and uses saved answers or rules. Elapsed calendar time and configured-flow checks support human review; they do not prove root causes. Jira reads a snapshot of at most 3,000 issues created in the configured window. Live Claude, real Jira, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
 
 Engineering Flow was checked in Chrome with fictional delivery records: DORA-style views, cycle time, waits, WIP, allocation, PR evidence, filters, delayed results, Ask, CSV replacement and restart persistence. Demo mode ignores configured credentials. Bands are simplified reference thresholds; deployment and incident links use time-based heuristics. Allocation counts finished issues, not hours or cost. Numeric checks do not prove root causes. This is a single-user local snapshot. Live Claude, real GitHub/Jira accounts, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
+
+Ask the PMO was checked in Chrome using fictional records: saved questions, charts and tables, SQL inspection, pin/unpin, delayed navigation and answer handling, CSV replacement and restart persistence. Demo mode ignores configured Claude keys. Dashboards rerun pinned SQL on the currently loaded local snapshot when opened; they do not poll source systems. Number checks do not establish that a query answers the intended business question. Live Claude, real Jira, external MCP clients, arbitrary CSV exports and Windows setup remain unverified.
 
 ## Tools are the easy part
 

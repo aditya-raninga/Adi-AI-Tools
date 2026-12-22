@@ -1,0 +1,11 @@
+project_id,client_id,name,status,start_date,due_date,budget,pm
+P101,C01,Platform rebuild,Active,2026-05-04,2026-12-18,240000,Aditya
+P102,C01,Driver app,Completed,2026-02-02,2026-07-31,90000,Aditya
+P201,C02,Online store refresh,Active,2026-06-01,2026-12-11,160000,Maya Collins
+P301,C03,Client portal,Active,2026-04-06,2027-01-29,120000,Aditya
+P401,C04,Analytics dashboard,Active,2026-07-06,2026-12-18,140000,Maya Collins
+P402,C04,Data pipeline,On hold,2026-03-02,2026-11-27,60000,Maya Collins
+P501,C05,Member app,Active,2026-03-02,2026-11-27,110000,Maya Collins
+P601,C06,Patient booking,Active,2026-05-04,2026-12-04,85000,Aditya
+P701,C07,Listings site,Active,2026-06-01,2027-01-15,70000,Maya Collins
+P801,C08,Investor portal,Completed,2026-01-05,2026-09-30,130000,Aditya

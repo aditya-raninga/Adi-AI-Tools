@@ -1,0 +1,4 @@
+entry_id,project_id,person,date,hours,billable
+T00001,P101,Priya Shah,2026-08-03,2.4,0
+T00002,P101,Tom Ellery,2026-08-03,6.0,0
+T00003,P101,Ana Ruiz,2026-08-03,7.2,1

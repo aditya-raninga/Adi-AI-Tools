@@ -1,0 +1,153 @@
+{
+ "pairs": [
+  {
+   "question": "Which clients have the most overdue invoices?",
+   "sql": "SELECT c.name AS client, COUNT(*) AS overdue_invoices, SUM(i.amount) AS overdue_amount FROM invoices i JOIN clients c ON c.client_id = i.client_id WHERE i.status = 'Overdue' GROUP BY c.name ORDER BY overdue_amount DESC",
+   "chart": {
+    "type": "hbar",
+    "x": "client",
+    "y": [
+     "overdue_amount"
+    ]
+   },
+   "title": "Overdue invoices by client",
+   "insight": "Ostrander Capital has the most overdue: 2 invoices worth $25,400. In total $37,200 is overdue across 2 clients."
+  },
+  {
+   "question": "How many hours did each client use in October?",
+   "sql": "SELECT c.name AS client, ROUND(SUM(t.hours), 1) AS hours FROM time_entries t JOIN projects p ON p.project_id = t.project_id JOIN clients c ON c.client_id = p.client_id WHERE t.date BETWEEN '2026-10-01' AND '2026-10-31' GROUP BY c.name ORDER BY hours DESC",
+   "chart": {
+    "type": "bar",
+    "x": "client",
+    "y": [
+     "hours"
+    ]
+   },
+   "title": "Hours by client, October 2026",
+   "insight": "Kestrel Logistics used the most time in October: 509.0 hours of 1819.5 logged in total."
+  },
+  {
+   "question": "What is billable utilisation by person?",
+   "sql": "SELECT t.person, ROUND(100.0 * SUM(CASE WHEN t.billable = 1 THEN t.hours ELSE 0 END) / SUM(t.hours), 1) AS billable_pct, ROUND(SUM(t.hours), 1) AS hours FROM time_entries t GROUP BY t.person ORDER BY billable_pct DESC",
+   "chart": {
+    "type": "hbar",
+    "x": "person",
+    "y": [
+     "billable_pct"
+    ]
+   },
+   "title": "Billable share of logged hours",
+   "insight": "Maya Collins has the highest billable share at 100.0%; Lena Fischer the lowest at 65.0%."
+  },
+  {
+   "question": "Show hours logged per week",
+   "sql": "SELECT date(t.date, 'weekday 0', '-6 days') AS week, ROUND(SUM(t.hours), 1) AS hours FROM time_entries t GROUP BY week ORDER BY week",
+   "chart": {
+    "type": "line",
+    "x": "week",
+    "y": [
+     "hours"
+    ]
+   },
+   "title": "Hours logged per week",
+   "insight": "The team logged between 388.3 and 539.1 hours a week over 14 weeks."
+  },
+  {
+   "question": "Which projects have burned the most of their budget?",
+   "sql": "SELECT p.name AS project, c.name AS client, p.budget, ROUND(SUM(t.hours * pe.bill_rate)) AS billed_value, ROUND(100.0 * SUM(t.hours * pe.bill_rate) / p.budget, 1) AS budget_used_pct FROM projects p JOIN clients c ON c.client_id = p.client_id JOIN time_entries t ON t.project_id = p.project_id JOIN people pe ON pe.person = t.person WHERE p.status = 'Active' GROUP BY p.project_id ORDER BY budget_used_pct DESC",
+   "chart": {
+    "type": "hbar",
+    "x": "project",
+    "y": [
+     "budget_used_pct"
+    ]
+   },
+   "title": "Budget used by active project (at bill rates)",
+   "insight": "Member app for Copperline Fitness has used 104.8% of its $110,000 budget at bill rates."
+  },
+  {
+   "question": "What is the weighted pipeline by stage?",
+   "sql": "SELECT stage, COUNT(*) AS deals, SUM(amount) AS total_amount, ROUND(SUM(amount * probability / 100.0)) AS weighted_amount FROM deals WHERE stage NOT IN ('Won', 'Lost') GROUP BY stage ORDER BY weighted_amount DESC",
+   "chart": {
+    "type": "bar",
+    "x": "stage",
+    "y": [
+     "weighted_amount"
+    ]
+   },
+   "title": "Weighted open pipeline by stage",
+   "insight": "Negotiation carries the most weighted value: $185,500 across 2 deals. Open pipeline weighted total: $301,000."
+  },
+  {
+   "question": "How many bugs are open per project?",
+   "sql": "SELECT p.name AS project, COUNT(*) AS open_bugs FROM issues i JOIN projects p ON p.project_id = i.project_id WHERE i.type = 'Bug' AND i.status <> 'Done' GROUP BY p.name ORDER BY open_bugs DESC",
+   "chart": {
+    "type": "bar",
+    "x": "project",
+    "y": [
+     "open_bugs"
+    ]
+   },
+   "title": "Open bugs by project",
+   "insight": "Member app has the most open bugs (11); 52 bugs are open in total."
+  },
+  {
+   "question": "How much have we invoiced per month?",
+   "sql": "SELECT substr(issued, 1, 7) AS month, SUM(amount) AS invoiced FROM invoices GROUP BY month ORDER BY month",
+   "chart": {
+    "type": "line",
+    "x": "month",
+    "y": [
+     "invoiced"
+    ]
+   },
+   "title": "Invoiced per month",
+   "insight": "Monthly invoicing ranged from $14,800 to $155,100 over 10 months."
+  },
+  {
+   "question": "Which deals have gone quiet for 30 days?",
+   "sql": "SELECT company, stage, amount, last_activity, CAST(julianday('2026-11-10') - julianday(last_activity) AS INTEGER) AS days_quiet FROM deals WHERE stage NOT IN ('Won', 'Lost') AND julianday('2026-11-10') - julianday(last_activity) > 30 ORDER BY amount DESC",
+   "chart": {
+    "type": "table",
+    "x": "company",
+    "y": [
+     "amount"
+    ]
+   },
+   "title": "Open deals with no activity for 30+ days",
+   "insight": "4 open deals have gone quiet; the largest is Pallas Insurance ($280,000, quiet for 49 days)."
+  },
+  {
+   "question": "How many days do clients take to pay?",
+   "sql": "SELECT c.name AS client, ROUND(AVG(julianday(i.paid_date) - julianday(i.issued)), 1) AS avg_days_to_pay, COUNT(*) AS paid_invoices FROM invoices i JOIN clients c ON c.client_id = i.client_id WHERE i.paid_date IS NOT NULL GROUP BY c.name ORDER BY avg_days_to_pay DESC",
+   "chart": {
+    "type": "hbar",
+    "x": "client",
+    "y": [
+     "avg_days_to_pay"
+    ]
+   },
+   "title": "Average days from invoice to payment",
+   "insight": "Tallis & Reed LLP is the slowest payer at 66.8 days on average; Marigold Home Goods the fastest at 30.5 days."
+  },
+  {
+   "question": "How much have we invoiced this year?",
+   "sql": "SELECT SUM(amount) AS invoiced_2026 FROM invoices WHERE issued >= '2026-01-01'",
+   "chart": {
+    "type": "number",
+    "x": "",
+    "y": [
+     "invoiced_2026"
+    ]
+   },
+   "title": "Invoiced in 2026",
+   "insight": "Brightwork has invoiced $916,900 so far in 2026."
+  }
+ ],
+ "default_pins": [
+  1,
+  0,
+  4,
+  7
+ ]
+}
