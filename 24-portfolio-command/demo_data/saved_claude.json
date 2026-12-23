@@ -1,0 +1,67 @@
+{
+  "brief": {
+    "headline": "Stop four projects and pause the time-tracking rebuild: that frees 8 people and $490,000 of unspent budget, takes the portfolio from 116.7% of capacity to 91.7%, and pays for the Pallas Insurance discovery sprint and the Harbor & Pine SEO retainer.",
+    "summary": "Three investments carry the portfolio: the managed analytics retainer offer (P01), the Ostrander investor portal (P08) and the insurance claims accelerator (P03) all return more than 2.5 to 1 at 80% odds. Four others cost more to finish than they are likely to return once you ignore the money already spent, which is gone either way. The Kestrel portal (P02) stays because the contract requires it, but at 45% odds it needs fixing, not just continuing. The recommended plan delivers $1,435,200 of risk-adjusted value on $565,000 of remaining budget, against $1,419,500 on $820,000 if nothing changes.",
+    "calls": [
+      {
+        "project_id": "P09",
+        "note": "At 15% odds it returns about $22,500 for $80,000 more spend; the sponsor has moved on and scope grew twice.",
+        "quote": "The sponsor moved to the Kestrel account in October."
+      },
+      {
+        "project_id": "P05",
+        "note": "Low fit with a weight-2 goal and 0.65 to 1 even before Marigold's re-scope lands.",
+        "quote": "Marigold asked to re-scope after their new CFO joined."
+      },
+      {
+        "project_id": "P06",
+        "note": "The London office is no longer a current goal; $120,000 more buys about $80,000 of value.",
+        "quote": "Lease talks stalled; the partners have not discussed it since the summer."
+      },
+      {
+        "project_id": "P04",
+        "note": "The design system serves the margin goal, but on hold at 35% odds it returns 0.64 to 1. Restart it as a smaller piece if the team frees up.",
+        "quote": "Paused while the design team is on client work."
+      },
+      {
+        "project_id": "P07",
+        "note": "Pause rather than kill: 1.6 to 1 is decent, but it serves no current goal. This is the one close call: it becomes a kill if the weak-project bar moves from 1.5 to 1.8.",
+        "quote": ""
+      },
+      {
+        "project_id": "P02",
+        "note": "Required by a fixed-price contract, so it continues, but 45% odds means it needs a recovery plan for the vendor dependency.",
+        "quote": "Carrier API is waiting on the vendor's sandbox keys."
+      },
+      {
+        "project_id": "P10",
+        "note": "Highest CD3 in the queue at 1153.8: urgent, six weeks, and every month of waiting costs about $30,000.",
+        "quote": "Pallas wants a decision before their budget round closes."
+      }
+    ],
+    "scenario_advice": "Recommended beats As is on every count: 11 people booked instead of 14, $565,000 of budget instead of $820,000, and slightly more risk-adjusted value. The member app (P12) is the next in line by CD3 and needs 3 people, so it starts when the Kestrel portal frees its team.",
+    "risks": [
+      "The Kestrel portal (P02) still ties up 3 people at 45% odds.",
+      "Tallis & Reed's extranet v2 (P14) waits, and it carries a $40,000 penalty if it misses the end of March.",
+      "Every call except P07 holds when any one hand-set constant moves 20%, but the odds for projects without a stated figure come from status, not history."
+    ]
+  },
+  "asks": {
+    "What should we stop?": {
+      "answer": "Kill P09 AI delivery assistant, P05 Retail loyalty platform, P06 London office set-up and P04 Brightwork design system, and pause P07 Time-tracking rebuild. The four stopped projects cost more to finish than their risk-adjusted value. The time-tracking rebuild serves no current goal. Together they free 8 people and $490,000 of budget not yet spent.",
+      "project_ids": [
+        "P09",
+        "P05",
+        "P06",
+        "P04",
+        "P07"
+      ]
+    },
+    "Why is the Kestrel portal not killed?": {
+      "answer": "P02 is required by a fixed-price contract with a go-live commitment, so it continues whatever the ratio. Its odds are 45% (at risk, waiting on the vendor's sandbox keys), which is below the 60% fix line, so the call is fix: it needs a recovery plan, not more of the same.",
+      "project_ids": [
+        "P02"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "calls": {"P01": "continue", "P02": "fix", "P03": "continue", "P04": "kill", "P05": "kill", "P06": "kill", "P07": "pause", "P08": "continue", "P09": "kill"},
+  "top_rank": "P01",
+  "queue_order": ["P10", "P13", "P12", "P11", "P14"],
+  "funded": ["P10", "P13"],
+  "as_is": {"fte": 14.0, "budget": 820000, "freed_fte": 3.0},
+  "recommended": {"fte": 11.0, "budget": 565000, "freed_fte": 8.0, "budget_saved": 490000, "funded": 2},
+  "sensitive_projects": ["P07"],
+  "waiting_cost_cd3_below_submitted": true,
+  "asana_injection_flags": 3
+}

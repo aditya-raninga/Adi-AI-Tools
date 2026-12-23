@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>Portfolio Command</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="app" class="shell">
+  <aside class="side">
+    <div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Portfolio Command</span></div>
+    <div class="side-label">Scenarios</div>
+    <div id="scen-list" class="alerts" style="flex:none"></div>
+    <div style="padding:0 10px 6px"><button id="btn-scen" class="btn small ghost" style="width:100%">+ New scenario</button></div>
+    <div class="side-label">Goals</div>
+    <div id="goals"></div>
+    <div style="flex:1"></div>
+    <div class="side-foot" id="side-foot"></div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div class="title-block"><div class="eyebrow" id="t-sub"></div><h1 id="t-name">Loading…</h1></div>
+      <form id="ask-form" class="ask" autocomplete="off">
+        <span class="ask-icon" aria-hidden="true">?</span>
+        <input id="ask-input" type="text" placeholder="Ask the portfolio… e.g. what if we fund the member app?  (⌘K)" aria-label="Ask about the portfolio">
+        <span id="ai-badge" class="badge">AI</span>
+      </form>
+      <div class="top-actions">
+        <button id="btn-import" class="btn ghost">Import</button>
+        <button id="btn-export" class="btn ghost">Export CSV</button>
+      </div>
+    </header>
+    <div id="answer" class="answer hidden"></div>
+    <section id="kpis" class="kpis"></section>
+    <nav class="tabs" id="tabs">
+      <button data-tab="portfolio" class="on">Portfolio</button>
+      <button data-tab="matrix">Value matrix</button>
+      <button data-tab="queue">Queue (cost of delay)</button>
+      <button data-tab="scenarios">Scenarios</button>
+      <button data-tab="brief">Decision brief</button>
+      <span class="tab-tools" id="tab-tools"></span>
+    </nav>
+    <section id="view" class="view"></section>
+  </main>
+  <aside id="drawer" class="drawer hidden" aria-label="Project"></aside>
+</div>
+<div id="modal" class="modal hidden"></div>
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>
