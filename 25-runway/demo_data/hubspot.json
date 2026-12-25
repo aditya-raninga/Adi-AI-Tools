@@ -1,0 +1,48 @@
+{
+ "results": [
+  {
+   "id": "0",
+   "properties": {
+    "dealname": "Pelican Freight website rebuild",
+    "amount": "60000",
+    "hs_deal_stage_probability": "0.4",
+    "closedate": "2026-11-20T00:00:00Z",
+    "dealstage": "proposal",
+    "hs_is_closed": "false"
+   }
+  },
+  {
+   "id": "1",
+   "properties": {
+    "dealname": "Saltmarsh Clinics brand refresh",
+    "amount": "35000",
+    "hs_deal_stage_probability": "0.25",
+    "closedate": "2026-12-10T00:00:00Z",
+    "dealstage": "discovery",
+    "hs_is_closed": "false"
+   }
+  },
+  {
+   "id": "2",
+   "properties": {
+    "dealname": "Harbor & Pine patient app",
+    "amount": "48000",
+    "hs_deal_stage_probability": "0.6",
+    "closedate": "2026-11-30T00:00:00Z",
+    "dealstage": "negotiation",
+    "hs_is_closed": "false"
+   }
+  },
+  {
+   "id": "3",
+   "properties": {
+    "dealname": "Ostrander Capital LP reporting",
+    "amount": "22000",
+    "hs_deal_stage_probability": "1.0",
+    "closedate": "2026-10-02T00:00:00Z",
+    "dealstage": "closedwon",
+    "hs_is_closed": "true"
+   }
+  }
+ ]
+}

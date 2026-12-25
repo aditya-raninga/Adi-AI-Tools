@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**24 tools available. 7 more coming.**
+**25 tools available. 6 more coming.**
 
-## Start with Portfolio Command : Tool 24
+## Start with Runway : Tool 25
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/24-portfolio-command
+cd Adi-AI-Tools/25-runway
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Portfolio Command's complete guide →](24-portfolio-command/HOW_TO_USE.md)
+[Open Runway's complete guide →](25-runway/HOW_TO_USE.md)
 
 ## The tools
 
@@ -46,6 +46,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 22 | [Engineering Flow](22-engineering-flow/HOW_TO_USE.md) | Delivery metrics, PR and Jira waiting time, WIP and completed-issue categories for team review. |
 | 23 | [Ask the PMO](23-ask-the-pmo/HOW_TO_USE.md) | Explore delivery records with questions, charts, tables, inspectable SQL and pinned queries. |
 | 24 | [Portfolio Command](24-portfolio-command/HOW_TO_USE.md) | Portfolio management: fund, fix or kill, what it frees up, and what each month of delay costs. |
+| 25 | [Runway](25-runway/HOW_TO_USE.md) | Cash and resourcing forecast from how late each client really pays: which week cash runs short. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -111,6 +112,8 @@ Engineering Flow was checked in Chrome with fictional delivery records: DORA-sty
 Ask the PMO was checked in Chrome using fictional records: saved questions, charts and tables, SQL inspection, pin/unpin, delayed navigation and answer handling, CSV replacement and restart persistence. Demo mode ignores configured Claude keys. Dashboards rerun pinned SQL on the currently loaded local snapshot when opened; they do not poll source systems. Number checks do not establish that a query answers the intended business question. Live Claude, real Jira, external MCP clients, arbitrary CSV exports and Windows setup remain unverified.
 
 Portfolio Command was checked in Chrome with fictional projects: calls and filters, project inputs, sensitivity, value matrix, cost-of-delay queue, scenario choices, Ask, brief, imports/exports, delayed results and restart persistence. Demo mode ignores configured credentials. Calls and odds use hand-set rules and estimates, not calibrated probabilities. Queue funding checks total FTE, without skills, weekly scheduling or a separate budget cap. Imports replace the portfolio and reset scenarios. This is a single-user local app. Live Claude, real Asana accounts, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
+
+Runway was checked in Chrome using fictional books: forecast week details, scenario previews, explicit Save and Reset, hiring headroom, chase tracking, CSV downloads, delayed results and restart persistence. Demo mode ignores credentials and uses saved answers or templates. Percentiles and risk percentages are model estimates, not calibrated financial probabilities. Hiring headroom checks the base forecast only. Chase labels do not reconcile payments. Week details show illustrative flows and at most eight entries per direction. Live Claude, real accounting/Stripe/CRM accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
 
 ## Tools are the easy part
 

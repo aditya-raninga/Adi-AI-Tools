@@ -1,0 +1,105 @@
+{
+ "_note": "Saved example output, written in the style of a live run, used by the demo when no Claude API key is set. Fictional data.",
+ "summary": {
+  "summary": "You have $171,400 in the bank and $74,750 overdue, so today looks comfortable: in the middle of the simulated futures, cash never drops below your $100,200 buffer. The risk is in the tail. In week 9 (Dec 28 – Jan 3) payroll, the tax instalment and the annual insurance take $66,800 out in one week, and in the worst 1 future in 10 cash ends that week at $87,161, because of how late Kestrel, Marigold, Tallis & Reed and Bluefin usually pay. Kestrel is the swing factor: your biggest client, paying later every month, and unhappy.",
+  "this_week": [
+   "Call Raj Patel at Kestrel before sending anything. Agree dates for INV-1042 ($28,500) and INV-1051 ($19,000), and ask what is behind the slowing payments.",
+   "Send Marigold the firm reminder for INV-1047 ($14,200), and confirm the $19,000 phase 2 invoice will be paid on its due date.",
+   "Bring forward the December invoices for Kestrel's launch milestone and Tallis & Reed's monthly time and materials, or ask for shorter terms, so the money lands before week 9."
+  ],
+  "chase_notes": [
+   {
+    "invoice": "INV-1042",
+    "note": "Phone Raj first: Kestrel is 26% of revenue and scoring Red, so lead with the relationship, then confirm the payment date in writing with the firm reminder."
+   },
+   {
+    "invoice": "INV-1051",
+    "note": "Cover it in the same call as INV-1042 rather than as a separate chase; one conversation about both lands better with an unhappy client."
+   },
+   {
+    "invoice": "INV-1047",
+    "note": "Marigold usually pays about two weeks late and this is a week past that, so a firm note asking for a date is proportionate."
+   },
+   {
+    "invoice": "H-0217",
+    "note": "Two reminders have gone unanswered at 97 days overdue: send the final reminder and call Omar if there is no reply by Friday."
+   },
+   {
+    "invoice": "COPP-0007",
+    "note": "Copperline normally pays on the day by card, so this emailed invoice has probably just slipped; a friendly nudge with the payment link should do it."
+   }
+  ]
+ },
+ "reminders": {
+  "INV-1042": {
+   "friendly": {
+    "subject": "Invoice INV-1042 for phase 2",
+    "body": "Hi Raj,\n\nHope the route analytics rollout is going well. I wanted to check on invoice INV-1042 for $28,500, which was due on September 30. Could you let me know when it's scheduled for payment?\n\nIf there's anything on our side you need to get it approved, just say.\n\nThanks,\nJordan Ellis\nBrightwork Studio"
+   },
+   "firm": {
+    "subject": "INV-1042 is now 30 days overdue",
+    "body": "Hi Raj,\n\nFollowing up on invoice INV-1042 for $28,500, due on September 30 and now 30 days overdue. I sent a reminder on October 16 but haven't seen a payment date yet.\n\nCould you confirm by Wednesday, November 4 when it will be paid? If something is holding it up, such as an approval or a question about the phase 2 work, tell me and I'll sort it out straight away. I'm also happy to talk it through on a call.\n\nThanks,\nJordan Ellis\nBrightwork Studio"
+   },
+   "final": {
+    "subject": "Final reminder: INV-1042 ($28,500)",
+    "body": "Hi Raj,\n\nInvoice INV-1042 for $28,500 is now 30 days overdue. I need payment, or a firm payment date, by Friday, November 6.\n\nWe value working with Kestrel and I'd much rather settle this in a quick conversation than by email. Could we speak this week?\n\nJordan Ellis\nBrightwork Studio"
+   }
+  },
+  "INV-1051": {
+   "friendly": {
+    "subject": "Invoice INV-1051: a quick check",
+    "body": "Hi Raj,\n\nA quick note that invoice INV-1051 for $19,000 (phase 2: driver app) was due on October 20. Could you let me know when it's scheduled for payment?\n\nIf it's already in the next payment run, thank you, and please ignore this.\n\nThanks,\nJordan Ellis\nBrightwork Studio"
+   },
+   "firm": {
+    "subject": "INV-1051 is 10 days overdue",
+    "body": "Hi Raj,\n\nInvoice INV-1051 for $19,000, due on October 20, is now 10 days overdue and I don't have a payment date yet. Could you confirm by Wednesday, November 4 when it will be paid?\n\nIf anything about the driver app work needs clearing up first, let me know and I'll make time this week.\n\nThanks,\nJordan Ellis\nBrightwork Studio"
+   },
+   "final": {
+    "subject": "Final reminder: INV-1051 ($19,000)",
+    "body": "Hi Raj,\n\nThis is a final reminder that invoice INV-1051 for $19,000 is overdue. I need payment, or a firm date, by Friday, November 6.\n\nI'd rather sort this out together than by email. Could we have a short call this week?\n\nJordan Ellis\nBrightwork Studio"
+   }
+  },
+  "INV-1047": {
+   "friendly": {
+    "subject": "Invoice INV-1047: holiday landing pages",
+    "body": "Hi Nina,\n\nHope the holiday campaign prep is going well. Invoice INV-1047 for $14,200 was due on October 10. Could you let me know when it's scheduled for payment?\n\nThanks,\nJordan Ellis\nBrightwork Studio"
+   },
+   "firm": {
+    "subject": "INV-1047 is 20 days overdue",
+    "body": "Hi Nina,\n\nInvoice INV-1047 for $14,200, due on October 10, is now 20 days overdue. Could you confirm by Wednesday, November 4 when it will be paid?\n\nIf it's waiting on a PO or a sign-off on our side, tell me what's needed and I'll get it to you today.\n\nThanks,\nJordan Ellis\nBrightwork Studio"
+   },
+   "final": {
+    "subject": "Final reminder: INV-1047 ($14,200)",
+    "body": "Hi Nina,\n\nInvoice INV-1047 for $14,200 is 20 days overdue. I need payment, or a firm payment date, by Friday, November 6.\n\nIf there's a problem, I'd much rather hear it on a call. Could we speak this week?\n\nJordan Ellis\nBrightwork Studio"
+   }
+  },
+  "H-0217": {
+   "friendly": {
+    "subject": "Invoice H-0217: open house microsite",
+    "body": "Hi Omar,\n\nChecking in on invoice H-0217 for $6,800 for the open house microsite, which was due on July 25. Could you let me know when it will be paid?\n\nThanks,\nJordan Ellis\nBrightwork Studio"
+   },
+   "firm": {
+    "subject": "H-0217 is 97 days overdue",
+    "body": "Hi Omar,\n\nInvoice H-0217 for $6,800 was due on July 25 and is now 97 days overdue. We've sent two reminders without a reply.\n\nPlease confirm by Wednesday, November 4 when it will be paid. If there's an issue with the invoice, tell me and I'll resolve it.\n\nThanks,\nJordan Ellis\nBrightwork Studio"
+   },
+   "final": {
+    "subject": "Final reminder: H-0217 ($6,800)",
+    "body": "Hi Omar,\n\nThis is a final reminder that invoice H-0217 for $6,800 is 97 days overdue, after two earlier reminders. I need payment, or a firm payment date, by Friday, November 6.\n\nIf something has gone wrong, call me and we'll find a way through it.\n\nJordan Ellis\nBrightwork Studio"
+   }
+  },
+  "COPP-0007": {
+   "friendly": {
+    "subject": "Invoice COPP-0007: booking flow",
+    "body": "Hi Jess,\n\nA quick note that invoice COPP-0007 for $6,250 (app v2: booking flow) was due on October 23. It was emailed rather than charged to the card on file, so it may have slipped through.\n\nYou can pay online here: https://invoice.stripe.example/i/demo-copp-0007\n\nThanks,\nJordan Ellis\nBrightwork Studio"
+   },
+   "firm": {
+    "subject": "COPP-0007 is 7 days overdue",
+    "body": "Hi Jess,\n\nInvoice COPP-0007 for $6,250, due on October 23, is now 7 days overdue. Could you arrange payment by Wednesday, November 4, or let me know if anything is holding it up?\n\nYou can pay online here: https://invoice.stripe.example/i/demo-copp-0007\n\nThanks,\nJordan Ellis\nBrightwork Studio"
+   },
+   "final": {
+    "subject": "Final reminder: COPP-0007 ($6,250)",
+    "body": "Hi Jess,\n\nInvoice COPP-0007 for $6,250 is overdue. I need payment, or a firm date, by Friday, November 6.\n\nYou can pay online here: https://invoice.stripe.example/i/demo-copp-0007\n\nHappy to jump on a call if that's easier.\n\nJordan Ellis\nBrightwork Studio"
+   }
+  }
+ }
+}

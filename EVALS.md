@@ -28,5 +28,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 22-engineering-flow | 13/13 | 11/11 | - | 5/5 | 6/6 | 6/6 | 4/4 | 6/6 | **60/60** |
 | 23-ask-the-pmo | 13/13 | 12/12 | - | - | 6/6 | 5/5 | 4/4 | 6/6 | **51/51** |
 | 24-portfolio-command | 13/13 | 9/9 | - | - | 6/6 | 6/6 | 4/4 | 6/6 | **56/56** |
+| 25-runway | 13/13 | 11/11 | - | - | - | 12/12 | 5/5 | 6/6 | **47/47** |
 
-**1448/1448 checks passed across 24 tools.**
+**1495/1495 checks passed across 25 tools.**

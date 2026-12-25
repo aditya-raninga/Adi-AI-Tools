@@ -1,0 +1,7 @@
+name,amount,frequency,next_date,category,end_date
+Office rent,6500,monthly,2026-11-01,rent,
+Sofia Marquez (contract designer),9000,monthly,2026-11-05,contractors,
+Software and tools,3400,monthly,2026-11-03,software,
+Line of credit repayment,2500,monthly,2026-11-20,loan,
+Corporate tax instalment,12000,quarterly,2026-12-31,tax,
+Business insurance (annual),7800,annually,2027-01-01,insurance,

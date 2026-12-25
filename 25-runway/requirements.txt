@@ -1,0 +1,2 @@
+# Needed only for live Claude. The demo and the evals need nothing beyond Python itself.
+anthropic>=1.13,<2

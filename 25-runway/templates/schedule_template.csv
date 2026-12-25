@@ -1,0 +1,3 @@
+client,amount,frequency,next_invoice_date,payment_terms_days,end_date,description,currency
+Northfield Goods,8000,monthly,2026-11-01,30,2027-06-30,Monthly retainer,
+Ridgeway Labs,24000,once,2026-11-30,30,,Phase 2 milestone,

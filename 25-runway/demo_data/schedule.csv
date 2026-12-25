@@ -1,0 +1,8 @@
+client,amount,frequency,next_invoice_date,payment_terms_days,end_date,description,currency
+Harbor & Pine Dental Group,8000,monthly,2026-11-01,15,,Monthly retainer,
+Bluefin Analytics,12500,monthly,2026-11-01,30,,Monthly retainer,
+Copperline Fitness,4500,monthly,2026-11-01,0,,Product retainer (card on file),
+Tallis & Reed LLP,18500,monthly,2026-10-31,30,,Time and materials (estimate),
+Kestrel Logistics,34000,once,2026-11-30,30,,Phase 3: launch,
+Marigold Home Goods,19000,once,2026-12-01,30,,Holiday campaign: phase 2,
+Ostrander Capital,18000,once,2026-12-15,15,,Investor portal: final milestone,GBP

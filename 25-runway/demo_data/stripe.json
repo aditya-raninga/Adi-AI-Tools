@@ -1,0 +1,239 @@
+{
+ "data": [
+  {
+   "id": "in_demo_0",
+   "number": "COPP-100",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1762009200,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1762009200
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_1",
+   "number": "COPP-101",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1764601200,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1764601200
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_2",
+   "number": "COPP-102",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1767279600,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1767279600
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_3",
+   "number": "COPP-103",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1769958000,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1769958000
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_4",
+   "number": "COPP-104",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1772377200,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1772377200
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_5",
+   "number": "COPP-105",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1775055600,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1775055600
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_6",
+   "number": "COPP-106",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1777647600,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1777647600
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_7",
+   "number": "COPP-107",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1780326000,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1780326000
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_8",
+   "number": "COPP-108",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1782918000,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1782918000
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_9",
+   "number": "COPP-109",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1785596400,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1785596400
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_10",
+   "number": "COPP-110",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1788274800,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1788274800
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_11",
+   "number": "COPP-111",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "paid",
+   "total": 450000,
+   "amount_due": 450000,
+   "amount_remaining": 0,
+   "currency": "usd",
+   "created": 1790866800,
+   "due_date": null,
+   "status_transitions": {
+    "paid_at": 1790866800
+   },
+   "collection_method": "charge_automatically",
+   "description": "Monthly product retainer"
+  },
+  {
+   "id": "in_demo_proj",
+   "number": "COPP-0007",
+   "customer_name": "Copperline Fitness",
+   "customer_email": "jess@copperline.example",
+   "status": "open",
+   "total": 625000,
+   "amount_due": 625000,
+   "amount_remaining": 625000,
+   "currency": "usd",
+   "created": 1790175600,
+   "due_date": 1792767600,
+   "status_transitions": {
+    "paid_at": null
+   },
+   "collection_method": "send_invoice",
+   "hosted_invoice_url": "https://invoice.stripe.example/i/demo-copp-0007",
+   "description": "App v2: booking flow"
+  }
+ ]
+}

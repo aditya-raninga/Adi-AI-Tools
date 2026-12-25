@@ -1,0 +1,6 @@
+name,amount,frequency,next_date,category,end_date
+Payroll,37000,twice a month,2026-11-13,payroll,
+Office rent,6500,monthly,2026-11-01,rent,
+Software and tools,3400,monthly,2026-11-03,software,
+Tax instalment,12000,quarterly,2026-12-31,tax,
+Insurance,7800,annually,2027-01-01,insurance,
