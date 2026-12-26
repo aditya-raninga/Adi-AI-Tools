@@ -1,0 +1,610 @@
+{
+ "note": "Saved Claude answers for the demo. They pass the same checks as live answers.",
+ "extract": {
+  "FB-001": {
+   "insights": [
+    {
+     "quote": "Can I not just tick a batch and approve them in one go?",
+     "need": "Approve many deliverables at once",
+     "theme_id": "TH-01",
+     "feature_id": "FT-01",
+     "new_feature": "",
+     "importance": "critical"
+    },
+    {
+     "quote": "his regional managers never see the approval requests because they only check email on Fridays",
+     "need": "Approvers miss requests",
+     "theme_id": "TH-01",
+     "feature_id": "FT-02",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-002": {
+   "insights": [
+    {
+     "quote": "We need line items by deliverable so we can code it to the right cost centre.",
+     "need": "Invoice line items per deliverable",
+     "theme_id": "TH-05",
+     "feature_id": "FT-09",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-003": {
+   "insights": [
+    {
+     "quote": "it has to sit behind our Okta",
+     "need": "Sign in through their identity provider",
+     "theme_id": "TH-04",
+     "feature_id": "FT-07",
+     "new_feature": "",
+     "importance": "critical"
+    },
+    {
+     "quote": "Without SSO we will keep it to the three of us.",
+     "need": "Wider roll-out blocked by sign-in",
+     "theme_id": "TH-04",
+     "feature_id": "FT-07",
+     "new_feature": "",
+     "importance": "critical"
+    }
+   ]
+  },
+  "FB-004": {
+   "insights": [
+    {
+     "quote": "I mostly check it on my phone between viewings and the timeline is hard to read on a small screen.",
+     "need": "Usable on a phone",
+     "theme_id": "TH-07",
+     "feature_id": "FT-12",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-005": {
+   "insights": [
+    {
+     "quote": "is there a way to get the hub updates into our own Slack channel?",
+     "need": "Hub updates in the client's Slack",
+     "theme_id": "TH-06",
+     "feature_id": "FT-06",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-006": {
+   "insights": [
+    {
+     "quote": "If I could see hours used against the budget each week I would stop chasing your PM.",
+     "need": "Weekly view of hours against budget",
+     "theme_id": "TH-02",
+     "feature_id": "FT-03",
+     "new_feature": "",
+     "importance": "critical"
+    },
+    {
+     "quote": "He also asked who in his team can see the fees, because associates should not.",
+     "need": "Hide fees from some client staff",
+     "theme_id": "TH-04",
+     "feature_id": "FT-08",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-007": {
+   "insights": [
+    {
+     "quote": "Our compliance officer needs a record of who approved each patient-facing page and when.",
+     "need": "Approval audit trail",
+     "theme_id": "TH-04",
+     "feature_id": "FT-14",
+     "new_feature": "",
+     "importance": "critical"
+    },
+    {
+     "quote": "An export of the approval history for audit would save us hours every quarter.",
+     "need": "Exportable approval history",
+     "theme_id": "TH-04",
+     "feature_id": "FT-14",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-008": {
+   "insights": [
+    {
+     "quote": "Could the hub send me a PDF status report on the first Monday of the month?",
+     "need": "Scheduled PDF status report",
+     "theme_id": "TH-02",
+     "feature_id": "FT-04",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-009": {
+   "insights": [
+    {
+     "quote": "A side-by-side compare of versions would stop that.",
+     "need": "Compare two versions",
+     "theme_id": "TH-08",
+     "feature_id": "FT-13",
+     "new_feature": "",
+     "importance": "important"
+    },
+    {
+     "quote": "We end up giving the same feedback twice.",
+     "need": "Repeated feedback rounds",
+     "theme_id": "TH-08",
+     "feature_id": "FT-13",
+     "new_feature": "",
+     "importance": "nice"
+    }
+   ]
+  },
+  "FB-010": {
+   "insights": [
+    {
+     "quote": "they cannot sign without SSO",
+     "need": "Single sign-on needed to buy",
+     "theme_id": "TH-04",
+     "feature_id": "FT-07",
+     "new_feature": "",
+     "importance": "critical"
+    },
+    {
+     "quote": "role-based permissions",
+     "need": "Role-based permissions",
+     "theme_id": "TH-04",
+     "feature_id": "FT-08",
+     "new_feature": "",
+     "importance": "important"
+    },
+    {
+     "quote": "an audit trail",
+     "need": "Audit trail",
+     "theme_id": "TH-04",
+     "feature_id": "FT-14",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-011": {
+   "insights": [
+    {
+     "quote": "I would love to choose which projects it covers",
+     "need": "Choose the projects in the digest",
+     "theme_id": "TH-06",
+     "feature_id": "FT-11",
+     "new_feature": "",
+     "importance": "nice"
+    }
+   ]
+  },
+  "FB-012": {
+   "insights": [
+    {
+     "quote": "Can the hub chase them automatically after two days?",
+     "need": "Automatic reminders to approvers",
+     "theme_id": "TH-01",
+     "feature_id": "FT-02",
+     "new_feature": "",
+     "importance": "critical"
+    }
+   ]
+  },
+  "FB-013": {
+   "insights": [
+    {
+     "quote": "Can we give them a guest role that sees files but not invoices or chat?",
+     "need": "Guest read-only role",
+     "theme_id": "TH-04",
+     "feature_id": "FT-08",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-014": {
+   "insights": [
+    {
+     "quote": "the Jira tickets and the hub never agree.",
+     "need": "Hub and Jira status always agree",
+     "theme_id": "TH-03",
+     "feature_id": "FT-05",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-015": {
+   "insights": [
+    {
+     "quote": "He asked for the same chart live in the hub so his CFO can check it any day.",
+     "need": "Live burn chart for the CFO",
+     "theme_id": "TH-02",
+     "feature_id": "FT-03",
+     "new_feature": "",
+     "importance": "important"
+    },
+    {
+     "quote": "He also asked again about Slack.",
+     "need": "Slack updates",
+     "theme_id": "TH-06",
+     "feature_id": "FT-06",
+     "new_feature": "",
+     "importance": "nice"
+    }
+   ]
+  },
+  "FB-016": {
+   "insights": [
+    {
+     "quote": "One tap from the notification would make my life much easier.",
+     "need": "One-tap approval on a phone",
+     "theme_id": "TH-07",
+     "feature_id": "FT-12",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-017": {
+   "insights": [
+    {
+     "quote": "Can we pay the invoice in the hub by card?",
+     "need": "Pay invoices by card",
+     "theme_id": "TH-05",
+     "feature_id": "FT-10",
+     "new_feature": "",
+     "importance": "nice"
+    }
+   ]
+  },
+  "FB-018": {
+   "insights": [
+    {
+     "quote": "Approving forty label designs one by one took most of my Tuesday.",
+     "need": "Approve in bulk",
+     "theme_id": "TH-01",
+     "feature_id": "FT-01",
+     "new_feature": "",
+     "importance": "critical"
+    }
+   ]
+  },
+  "FB-019": {
+   "insights": [
+    {
+     "quote": "Her agents are never at a desk.",
+     "need": "Approve away from a desk",
+     "theme_id": "TH-07",
+     "feature_id": "FT-12",
+     "new_feature": "",
+     "importance": "important"
+    },
+    {
+     "quote": "Carla asked if agents can get a text message when a listing page is ready to approve.",
+     "need": "Text alerts for approvals",
+     "theme_id": "TH-01",
+     "feature_id": "FT-02",
+     "new_feature": "",
+     "importance": "nice"
+    }
+   ]
+  },
+  "FB-020": {
+   "insights": [
+    {
+     "quote": "We have until the end of Q1 to move it behind SSO or switch it off.",
+     "need": "Single sign-on by the end of Q1",
+     "theme_id": "TH-04",
+     "feature_id": "FT-07",
+     "new_feature": "",
+     "importance": "critical"
+    }
+   ]
+  },
+  "FB-021": {
+   "insights": [
+    {
+     "quote": "A breakdown per deliverable on the invoice page would end these emails.",
+     "need": "Per-deliverable invoice breakdown",
+     "theme_id": "TH-05",
+     "feature_id": "FT-09",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-022": {
+   "insights": [
+    {
+     "quote": "select multiple deliverables in the review queue and approve or reject them together with one comment",
+     "need": "Bulk approve with one comment",
+     "theme_id": "TH-01",
+     "feature_id": "FT-01",
+     "new_feature": "",
+     "importance": "critical"
+    }
+   ]
+  },
+  "FB-023": {
+   "insights": [
+    {
+     "quote": "can we get a ping in slack when something needs our review?",
+     "need": "Slack alert for reviews",
+     "theme_id": "TH-06",
+     "feature_id": "FT-06",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-024": {
+   "insights": [
+    {
+     "quote": "he wants to see hours against budget weekly",
+     "need": "Weekly hours against budget",
+     "theme_id": "TH-02",
+     "feature_id": "FT-03",
+     "new_feature": "",
+     "importance": "critical"
+    },
+    {
+     "quote": "partners must be the only ones who can see rates",
+     "need": "Only partners see rates",
+     "theme_id": "TH-04",
+     "feature_id": "FT-08",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-025": {
+   "insights": [
+    {
+     "quote": "Would be good to have the status report as a PDF I can forward to leadership.",
+     "need": "PDF status report to forward",
+     "theme_id": "TH-02",
+     "feature_id": "FT-04",
+     "new_feature": "",
+     "importance": "nice"
+    }
+   ]
+  },
+  "FB-026": {
+   "insights": [
+    {
+     "quote": "We will need the full approval history for the patient portal pages as a file we can hand to the auditor.",
+     "need": "Approval history file for the auditor",
+     "theme_id": "TH-04",
+     "feature_id": "FT-14",
+     "new_feature": "",
+     "importance": "critical"
+    }
+   ]
+  },
+  "FB-027": {
+   "insights": [
+    {
+     "quote": "SSO via Azure AD is a hard requirement",
+     "need": "Single sign-on with Azure AD",
+     "theme_id": "TH-04",
+     "feature_id": "FT-07",
+     "new_feature": "",
+     "importance": "critical"
+    },
+    {
+     "quote": "only named staff can see it",
+     "need": "Restrict sensitive data to named staff",
+     "theme_id": "TH-04",
+     "feature_id": "FT-08",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-028": {
+   "insights": [
+    {
+     "quote": "Please make it a standard feature so we do not depend on your PM remembering.",
+     "need": "Reminders built in, not manual",
+     "theme_id": "TH-01",
+     "feature_id": "FT-02",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-029": {
+   "insights": [
+    {
+     "quote": "The hub is hard to use on my phone when I am out at viewings.",
+     "need": "Usable on a phone",
+     "theme_id": "TH-07",
+     "feature_id": "FT-12",
+     "new_feature": "",
+     "importance": "important"
+    },
+    {
+     "quote": "Our agents would also like the listing approvals to come by text.",
+     "need": "Text alerts for approvals",
+     "theme_id": "TH-01",
+     "feature_id": "FT-02",
+     "new_feature": "",
+     "importance": "nice"
+    }
+   ]
+  },
+  "FB-030": {
+   "insights": [
+    {
+     "quote": "our CFO asked me again for the live burn chart.",
+     "need": "Live burn chart",
+     "theme_id": "TH-02",
+     "feature_id": "FT-03",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-031": {
+   "insights": [
+    {
+     "quote": "I cannot use the hub until it works with our company login.",
+     "need": "Sign in with the company login",
+     "theme_id": "TH-04",
+     "feature_id": "FT-07",
+     "new_feature": "",
+     "importance": "critical"
+    }
+   ]
+  },
+  "FB-032": {
+   "insights": [
+    {
+     "quote": "Need the hub to pull status from Jira automatically.",
+     "need": "Status pulled from Jira",
+     "theme_id": "TH-03",
+     "feature_id": "FT-05",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-033": {
+   "insights": [
+    {
+     "quote": "keep every version so they can see what changed between rounds",
+     "need": "Version history and compare",
+     "theme_id": "TH-08",
+     "feature_id": "FT-13",
+     "new_feature": "",
+     "importance": "important"
+    }
+   ]
+  },
+  "FB-034": {
+   "insights": [
+    {
+     "quote": "it would let us pay on day one instead of day 30",
+     "need": "Pay faster by card",
+     "theme_id": "TH-05",
+     "feature_id": "FT-10",
+     "new_feature": "",
+     "importance": "nice"
+    }
+   ]
+  }
+ },
+ "brief": {
+  "headline": "Sign-in, audit and approval speed decide the next quarter: two accounts' renewals and the Pallas deal hang on them.",
+  "summary": "The loudest requests are not the biggest. Kestrel asks most often, but security and audit requests come from more accounts and carry deadlines, including the Pallas deal and an Ostrander vendor review.",
+  "items": [
+   {
+    "feature_id": "FT-14",
+    "why": "Harbor & Pine needs the approval history as a file for an audit, and Pallas lists an audit trail as a must-have.",
+    "insight_ids": [
+     "IN-026-1",
+     "IN-007-1",
+     "IN-010-3"
+    ]
+   },
+   {
+    "feature_id": "FT-02",
+    "why": "Approvals stall because managers forget; Kestrel wants the hub to chase them, and Juniper Lane asked for text alerts.",
+    "insight_ids": [
+     "IN-012-1",
+     "IN-001-2",
+     "IN-019-2"
+    ]
+   },
+   {
+    "feature_id": "FT-03",
+    "why": "Tallis & Reed and Bluefin both want to see hours against budget without asking the PM.",
+    "insight_ids": [
+     "IN-006-1",
+     "IN-024-1",
+     "IN-015-1"
+    ]
+   },
+   {
+    "feature_id": "FT-07",
+    "why": "Ostrander will switch the hub off without single sign-on, and Pallas cannot sign without it.",
+    "insight_ids": [
+     "IN-020-1",
+     "IN-003-2",
+     "IN-010-1"
+    ]
+   },
+   {
+    "feature_id": "FT-01",
+    "why": "Only Kestrel asks for bulk approval, but it asks often and it is the largest client.",
+    "insight_ids": [
+     "IN-018-1",
+     "IN-022-1"
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "text": "Ostrander's vendor review sets a deadline for single sign-on; plan it before that date, not after.",
+    "insight_ids": [
+     "IN-020-1"
+    ]
+   },
+   {
+    "text": "Fees and rates must be hidden from junior client staff before budget burn goes live for Tallis & Reed.",
+    "insight_ids": [
+     "IN-006-2",
+     "IN-024-2"
+    ]
+   }
+  ]
+ },
+ "ask": [
+  {
+   "question": "Who is asking for SSO?",
+   "answer": {
+    "answer": "Ostrander Capital and the prospect Pallas Insurance. Ostrander's security policy does not allow a separate password, and its CISO set a deadline to move the hub behind single sign-on or switch it off. Pallas says it cannot sign without it.",
+    "citations": [
+     "IN-003-1",
+     "IN-020-1",
+     "IN-010-1"
+    ]
+   }
+  },
+  {
+   "question": "Why is bulk approve not in Now?",
+   "answer": {
+    "answer": "Bulk approval is asked for by one account, Kestrel Logistics, so its reach is lower than approval reminders, which fix the same stalled approvals for Kestrel and Juniper Lane at a smaller effort.",
+    "citations": [
+     "IN-001-1",
+     "IN-018-1",
+     "IN-012-1",
+     "IN-019-2"
+    ]
+   }
+  },
+  {
+   "question": "What do clients say about invoices?",
+   "answer": {
+    "answer": "Marigold's finance team cannot tell what an invoice covers and wants a breakdown per deliverable; Copperline would like to pay by card.",
+    "citations": [
+     "IN-002-1",
+     "IN-021-1",
+     "IN-017-1"
+    ]
+   }
+  }
+ ]
+}

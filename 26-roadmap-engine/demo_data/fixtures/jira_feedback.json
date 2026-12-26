@@ -1,0 +1,62 @@
+{
+ "site": "brightwork-demo.atlassian.example",
+ "issues": [
+  {
+   "key": "KES-88",
+   "fields": {
+    "summary": "Bulk approve",
+    "created": "2026-10-22T10:00:00.000+0000",
+    "project": {
+     "key": "KES",
+     "name": "Kestrel Logistics"
+    },
+    "reporter": {
+     "displayName": "Raj Patel"
+    },
+    "description": {
+     "type": "doc",
+     "version": 1,
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Client wants to approve several deliverables at once."
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "TR-341",
+   "fields": {
+    "summary": "Status mismatch",
+    "created": "2026-11-06T09:30:00.000+0000",
+    "project": {
+     "key": "TR",
+     "name": "Tallis & Reed LLP"
+    },
+    "reporter": {
+     "displayName": "Amira Shah"
+    },
+    "description": null
+   }
+  },
+  {
+   "key": "TR-342",
+   "fields": {
+    "summary": "",
+    "created": "2026-11-06T09:31:00.000+0000",
+    "project": {
+     "key": "TR",
+     "name": "Tallis & Reed LLP"
+    },
+    "reporter": {},
+    "description": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark light">
+<title>Roadmap Engine</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="nav">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 24h7v-6H4zM12.5 24h7V11h-7zM21 24h7V5h-7z"/></svg>
+      <div><div class="brand-name">Roadmap Engine</div><div class="brand-sub" id="product">loading…</div></div>
+    </div>
+    <nav class="nav-list" aria-label="Views">
+      <button class="nav-item" data-view="inbox" type="button"><span class="nav-ic">&#9993;</span>Feedback inbox<span class="count" id="c-new"></span></button>
+      <button class="nav-item" data-view="insights" type="button"><span class="nav-ic">&#10070;</span>Insights &amp; themes<span class="count" id="c-ins"></span></button>
+      <button class="nav-item" data-view="features" type="button"><span class="nav-ic">&#8801;</span>Features (RICE)<span class="count" id="c-feat"></span></button>
+      <button class="nav-item" data-view="roadmap" type="button"><span class="nav-ic">&#9638;</span>Roadmap board</button>
+      <button class="nav-item" data-view="brief" type="button"><span class="nav-ic">&#9998;</span>Roadmap brief</button>
+    </nav>
+    <div class="nav-section">Activity</div>
+    <ol class="log" id="log"></ol>
+    <div class="nav-foot">
+      <span class="pill" id="ai-pill">Claude</span>
+      <button class="link" id="btn-reset" type="button" hidden>Reset demo</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <form class="ask" id="ask-form" autocomplete="off">
+        <span class="ask-ic" aria-hidden="true">&#8984;K</span>
+        <label class="sr-only" for="ask-input">Ask about your feedback</label>
+        <input id="ask-input" maxlength="500" placeholder="Ask about your feedback, e.g. Who is asking for SSO?">
+      </form>
+      <div class="top-actions">
+        <button class="btn" id="btn-import" type="button">Import</button>
+        <div class="menu-wrap">
+          <button class="btn" id="btn-export" type="button" aria-haspopup="true">Export</button>
+          <div class="menu" id="export-menu" hidden>
+            <button type="button" data-export="roadmap.csv">Roadmap (CSV)</button>
+            <button type="button" data-export="roadmap.md">Roadmap (Markdown)</button>
+            <button type="button" data-export="jira.csv">Now &amp; Next as Jira import CSV</button>
+            <button type="button" data-export="workspace.json">Whole workspace (JSON)</button>
+          </div>
+        </div>
+        <button class="btn primary" id="btn-process" type="button">Process inbox</button>
+      </div>
+      <div class="answer" id="answer" hidden></div>
+    </header>
+
+    <div class="kpis" id="kpis"></div>
+
+    <section class="view" id="view-inbox" hidden>
+      <div class="inbox">
+        <div class="list-pane">
+          <div class="filters" id="inbox-filters"></div>
+          <div class="list" id="inbox-list" role="listbox" aria-label="Feedback"></div>
+        </div>
+        <div class="detail-pane" id="inbox-detail"></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-insights" hidden>
+      <div class="themes" id="themes"></div>
+      <div class="panel">
+        <div class="panel-head"><h2 id="ins-title">All insights</h2><button class="link" id="ins-clear" type="button" hidden>Show all themes</button></div>
+        <div id="ins-list"></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-features" hidden>
+      <div class="toolbar">
+        <div class="seg" id="reach-seg" role="group" aria-label="Reach measured by">
+          <button type="button" data-reach="revenue">Reach = monthly value ($k)</button>
+          <button type="button" data-reach="accounts">Reach = accounts</button>
+        </div>
+        <span class="hint">RICE = reach × impact × confidence ÷ effort, computed in code. Impact and confidence are automatic until you set them.</span>
+        <button class="btn" id="btn-newfeat" type="button">New feature</button>
+      </div>
+      <div class="panel flush"><table class="grid" id="feat-table"></table></div>
+    </section>
+
+    <section class="view" id="view-roadmap" hidden>
+      <div class="toolbar">
+        <span class="hint">Drag cards between lanes. Auto-plan fills Now, then Next, by RICE within each lane's capacity.</span>
+        <button class="btn primary" id="btn-autoplan" type="button">Auto-plan by RICE</button>
+      </div>
+      <div class="board" id="board"></div>
+    </section>
+
+    <section class="view" id="view-brief" hidden>
+      <div class="brief" id="brief"></div>
+    </section>
+  </div>
+</div>
+
+<aside class="drawer" id="drawer" hidden aria-modal="true" role="dialog">
+  <button class="x" id="drawer-close" type="button" aria-label="Close">&times;</button>
+  <div id="drawer-body"></div>
+</aside>
+<div class="scrim" id="scrim" hidden></div>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-card">
+    <button class="x" id="modal-close" type="button" aria-label="Close">&times;</button>
+    <h2 id="modal-title">Bring in feedback</h2>
+    <div class="tabs" id="modal-tabs">
+      <button type="button" data-tab="paste" class="on">Paste or upload</button>
+      <button type="button" data-tab="one">Add one</button>
+      <button type="button" data-tab="jira">Jira (read-only)</button>
+    </div>
+    <div class="tab" data-pane="paste">
+      <p class="muted">CSV with columns source, account, person, email, date, title, text (only text is required), or a JSON list. <a href="/templates/feedback_template.csv">Download the template</a>.</p>
+      <input type="file" id="file" accept=".csv,.json,text/csv,application/json">
+      <textarea id="paste" rows="8" placeholder="…or paste CSV / JSON here"></textarea>
+      <div class="row-end"><button class="btn primary" id="btn-doimport" type="button">Import</button></div>
+    </div>
+    <div class="tab" data-pane="one" hidden>
+      <div class="form2">
+        <label>Account<input id="one-account" maxlength="80"></label>
+        <label>Person<input id="one-person" maxlength="80"></label>
+        <label>Source<select id="one-source"><option>call</option><option>ticket</option><option>email</option><option>slack</option><option>survey</option><option>note</option></select></label>
+        <label>Title<input id="one-title" maxlength="140"></label>
+      </div>
+      <label class="full">What they said<textarea id="one-text" rows="5"></textarea></label>
+      <div class="row-end"><button class="btn primary" id="btn-addone" type="button">Add to inbox</button></div>
+    </div>
+    <div class="tab" data-pane="jira" hidden>
+      <p class="muted">Reads issues that match a search (for example everything labelled <code>feedback</code>). Only reads: it never creates, edits or comments. The token is saved to the .env file and never shown again.</p>
+      <div class="form2">
+        <label>Jira site<input id="j-site" placeholder="youragency.atlassian.net"></label>
+        <label>Your Jira email<input id="j-email" placeholder="you@youragency.com"></label>
+        <label>API token<input id="j-token" type="password" autocomplete="off"></label>
+        <label>Search (JQL)<input id="j-jql" placeholder="labels = feedback ORDER BY created DESC"></label>
+      </div>
+      <div class="row-end"><button class="btn" id="btn-jtest" type="button">Connect</button><button class="btn primary" id="btn-jsync" type="button">Read issues now</button></div>
+      <p class="muted" id="j-status"></p>
+    </div>
+  </div>
+</div>
+
+<div class="pop" id="pop" hidden>
+  <div class="pop-title">Link this quote</div>
+  <select id="pop-feature"></select>
+  <select id="pop-imp"><option value="critical">Critical</option><option value="important" selected>Important</option><option value="nice">Nice to have</option></select>
+  <button class="btn primary" id="pop-save" type="button">Link</button>
+</div>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**25 tools available. 6 more coming.**
+**26 tools available. 5 more coming.**
 
-## Start with Runway : Tool 25
+## Start with Roadmap Engine : Tool 26
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/25-runway
+cd Adi-AI-Tools/26-roadmap-engine
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Runway's complete guide →](25-runway/HOW_TO_USE.md)
+[Open Roadmap Engine's complete guide →](26-roadmap-engine/HOW_TO_USE.md)
 
 ## The tools
 
@@ -47,6 +47,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 23 | [Ask the PMO](23-ask-the-pmo/HOW_TO_USE.md) | Explore delivery records with questions, charts, tables, inspectable SQL and pinned queries. |
 | 24 | [Portfolio Command](24-portfolio-command/HOW_TO_USE.md) | Portfolio management: fund, fix or kill, what it frees up, and what each month of delay costs. |
 | 25 | [Runway](25-runway/HOW_TO_USE.md) | Cash and resourcing forecast from how late each client really pays: which week cash runs short. |
+| 26 | [Roadmap Engine](26-roadmap-engine/HOW_TO_USE.md) | Feedback from calls, tickets and email grouped into themes and scored into a roadmap you can defend. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -114,6 +115,8 @@ Ask the PMO was checked in Chrome using fictional records: saved questions, char
 Portfolio Command was checked in Chrome with fictional projects: calls and filters, project inputs, sensitivity, value matrix, cost-of-delay queue, scenario choices, Ask, brief, imports/exports, delayed results and restart persistence. Demo mode ignores configured credentials. Calls and odds use hand-set rules and estimates, not calibrated probabilities. Queue funding checks total FTE, without skills, weekly scheduling or a separate budget cap. Imports replace the portfolio and reset scenarios. This is a single-user local app. Live Claude, real Asana accounts, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
 
 Runway was checked in Chrome using fictional books: forecast week details, scenario previews, explicit Save and Reset, hiring headroom, chase tracking, CSV downloads, delayed results and restart persistence. Demo mode ignores credentials and uses saved answers or templates. Percentiles and risk percentages are model estimates, not calibrated financial probabilities. Hiring headroom checks the base forecast only. Chase labels do not reconcile payments. Week details show illustrative flows and at most eight entries per direction. Live Claude, real accounting/Stripe/CRM accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
+
+Roadmap Engine was checked in Chrome using fictional feedback: processing, source/account filters, manual quote linking, RICE overrides, board planning and moves, cited questions, brief refresh, imports/exports, delayed responses and local persistence. Demo mode ignores credentials and disables Jira. RICE uses configurable heuristics; revenue reach includes prospects, confidence is not a probability, and auto-plan checks total person-weeks without dependencies, skills or dates. Imports are additive feedback snapshots, not full workspace restores. Quote checks support human review, not truth verification. Live Claude, real Jira, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
 
 ## Tools are the easy part
 

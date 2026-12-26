@@ -1,0 +1,3 @@
+source,account,person,email,date,title,text
+call,Example Client Ltd,Sam Example,sam@client.example,2026-11-01,Weekly sync,"Sam said approvals take too long. Can we approve several designs at once?"
+email,Another Client,Alex Example,alex@another.example,2026-11-03,Invoice question,"We need line items per deliverable on each invoice."
