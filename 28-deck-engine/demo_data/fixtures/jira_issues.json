@@ -1,0 +1,48 @@
+{
+ "issues": [
+  {
+   "key": "KES-1",
+   "fields": {
+    "status": {
+     "statusCategory": {
+      "key": "done"
+     }
+    },
+    "duedate": "2026-11-01"
+   }
+  },
+  {
+   "key": "KES-2",
+   "fields": {
+    "status": {
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    },
+    "duedate": "2026-11-05"
+   }
+  },
+  {
+   "key": "KES-3",
+   "fields": {
+    "status": {
+     "statusCategory": {
+      "key": "new"
+     }
+    },
+    "duedate": "2026-12-01"
+   }
+  },
+  {
+   "key": "KES-4",
+   "fields": {
+    "status": {
+     "statusCategory": {
+      "key": "new"
+     }
+    },
+    "duedate": null
+   }
+  }
+ ]
+}

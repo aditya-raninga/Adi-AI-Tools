@@ -1,0 +1,259 @@
+{
+ "note": "Saved Claude answers for the demo. They pass the same checks as live answers.",
+ "decks": {
+  "d1": {
+   "headline": "Red this week: TMS integration is three weeks late and the budget forecast is $53,800 against $52,000.",
+   "summary_points": [
+    "Dashboard and notifications are live on staging; 38 pilot users are active.",
+    "TMS integration slipped to a Nov 20 forecast and production credentials are still missing.",
+    "Top risk: TMS rate limits at launch volumes (Leo Martins).",
+    "Two decisions today: the WMS change order and a new business owner."
+   ],
+   "wins": [
+    {
+     "text": "Dashboard and notifications are done and live on staging.",
+     "source": "N1"
+    },
+    {
+     "text": "Pilot customers like the tracking views.",
+     "source": "N2"
+    },
+    {
+     "text": "38 pilot users are active, up from 21 and above the plan of 30.",
+     "source": "M:Pilot users active"
+    }
+   ],
+   "misses": [
+    {
+     "text": "TMS integration slipped from Oct 30 to a Nov 20 forecast: load tests failed above 300 requests a minute.",
+     "source": "N3"
+    },
+    {
+     "text": "Production TMS credentials from Kestrel IT are still missing.",
+     "source": "N4"
+    },
+    {
+     "text": "Work complete is 74% against a plan of 80%.",
+     "source": "M:Work complete"
+    },
+    {
+     "text": "The budget forecast at completion is $53,800, over the $52,000 plan.",
+     "source": "M:Budget forecast at completion"
+    },
+    {
+     "text": "Open high risks rose from 1 to 3.",
+     "source": "M:Open high risks"
+    }
+   ],
+   "risks": [
+    {
+     "risk": "TMS rate limits cause sync failures at launch volumes.",
+     "owner": "Leo Martins",
+     "mitigation": "Caching layer, and a higher limit requested from the vendor.",
+     "source": "N5"
+    },
+    {
+     "risk": "Not enough QA capacity in launch week.",
+     "owner": "Tom Becker",
+     "mitigation": "Book a contract QA engineer for Dec 1 to 18.",
+     "source": "N6"
+    },
+    {
+     "risk": "Raj Patel leaves at the end of December; nobody is named to sign off UAT and go-live.",
+     "owner": "to be agreed",
+     "mitigation": "Name a business owner before Dec 18.",
+     "source": "N7"
+    }
+   ],
+   "asks": [
+    {
+     "ask": "Approve the WMS integration change order ($8,000, about 50 hours) or defer it to phase 4.",
+     "who": "Marcus Bell",
+     "by_when": "Nov 20",
+     "source": "N8"
+    },
+    {
+     "ask": "Name a new business owner and hand over before Dec 18.",
+     "who": "Kestrel leadership",
+     "by_when": "Dec 18",
+     "source": "N9"
+    }
+   ],
+   "closing": "Decisions today: the WMS change order and the new business owner."
+  },
+  "d2": {
+   "headline": "Online revenue reached $412,000 after the new store launched, but it launched 5 weeks late and conversion is below plan.",
+   "summary_points": [
+    "Online revenue $412,000, up from $298,000.",
+    "The store launched 5 weeks late; deliverables on time fell to 70%.",
+    "Top risk: nobody at Marigold owns the inventory feed (Hannah Brooks).",
+    "Ask: agree Q1 priorities by Nov 30."
+   ],
+   "wins": [
+    {
+     "text": "The new store went live on Nov 10 and sales rose in the first week.",
+     "source": "N1"
+    },
+    {
+     "text": "Payment provider switch with no downtime.",
+     "source": "N2"
+    },
+    {
+     "text": "Online revenue rose from $298,000 to $412,000.",
+     "source": "M:Online revenue"
+    },
+    {
+     "text": "Site uptime 99.95%, above the 99.9% plan.",
+     "source": "M:Site uptime"
+    }
+   ],
+   "misses": [
+    {
+     "text": "The launch was 5 weeks late, mainly because gift card scope was added in week 9.",
+     "source": "N3"
+    },
+    {
+     "text": "Inventory sync broke twice in launch week.",
+     "source": "N4"
+    },
+    {
+     "text": "Conversion is 2.9%, up from 2.4% but below the 3% plan.",
+     "source": "M:Conversion rate"
+    },
+    {
+     "text": "Support tickets rose from 31 to 46.",
+     "source": "M:Support tickets"
+    },
+    {
+     "text": "70% of deliverables were on time, against a 90% plan.",
+     "source": "M:Deliverables on time"
+    }
+   ],
+   "risks": [
+    {
+     "risk": "The inventory feed has no owner on Marigold's side.",
+     "owner": "Hannah Brooks",
+     "mitigation": "Name an owner and add a contract test to CI.",
+     "source": "N5"
+    },
+    {
+     "risk": "Holiday traffic could reach 3 times normal.",
+     "owner": "Sam Ito",
+     "mitigation": "Load test before Nov 28.",
+     "source": "N6"
+    }
+   ],
+   "asks": [
+    {
+     "ask": "Agree Q1 priorities: gift cards v2 or loyalty.",
+     "who": "Hannah Brooks",
+     "by_when": "Nov 30",
+     "source": "N7"
+    },
+    {
+     "ask": "A short case study quote for our site.",
+     "who": "Tom Reyes",
+     "by_when": "Dec 15",
+     "source": "N8"
+    }
+   ],
+   "closing": "Thank you. Next review in February."
+  },
+  "d3": {
+   "headline": "Revenue beat plan at $142,000, but gross margin fell to 38% and runway shortened to 10.8 months after the Tallis & Reed overrun.",
+   "summary_points": [
+    "Revenue $142,000 against a $140,000 plan; pipeline up to $620,000.",
+    "Tallis & Reed overran again: launch moves to Jan 15 and its margin is about zero.",
+    "Top risk: Harbor & Pine's MSA has unlimited liability (Jordan Blake).",
+    "Asks: intros to health-tech CTOs, and a call on liability caps before Dec 5."
+   ],
+   "wins": [
+    {
+     "text": "Marigold's store went live on Nov 10 and sales rose in the first week, though it was 5 weeks late.",
+     "source": "N1"
+    },
+    {
+     "text": "Kestrel renewed its retainer for Q1 at the same fee.",
+     "source": "N2"
+    },
+    {
+     "text": "Ostrander renewal signed.",
+     "source": "N3"
+    },
+    {
+     "text": "Copperline proposal sent: $62k for Essentials, decision by Dec 18.",
+     "source": "N4"
+    },
+    {
+     "text": "Revenue rose to $142,000, above the $140,000 plan.",
+     "source": "M:Revenue"
+    },
+    {
+     "text": "Pipeline grew from $560,000 to $620,000.",
+     "source": "M:Pipeline"
+    }
+   ],
+   "misses": [
+    {
+     "text": "Tallis & Reed overran again: launch is now Jan 15 and its margin is about zero.",
+     "source": "N5"
+    },
+    {
+     "text": "Alex has closed 1 deal against 2 planned since August; weekly call coaching has started.",
+     "source": "N6"
+    },
+    {
+     "text": "Harbor & Pine did not close: their MSA has unlimited liability.",
+     "source": "N7"
+    },
+    {
+     "text": "Gross margin fell from 44% to 38%, mainly the Tallis & Reed overrun.",
+     "source": "M:Gross margin"
+    },
+    {
+     "text": "Cash fell from $452,000 to $395,000.",
+     "source": "M:Cash"
+    },
+    {
+     "text": "Runway fell from 16.3 to 10.8 months.",
+     "source": "M:Runway (months)"
+    }
+   ],
+   "risks": [
+    {
+     "risk": "Harbor & Pine MSA: unlimited liability and uncapped indemnity.",
+     "owner": "Jordan Blake",
+     "mitigation": "Redlines sent Nov 27; walk away if there is no cap.",
+     "source": "N8"
+    },
+    {
+     "risk": "Cash: runway is shorter after the Tallis overrun, and Harbor & Pine wants 75-day payment terms.",
+     "owner": "Maya Chen",
+     "mitigation": "Line of credit with Northbank; deposits on new work.",
+     "source": "N9"
+    },
+    {
+     "risk": "Design capacity is tight until the January hire.",
+     "owner": "to be agreed",
+     "mitigation": "to be agreed",
+     "source": "N10"
+    }
+   ],
+   "asks": [
+    {
+     "ask": "Intros to CTOs at health-tech companies.",
+     "who": "Board members",
+     "by_when": "",
+     "source": "N11"
+    },
+    {
+     "ask": "A 30-minute call with anyone who has negotiated liability caps with hospital groups.",
+     "who": "Board members",
+     "by_when": "Dec 5",
+     "source": "N12"
+    }
+   ],
+   "closing": "Thanks. Questions welcome."
+  }
+ }
+}

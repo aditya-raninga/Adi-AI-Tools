@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>Deck Engine</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="shell" id="shell">
+  <aside class="rail">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="20" height="14" rx="2"/><rect x="9" y="12" width="20" height="14" rx="2"/></svg>
+      <div><div class="brand-name">Deck Engine</div><div class="brand-sub" id="company"></div></div>
+    </div>
+    <button class="btn primary wide" id="btn-new" type="button">+ New deck</button>
+    <div class="rail-h">Decks</div>
+    <div id="decks"></div>
+    <div class="rail-foot"><span class="pill" id="ai-pill"></span><button class="link" id="btn-reset" type="button" hidden>Reset demo</button></div>
+  </aside>
+
+  <main class="editor">
+    <header class="bar">
+      <div class="tb">
+        <div class="eyebrow" id="d-meta"></div>
+        <h1 id="d-title">Loading…</h1>
+      </div>
+      <span class="rag" id="rag"></span>
+      <div class="actions">
+        <button class="btn" id="btn-regen" type="button">Rewrite with Claude</button>
+        <div class="menu-wrap"><button class="btn" id="btn-export" type="button">Export</button>
+          <div class="menu" id="export-menu" hidden>
+            <button type="button" id="btn-print">Print / save as PDF</button>
+            <button type="button" data-export="md">Markdown</button>
+            <button type="button" data-export="json">Deck JSON</button>
+          </div>
+        </div>
+        <button class="btn primary" id="btn-present" type="button">&#9654; Present</button>
+      </div>
+    </header>
+    <div class="work">
+      <div class="thumbs" id="thumbs" aria-label="Slides"></div>
+      <div class="canvas">
+        <div class="slide-frame" id="current"></div>
+        <div class="slide-tools">
+          <span class="muted" id="slide-pos"></span>
+          <button class="btn small" id="btn-up" type="button" title="Move earlier">&uarr;</button>
+          <button class="btn small" id="btn-down" type="button" title="Move later">&darr;</button>
+          <button class="btn small" id="btn-hide" type="button">Hide slide</button>
+          <span class="sp"></span>
+          <span class="muted">Theme</span><span class="themes" id="themes"></span>
+        </div>
+        <p class="tip">Click narrative text to edit it. Review guard flags and hidden slides before presenting.</p>
+      </div>
+    </div>
+  </main>
+
+  <aside class="side">
+    <section class="card" id="honesty"></section>
+    <section class="card"><h3>Facts the deck is built from</h3><div id="facts"></div></section>
+  </aside>
+</div>
+
+<div class="present" id="present" hidden>
+  <div class="present-stage" id="present-stage"></div>
+  <div class="present-notes" id="present-notes" hidden></div>
+  <div class="present-bar"><span id="present-pos"></span><span>&larr; &rarr; to move · N notes · Esc to exit</span></div>
+</div>
+<div class="print-area" id="print-area"></div>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true">
+  <div class="dlg">
+    <button class="x" type="button" data-close>&times;</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>

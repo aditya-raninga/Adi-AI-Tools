@@ -1,0 +1,549 @@
+{
+ "decks": [
+  {
+   "id": "d1",
+   "type": "steerco",
+   "title": "Kestrel portal phase 3",
+   "client": "Kestrel Logistics",
+   "period": "Week ending Nov 13",
+   "prev_period": "Week ending Nov 6",
+   "presenter": "Dana Ruiz, Brightwork delivery lead",
+   "theme": "midnight",
+   "team": [
+    "Dana Ruiz",
+    "Leo Martins",
+    "Tom Becker",
+    "Owen Bell",
+    "Marcus Bell"
+   ],
+   "metrics": [
+    {
+     "name": "Work complete",
+     "unit": "%",
+     "now": 74,
+     "before": 66,
+     "plan": 80,
+     "better": "up"
+    },
+    {
+     "name": "Budget forecast at completion",
+     "unit": "$",
+     "now": 53800,
+     "before": 52000,
+     "plan": 52000,
+     "better": "down"
+    },
+    {
+     "name": "Pilot users active",
+     "unit": "",
+     "now": 38,
+     "before": 21,
+     "plan": 30,
+     "better": "up"
+    },
+    {
+     "name": "Open high risks",
+     "unit": "",
+     "now": 3,
+     "before": 1,
+     "plan": null,
+     "better": "down"
+    }
+   ],
+   "timeline": [
+    {
+     "name": "Design sign-off",
+     "planned": "2026-09-18",
+     "forecast": "",
+     "actual": "2026-09-16",
+     "owner": "Dana Ruiz"
+    },
+    {
+     "name": "Tracking dashboard",
+     "planned": "2026-10-09",
+     "forecast": "",
+     "actual": "2026-10-16",
+     "owner": "Leo Martins"
+    },
+    {
+     "name": "Email notifications",
+     "planned": "2026-10-23",
+     "forecast": "",
+     "actual": "2026-10-21",
+     "owner": "Leo Martins"
+    },
+    {
+     "name": "TMS integration",
+     "planned": "2026-10-30",
+     "forecast": "2026-11-20",
+     "actual": "",
+     "owner": "Leo Martins"
+    },
+    {
+     "name": "User acceptance testing",
+     "planned": "2026-12-04",
+     "forecast": "2026-12-11",
+     "actual": "",
+     "owner": "Tom Becker"
+    },
+    {
+     "name": "Go-live",
+     "planned": "2026-12-18",
+     "forecast": "2026-12-18",
+     "actual": "",
+     "owner": "Marcus Bell"
+    }
+   ],
+   "items": [
+    {
+     "id": "N1",
+     "section": "wins",
+     "text": "Dashboard and notifications are done and live on staging",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N2",
+     "section": "wins",
+     "text": "Pilot customers like the tracking views",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N3",
+     "section": "misses",
+     "text": "TMS integration slipped from Oct 30 to a Nov 20 forecast after load tests failed above 300 requests a minute",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N4",
+     "section": "misses",
+     "text": "Production TMS credentials still not received from Kestrel IT",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N5",
+     "section": "risks",
+     "text": "TMS rate limits cause sync failures at launch volumes",
+     "owner": "Leo Martins",
+     "mitigation": "Caching layer, and a higher limit requested from the vendor",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N6",
+     "section": "risks",
+     "text": "Not enough QA capacity in launch week",
+     "owner": "Tom Becker",
+     "mitigation": "Book a contract QA engineer for Dec 1 to 18",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N7",
+     "section": "risks",
+     "text": "Raj Patel leaves at the end of December and nobody is named to sign off UAT and go-live",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N8",
+     "section": "asks",
+     "text": "Approve the WMS integration change order ($8,000, about 50 hours) or defer it to phase 4",
+     "owner": "",
+     "mitigation": "",
+     "who": "Marcus Bell",
+     "by_when": "Nov 20",
+     "vague": false
+    },
+    {
+     "id": "N9",
+     "section": "asks",
+     "text": "Name a new business owner and hand over before Dec 18",
+     "owner": "",
+     "mitigation": "",
+     "who": "Kestrel leadership",
+     "by_when": "Dec 18",
+     "vague": false
+    },
+    {
+     "id": "N10",
+     "section": "asks",
+     "text": "Any thoughts on launch comms welcome",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": true
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "type": "qbr",
+   "title": "Marigold Home Goods business review",
+   "client": "Marigold Home Goods",
+   "period": "Quarter to date (Oct 1 to Nov 14)",
+   "prev_period": "Q3 2026",
+   "presenter": "Jordan Blake, Brightwork",
+   "theme": "paper",
+   "team": [
+    "Jordan Blake",
+    "Priya Nair",
+    "Sam Ito",
+    "Hannah Brooks",
+    "Tom Reyes"
+   ],
+   "metrics": [
+    {
+     "name": "Online revenue",
+     "unit": "$",
+     "now": 412000,
+     "before": 298000,
+     "plan": null,
+     "better": "up"
+    },
+    {
+     "name": "Conversion rate",
+     "unit": "%",
+     "now": 2.9,
+     "before": 2.4,
+     "plan": 3.0,
+     "better": "up"
+    },
+    {
+     "name": "Site uptime",
+     "unit": "%",
+     "now": 99.95,
+     "before": 99.9,
+     "plan": 99.9,
+     "better": "up"
+    },
+    {
+     "name": "Support tickets",
+     "unit": "",
+     "now": 46,
+     "before": 31,
+     "plan": null,
+     "better": "down"
+    },
+    {
+     "name": "Deliverables on time",
+     "unit": "%",
+     "now": 70,
+     "before": 85,
+     "plan": 90,
+     "better": "up"
+    }
+   ],
+   "items": [
+    {
+     "id": "N1",
+     "section": "wins",
+     "text": "New store went live on Nov 10 and sales rose in the first week",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N2",
+     "section": "wins",
+     "text": "Payment provider switch with no downtime",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N3",
+     "section": "misses",
+     "text": "Launch was 5 weeks late, mainly because gift card scope was added in week 9",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N4",
+     "section": "misses",
+     "text": "Inventory sync broke twice in launch week",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N5",
+     "section": "risks",
+     "text": "The inventory feed has no owner on Marigold's side",
+     "owner": "Hannah Brooks",
+     "mitigation": "Name an owner and add a contract test to CI",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N6",
+     "section": "risks",
+     "text": "Holiday traffic could reach 3 times normal",
+     "owner": "Sam Ito",
+     "mitigation": "Load test before Nov 28",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N7",
+     "section": "asks",
+     "text": "Agree Q1 priorities: gift cards v2 or loyalty",
+     "owner": "",
+     "mitigation": "",
+     "who": "Hannah Brooks",
+     "by_when": "Nov 30",
+     "vague": false
+    },
+    {
+     "id": "N8",
+     "section": "asks",
+     "text": "A short case study quote from Tom Reyes",
+     "owner": "",
+     "mitigation": "",
+     "who": "Tom Reyes",
+     "by_when": "Dec 15",
+     "vague": false
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "type": "board",
+   "title": "Brightwork Studio November update",
+   "client": "",
+   "period": "November 2026",
+   "prev_period": "October 2026",
+   "presenter": "Maya Chen, CEO",
+   "theme": "ember",
+   "team": [
+    "Maya Chen",
+    "Jordan Blake",
+    "Priya Nair",
+    "Alex Romero",
+    "Sam Ito"
+   ],
+   "metrics": [
+    {
+     "name": "Revenue",
+     "unit": "$",
+     "now": 142000,
+     "before": 131500,
+     "plan": 140000,
+     "better": "up"
+    },
+    {
+     "name": "Gross margin",
+     "unit": "%",
+     "now": 38,
+     "before": 44,
+     "plan": null,
+     "better": "up"
+    },
+    {
+     "name": "Cash",
+     "unit": "$",
+     "now": 395000,
+     "before": 452000,
+     "plan": null,
+     "better": "up"
+    },
+    {
+     "name": "Pipeline",
+     "unit": "$",
+     "now": 620000,
+     "before": 560000,
+     "plan": null,
+     "better": "up"
+    },
+    {
+     "name": "Headcount",
+     "unit": "",
+     "now": 21,
+     "before": 21,
+     "plan": null,
+     "better": "up"
+    },
+    {
+     "name": "Active clients",
+     "unit": "",
+     "now": 11,
+     "before": 11,
+     "plan": null,
+     "better": "up"
+    }
+   ],
+   "cash_history": [
+    560000,
+    535000,
+    505000,
+    478000,
+    452000,
+    395000
+   ],
+   "items": [
+    {
+     "id": "N1",
+     "section": "wins",
+     "text": "Marigold store live Nov 10 (5 weeks late, but the client is happy and sales rose in the first week)",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N2",
+     "section": "wins",
+     "text": "Kestrel renewed the retainer for Q1 at the same fee",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N3",
+     "section": "wins",
+     "text": "Ostrander renewal signed",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N4",
+     "section": "wins",
+     "text": "Copperline proposal out Nov 24, $62k for Essentials, decision by Dec 18",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N5",
+     "section": "misses",
+     "text": "Tallis & Reed portal overran again; launch now Jan 15 and its margin is about zero, the main reason gross margin dropped",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N6",
+     "section": "misses",
+     "text": "Alex has closed 1 deal against 2 planned since August; weekly call coaching started",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N7",
+     "section": "misses",
+     "text": "Harbor & Pine not closed: their MSA has unlimited liability and we are still negotiating",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N8",
+     "section": "risks",
+     "text": "Harbor & Pine MSA: unlimited liability and uncapped indemnity",
+     "owner": "Jordan",
+     "mitigation": "Redlines sent Nov 27; walk away if there is no cap",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N9",
+     "section": "risks",
+     "text": "Cash: runway shorter after the Tallis overrun, and Harbor & Pine wants 75-day payment terms",
+     "owner": "Maya",
+     "mitigation": "Line of credit with Northbank; deposits on new work",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N10",
+     "section": "risks",
+     "text": "Design capacity tight until the January hire",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N11",
+     "section": "asks",
+     "text": "Intros to CTOs at health-tech companies (Harbor & Pine will be a reference soon)",
+     "owner": "",
+     "mitigation": "",
+     "who": "Board members",
+     "by_when": "",
+     "vague": false
+    },
+    {
+     "id": "N12",
+     "section": "asks",
+     "text": "A 30-minute call before Dec 5 with anyone who has negotiated liability caps with hospital groups",
+     "owner": "",
+     "mitigation": "",
+     "who": "Board members",
+     "by_when": "Dec 5",
+     "vague": false
+    },
+    {
+     "id": "N13",
+     "section": "asks",
+     "text": "Any help with hiring welcome",
+     "owner": "",
+     "mitigation": "",
+     "who": "",
+     "by_when": "",
+     "vague": true
+    }
+   ]
+  }
+ ]
+}
