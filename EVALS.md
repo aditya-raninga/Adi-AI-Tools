@@ -30,5 +30,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 24-portfolio-command | 13/13 | 9/9 | - | - | 6/6 | 6/6 | 4/4 | 6/6 | **56/56** |
 | 25-runway | 13/13 | 11/11 | - | - | - | 12/12 | 5/5 | 6/6 | **47/47** |
 | 26-roadmap-engine | 13/13 | 17/17 | - | - | - | 11/11 | 4/4 | 6/6 | **51/51** |
+| 27-workshop-ai | 13/13 | 15/15 | - | - | - | 11/11 | 4/4 | 6/6 | **49/49** |
 
-**1546/1546 checks passed across 26 tools.**
+**1595/1595 checks passed across 27 tools.**

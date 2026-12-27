@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>Workshop AI</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="12" height="12" rx="2"/><rect x="17" y="6" width="12" height="12" rx="2"/><rect x="7" y="17" width="12" height="12" rx="2"/></svg>
+      <div><div class="brand-name">Workshop AI</div><div class="brand-sub" id="team"></div></div>
+    </div>
+    <button class="btn primary wide" id="btn-new" type="button">+ New workshop</button>
+    <div class="side-h">Boards</div>
+    <div id="boards"></div>
+    <div class="side-foot"><span class="pill" id="ai-pill"></span><button class="link" id="btn-reset" type="button" hidden>Reset demo</button></div>
+  </aside>
+
+  <div class="stage">
+    <header class="bar">
+      <div class="title-block">
+        <div class="eyebrow" id="b-meta"></div>
+        <h1 id="b-title">Loading…</h1>
+      </div>
+      <ol class="steps" id="steps"></ol>
+      <div class="timer" id="timer" title="Click to start or pause the timer"><span id="timer-v">05:00</span></div>
+    </header>
+    <div class="tools">
+      <div class="seg" id="mode">
+        <button type="button" data-mode="move" class="on">Move &amp; edit</button>
+        <button type="button" data-mode="vote">Dot vote</button>
+      </div>
+      <label class="voter">Voting as <select id="voter"></select> <span id="votes-left" class="vl"></span></label>
+      <span class="sp"></span>
+      <button class="btn" id="btn-addnote" type="button">+ Note</button>
+      <button class="btn" id="btn-tidy" type="button">Tidy</button>
+      <button class="btn" id="btn-import" type="button">Import</button>
+      <div class="menu-wrap"><button class="btn" id="btn-export" type="button">Export</button>
+        <div class="menu" id="export-menu" hidden>
+          <button type="button" data-export="backlog.csv">Actions as Jira import CSV</button>
+          <button type="button" data-export="backlog.json">Actions as JSON backlog</button>
+          <button type="button" data-export="summary.md">Board summary (Markdown)</button>
+          <button type="button" data-export="board.json">Whole board (JSON)</button>
+        </div>
+      </div>
+      <span class="zoom"><button class="btn icon" id="z-out" type="button" aria-label="Zoom out">&minus;</button><span id="z-v">100%</span><button class="btn icon" id="z-in" type="button" aria-label="Zoom in">+</button><button class="btn" id="z-fit" type="button">Fit</button></span>
+    </div>
+    <div class="canvas-wrap" id="wrap">
+      <div class="world" id="world"></div>
+      <div class="hint-bar">Drag notes to move them · double-click empty space to add a note · double-click a note to edit · drag the background to pan · scroll to zoom</div>
+    </div>
+  </div>
+
+  <aside class="panel">
+    <div class="ptabs" id="ptabs">
+      <button type="button" data-tab="ai" class="on">Facilitator</button>
+      <button type="button" data-tab="clusters">Clusters</button>
+      <button type="button" data-tab="actions">Actions</button>
+    </div>
+    <div class="pbody" data-pane="ai">
+      <div class="ai-buttons">
+        <button class="btn primary" id="btn-cluster" type="button">Cluster notes</button>
+        <button class="btn" id="btn-facilitate" type="button">What is the room saying?</button>
+      </div>
+      <div id="facil"></div>
+    </div>
+    <div class="pbody" data-pane="clusters" hidden><div id="clusters"></div></div>
+    <div class="pbody" data-pane="actions" hidden>
+      <div class="ai-buttons"><button class="btn primary" id="btn-actions" type="button">Draft actions from top clusters</button></div>
+      <div id="actions"></div>
+    </div>
+  </aside>
+</div>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true">
+  <div class="card">
+    <button class="x" type="button" data-close>&times;</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>

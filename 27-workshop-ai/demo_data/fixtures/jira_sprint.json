@@ -1,0 +1,35 @@
+{
+ "site": "brightwork-demo.atlassian.example",
+ "issues": [
+  {
+   "key": "MAR-201",
+   "fields": {
+    "summary": "Inventory sync fails on SKU rename",
+    "created": "2026-10-28T10:00:00.000+0000",
+    "project": {
+     "key": "MAR",
+     "name": "Marigold Home Goods"
+    },
+    "reporter": {
+     "displayName": "Sam Ito"
+    },
+    "description": null
+   }
+  },
+  {
+   "key": "MAR-214",
+   "fields": {
+    "summary": "Gift card balance check",
+    "created": "2026-10-30T10:00:00.000+0000",
+    "project": {
+     "key": "MAR",
+     "name": "Marigold Home Goods"
+    },
+    "reporter": {
+     "displayName": "Jordan Blake"
+    },
+    "description": null
+   }
+  }
+ ]
+}

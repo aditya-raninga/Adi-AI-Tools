@@ -1,0 +1,1187 @@
+{
+ "boards": [
+  {
+   "id": "b1",
+   "title": "Kestrel Logistics phase 2 kick-off",
+   "template": "kickoff",
+   "client": "Kestrel Logistics",
+   "date": "2026-11-04",
+   "participants": [
+    {
+     "name": "Jordan Blake",
+     "role": "Delivery lead, Brightwork",
+     "email": "jordan@brightwork.example"
+    },
+    {
+     "name": "Priya Nair",
+     "role": "Design lead, Brightwork",
+     "email": "priya@brightwork.example"
+    },
+    {
+     "name": "Sam Ito",
+     "role": "Engineer, Brightwork",
+     "email": "sam@brightwork.example"
+    },
+    {
+     "name": "Raj Patel",
+     "role": "Ops director, Kestrel",
+     "email": "raj@kestrel.example"
+    },
+    {
+     "name": "Mei Tan",
+     "role": "Operations analyst, Kestrel",
+     "email": "mei@kestrel.example"
+    }
+   ],
+   "frames": [
+    {
+     "id": "F1",
+     "title": "Goals",
+     "color": "yellow",
+     "hint": "What does success look like?",
+     "x": 40,
+     "y": 40.0,
+     "w": 566,
+     "h": 560,
+     "y0": 40
+    },
+    {
+     "id": "F2",
+     "title": "In scope",
+     "color": "green",
+     "hint": "What we will deliver",
+     "x": 646,
+     "y": 40.0,
+     "w": 566,
+     "h": 560,
+     "y0": 40
+    },
+    {
+     "id": "F3",
+     "title": "Out of scope",
+     "color": "blue",
+     "hint": "What we will not do (yet)",
+     "x": 1252,
+     "y": 40.0,
+     "w": 566,
+     "h": 560,
+     "y0": 40
+    },
+    {
+     "id": "F4",
+     "title": "Risks and unknowns",
+     "color": "pink",
+     "hint": "What could stop us?",
+     "x": 40,
+     "y": 640.0,
+     "w": 566,
+     "h": 560,
+     "y0": 640
+    },
+    {
+     "id": "F5",
+     "title": "Questions for the client",
+     "color": "purple",
+     "hint": "What do we need to find out?",
+     "x": 646,
+     "y": 640.0,
+     "w": 566,
+     "h": 560,
+     "y0": 640
+    }
+   ],
+   "notes": [
+    {
+     "id": "n1",
+     "text": "Cut missed delivery slots by half before peak season",
+     "author": "Raj Patel",
+     "x": 56,
+     "y": 122,
+     "frame": "F1",
+     "color": "yellow",
+     "votes": {
+      "Raj Patel": 1,
+      "Jordan Blake": 1
+     }
+    },
+    {
+     "id": "n2",
+     "text": "Drivers see the next stop and the gate code without calling dispatch",
+     "author": "Mei Tan",
+     "x": 238,
+     "y": 122,
+     "frame": "F1",
+     "color": "yellow",
+     "votes": {
+      "Mei Tan": 1
+     }
+    },
+    {
+     "id": "n3",
+     "text": "Warehouse leads see pick rates live, not the next morning",
+     "author": "Raj Patel",
+     "x": 56,
+     "y": 272,
+     "frame": "F1",
+     "color": "yellow",
+     "votes": {}
+    },
+    {
+     "id": "n4",
+     "text": "One login for drivers and warehouse staff",
+     "author": "Jordan Blake",
+     "x": 238,
+     "y": 272,
+     "frame": "F1",
+     "color": "yellow",
+     "votes": {}
+    },
+    {
+     "id": "n5",
+     "text": "Driver app: route, stops, proof-of-delivery photo",
+     "author": "Sam Ito",
+     "x": 844,
+     "y": 122,
+     "frame": "F2",
+     "color": "green",
+     "votes": {}
+    },
+    {
+     "id": "n6",
+     "text": "Live pick-rate dashboard for 3 warehouses",
+     "author": "Priya Nair",
+     "x": 662,
+     "y": 272,
+     "frame": "F2",
+     "color": "green",
+     "votes": {}
+    },
+    {
+     "id": "n7",
+     "text": "Offline mode for drivers in dead zones",
+     "author": "Sam Ito",
+     "x": 662,
+     "y": 122,
+     "frame": "F2",
+     "color": "green",
+     "votes": {
+      "Sam Ito": 1
+     }
+    },
+    {
+     "id": "n8",
+     "text": "Customer-facing tracking page (phase 3)",
+     "author": "Jordan Blake",
+     "x": 1268,
+     "y": 122,
+     "frame": "F3",
+     "color": "blue",
+     "votes": {}
+    },
+    {
+     "id": "n9",
+     "text": "Payroll integration",
+     "author": "Raj Patel",
+     "x": 1450,
+     "y": 122,
+     "frame": "F3",
+     "color": "blue",
+     "votes": {}
+    },
+    {
+     "id": "n10",
+     "text": "Handheld scanners are 6 years old; the app may not run on them",
+     "author": "Sam Ito",
+     "x": 56,
+     "y": 872,
+     "frame": "F4",
+     "color": "pink",
+     "votes": {
+      "Sam Ito": 2,
+      "Priya Nair": 1
+     }
+    },
+    {
+     "id": "n11",
+     "text": "Gate codes live in a spreadsheet nobody owns",
+     "author": "Mei Tan",
+     "x": 238,
+     "y": 872,
+     "frame": "F4",
+     "color": "pink",
+     "votes": {
+      "Mei Tan": 2
+     }
+    },
+    {
+     "id": "n12",
+     "text": "Peak season starts Dec 1: no releases after Nov 24",
+     "author": "Raj Patel",
+     "x": 56,
+     "y": 722,
+     "frame": "F4",
+     "color": "pink",
+     "votes": {
+      "Raj Patel": 2,
+      "Jordan Blake": 2
+     }
+    },
+    {
+     "id": "n13",
+     "text": "Union consultation needed before we track driver location",
+     "author": "Raj Patel",
+     "x": 238,
+     "y": 722,
+     "frame": "F4",
+     "color": "pink",
+     "votes": {
+      "Raj Patel": 2,
+      "Priya Nair": 1
+     }
+    },
+    {
+     "id": "n14",
+     "text": "Who signs off the driver app design: ops or HR?",
+     "author": "Priya Nair",
+     "x": 662,
+     "y": 722,
+     "frame": "F5",
+     "color": "purple",
+     "votes": {
+      "Priya Nair": 1
+     }
+    },
+    {
+     "id": "n15",
+     "text": "Can we get 5 drivers for testing in week 2?",
+     "author": "Jordan Blake",
+     "x": 844,
+     "y": 722,
+     "frame": "F5",
+     "color": "purple",
+     "votes": {
+      "Jordan Blake": 1
+     }
+    }
+   ],
+   "clusters": [
+    {
+     "id": "c1",
+     "label": "Delivery speed for drivers",
+     "summary": "Drivers lose time on slots and gate codes.",
+     "note_ids": [
+      "n1",
+      "n2"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c2",
+     "label": "Driver app essentials",
+     "summary": "The app has to work on the road, even offline.",
+     "note_ids": [
+      "n5",
+      "n7"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c3",
+     "label": "Devices and data",
+     "summary": "Old scanners and an unowned spreadsheet could stall the app.",
+     "note_ids": [
+      "n10",
+      "n11"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c4",
+     "label": "People and timing",
+     "summary": "The peak-season freeze and the union consultation set the pace.",
+     "note_ids": [
+      "n12",
+      "n13"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c5",
+     "label": "Testing and sign-off",
+     "summary": "Who approves the design and who tests it is still open.",
+     "note_ids": [
+      "n14",
+      "n15"
+     ],
+     "by": "claude"
+    }
+   ],
+   "actions": [
+    {
+     "id": "a1",
+     "title": "Test the driver app on the old handheld scanners",
+     "owner": "Sam Ito",
+     "due": "2026-11-11",
+     "note_ids": [
+      "n10"
+     ],
+     "acceptance": "We know which scanner models run the app, with a list of any that need replacing.",
+     "by": "claude",
+     "status": "open"
+    },
+    {
+     "id": "a2",
+     "title": "Name an owner for gate codes and move them out of the spreadsheet",
+     "owner": "Mei Tan",
+     "due": "2026-11-14",
+     "note_ids": [
+      "n11"
+     ],
+     "acceptance": "One named owner, and gate codes load into the driver app from a maintained source.",
+     "by": "claude",
+     "status": "open"
+    },
+    {
+     "id": "a3",
+     "title": "Plan the last release before the Nov 24 freeze",
+     "owner": "Jordan Blake",
+     "due": "2026-11-12",
+     "note_ids": [
+      "n12"
+     ],
+     "acceptance": "A release plan with the final production release before Nov 24, agreed with Raj.",
+     "by": "claude",
+     "status": "open"
+    },
+    {
+     "id": "a4",
+     "title": "Book the union consultation before any location tracking",
+     "owner": "Raj Patel",
+     "due": "2026-11-18",
+     "note_ids": [
+      "n13"
+     ],
+     "acceptance": "The consultation date is booked and location tracking stays off until it has happened.",
+     "by": "claude",
+     "status": "open"
+    },
+    {
+     "id": "a5",
+     "title": "Recruit 5 drivers for testing in week 2",
+     "owner": "Jordan Blake",
+     "due": "2026-11-13",
+     "note_ids": [
+      "n15"
+     ],
+     "acceptance": "Five named drivers with testing slots in week 2.",
+     "by": "claude",
+     "status": "open"
+    }
+   ],
+   "facilitation": {
+    "observations": [
+     {
+      "text": "Most votes sit on timing and people risks, not on the technology.",
+      "note_ids": [
+       "n12",
+       "n13"
+      ]
+     },
+     {
+      "text": "Old scanners and the gate-code spreadsheet could block the driver app even if the code is ready.",
+      "note_ids": [
+       "n10",
+       "n11"
+      ]
+     },
+     {
+      "text": "Drivers' time on the road is the shared goal across ops and delivery.",
+      "note_ids": [
+       "n1",
+       "n2"
+      ]
+     }
+    ],
+    "questions": [
+     "What happens to a driver in a dead zone today when the app cannot reach the server?",
+     "Who has the final say on the driver app design if ops and HR disagree?"
+    ],
+    "gaps": [
+     "Nobody has said how success will be measured after launch.",
+     "No note covers training drivers on the new app."
+    ],
+    "next_step": "Confirm an owner and a date for each risk action before the meeting ends.",
+    "by": "claude"
+   },
+   "stage": 3
+  },
+  {
+   "id": "b2",
+   "title": "Tallis & Reed portal launch pre-mortem",
+   "template": "premortem",
+   "client": "Tallis & Reed LLP",
+   "date": "2026-11-06",
+   "participants": [
+    {
+     "name": "Jordan Blake",
+     "role": "Delivery lead, Brightwork",
+     "email": "jordan@brightwork.example"
+    },
+    {
+     "name": "Priya Nair",
+     "role": "Design lead, Brightwork",
+     "email": "priya@brightwork.example"
+    },
+    {
+     "name": "Sam Ito",
+     "role": "Engineer, Brightwork",
+     "email": "sam@brightwork.example"
+    },
+    {
+     "name": "Oliver Grant",
+     "role": "Partner, Tallis & Reed",
+     "email": "oliver@tallis.example"
+    },
+    {
+     "name": "Amira Shah",
+     "role": "Associate, Tallis & Reed",
+     "email": "amira@tallis.example"
+    }
+   ],
+   "frames": [
+    {
+     "id": "F1",
+     "title": "It failed because...",
+     "color": "pink",
+     "hint": "One reason per note",
+     "x": 40,
+     "y": 40.0,
+     "w": 566,
+     "h": 694,
+     "y0": 40
+    },
+    {
+     "id": "F2",
+     "title": "Early warning signs",
+     "color": "orange",
+     "hint": "What we would see first",
+     "x": 646,
+     "y": 40.0,
+     "w": 566,
+     "h": 694,
+     "y0": 40
+    },
+    {
+     "id": "F3",
+     "title": "What we will do now",
+     "color": "green",
+     "hint": "Preventive actions",
+     "x": 1252,
+     "y": 40.0,
+     "w": 566,
+     "h": 694,
+     "y0": 40
+    }
+   ],
+   "notes": [
+    {
+     "id": "n1",
+     "text": "Document migration took twice as long as planned",
+     "author": "Sam Ito",
+     "x": 56,
+     "y": 122,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Sam Ito": 2,
+      "Jordan Blake": 2
+     }
+    },
+    {
+     "id": "n2",
+     "text": "Nobody tested with 10 years of real matter files",
+     "author": "Sam Ito",
+     "x": 238,
+     "y": 122,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Sam Ito": 1,
+      "Priya Nair": 2
+     }
+    },
+    {
+     "id": "n3",
+     "text": "Partners kept adding requirements after sign-off",
+     "author": "Jordan Blake",
+     "x": 56,
+     "y": 272,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Jordan Blake": 2,
+      "Amira Shah": 2
+     }
+    },
+    {
+     "id": "n4",
+     "text": "Scope of the client billing view was never agreed",
+     "author": "Priya Nair",
+     "x": 238,
+     "y": 272,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Priya Nair": 2
+     }
+    },
+    {
+     "id": "n5",
+     "text": "Associates never adopted it: they kept using email",
+     "author": "Amira Shah",
+     "x": 56,
+     "y": 572,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Amira Shah": 2
+     }
+    },
+    {
+     "id": "n6",
+     "text": "Training happened in Christmas week and nobody came",
+     "author": "Oliver Grant",
+     "x": 238,
+     "y": 572,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Oliver Grant": 1
+     }
+    },
+    {
+     "id": "n7",
+     "text": "Single sign-on was not ready on launch day",
+     "author": "Sam Ito",
+     "x": 238,
+     "y": 422,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Sam Ito": 2
+     }
+    },
+    {
+     "id": "n8",
+     "text": "IT security review blocked go-live at the last minute",
+     "author": "Oliver Grant",
+     "x": 56,
+     "y": 422,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Oliver Grant": 3
+     }
+    },
+    {
+     "id": "n9",
+     "text": "Migration dry run slips past Dec 5",
+     "author": "Sam Ito",
+     "x": 662,
+     "y": 272,
+     "frame": "F2",
+     "color": "orange",
+     "votes": {}
+    },
+    {
+     "id": "n10",
+     "text": "Change requests still arriving in January",
+     "author": "Jordan Blake",
+     "x": 844,
+     "y": 272,
+     "frame": "F2",
+     "color": "orange",
+     "votes": {}
+    },
+    {
+     "id": "n11",
+     "text": "Fewer than half of associates log in during the pilot",
+     "author": "Amira Shah",
+     "x": 662,
+     "y": 122,
+     "frame": "F2",
+     "color": "orange",
+     "votes": {
+      "Amira Shah": 1
+     }
+    },
+    {
+     "id": "n12",
+     "text": "Security questionnaire not returned by Dec 12",
+     "author": "Oliver Grant",
+     "x": 844,
+     "y": 122,
+     "frame": "F2",
+     "color": "orange",
+     "votes": {
+      "Oliver Grant": 1
+     }
+    },
+    {
+     "id": "n13",
+     "text": "Run a migration dry run on a full copy this month",
+     "author": "Sam Ito",
+     "x": 1268,
+     "y": 122,
+     "frame": "F3",
+     "color": "green",
+     "votes": {}
+    },
+    {
+     "id": "n14",
+     "text": "Freeze scope with a change budget",
+     "author": "Jordan Blake",
+     "x": 1450,
+     "y": 122,
+     "frame": "F3",
+     "color": "green",
+     "votes": {
+      "Jordan Blake": 1
+     }
+    }
+   ],
+   "clusters": [
+    {
+     "id": "c1",
+     "label": "Data migration",
+     "summary": "Migration is slow and untested on real files.",
+     "note_ids": [
+      "n1",
+      "n2"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c2",
+     "label": "Scope creep",
+     "summary": "Requirements keep arriving and the billing view was never agreed.",
+     "note_ids": [
+      "n3",
+      "n4"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c3",
+     "label": "Adoption",
+     "summary": "Associates stay on email and training lands in the wrong week.",
+     "note_ids": [
+      "n5",
+      "n6"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c4",
+     "label": "Security and sign-in",
+     "summary": "Sign-in and the security review could block go-live.",
+     "note_ids": [
+      "n7",
+      "n8"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c5",
+     "label": "Delivery signals",
+     "summary": "Slipping dry runs and late change requests.",
+     "note_ids": [
+      "n9",
+      "n10"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c6",
+     "label": "Adoption and security signals",
+     "summary": "Low pilot logins and an unreturned questionnaire.",
+     "note_ids": [
+      "n11",
+      "n12"
+     ],
+     "by": "claude"
+    }
+   ],
+   "actions": [],
+   "facilitation": null,
+   "stage": 2
+  },
+  {
+   "id": "b3",
+   "title": "Marigold store launch retro",
+   "template": "retro",
+   "client": "Marigold Home Goods",
+   "date": "2026-11-10",
+   "participants": [
+    {
+     "name": "Jordan Blake",
+     "role": "Delivery lead, Brightwork",
+     "email": "jordan@brightwork.example"
+    },
+    {
+     "name": "Priya Nair",
+     "role": "Design lead, Brightwork",
+     "email": "priya@brightwork.example"
+    },
+    {
+     "name": "Sam Ito",
+     "role": "Engineer, Brightwork",
+     "email": "sam@brightwork.example"
+    },
+    {
+     "name": "Hannah Brooks",
+     "role": "E-commerce lead, Marigold",
+     "email": "hannah@marigold.example"
+    },
+    {
+     "name": "Tom Reyes",
+     "role": "Store manager, Marigold",
+     "email": "tom@marigold.example"
+    }
+   ],
+   "frames": [
+    {
+     "id": "F1",
+     "title": "Went well",
+     "color": "green",
+     "hint": "Keep doing",
+     "x": 40,
+     "y": 40,
+     "w": 566,
+     "h": 560
+    },
+    {
+     "id": "F2",
+     "title": "Didn't go well",
+     "color": "pink",
+     "hint": "What hurt",
+     "x": 646,
+     "y": 40,
+     "w": 566,
+     "h": 560
+    },
+    {
+     "id": "F3",
+     "title": "Ideas",
+     "color": "blue",
+     "hint": "Try next time",
+     "x": 40,
+     "y": 640,
+     "w": 566,
+     "h": 560
+    },
+    {
+     "id": "F4",
+     "title": "Actions",
+     "color": "yellow",
+     "hint": "Owner and date on every one",
+     "x": 646,
+     "y": 640,
+     "w": 566,
+     "h": 560
+    }
+   ],
+   "notes": [
+    {
+     "id": "n1",
+     "text": "Store went live and sales were up in the first week",
+     "author": "Hannah Brooks",
+     "x": 56,
+     "y": 104,
+     "frame": "F1",
+     "color": "green",
+     "votes": {}
+    },
+    {
+     "id": "n2",
+     "text": "Daily stand-ups with Hannah's team kept decisions fast",
+     "author": "Jordan Blake",
+     "x": 238,
+     "y": 104,
+     "frame": "F1",
+     "color": "green",
+     "votes": {}
+    },
+    {
+     "id": "n3",
+     "text": "Product photos came in early",
+     "author": "Priya Nair",
+     "x": 420,
+     "y": 104,
+     "frame": "F1",
+     "color": "green",
+     "votes": {}
+    },
+    {
+     "id": "n4",
+     "text": "Payment provider switch went smoothly",
+     "author": "Sam Ito",
+     "x": 56,
+     "y": 228,
+     "frame": "F1",
+     "color": "green",
+     "votes": {}
+    },
+    {
+     "id": "n5",
+     "text": "Hannah's team approved designs within a day",
+     "author": "Priya Nair",
+     "x": 238,
+     "y": 228,
+     "frame": "F1",
+     "color": "green",
+     "votes": {}
+    },
+    {
+     "id": "n6",
+     "text": "Launch was 5 weeks late",
+     "author": "Tom Reyes",
+     "x": 662,
+     "y": 104,
+     "frame": "F2",
+     "color": "pink",
+     "votes": {}
+    },
+    {
+     "id": "n7",
+     "text": "Inventory sync broke twice in launch week",
+     "author": "Sam Ito",
+     "x": 844,
+     "y": 104,
+     "frame": "F2",
+     "color": "pink",
+     "votes": {}
+    },
+    {
+     "id": "n8",
+     "text": "Gift card requirements arrived in week 9",
+     "author": "Jordan Blake",
+     "x": 1026,
+     "y": 104,
+     "frame": "F2",
+     "color": "pink",
+     "votes": {}
+    },
+    {
+     "id": "n9",
+     "text": "Nobody owned the inventory feed on the client side",
+     "author": "Sam Ito",
+     "x": 662,
+     "y": 228,
+     "frame": "F2",
+     "color": "pink",
+     "votes": {}
+    },
+    {
+     "id": "n10",
+     "text": "We found the tax rules for Canada too late",
+     "author": "Tom Reyes",
+     "x": 844,
+     "y": 228,
+     "frame": "F2",
+     "color": "pink",
+     "votes": {}
+    },
+    {
+     "id": "n11",
+     "text": "QA squeezed into the last 4 days",
+     "author": "Priya Nair",
+     "x": 1026,
+     "y": 228,
+     "frame": "F2",
+     "color": "pink",
+     "votes": {}
+    },
+    {
+     "id": "n12",
+     "text": "Gift card scope added without moving the date",
+     "author": "Hannah Brooks",
+     "x": 662,
+     "y": 352,
+     "frame": "F2",
+     "color": "pink",
+     "votes": {}
+    },
+    {
+     "id": "n13",
+     "text": "Contract test for the inventory feed in CI",
+     "author": "Sam Ito",
+     "x": 56,
+     "y": 704,
+     "frame": "F3",
+     "color": "blue",
+     "votes": {}
+    },
+    {
+     "id": "n14",
+     "text": "Change requests go through a weekly triage",
+     "author": "Jordan Blake",
+     "x": 238,
+     "y": 704,
+     "frame": "F3",
+     "color": "blue",
+     "votes": {}
+    },
+    {
+     "id": "n15",
+     "text": "Tax and shipping rules checklist at kick-off",
+     "author": "Tom Reyes",
+     "x": 420,
+     "y": 704,
+     "frame": "F3",
+     "color": "blue",
+     "votes": {}
+    },
+    {
+     "id": "n16",
+     "text": "Book QA time as a fixed block in the plan",
+     "author": "Priya Nair",
+     "x": 56,
+     "y": 828,
+     "frame": "F3",
+     "color": "blue",
+     "votes": {}
+    }
+   ],
+   "clusters": [],
+   "actions": [],
+   "facilitation": null,
+   "stage": 0
+  },
+  {
+   "id": "b4",
+   "title": "Pallas Insurance stakeholder map",
+   "template": "stakeholder",
+   "client": "Pallas Insurance",
+   "date": "2026-11-09",
+   "participants": [
+    {
+     "name": "Alex Romero",
+     "role": "Sales, Brightwork",
+     "email": "alex@brightwork.example"
+    },
+    {
+     "name": "Maya Chen",
+     "role": "Managing director, Brightwork",
+     "email": "maya@brightwork.example"
+    },
+    {
+     "name": "Jordan Blake",
+     "role": "Delivery lead, Brightwork",
+     "email": "jordan@brightwork.example"
+    }
+   ],
+   "frames": [
+    {
+     "id": "F1",
+     "title": "Manage closely",
+     "color": "pink",
+     "hint": "High influence, high interest",
+     "x": 40,
+     "y": 40.0,
+     "w": 748,
+     "h": 560,
+     "y0": 40
+    },
+    {
+     "id": "F2",
+     "title": "Keep satisfied",
+     "color": "orange",
+     "hint": "High influence, lower interest",
+     "x": 828,
+     "y": 40.0,
+     "w": 748,
+     "h": 560,
+     "y0": 40
+    },
+    {
+     "id": "F3",
+     "title": "Keep informed",
+     "color": "blue",
+     "hint": "Lower influence, high interest",
+     "x": 40,
+     "y": 640.0,
+     "w": 748,
+     "h": 560,
+     "y0": 640
+    },
+    {
+     "id": "F4",
+     "title": "Monitor",
+     "color": "green",
+     "hint": "Lower influence, lower interest",
+     "x": 828,
+     "y": 640.0,
+     "w": 748,
+     "h": 560,
+     "y0": 640
+    }
+   ],
+   "notes": [
+    {
+     "id": "n1",
+     "text": "Nora Lindqvist, Head of Procurement: owns the supplier checklist; SSO is a must-have",
+     "author": "Alex Romero",
+     "x": 238,
+     "y": 122,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Alex Romero": 1
+     }
+    },
+    {
+     "id": "n2",
+     "text": "Sofia Ek, IT Security Lead: runs the vendor security review",
+     "author": "Jordan Blake",
+     "x": 56,
+     "y": 122,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Jordan Blake": 2
+     }
+    },
+    {
+     "id": "n3",
+     "text": "Linnea Berg, Claims Director: the portal's main user; wants claims data restricted",
+     "author": "Alex Romero",
+     "x": 56,
+     "y": 272,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Alex Romero": 1
+     }
+    },
+    {
+     "id": "n4",
+     "text": "Agnes Lund, COO: our sponsor; met Alex twice",
+     "author": "Maya Chen",
+     "x": 238,
+     "y": 272,
+     "frame": "F1",
+     "color": "pink",
+     "votes": {
+      "Maya Chen": 1
+     }
+    },
+    {
+     "id": "n5",
+     "text": "Erik Sand, CIO: signs off security; has not met us yet",
+     "author": "Jordan Blake",
+     "x": 844,
+     "y": 122,
+     "frame": "F2",
+     "color": "orange",
+     "votes": {
+      "Jordan Blake": 2,
+      "Maya Chen": 2
+     }
+    },
+    {
+     "id": "n6",
+     "text": "Henrik Dahl, CFO: approves any budget over $150k",
+     "author": "Maya Chen",
+     "x": 1026,
+     "y": 122,
+     "frame": "F2",
+     "color": "orange",
+     "votes": {
+      "Maya Chen": 2
+     }
+    },
+    {
+     "id": "n7",
+     "text": "Ola Nyberg, legal counsel: reviews the MSA",
+     "author": "Alex Romero",
+     "x": 1208,
+     "y": 122,
+     "frame": "F2",
+     "color": "orange",
+     "votes": {
+      "Alex Romero": 1
+     }
+    },
+    {
+     "id": "n8",
+     "text": "Claims team leads (6 people): daily users",
+     "author": "Alex Romero",
+     "x": 56,
+     "y": 722,
+     "frame": "F3",
+     "color": "blue",
+     "votes": {
+      "Alex Romero": 1
+     }
+    },
+    {
+     "id": "n9",
+     "text": "Marketing team: wants a newsletter link in the portal",
+     "author": "Alex Romero",
+     "x": 844,
+     "y": 722,
+     "frame": "F4",
+     "color": "green",
+     "votes": {}
+    },
+    {
+     "id": "n10",
+     "text": "Brokers: hear about portal updates second-hand",
+     "author": "Jordan Blake",
+     "x": 1026,
+     "y": 722,
+     "frame": "F4",
+     "color": "green",
+     "votes": {}
+    }
+   ],
+   "clusters": [
+    {
+     "id": "c1",
+     "label": "Security gatekeepers",
+     "summary": "Procurement and IT security decide whether we pass.",
+     "note_ids": [
+      "n1",
+      "n2"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c2",
+     "label": "Business sponsors",
+     "summary": "The COO sponsors it and the claims director will use it most.",
+     "note_ids": [
+      "n3",
+      "n4"
+     ],
+     "by": "claude"
+    },
+    {
+     "id": "c3",
+     "label": "Sign-off chain",
+     "summary": "CIO, CFO and legal each have to say yes.",
+     "note_ids": [
+      "n5",
+      "n6",
+      "n7"
+     ],
+     "by": "claude"
+    }
+   ],
+   "actions": [],
+   "facilitation": null,
+   "stage": 2
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "note": "Saved Claude answers for the demo. They pass the same checks as live answers.",
+ "boards": {
+  "b1": {
+   "clusters": {
+    "clusters": [
+     {
+      "label": "Delivery speed for drivers",
+      "summary": "Drivers lose time on slots and gate codes.",
+      "note_ids": [
+       "n1",
+       "n2"
+      ]
+     },
+     {
+      "label": "Driver app essentials",
+      "summary": "The app has to work on the road, even offline.",
+      "note_ids": [
+       "n5",
+       "n7"
+      ]
+     },
+     {
+      "label": "Devices and data",
+      "summary": "Old scanners and an unowned spreadsheet could stall the app.",
+      "note_ids": [
+       "n10",
+       "n11"
+      ]
+     },
+     {
+      "label": "People and timing",
+      "summary": "The peak-season freeze and the union consultation set the pace.",
+      "note_ids": [
+       "n12",
+       "n13"
+      ]
+     },
+     {
+      "label": "Testing and sign-off",
+      "summary": "Who approves the design and who tests it is still open.",
+      "note_ids": [
+       "n14",
+       "n15"
+      ]
+     }
+    ]
+   },
+   "facilitation": {
+    "observations": [
+     {
+      "text": "Most votes sit on timing and people risks, not on the technology.",
+      "note_ids": [
+       "n12",
+       "n13"
+      ]
+     },
+     {
+      "text": "Old scanners and the gate-code spreadsheet could block the driver app even if the code is ready.",
+      "note_ids": [
+       "n10",
+       "n11"
+      ]
+     },
+     {
+      "text": "Drivers' time on the road is the shared goal across ops and delivery.",
+      "note_ids": [
+       "n1",
+       "n2"
+      ]
+     }
+    ],
+    "questions": [
+     "What happens to a driver in a dead zone today when the app cannot reach the server?",
+     "Who has the final say on the driver app design if ops and HR disagree?"
+    ],
+    "gaps": [
+     "Nobody has said how success will be measured after launch.",
+     "No note covers training drivers on the new app."
+    ],
+    "next_step": "Confirm an owner and a date for each risk action before the meeting ends."
+   },
+   "actions": {
+    "actions": [
+     {
+      "title": "Test the driver app on the old handheld scanners",
+      "owner": "Sam Ito",
+      "due": "2026-11-11",
+      "note_ids": [
+       "n10"
+      ],
+      "acceptance": "We know which scanner models run the app, with a list of any that need replacing."
+     },
+     {
+      "title": "Name an owner for gate codes and move them out of the spreadsheet",
+      "owner": "Mei Tan",
+      "due": "2026-11-14",
+      "note_ids": [
+       "n11"
+      ],
+      "acceptance": "One named owner, and gate codes load into the driver app from a maintained source."
+     },
+     {
+      "title": "Plan the last release before the Nov 24 freeze",
+      "owner": "Jordan Blake",
+      "due": "2026-11-12",
+      "note_ids": [
+       "n12"
+      ],
+      "acceptance": "A release plan with the final production release before Nov 24, agreed with Raj."
+     },
+     {
+      "title": "Book the union consultation before any location tracking",
+      "owner": "Raj Patel",
+      "due": "2026-11-18",
+      "note_ids": [
+       "n13"
+      ],
+      "acceptance": "The consultation date is booked and location tracking stays off until it has happened."
+     },
+     {
+      "title": "Recruit 5 drivers for testing in week 2",
+      "owner": "Jordan Blake",
+      "due": "2026-11-13",
+      "note_ids": [
+       "n15"
+      ],
+      "acceptance": "Five named drivers with testing slots in week 2."
+     }
+    ]
+   }
+  },
+  "b2": {
+   "clusters": {
+    "clusters": [
+     {
+      "label": "Data migration",
+      "summary": "Migration is slow and untested on real files.",
+      "note_ids": [
+       "n1",
+       "n2"
+      ]
+     },
+     {
+      "label": "Scope creep",
+      "summary": "Requirements keep arriving and the billing view was never agreed.",
+      "note_ids": [
+       "n3",
+       "n4"
+      ]
+     },
+     {
+      "label": "Adoption",
+      "summary": "Associates stay on email and training lands in the wrong week.",
+      "note_ids": [
+       "n5",
+       "n6"
+      ]
+     },
+     {
+      "label": "Security and sign-in",
+      "summary": "Sign-in and the security review could block go-live.",
+      "note_ids": [
+       "n7",
+       "n8"
+      ]
+     },
+     {
+      "label": "Delivery signals",
+      "summary": "Slipping dry runs and late change requests.",
+      "note_ids": [
+       "n9",
+       "n10"
+      ]
+     },
+     {
+      "label": "Adoption and security signals",
+      "summary": "Low pilot logins and an unreturned questionnaire.",
+      "note_ids": [
+       "n11",
+       "n12"
+      ]
+     }
+    ]
+   },
+   "facilitation": {
+    "observations": [
+     {
+      "text": "Data migration gets the most votes: the room doubts the plan has been tested on real files.",
+      "note_ids": [
+       "n1",
+       "n2"
+      ]
+     },
+     {
+      "text": "Scope creep is close behind, and the billing view is the open question.",
+      "note_ids": [
+       "n3",
+       "n4"
+      ]
+     },
+     {
+      "text": "The client side expects the security review to be the late blocker.",
+      "note_ids": [
+       "n8",
+       "n12"
+      ]
+     }
+    ],
+    "questions": [
+     "What would have to be true for the dry run to finish before Dec 5?",
+     "Who on the client side can say no to a new requirement after sign-off?"
+    ],
+    "gaps": [
+     "Nobody has mentioned a rollback plan if go-live fails.",
+     "No note covers who supports users in the first week."
+    ],
+    "next_step": "Turn the four top clusters into actions with owners."
+   },
+   "actions": {
+    "actions": [
+     {
+      "title": "Run a full-copy migration dry run and time it",
+      "owner": "Sam Ito",
+      "due": "2026-11-27",
+      "note_ids": [
+       "n1",
+       "n2",
+       "n13"
+      ],
+      "acceptance": "A timed dry run on a full copy of the matter files, with the result shared with Oliver."
+     },
+     {
+      "title": "Agree a change budget and freeze scope at sign-off",
+      "owner": "Jordan Blake",
+      "due": "2026-11-20",
+      "note_ids": [
+       "n3",
+       "n4",
+       "n14"
+      ],
+      "acceptance": "A signed scope with a change budget, including the client billing view."
+     },
+     {
+      "title": "Return the security questionnaire by Dec 12 and book the IT review",
+      "owner": "Oliver Grant",
+      "due": "2026-12-12",
+      "note_ids": [
+       "n7",
+       "n8",
+       "n12"
+      ],
+      "acceptance": "Questionnaire returned and the IT security review date in the plan."
+     },
+     {
+      "title": "Move associate training out of Christmas week and track pilot logins",
+      "owner": "Amira Shah",
+      "due": "2026-12-04",
+      "note_ids": [
+       "n5",
+       "n6",
+       "n11"
+      ],
+      "acceptance": "Training is booked before Christmas week and pilot logins are reported weekly."
+     }
+    ]
+   }
+  },
+  "b3": {
+   "clusters": {
+    "clusters": [
+     {
+      "label": "Fast client decisions",
+      "summary": "Stand-ups and quick approvals kept things moving.",
+      "note_ids": [
+       "n2",
+       "n5"
+      ]
+     },
+     {
+      "label": "Smooth delivery",
+      "summary": "Photos and the payment switch landed without drama.",
+      "note_ids": [
+       "n3",
+       "n4"
+      ]
+     },
+     {
+      "label": "Inventory feed",
+      "summary": "The feed broke and nobody on the client side owned it.",
+      "note_ids": [
+       "n7",
+       "n9"
+      ]
+     },
+     {
+      "label": "Late scope changes",
+      "summary": "Gift cards arrived late and the date did not move.",
+      "note_ids": [
+       "n6",
+       "n8",
+       "n12"
+      ]
+     },
+     {
+      "label": "Late discovery and squeezed QA",
+      "summary": "Tax rules surfaced late and QA got the last days.",
+      "note_ids": [
+       "n10",
+       "n11"
+      ]
+     },
+     {
+      "label": "Process fixes",
+      "summary": "Triage change requests and protect QA time.",
+      "note_ids": [
+       "n14",
+       "n16"
+      ]
+     },
+     {
+      "label": "Checks before build",
+      "summary": "Test the feed and list the rules up front.",
+      "note_ids": [
+       "n13",
+       "n15"
+      ]
+     }
+    ]
+   },
+   "facilitation": {
+    "observations": [
+     {
+      "text": "Problems cluster around the inventory feed and late scope; both have matching ideas already.",
+      "note_ids": [
+       "n7",
+       "n9",
+       "n13"
+      ]
+     },
+     {
+      "text": "The client's quick approvals are the strongest positive.",
+      "note_ids": [
+       "n2",
+       "n5"
+      ]
+     }
+    ],
+    "questions": [
+     "When the gift card scope arrived, what stopped us moving the date?",
+     "What would have caught the Canada tax rules at kick-off?"
+    ],
+    "gaps": [
+     "Nobody has mentioned post-launch support or monitoring."
+    ],
+    "next_step": "Group the notes, then give everyone five dots to vote."
+   },
+   "actions": {
+    "actions": [
+     {
+      "title": "Add a contract test for the inventory feed to CI",
+      "owner": "Sam Ito",
+      "due": "2026-11-24",
+      "note_ids": [
+       "n7",
+       "n13"
+      ],
+      "acceptance": "The CI build fails when the inventory feed changes shape."
+     },
+     {
+      "title": "Name a client-side owner for the inventory feed",
+      "owner": "Hannah Brooks",
+      "due": "2026-11-17",
+      "note_ids": [
+       "n9"
+      ],
+      "acceptance": "One named person at Marigold owns the feed and is on the alert list."
+     },
+     {
+      "title": "Run change requests through a weekly triage that moves the date or the scope",
+      "owner": "Jordan Blake",
+      "due": "2026-11-17",
+      "note_ids": [
+       "n6",
+       "n8",
+       "n12",
+       "n14"
+      ],
+      "acceptance": "Every change request has a recorded decision: new date, traded scope or declined."
+     },
+     {
+      "title": "Add tax and shipping rules to the kick-off checklist and book QA as a fixed block",
+      "owner": "Priya Nair",
+      "due": "2026-11-21",
+      "note_ids": [
+       "n10",
+       "n11",
+       "n15",
+       "n16"
+      ],
+      "acceptance": "The kick-off template has the checklist and the plan template has a protected QA block."
+     }
+    ]
+   }
+  },
+  "b4": {
+   "clusters": {
+    "clusters": [
+     {
+      "label": "Security gatekeepers",
+      "summary": "Procurement and IT security decide whether we pass.",
+      "note_ids": [
+       "n1",
+       "n2"
+      ]
+     },
+     {
+      "label": "Business sponsors",
+      "summary": "The COO sponsors it and the claims director will use it most.",
+      "note_ids": [
+       "n3",
+       "n4"
+      ]
+     },
+     {
+      "label": "Sign-off chain",
+      "summary": "CIO, CFO and legal each have to say yes.",
+      "note_ids": [
+       "n5",
+       "n6",
+       "n7"
+      ]
+     }
+    ]
+   },
+   "facilitation": {
+    "observations": [
+     {
+      "text": "The CIO is the most-voted person and nobody has met him yet.",
+      "note_ids": [
+       "n5"
+      ]
+     },
+     {
+      "text": "Two of the four people in Manage closely are about security and access.",
+      "note_ids": [
+       "n1",
+       "n2"
+      ]
+     }
+    ],
+    "questions": [
+     "Who could introduce us to Erik Sand?",
+     "What does Henrik Dahl need to see to approve the budget?"
+    ],
+    "gaps": [
+     "Nobody has mapped the brokers' interest in the portal beyond updates."
+    ],
+    "next_step": "Write one engagement step per person in Manage closely and Keep satisfied."
+   },
+   "actions": {
+    "actions": [
+     {
+      "title": "Book an intro with Erik Sand before the security review",
+      "owner": "Alex Romero",
+      "due": "2026-11-20",
+      "note_ids": [
+       "n5"
+      ],
+      "acceptance": "A meeting with the CIO is in the calendar before the security review starts."
+     },
+     {
+      "title": "Send Sofia Ek our security pack and single sign-on plan",
+      "owner": "Jordan Blake",
+      "due": "2026-11-16",
+      "note_ids": [
+       "n1",
+       "n2"
+      ],
+      "acceptance": "Sofia has the pack and the SSO plan, and Nora is copied."
+     },
+     {
+      "title": "Show Linnea Berg a demo of restricted claims data",
+      "owner": "Jordan Blake",
+      "due": "2026-11-25",
+      "note_ids": [
+       "n3",
+       "n4"
+      ],
+      "acceptance": "Linnea has seen claims data limited to named staff; Agnes gets the summary."
+     },
+     {
+      "title": "Prepare a pricing option under $150k for Henrik Dahl",
+      "owner": "Maya Chen",
+      "due": "2026-11-27",
+      "note_ids": [
+       "n6",
+       "n7"
+      ],
+      "acceptance": "An option below the CFO approval threshold, checked with legal for MSA terms."
+     }
+    ]
+   }
+  }
+ }
+}

@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**26 tools available. 5 more coming.**
+**27 tools available. 4 more coming.**
 
-## Start with Roadmap Engine : Tool 26
+## Start with Workshop AI : Tool 27
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/26-roadmap-engine
+cd Adi-AI-Tools/27-workshop-ai
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Roadmap Engine's complete guide →](26-roadmap-engine/HOW_TO_USE.md)
+[Open Workshop AI's complete guide →](27-workshop-ai/HOW_TO_USE.md)
 
 ## The tools
 
@@ -48,6 +48,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 24 | [Portfolio Command](24-portfolio-command/HOW_TO_USE.md) | Portfolio management: fund, fix or kill, what it frees up, and what each month of delay costs. |
 | 25 | [Runway](25-runway/HOW_TO_USE.md) | Cash and resourcing forecast from how late each client really pays: which week cash runs short. |
 | 26 | [Roadmap Engine](26-roadmap-engine/HOW_TO_USE.md) | Feedback from calls, tickets and email grouped into themes and scored into a roadmap you can defend. |
+| 27 | [Workshop AI](27-workshop-ai/HOW_TO_USE.md) | An AI-facilitated board for kick-offs, pre-mortems, retros and stakeholder maps, with actions written to the backlog. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -117,6 +118,8 @@ Portfolio Command was checked in Chrome with fictional projects: calls and filte
 Runway was checked in Chrome using fictional books: forecast week details, scenario previews, explicit Save and Reset, hiring headroom, chase tracking, CSV downloads, delayed results and restart persistence. Demo mode ignores credentials and uses saved answers or templates. Percentiles and risk percentages are model estimates, not calibrated financial probabilities. Hiring headroom checks the base forecast only. Chase labels do not reconcile payments. Week details show illustrative flows and at most eight entries per direction. Live Claude, real accounting/Stripe/CRM accounts, third-party CSV compatibility, external MCP clients and Windows setup remain unverified.
 
 Roadmap Engine was checked in Chrome using fictional feedback: processing, source/account filters, manual quote linking, RICE overrides, board planning and moves, cited questions, brief refresh, imports/exports, delayed responses and local persistence. Demo mode ignores credentials and disables Jira. RICE uses configurable heuristics; revenue reach includes prospects, confidence is not a probability, and auto-plan checks total person-weeks without dependencies, skills or dates. Imports are additive feedback snapshots, not full workspace restores. Quote checks support human review, not truth verification. Live Claude, real Jira, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
+
+Workshop AI was checked in Chrome using fictional workshops: notes, clustering, facilitation, voting limits, action edits, source links, exports, imports, delayed navigation and local restart persistence. Demo mode ignores credentials and disables Jira connections. This is a single-user facilitation workspace; participant names are not authenticated users. Owners may remain to be agreed. Re-drafting replaces actions; JSON import adds notes rather than restoring the board. Votes are counted in code, while summaries, owners and dates need human review. The max_cost_usd setting is not an enforced cap. Live Claude, real Jira, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
 
 ## Tools are the easy part
 
