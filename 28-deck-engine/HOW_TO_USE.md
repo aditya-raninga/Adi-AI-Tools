@@ -6,13 +6,13 @@ Turn your numbers and rough notes into a finished slide deck in the browser, wit
 
 Deck Engine builds three kinds of decks: a steering committee pack, a client quarterly business review and a board update. You give it the numbers (this period, last period, plan) and your rough notes under the headings wins, misses, risks and asks. The app works out every change, verdict and the overall red, amber or green status itself, and Claude writes the words around them.
 
-Before anything is shown, the anti-spin guard checks the draft: a miss turned into a win, a miss softened with upbeat wording, a miss or a worse metric left out, a risk dropped, an owner nobody named, a vague ask kept in, or a number that is not in your facts. Claude is told about each problem and rewrites the draft; anything still wrong is fixed by the app, and the deck says what was fixed.
+Before a generated deck is shown, rule-based checks look for: a miss turned into a win, a miss softened with upbeat wording, a miss or a worse metric left out, a risk dropped, an owner nobody named, a vague ask kept in, or a number that is not in your facts. For live writing, detected problems go back to Claude for one repair attempt. Remaining validation failures use a plain fallback; targeted spin rules can restore source wording. The panel reports detected problems and fixes. These checks are not truth verification.
 
 The main features:
 
-- **Three deck types**: SteerCo (with a milestone timeline), QBR and board update (with runway worked out from cash).
+- **Three deck types**: SteerCo, QBR and board update. Preloaded demo sources also illustrate milestone timelines and runway calculations; the New deck form does not import those source fields.
 - **Slides in the browser**: title, summary with overall status, metric cards with plan markers, wins, misses, risks with owners, milestones, decisions and asks, and a closing slide. Three themes.
-- **Edit by clicking**: change any text on a slide. The guard re-checks deck content after every edit, and "Apply honest fixes" puts the plain truth back.
+- **Edit by clicking**: change editable narrative fields. The guard re-checks deck content after each saved edit. "Apply honest fixes" restores source wording for supported spin rules; review any remaining flags yourself.
 - **Present mode**: full screen, arrow keys, speaker notes with N.
 - **Print to PDF**: one slide per page at 16:9, from your browser's print dialog. Markdown and JSON exports too.
 - **Honesty panel**: what the guard caught in Claude's first draft, what it fixed, and the facts every slide is built from.
