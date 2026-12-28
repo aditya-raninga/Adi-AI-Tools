@@ -1,0 +1,105 @@
+[
+ {
+  "id": "G-lena",
+  "person": "lena-fischer",
+  "title": "Lead client demos on her own",
+  "area": "Client skills",
+  "keywords": [
+   "demo"
+  ],
+  "target_count": 3,
+  "target_date": "2026-12-18",
+  "next_step": "Run the Marigold sprint review end to end."
+ },
+ {
+  "id": "G-sam",
+  "person": "sam-okafor",
+  "title": "Mentor a junior engineer",
+  "area": "Leadership",
+  "keywords": [
+   "pairing",
+   "mentor"
+  ],
+  "target_count": 3,
+  "target_date": "2027-01-29",
+  "next_step": "Set up a weekly pairing slot with Kofi."
+ },
+ {
+  "id": "G-kofi",
+  "person": "kofi-mensah",
+  "title": "Own a production release",
+  "area": "Engineering",
+  "tags": [
+   "release"
+  ],
+  "keywords": [
+   "release"
+  ],
+  "target_count": 2,
+  "target_date": "2026-12-11",
+  "next_step": "Own the Copperline release checklist next sprint."
+ },
+ {
+  "id": "G-jonah",
+  "person": "jonah-reyes",
+  "title": "Automate the regression suite",
+  "area": "Quality",
+  "tags": [
+   "automation"
+  ],
+  "target_count": 4,
+  "target_date": "2027-01-15",
+  "next_step": "Pick the next two manual suites to automate."
+ },
+ {
+  "id": "G-ines",
+  "person": "ines-moreau",
+  "title": "Make data pipelines observable",
+  "area": "Engineering",
+  "tags": [
+   "observability"
+  ],
+  "keywords": [
+   "alerts"
+  ],
+  "target_count": 3,
+  "target_date": "2026-12-18",
+  "next_step": "Add freshness alerts to the Marigold inventory feed."
+ },
+ {
+  "id": "G-priya",
+  "person": "priya-shah",
+  "title": "Step up to portfolio lead",
+  "area": "Leadership",
+  "keywords": [
+   "budget"
+  ],
+  "target_count": 3,
+  "target_date": "2027-03-31",
+  "next_step": "Shadow the Ostrander Capital QBR."
+ },
+ {
+  "id": "G-noor",
+  "person": "noor-haddad",
+  "title": "Build the studio design system",
+  "area": "Craft",
+  "tags": [
+   "design-system"
+  ],
+  "target_count": 4,
+  "target_date": "2027-02-26",
+  "next_step": "Document the form components."
+ },
+ {
+  "id": "G-tom",
+  "person": "tom-ellery",
+  "title": "Grow the Bluefin account",
+  "area": "Client skills",
+  "keywords": [
+   "bluefin"
+  ],
+  "target_count": 3,
+  "target_date": "2027-03-31",
+  "next_step": "Propose a Q1 analytics roadmap to Bluefin."
+ }
+]

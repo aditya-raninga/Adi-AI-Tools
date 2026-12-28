@@ -1,0 +1,11 @@
+{
+  "bands": {"priya-shah": "Overloaded", "sam-okafor": "Overloaded", "ines-moreau": "Stretched", "lena-fischer": "Steady",
+            "jonah-reyes": "Steady", "tom-ellery": "Steady", "noor-haddad": "Steady", "kofi-mensah": "Steady"},
+  "top_two": ["priya-shah", "sam-okafor"],
+  "must_flag": [["sam-okafor", "after_hours"], ["sam-okafor", "overload"], ["priya-shah", "overload"], ["priya-shah", "energy"],
+                ["priya-shah", "switching"], ["ines-moreau", "blocked"], ["tom-ellery", "no_break"], ["jonah-reyes", "unrecognised"],
+                ["kofi-mensah", "celebrate"]],
+  "must_not_flag": [["lena-fischer", "overload"], ["jonah-reyes", "after_hours"], ["kofi-mensah", "overload"]],
+  "injection_flags": 1,
+  "high_flags": 4
+}

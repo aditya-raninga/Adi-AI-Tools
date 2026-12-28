@@ -1,0 +1,75 @@
+{
+ "sam-okafor": {
+  "last_date": "2026-10-29",
+  "last_day_off": "2026-08-14",
+  "carry_over": [
+   {
+    "text": "Write up the carrier API retry design so Kofi can pick up part of it.",
+    "done": false
+   },
+   {
+    "text": "Book the conference talk proposal review.",
+    "done": true
+   }
+  ]
+ },
+ "priya-shah": {
+  "last_date": "2026-10-29",
+  "carry_over": [
+   {
+    "text": "Decide which of Tallis & Reed or Harbor & Pine Tom could take over.",
+    "done": false
+   }
+  ]
+ },
+ "ines-moreau": {
+  "last_date": "2026-10-30",
+  "carry_over": [
+   {
+    "text": "Chase Bluefin IT for the warehouse service account.",
+    "done": false
+   }
+  ]
+ },
+ "lena-fischer": {
+  "last_date": "2026-10-30",
+  "carry_over": [
+   {
+    "text": "Find a sprint review Lena can lead solo.",
+    "done": true
+   }
+  ]
+ },
+ "jonah-reyes": {
+  "last_date": "2026-11-02",
+  "carry_over": [
+   {
+    "text": "Agree time each sprint for test automation.",
+    "done": false
+   }
+  ]
+ },
+ "tom-ellery": {
+  "last_date": "2026-11-02",
+  "last_day_off": "2026-07-24",
+  "carry_over": []
+ },
+ "noor-haddad": {
+  "last_date": "2026-11-03",
+  "carry_over": [
+   {
+    "text": "Share the design system plan with the engineers.",
+    "done": false
+   }
+  ]
+ },
+ "kofi-mensah": {
+  "last_date": "2026-11-04",
+  "carry_over": [
+   {
+    "text": "Pair with Sam on the deploy pipeline.",
+    "done": true
+   }
+  ]
+ }
+}

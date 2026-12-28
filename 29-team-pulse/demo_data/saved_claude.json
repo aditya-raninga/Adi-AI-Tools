@@ -1,0 +1,276 @@
+{
+ "team": {
+  "headline": "Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate.",
+  "people": [
+   {
+    "person_id": "priya-shah",
+    "support_note": "Priya is carrying 9 points against a capacity of 6. The most useful thing you can do is agree what to move or drop. Start by listening, then look at the 3-project split together.",
+    "agenda_opener": "Thanks for making time, Priya. This is your half hour: what would you like to cover first?",
+    "talking_points": [
+     {
+      "item_id": "priya-shah-1",
+      "text": "You shared that your energy was 2/5 last week. How are you doing, honestly?"
+     },
+     {
+      "item_id": "priya-shah-2",
+      "text": "You have 9 points open against a capacity of 6. What could we move, drop or push back on?"
+     },
+     {
+      "item_id": "priya-shah-3",
+      "text": "You are working across 3 projects (HAR, MAR, TAL). Which one could someone else own?"
+     },
+     {
+      "item_id": "priya-shah-4",
+      "text": "Say thanks: Aditya wrote “@Priya Shah and @Tom Ellery handled the Harbor & Pine budget conversation brilliantly.” (Slack #kudos, 2026-10-21)."
+     },
+     {
+      "item_id": "priya-shah-5",
+      "text": "Goal: Step up to portfolio lead. 1 piece(s) of evidence so far (33% of the way). Shadow the Ostrander Capital QBR."
+     },
+     {
+      "item_id": "priya-shah-6",
+      "text": "From 2026-10-29: Decide which of Tallis & Reed or Harbor & Pine Tom could take over."
+     }
+    ],
+    "recognition_draft": "A big thank you to Priya this month. Priya closed HAR-32, TAL-78, MAR-212, steady work that kept the projects moving. As Aditya said: “@Priya Shah and @Tom Ellery handled the Harbor & Pine budget conversation brilliantly.”"
+   },
+   {
+    "person_id": "sam-okafor",
+    "support_note": "Sam has been working into evenings and weekends for weeks. Ask what is pulling them there and take something off the plate. The most useful thing you can do is agree what to move or drop.",
+    "agenda_opener": "Thanks for making time, Sam. This is your half hour: what would you like to cover first?",
+    "talking_points": [
+     {
+      "item_id": "sam-okafor-1",
+      "text": "Start with Sam, not the work: how has the last fortnight felt?"
+     },
+     {
+      "item_id": "sam-okafor-2",
+      "text": "You have 19 points open against a capacity of 8. What could we move, drop or push back on?"
+     },
+     {
+      "item_id": "sam-okafor-3",
+      "text": "38% of your work messages last week were outside working hours. What is pulling you into evenings and weekends?"
+     },
+     {
+      "item_id": "sam-okafor-4",
+      "text": "Say thanks: Kofi Mensah wrote “Thanks @Sam Okafor for pairing with me on the deploy pipeline all week.” (Slack #kudos, 2026-11-05)."
+     },
+     {
+      "item_id": "sam-okafor-5",
+      "text": "Goal: Mentor a junior engineer. 1 piece(s) of evidence so far (33% of the way). Set up a weekly pairing slot with Kofi."
+     },
+     {
+      "item_id": "sam-okafor-6",
+      "text": "From 2026-10-29: Write up the carrier API retry design so Kofi can pick up part of it."
+     }
+    ],
+    "recognition_draft": "A big thank you to Sam this month. Sam closed KES-144, COP-66, KES-145, steady work that kept the projects moving. As Kofi Mensah said: “Thanks @Sam Okafor for pairing with me on the deploy pipeline all week.”"
+   },
+   {
+    "person_id": "ines-moreau",
+    "support_note": "Ines lost most of last week waiting on BLU-109. Chasing that blocker yourself will help more than any pep talk.",
+    "agenda_opener": "Thanks for making time, Ines. This is your half hour: what would you like to cover first?",
+    "talking_points": [
+     {
+      "item_id": "ines-moreau-1",
+      "text": "Start with Ines, not the work: how has the last fortnight felt?"
+     },
+     {
+      "item_id": "ines-moreau-3",
+      "text": "BLU-109 is blocked. What do you need from me to unblock it, and who should I chase?"
+     },
+     {
+      "item_id": "ines-moreau-2",
+      "text": "Your plate looks manageable: 11 points open, capacity 8. Does that match how it feels?"
+     },
+     {
+      "item_id": "ines-moreau-4",
+      "text": "Say thanks: Aditya wrote “@Ines Moreau your pipeline alerts caught the Bluefin data gap before the client did.” (Slack #kudos, 2026-10-28)."
+     },
+     {
+      "item_id": "ines-moreau-5",
+      "text": "Goal: Make data pipelines observable. 2 piece(s) of evidence so far (67% of the way). Add freshness alerts to the Marigold inventory feed."
+     },
+     {
+      "item_id": "ines-moreau-6",
+      "text": "From 2026-10-30: Chase Bluefin IT for the warehouse service account."
+     }
+    ],
+    "recognition_draft": "A big thank you to Ines this month. Ines closed BLU-86, BLU-87, MAR-217, steady work that kept the projects moving. As Aditya said: “@Ines Moreau your pipeline alerts caught the Bluefin data gap before the client did.”"
+   },
+   {
+    "person_id": "noor-haddad",
+    "support_note": "Noor had a good week and was recognised for it. Celebrate it with them.",
+    "agenda_opener": "Thanks for making time, Noor. This is your half hour: what would you like to cover first?",
+    "talking_points": [
+     {
+      "item_id": "noor-haddad-1",
+      "text": "Start with Noor, not the work: how has the last fortnight felt?"
+     },
+     {
+      "item_id": "noor-haddad-2",
+      "text": "Your plate looks manageable: 7 points open, capacity 6. Does that match how it feels?"
+     },
+     {
+      "item_id": "noor-haddad-3",
+      "text": "Say thanks: Aditya wrote “@Noor Haddad the new onboarding flows for Copperline are beautiful. Thank you!” (Slack #kudos, 2026-09-30)."
+     },
+     {
+      "item_id": "noor-haddad-4",
+      "text": "Goal: Build the studio design system. 1 piece(s) of evidence so far (25% of the way). Document the form components."
+     },
+     {
+      "item_id": "noor-haddad-5",
+      "text": "From 2026-11-03: Share the design system plan with the engineers."
+     }
+    ],
+    "recognition_draft": "A big thank you to Noor this month. Noor closed COP-76, MAR-227, COP-78, steady work that kept the projects moving. As Aditya said: “@Noor Haddad the new onboarding flows for Copperline are beautiful. Thank you!”"
+   },
+   {
+    "person_id": "tom-ellery",
+    "support_note": "Tom has gone 108 days without a day off. Help them plan a proper break before year end.",
+    "agenda_opener": "Thanks for making time, Tom. This is your half hour: what would you like to cover first?",
+    "talking_points": [
+     {
+      "item_id": "tom-ellery-1",
+      "text": "Start with Tom, not the work: how has the last fortnight felt?"
+     },
+     {
+      "item_id": "tom-ellery-2",
+      "text": "Your plate looks manageable: 7 points open, capacity 6. Does that match how it feels?"
+     },
+     {
+      "item_id": "tom-ellery-5",
+      "text": "It has been 108 days since your last day off. Shall we pencil some time in?"
+     },
+     {
+      "item_id": "tom-ellery-3",
+      "text": "Say thanks: Aditya wrote “@Priya Shah and @Tom Ellery handled the Harbor & Pine budget conversation brilliantly.” (Slack #kudos, 2026-10-21)."
+     },
+     {
+      "item_id": "tom-ellery-4",
+      "text": "Goal: Grow the Bluefin account. 0 piece(s) of evidence so far (0% of the way). Propose a Q1 analytics roadmap to Bluefin."
+     }
+    ],
+    "recognition_draft": "A big thank you to Tom this month. Tom closed BLU-103, BLU-104, BLU-106, steady work that kept the projects moving. As Aditya said: “@Priya Shah and @Tom Ellery handled the Harbor & Pine budget conversation brilliantly.”"
+   },
+   {
+    "person_id": "lena-fischer",
+    "support_note": "Lena had a good week and was recognised for it. Celebrate it with them.",
+    "agenda_opener": "Thanks for making time, Lena. This is your half hour: what would you like to cover first?",
+    "talking_points": [
+     {
+      "item_id": "lena-fischer-1",
+      "text": "Start with Lena, not the work: how has the last fortnight felt?"
+     },
+     {
+      "item_id": "lena-fischer-2",
+      "text": "Your plate looks manageable: 8 points open, capacity 8. Does that match how it feels?"
+     },
+     {
+      "item_id": "lena-fischer-3",
+      "text": "Say thanks: Aditya wrote “@Lena Fischer the Kestrel exceptions view demo landed really well with Raj.” (Slack #kudos, 2026-11-06)."
+     },
+     {
+      "item_id": "lena-fischer-4",
+      "text": "Say thanks: Mia Chen (Kestrel Logistics) wrote “The shipment exceptions view is really clear, the ops team picked it up immediately.” (Client email, 2026-10-14)."
+     },
+     {
+      "item_id": "lena-fischer-5",
+      "text": "Goal: Lead client demos on her own. 3 piece(s) of evidence so far (100% of the way). Run the Marigold sprint review end to end."
+     }
+    ],
+    "recognition_draft": "A big thank you to Lena this month. Lena closed KES-156, KES-157, MAR-222, steady work that kept the projects moving. As Aditya said: “@Lena Fischer the Kestrel exceptions view demo landed really well with Raj.”"
+   },
+   {
+    "person_id": "kofi-mensah",
+    "support_note": "Kofi had a good week and was recognised for it. Celebrate it with them.",
+    "agenda_opener": "Thanks for making time, Kofi. This is your half hour: what would you like to cover first?",
+    "talking_points": [
+     {
+      "item_id": "kofi-mensah-1",
+      "text": "Start with Kofi, not the work: how has the last fortnight felt?"
+     },
+     {
+      "item_id": "kofi-mensah-2",
+      "text": "Your plate looks manageable: 5 points open, capacity 5. Does that match how it feels?"
+     },
+     {
+      "item_id": "kofi-mensah-3",
+      "text": "Say thanks: Sam Okafor wrote “@Kofi Mensah shipped his first production release on Thursday. Proud moment!” (Slack #kudos, 2026-11-06)."
+     },
+     {
+      "item_id": "kofi-mensah-4",
+      "text": "Say thanks: Lena Fischer wrote “@Kofi Mensah fixed the flaky build before anyone asked. Legend.” (Slack #kudos, 2026-10-14)."
+     },
+     {
+      "item_id": "kofi-mensah-5",
+      "text": "Goal: Own a production release. 2 piece(s) of evidence so far (100% of the way). Own the Copperline release checklist next sprint."
+     }
+    ],
+    "recognition_draft": "A big thank you to Kofi this month. Kofi closed COP-88, COP-89, COP-90, steady work that kept the projects moving. As Sam Okafor said: “@Kofi Mensah shipped his first production release on Thursday. Proud moment!”"
+   },
+   {
+    "person_id": "jonah-reyes",
+    "support_note": "Jonah keeps delivering quietly and nobody has said thank you lately. Make the thanks specific.",
+    "agenda_opener": "Thanks for making time, Jonah. This is your half hour: what would you like to cover first?",
+    "talking_points": [
+     {
+      "item_id": "jonah-reyes-1",
+      "text": "Start with Jonah, not the work: how has the last fortnight felt?"
+     },
+     {
+      "item_id": "jonah-reyes-2",
+      "text": "Your plate looks manageable: 7 points open, capacity 8. Does that match how it feels?"
+     },
+     {
+      "item_id": "jonah-reyes-3",
+      "text": "Thank Jonah for steady delivery: 33 points done with no recognition in 6 weeks."
+     },
+     {
+      "item_id": "jonah-reyes-4",
+      "text": "Goal: Automate the regression suite. 2 piece(s) of evidence so far (50% of the way). Pick the next two manual suites to automate."
+     },
+     {
+      "item_id": "jonah-reyes-5",
+      "text": "From 2026-11-02: Agree time each sprint for test automation."
+     }
+    ],
+    "recognition_draft": "A big thank you to Jonah this month. Jonah closed KES-165, BLU-94, KES-166, steady work that kept the projects moving."
+   }
+  ]
+ },
+ "ask": {
+  "who needs support this week": {
+   "answer": "Start with these, most urgent first:\n- Priya has been overloaded two weeks running [F01]\n- Sam has carried after-hours load 4 of the last 4 weeks [F02]\n- Sam has been overloaded two weeks running [F03]\n- Ines was blocked 5 of 5 days last week [F04]\nEach of them would benefit from you removing work or a blocker, not from a pep talk.",
+   "citations": [
+    "F01",
+    "F02",
+    "F03",
+    "F04"
+   ]
+  },
+  "who should i thank this week": {
+   "answer": "- Jonah delivered 33 points with no recognition in 6 weeks [F08]\n- Sam was recognised once last week [F09]\n- Noor was recognised once last week [F10]\n- Lena was recognised once last week [F11]\n- Kofi was recognised once last week [F12]\nSpecific thanks beats general praise: name the work.",
+   "citations": [
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12"
+   ]
+  },
+  "how is the team trending": {
+   "answer": "Average load index is 34, +2 on the week before. 2 overloaded, 1 stretched and 5 steady. Most of the rise sits with Priya [F01].",
+   "citations": [
+    "F01"
+   ]
+  },
+  "what is blocking the team": {
+   "answer": "- Ines was blocked 5 of 5 days last week: BLU-109 [F04]\nBoth blockers sit outside the team, so a nudge from you will move them fastest.",
+   "citations": [
+    "F04"
+   ]
+  }
+ }
+}

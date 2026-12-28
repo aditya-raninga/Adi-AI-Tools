@@ -2,21 +2,21 @@
 
 Free, practical AI tools for founders, project directors and scaling teams. Run them on your own computer. Try the demos without an API key; add your own Claude API key for live AI analysis. A new tool is added every day during the 31-Day AI Agent Advent Calendar.
 
-**28 tools available. 3 more coming.**
+**29 tools available. 2 more coming.**
 
-## Start with Deck Engine : Tool 28
+## Start with Team Pulse : Tool 29
 
 Download this repository with **Code → Download ZIP** and extract it, or use Git:
 
 ```bash
 git clone https://github.com/aditya-raninga/Adi-AI-Tools.git
-cd Adi-AI-Tools/28-deck-engine
+cd Adi-AI-Tools/29-team-pulse
 python3 run.py --demo
 ```
 
 Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windows use `py -3` instead of `python3` if needed. No packages, key or connected accounts are needed for the demos. Keep the terminal open; Ctrl+C stops the app. If the browser does not open, use the full session link printed in the terminal.
 
-[Open Deck Engine's complete guide →](28-deck-engine/HOW_TO_USE.md)
+[Open Team Pulse's complete guide →](29-team-pulse/HOW_TO_USE.md)
 
 ## The tools
 
@@ -50,6 +50,7 @@ Install [Python 3.9 or newer](https://www.python.org/downloads/) first. On Windo
 | 26 | [Roadmap Engine](26-roadmap-engine/HOW_TO_USE.md) | Feedback from calls, tickets and email grouped into themes and scored into a roadmap you can defend. |
 | 27 | [Workshop AI](27-workshop-ai/HOW_TO_USE.md) | An AI-facilitated board for kick-offs, pre-mortems, retros and stakeholder maps, with actions written to the backlog. |
 | 28 | [Deck Engine](28-deck-engine/HOW_TO_USE.md) | SteerCo, QBR and board drafts from numbers and notes, with anti-spin checks for review. |
+| 29 | [Team Pulse](29-team-pulse/HOW_TO_USE.md) | Team health for project leads: 1:1 prep, workload stress, recognition and growth notes from real work signals. |
 
 These are independent tools focused on core workflows, rather than complete feature-for-feature SaaS replacements.
 
@@ -123,6 +124,8 @@ Roadmap Engine was checked in Chrome using fictional feedback: processing, sourc
 Workshop AI was checked in Chrome using fictional workshops: notes, clustering, facilitation, voting limits, action edits, source links, exports, imports, delayed navigation and local restart persistence. Demo mode ignores credentials and disables Jira connections. This is a single-user facilitation workspace; participant names are not authenticated users. Owners may remain to be agreed. Re-drafting replaces actions; JSON import adds notes rather than restoring the board. Votes are counted in code, while summaries, owners and dates need human review. The max_cost_usd setting is not an enforced cap. Live Claude, real Jira, external MCP clients, third-party CSV compatibility and Windows setup remain unverified.
 
 Deck Engine was checked in Chrome using fictional decks: deck switching, inline edits and anti-spin fixes, themes, ordering/hiding, present mode, exports, CSV validation, delayed responses and restart persistence. Demo mode ignores configured credentials and disables Jira connection changes. Guard flags use phrase, similarity, source-ID and numeric-presence rules, not truth verification. Hidden slides can omit risks or misses from Present/PDF. New-deck inputs do not include cash history or milestones; demo runway uses preloaded history. Markdown exports content independently of hidden/order state; JSON is a view snapshot. max_cost_usd is not an enforced cap. Live Claude, real Jira accounts, external MCP clients, third-party export compatibility and Windows setup remain unverified.
+
+Team Pulse was checked in Chrome using fictional records: workload signals, person and 1:1 navigation, agenda ticks, ordered note saves, Markdown export, recognition, growth, trends, cited questions, delayed responses and restart persistence. Demo mode ignores configured keys and uses local fixtures. The load index uses fixed rules and is not a burnout prediction, health assessment or performance score. Missing break dates currently assume 120 days; verify signals with the person. Fixed time zones, current assignees and limited connector snapshots affect interpretation. Live Claude sends computed person facts and selected recognition to Anthropic; app-entered private notes stay local. This is a single-user workspace. Live Claude, real Jira/Slack accounts, external MCP clients, third-party export compatibility and Windows setup remain unverified.
 
 ## Tools are the easy part
 

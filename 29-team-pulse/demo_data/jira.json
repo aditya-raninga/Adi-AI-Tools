@@ -1,0 +1,3245 @@
+{
+ "issues": [
+  {
+   "key": "BLU-80",
+   "id": "30631",
+   "fields": {
+    "summary": "Warehouse ingestion job",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-07T10:00:00.000+0000",
+    "resolutiondate": "2026-09-16T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-81",
+   "id": "30633",
+   "fields": {
+    "summary": "Dashboard drill-down",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": "2026-09-23T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-82",
+   "id": "30634",
+   "fields": {
+    "summary": "Churn model refresh",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-21T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-83",
+   "id": "30635",
+   "fields": {
+    "summary": "Data quality checks",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-21T10:00:00.000+0000",
+    "resolutiondate": "2026-09-30T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-84",
+   "id": "30637",
+   "fields": {
+    "summary": "Usage metrics API",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-85",
+   "id": "30638",
+   "fields": {
+    "summary": "Pipeline alerting",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-05T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-86",
+   "id": "30639",
+   "fields": {
+    "summary": "Cohort report",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-05T10:00:00.000+0000",
+    "resolutiondate": "2026-10-14T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-87",
+   "id": "30642",
+   "fields": {
+    "summary": "Schema migration",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-88",
+   "id": "30643",
+   "fields": {
+    "summary": "Warehouse ingestion job",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-19T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-89",
+   "id": "30644",
+   "fields": {
+    "summary": "Dashboard drill-down",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-19T10:00:00.000+0000",
+    "resolutiondate": "2026-10-28T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-90",
+   "id": "30647",
+   "fields": {
+    "summary": "Churn model refresh",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-91",
+   "id": "30664",
+   "fields": {
+    "summary": "Data quality checks",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-07T10:00:00.000+0000",
+    "resolutiondate": "2026-09-16T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-92",
+   "id": "30665",
+   "fields": {
+    "summary": "Usage metrics API",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": "2026-09-23T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-93",
+   "id": "30667",
+   "fields": {
+    "summary": "Pipeline alerting",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-94",
+   "id": "30671",
+   "fields": {
+    "summary": "Automate checkout regression tests",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [
+     "automation"
+    ],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-95",
+   "id": "30674",
+   "fields": {
+    "summary": "Automate smoke tests in CI",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [
+     "automation"
+    ],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-96",
+   "id": "30677",
+   "fields": {
+    "summary": "Cohort report",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-97",
+   "id": "30678",
+   "fields": {
+    "summary": "Schema migration",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-07T10:00:00.000+0000",
+    "resolutiondate": "2026-09-16T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-98",
+   "id": "30679",
+   "fields": {
+    "summary": "Warehouse ingestion job",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-14T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-99",
+   "id": "30680",
+   "fields": {
+    "summary": "Dashboard drill-down",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": "2026-09-23T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-100",
+   "id": "30681",
+   "fields": {
+    "summary": "Churn model refresh",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-21T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-101",
+   "id": "30682",
+   "fields": {
+    "summary": "Data quality checks",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-21T10:00:00.000+0000",
+    "resolutiondate": "2026-09-30T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-102",
+   "id": "30683",
+   "fields": {
+    "summary": "Usage metrics API",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-103",
+   "id": "30684",
+   "fields": {
+    "summary": "Pipeline alerting",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-05T10:00:00.000+0000",
+    "resolutiondate": "2026-10-14T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-104",
+   "id": "30685",
+   "fields": {
+    "summary": "Cohort report",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-105",
+   "id": "30686",
+   "fields": {
+    "summary": "Schema migration",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-19T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-106",
+   "id": "30687",
+   "fields": {
+    "summary": "Warehouse ingestion job",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-19T10:00:00.000+0000",
+    "resolutiondate": "2026-10-28T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-107",
+   "id": "30688",
+   "fields": {
+    "summary": "Dashboard drill-down",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-108",
+   "id": "30689",
+   "fields": {
+    "summary": "Churn model refresh",
+    "assignee": {
+     "displayName": "Tom Ellery"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "BLU-109",
+   "id": "30718",
+   "fields": {
+    "summary": "Warehouse access for ingestion",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "BLU"
+    },
+    "labels": [],
+    "created": "2026-10-22T10:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "Blocked",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "created": "2026-10-30T09:00:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "In Progress",
+        "toString": "Blocked"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "COP-60",
+   "id": "30597",
+   "fields": {
+    "summary": "Member onboarding flow",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-07T10:00:00.000+0000",
+    "resolutiondate": "2026-09-16T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-61",
+   "id": "30598",
+   "fields": {
+    "summary": "Class booking API",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-14T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-62",
+   "id": "30600",
+   "fields": {
+    "summary": "Trainer availability sync",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": "2026-09-23T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-63",
+   "id": "30602",
+   "fields": {
+    "summary": "Push notification settings",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-21T10:00:00.000+0000",
+    "resolutiondate": "2026-09-30T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-64",
+   "id": "30603",
+   "fields": {
+    "summary": "Referral codes",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-28T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-65",
+   "id": "30604",
+   "fields": {
+    "summary": "Studio map page",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-66",
+   "id": "30607",
+   "fields": {
+    "summary": "Payment retry logic",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-67",
+   "id": "30611",
+   "fields": {
+    "summary": "Waitlist emails",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-19T10:00:00.000+0000",
+    "resolutiondate": "2026-10-28T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-68",
+   "id": "30612",
+   "fields": {
+    "summary": "Member onboarding flow",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-26T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-69",
+   "id": "30613",
+   "fields": {
+    "summary": "Class booking API",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-70",
+   "id": "30617",
+   "fields": {
+    "summary": "Trainer availability sync",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-71",
+   "id": "30691",
+   "fields": {
+    "summary": "Push notification settings",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-14T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-72",
+   "id": "30692",
+   "fields": {
+    "summary": "Referral codes",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": "2026-09-23T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-73",
+   "id": "30694",
+   "fields": {
+    "summary": "Studio map page",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-21T10:00:00.000+0000",
+    "resolutiondate": "2026-09-30T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-74",
+   "id": "30695",
+   "fields": {
+    "summary": "Payment retry logic",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-28T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-75",
+   "id": "30696",
+   "fields": {
+    "summary": "Waitlist emails",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-76",
+   "id": "30698",
+   "fields": {
+    "summary": "Member onboarding flow",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-05T10:00:00.000+0000",
+    "resolutiondate": "2026-10-14T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-77",
+   "id": "30699",
+   "fields": {
+    "summary": "Class booking API",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-12T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-78",
+   "id": "30700",
+   "fields": {
+    "summary": "Trainer availability sync",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-79",
+   "id": "30702",
+   "fields": {
+    "summary": "Push notification settings",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-19T10:00:00.000+0000",
+    "resolutiondate": "2026-10-28T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-80",
+   "id": "30703",
+   "fields": {
+    "summary": "Referral codes",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-26T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-81",
+   "id": "30704",
+   "fields": {
+    "summary": "Studio map page",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-82",
+   "id": "30706",
+   "fields": {
+    "summary": "Payment retry logic",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-07T10:00:00.000+0000",
+    "resolutiondate": "2026-09-16T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-83",
+   "id": "30707",
+   "fields": {
+    "summary": "Waitlist emails",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-14T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-84",
+   "id": "30708",
+   "fields": {
+    "summary": "Member onboarding flow",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": "2026-09-23T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-85",
+   "id": "30709",
+   "fields": {
+    "summary": "Class booking API",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-21T10:00:00.000+0000",
+    "resolutiondate": "2026-09-30T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-86",
+   "id": "30710",
+   "fields": {
+    "summary": "Trainer availability sync",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-28T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-87",
+   "id": "30711",
+   "fields": {
+    "summary": "Push notification settings",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-88",
+   "id": "30712",
+   "fields": {
+    "summary": "Referral codes",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-05T10:00:00.000+0000",
+    "resolutiondate": "2026-10-14T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-89",
+   "id": "30713",
+   "fields": {
+    "summary": "Studio map page",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-90",
+   "id": "30714",
+   "fields": {
+    "summary": "Payment retry logic",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-10-19T10:00:00.000+0000",
+    "resolutiondate": "2026-10-28T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-91",
+   "id": "30715",
+   "fields": {
+    "summary": "Release 2.4 to production",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [
+     "release"
+    ],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "COP-92",
+   "id": "30716",
+   "fields": {
+    "summary": "Waitlist emails",
+    "assignee": {
+     "displayName": "Kofi Mensah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "COP"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "HAR-30",
+   "id": "30619",
+   "fields": {
+    "summary": "Appointment reminders",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "HAR"
+    },
+    "labels": [],
+    "created": "2026-09-14T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "HAR-31",
+   "id": "30620",
+   "fields": {
+    "summary": "Patient intake form",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "HAR"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": "2026-09-23T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "HAR-32",
+   "id": "30624",
+   "fields": {
+    "summary": "Clinic hours editor",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "HAR"
+    },
+    "labels": [],
+    "created": "2026-10-05T10:00:00.000+0000",
+    "resolutiondate": "2026-10-14T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "HAR-33",
+   "id": "30628",
+   "fields": {
+    "summary": "Insurance lookup",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "HAR"
+    },
+    "labels": [],
+    "created": "2026-10-26T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "HAR-34",
+   "id": "30629",
+   "fields": {
+    "summary": "Appointment reminders",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "HAR"
+    },
+    "labels": [],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-140",
+   "id": "30596",
+   "fields": {
+    "summary": "Carrier webhook retries",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-07T10:00:00.000+0000",
+    "resolutiondate": "2026-09-16T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-141",
+   "id": "30599",
+   "fields": {
+    "summary": "Shipment exceptions export",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-142",
+   "id": "30601",
+   "fields": {
+    "summary": "Tracking page performance",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-21T10:00:00.000+0000",
+    "resolutiondate": "2026-09-30T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-143",
+   "id": "30605",
+   "fields": {
+    "summary": "Proof-of-delivery upload",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-05T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-144",
+   "id": "30606",
+   "fields": {
+    "summary": "Carrier SLA report",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-05T10:00:00.000+0000",
+    "resolutiondate": "2026-10-14T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-145",
+   "id": "30608",
+   "fields": {
+    "summary": "Depot filter on dashboard",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-146",
+   "id": "30609",
+   "fields": {
+    "summary": "Address validation",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-19T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-147",
+   "id": "30610",
+   "fields": {
+    "summary": "Driver app sync fix",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-19T10:00:00.000+0000",
+    "resolutiondate": "2026-10-28T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-148",
+   "id": "30614",
+   "fields": {
+    "summary": "Bulk relabel tool",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-149",
+   "id": "30615",
+   "fields": {
+    "summary": "ETA recalculation job",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-11-02T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-150",
+   "id": "30616",
+   "fields": {
+    "summary": "Carrier webhook retries",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-151",
+   "id": "30648",
+   "fields": {
+    "summary": "Shipment exceptions export",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-07T10:00:00.000+0000",
+    "resolutiondate": "2026-09-16T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-152",
+   "id": "30650",
+   "fields": {
+    "summary": "Tracking page performance",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": "2026-09-23T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-153",
+   "id": "30651",
+   "fields": {
+    "summary": "Proof-of-delivery upload",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-21T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-154",
+   "id": "30652",
+   "fields": {
+    "summary": "Carrier SLA report",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-21T10:00:00.000+0000",
+    "resolutiondate": "2026-09-30T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-155",
+   "id": "30654",
+   "fields": {
+    "summary": "Depot filter on dashboard",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-156",
+   "id": "30655",
+   "fields": {
+    "summary": "Address validation",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-05T10:00:00.000+0000",
+    "resolutiondate": "2026-10-14T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-157",
+   "id": "30657",
+   "fields": {
+    "summary": "Driver app sync fix",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-158",
+   "id": "30658",
+   "fields": {
+    "summary": "Bulk relabel tool",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-19T10:00:00.000+0000",
+    "resolutiondate": "2026-10-28T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-159",
+   "id": "30660",
+   "fields": {
+    "summary": "ETA recalculation job",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-160",
+   "id": "30661",
+   "fields": {
+    "summary": "Carrier webhook retries",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-161",
+   "id": "30663",
+   "fields": {
+    "summary": "Shipment exceptions export",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-07T10:00:00.000+0000",
+    "resolutiondate": "2026-09-16T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-162",
+   "id": "30666",
+   "fields": {
+    "summary": "Tracking page performance",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-21T10:00:00.000+0000",
+    "resolutiondate": "2026-09-30T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-163",
+   "id": "30668",
+   "fields": {
+    "summary": "Proof-of-delivery upload",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-164",
+   "id": "30669",
+   "fields": {
+    "summary": "Carrier SLA report",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-05T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-165",
+   "id": "30670",
+   "fields": {
+    "summary": "Depot filter on dashboard",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-05T10:00:00.000+0000",
+    "resolutiondate": "2026-10-14T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-166",
+   "id": "30672",
+   "fields": {
+    "summary": "Address validation",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-167",
+   "id": "30673",
+   "fields": {
+    "summary": "Driver app sync fix",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-19T10:00:00.000+0000",
+    "resolutiondate": "2026-10-28T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-168",
+   "id": "30675",
+   "fields": {
+    "summary": "Bulk relabel tool",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-169",
+   "id": "30676",
+   "fields": {
+    "summary": "ETA recalculation job",
+    "assignee": {
+     "displayName": "Jonah Reyes"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "KES-170",
+   "id": "30717",
+   "fields": {
+    "summary": "Carrier API rate-limit handling",
+    "assignee": {
+     "displayName": "Sam Okafor"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "KES"
+    },
+    "labels": [],
+    "created": "2026-10-20T10:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": [
+     {
+      "created": "2026-10-29T10:00:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "In Progress",
+        "toString": "Blocked"
+       }
+      ]
+     },
+     {
+      "created": "2026-11-04T15:00:00.000+0000",
+      "items": [
+       {
+        "field": "status",
+        "fromString": "Blocked",
+        "toString": "In Progress"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "MAR-210",
+   "id": "30618",
+   "fields": {
+    "summary": "Returns portal",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-09-07T10:00:00.000+0000",
+    "resolutiondate": "2026-09-16T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-211",
+   "id": "30623",
+   "fields": {
+    "summary": "Checkout address step",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-212",
+   "id": "30627",
+   "fields": {
+    "summary": "Gift card balance check",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-10-19T10:00:00.000+0000",
+    "resolutiondate": "2026-10-28T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-213",
+   "id": "30630",
+   "fields": {
+    "summary": "Inventory feed mapping",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-214",
+   "id": "30632",
+   "fields": {
+    "summary": "Order history page",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": "2026-09-23T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-215",
+   "id": "30636",
+   "fields": {
+    "summary": "Pipeline freshness alerts",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [
+     "observability"
+    ],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-216",
+   "id": "30640",
+   "fields": {
+    "summary": "Promo code rules",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-10-12T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-217",
+   "id": "30641",
+   "fields": {
+    "summary": "Product image zoom",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-218",
+   "id": "30645",
+   "fields": {
+    "summary": "Store locator",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-10-26T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-219",
+   "id": "30646",
+   "fields": {
+    "summary": "Returns portal",
+    "assignee": {
+     "displayName": "Ines Moreau"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-220",
+   "id": "30649",
+   "fields": {
+    "summary": "Checkout address step",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-09-14T10:00:00.000+0000",
+    "resolutiondate": "2026-09-23T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-221",
+   "id": "30653",
+   "fields": {
+    "summary": "Gift card balance check",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-09-28T10:00:00.000+0000",
+    "resolutiondate": "2026-10-07T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-222",
+   "id": "30656",
+   "fields": {
+    "summary": "Inventory feed mapping",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-223",
+   "id": "30659",
+   "fields": {
+    "summary": "Order history page",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 5,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-10-26T10:00:00.000+0000",
+    "resolutiondate": "2026-11-04T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-224",
+   "id": "30662",
+   "fields": {
+    "summary": "Promo code rules",
+    "assignee": {
+     "displayName": "Lena Fischer"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-225",
+   "id": "30690",
+   "fields": {
+    "summary": "Product image zoom",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-09-07T10:00:00.000+0000",
+    "resolutiondate": "2026-09-16T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-226",
+   "id": "30693",
+   "fields": {
+    "summary": "Store locator",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-09-21T10:00:00.000+0000",
+    "resolutiondate": "2026-09-30T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-227",
+   "id": "30697",
+   "fields": {
+    "summary": "Returns portal",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-10-05T10:00:00.000+0000",
+    "resolutiondate": "2026-10-14T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-228",
+   "id": "30701",
+   "fields": {
+    "summary": "Design system: buttons and inputs",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [
+     "design-system"
+    ],
+    "created": "2026-10-19T10:00:00.000+0000",
+    "resolutiondate": "2026-10-28T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "MAR-229",
+   "id": "30705",
+   "fields": {
+    "summary": "Checkout address step",
+    "assignee": {
+     "displayName": "Noor Haddad"
+    },
+    "customfield_10016": 3,
+    "project": {
+     "key": "MAR"
+    },
+    "labels": [],
+    "created": "2026-11-02T11:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "TAL-75",
+   "id": "30621",
+   "fields": {
+    "summary": "Matter intake workflow",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 1,
+    "project": {
+     "key": "TAL"
+    },
+    "labels": [],
+    "created": "2026-09-21T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "TAL-76",
+   "id": "30622",
+   "fields": {
+    "summary": "Billing export",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "TAL"
+    },
+    "labels": [],
+    "created": "2026-09-21T10:00:00.000+0000",
+    "resolutiondate": "2026-09-30T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "TAL-77",
+   "id": "30625",
+   "fields": {
+    "summary": "Document templates",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "TAL"
+    },
+    "labels": [],
+    "created": "2026-10-12T09:00:00.000+0000",
+    "resolutiondate": null,
+    "status": {
+     "name": "In Progress",
+     "statusCategory": {
+      "key": "indeterminate"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  },
+  {
+   "key": "TAL-78",
+   "id": "30626",
+   "fields": {
+    "summary": "Conflict check report",
+    "assignee": {
+     "displayName": "Priya Shah"
+    },
+    "customfield_10016": 2,
+    "project": {
+     "key": "TAL"
+    },
+    "labels": [],
+    "created": "2026-10-12T10:00:00.000+0000",
+    "resolutiondate": "2026-10-21T15:00:00.000+0000",
+    "status": {
+     "name": "Done",
+     "statusCategory": {
+      "key": "done"
+     }
+    }
+   },
+   "changelog": {
+    "histories": []
+   }
+  }
+ ],
+ "total": 123
+}

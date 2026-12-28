@@ -1,0 +1,9 @@
+id,name,role,email,capacity_points,jira_name,slack_id,next_one_on_one,shares_checkins
+sam-okafor,Sam Okafor,Senior Backend Engineer,sam@brightwork.example,8,Sam Okafor,USAM,2026-11-12,no
+priya-shah,Priya Shah,Delivery Lead,priya@brightwork.example,6,Priya Shah,UPRIYA,2026-11-12,yes
+ines-moreau,Ines Moreau,Data Engineer,ines@brightwork.example,8,Ines Moreau,UINES,2026-11-13,no
+lena-fischer,Lena Fischer,Frontend Engineer,lena@brightwork.example,8,Lena Fischer,ULENA,2026-11-13,yes
+jonah-reyes,Jonah Reyes,QA Engineer,jonah@brightwork.example,8,Jonah Reyes,UJONAH,2026-11-16,no
+tom-ellery,Tom Ellery,Delivery Lead,tom@brightwork.example,6,Tom Ellery,UTOM,2026-11-16,no
+noor-haddad,Noor Haddad,Product Designer,noor@brightwork.example,6,Noor Haddad,UNOOR,2026-11-17,yes
+kofi-mensah,Kofi Mensah,Junior Developer,kofi@brightwork.example,5,Kofi Mensah,UKOFI,2026-11-18,yes

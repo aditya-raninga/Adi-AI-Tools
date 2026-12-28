@@ -1,0 +1,4 @@
+[
+ {"id": "G-alex", "person": "Alex Doe", "title": "Lead a client demo", "area": "Client skills", "tags": ["demo"], "keywords": ["demo"],
+  "target_count": 3, "target_date": "2027-01-31", "next_step": "Run the next sprint review."}
+]

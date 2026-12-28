@@ -32,5 +32,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 26-roadmap-engine | 13/13 | 17/17 | - | - | - | 11/11 | 4/4 | 6/6 | **51/51** |
 | 27-workshop-ai | 13/13 | 15/15 | - | - | - | 11/11 | 4/4 | 6/6 | **49/49** |
 | 28-deck-engine | 13/13 | 12/12 | - | - | - | 10/10 | 4/4 | 6/6 | **45/45** |
+| 29-team-pulse | 13/13 | 18/18 | - | - | 8/8 | 5/5 | 4/4 | 6/6 | **61/61** |
 
-**1640/1640 checks passed across 28 tools.**
+**1701/1701 checks passed across 29 tools.**
