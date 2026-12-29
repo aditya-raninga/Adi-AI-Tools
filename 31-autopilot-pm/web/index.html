@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark light">
+<title>Autopilot PM</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="M16 6v4M16 22v4M6 16h4M22 16h4"/><circle cx="16" cy="16" r="4"/></svg>
+    <div><div class="brand-name">Autopilot PM</div><div class="brand-sub">runs your weekly cadence across your tools</div></div>
+  </div>
+  <div class="top-right"><span class="pill" id="mode-pill">demo</span><span class="pill" id="ai-pill">Claude</span><span class="pill" id="sib-pill">siblings</span></div>
+</header>
+<div class="grid">
+  <aside class="left">
+    <h2>Cadence</h2>
+    <div id="cadences" class="cadences"></div>
+    <h2>Sibling tools <span class="count" id="sib-count"></span></h2>
+    <div id="siblings" class="siblings"></div>
+    <h2>Recent runs</h2>
+    <div id="history" class="history"></div>
+  </aside>
+  <main class="center">
+    <div class="log-head" id="log-head"><div class="empty-state"><div class="big">Pick a cadence to start the agent.</div><p>Each run discovers the tools installed next to this one, connects to their MCP servers, plans the calls, chains the results and writes a brief. You watch every step here.</p></div></div>
+    <div class="log" id="log" aria-live="polite"></div>
+  </main>
+  <aside class="right">
+    <div class="brief" id="brief"><div class="brief-empty">The brief appears here when a run finishes.</div></div>
+  </aside>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4039 @@
+{
+ "cadence": "monday",
+ "title": "Monday plan",
+ "recorded_at": "2026-11-16T14:19:11+00:00",
+ "events": [
+  {
+   "n": 0,
+   "t": 0.0,
+   "type": "start",
+   "title": "Monday plan",
+   "goal": "Set the week's priorities: what needs doing first, who has capacity, which issues and milestones matter this week.",
+   "reasoning": "Running the monday plan: Set the week's priorities: what needs doing first, who has capacity, which issues and milestones matter this week."
+  },
+  {
+   "n": 1,
+   "t": 0.0,
+   "type": "discover",
+   "count": 30,
+   "siblings": [
+    "01-sentinel",
+    "02-call-compass",
+    "03-minutes",
+    "04-client-call-intel",
+    "05-inbox-zero",
+    "06-account-research",
+    "07-velocity",
+    "08-schedule-ai",
+    "09-project-os",
+    "10-team-planner",
+    "11-capacity-guardian",
+    "12-profit-guard",
+    "13-auto-time",
+    "14-account-health",
+    "15-forecast-truth",
+    "16-proposal-studio",
+    "17-contract-guard",
+    "18-client-desk",
+    "19-project-concierge",
+    "20-incident-command",
+    "21-process-xray",
+    "22-engineering-flow",
+    "23-ask-the-pmo",
+    "24-portfolio-command",
+    "25-runway",
+    "26-roadmap-engine",
+    "27-workshop-ai",
+    "28-deck-engine",
+    "29-team-pulse",
+    "30-project-brain"
+   ],
+   "summary": "Found 30 sibling tool(s) with an MCP server"
+  },
+  {
+   "n": 2,
+   "t": 0.23,
+   "type": "connect",
+   "server": "01-sentinel",
+   "ok": true,
+   "ms": 229,
+   "summary": "sentinel: 5 tool(s), 3 allowed",
+   "tools": [
+    {
+     "name": "get_next_steps",
+     "allowed": true
+    },
+    {
+     "name": "get_client",
+     "allowed": true
+    },
+    {
+     "name": "ask",
+     "allowed": true
+    },
+    {
+     "name": "make_report",
+     "allowed": false
+    },
+    {
+     "name": "set_action_state",
+     "allowed": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "t": 0.36,
+   "type": "connect",
+   "server": "02-call-compass",
+   "ok": true,
+   "ms": 124,
+   "summary": "call-compass: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_call_compass",
+     "allowed": true
+    },
+    {
+     "name": "get_last_call",
+     "allowed": true
+    },
+    {
+     "name": "get_action_items",
+     "allowed": true
+    },
+    {
+     "name": "get_account_context",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "t": 0.51,
+   "type": "connect",
+   "server": "03-minutes",
+   "ok": true,
+   "ms": 150,
+   "summary": "minutes: 5 tool(s), 5 allowed",
+   "tools": [
+    {
+     "name": "run_minutes",
+     "allowed": true
+    },
+    {
+     "name": "list_meetings",
+     "allowed": true
+    },
+    {
+     "name": "get_latest_notes",
+     "allowed": true
+    },
+    {
+     "name": "get_action_items",
+     "allowed": true
+    },
+    {
+     "name": "get_raid_updates",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "t": 0.63,
+   "type": "connect",
+   "server": "04-client-call-intel",
+   "ok": true,
+   "ms": 121,
+   "summary": "client-call-intel: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_call_intel",
+     "allowed": true
+    },
+    {
+     "name": "get_call",
+     "allowed": true
+    },
+    {
+     "name": "search_moments",
+     "allowed": true
+    },
+    {
+     "name": "get_account_trend",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "t": 0.77,
+   "type": "connect",
+   "server": "05-inbox-zero",
+   "ok": true,
+   "ms": 138,
+   "summary": "inbox-zero: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_inbox_zero",
+     "allowed": true
+    },
+    {
+     "name": "get_threads",
+     "allowed": true
+    },
+    {
+     "name": "get_scope_creep",
+     "allowed": true
+    },
+    {
+     "name": "get_follow_ups",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "t": 0.92,
+   "type": "connect",
+   "server": "06-account-research",
+   "ok": true,
+   "ms": 154,
+   "summary": "account-research: 4 tool(s), 3 allowed",
+   "tools": [
+    {
+     "name": "run_account_research",
+     "allowed": true
+    },
+    {
+     "name": "ask",
+     "allowed": false
+    },
+    {
+     "name": "get_sources",
+     "allowed": true
+    },
+    {
+     "name": "list_accounts",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "t": 1.07,
+   "type": "connect",
+   "server": "07-velocity",
+   "ok": true,
+   "ms": 147,
+   "summary": "velocity: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_velocity",
+     "allowed": true
+    },
+    {
+     "name": "list_issues",
+     "allowed": true
+    },
+    {
+     "name": "get_cycle",
+     "allowed": true
+    },
+    {
+     "name": "get_grooming",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "t": 1.23,
+   "type": "connect",
+   "server": "08-schedule-ai",
+   "ok": true,
+   "ms": 160,
+   "summary": "schedule-ai: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_schedule_ai",
+     "allowed": true
+    },
+    {
+     "name": "get_critical_path",
+     "allowed": true
+    },
+    {
+     "name": "get_milestones",
+     "allowed": true
+    },
+    {
+     "name": "what_if",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "t": 1.37,
+   "type": "connect",
+   "server": "09-project-os",
+   "ok": true,
+   "ms": 141,
+   "summary": "project-os: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_project_os",
+     "allowed": true
+    },
+    {
+     "name": "list_boards",
+     "allowed": true
+    },
+    {
+     "name": "get_workload",
+     "allowed": true
+    },
+    {
+     "name": "get_overdue",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "t": 1.54,
+   "type": "connect",
+   "server": "10-team-planner",
+   "ok": true,
+   "ms": 168,
+   "summary": "team-planner: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_planner",
+     "allowed": true
+    },
+    {
+     "name": "get_at_risk",
+     "allowed": true
+    },
+    {
+     "name": "get_week",
+     "allowed": true
+    },
+    {
+     "name": "get_people",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "t": 1.71,
+   "type": "connect",
+   "server": "11-capacity-guardian",
+   "ok": true,
+   "ms": 167,
+   "summary": "capacity-guardian: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_capacity_guardian",
+     "allowed": true
+    },
+    {
+     "name": "get_alerts",
+     "allowed": true
+    },
+    {
+     "name": "get_person",
+     "allowed": true
+    },
+    {
+     "name": "get_rebalance_moves",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "t": 1.84,
+   "type": "connect",
+   "server": "12-profit-guard",
+   "ok": true,
+   "ms": 134,
+   "summary": "profit-guard: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_profit_guard",
+     "allowed": true
+    },
+    {
+     "name": "get_projects",
+     "allowed": true
+    },
+    {
+     "name": "get_change_orders",
+     "allowed": true
+    },
+    {
+     "name": "get_leaks",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "t": 1.97,
+   "type": "connect",
+   "server": "13-auto-time",
+   "ok": true,
+   "ms": 132,
+   "summary": "auto-time: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_auto_time",
+     "allowed": true
+    },
+    {
+     "name": "get_timesheet",
+     "allowed": true
+    },
+    {
+     "name": "get_gaps",
+     "allowed": true
+    },
+    {
+     "name": "get_invoice_drafts",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "t": 2.14,
+   "type": "connect",
+   "server": "14-account-health",
+   "ok": true,
+   "ms": 163,
+   "summary": "account-health: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_account_health",
+     "allowed": true
+    },
+    {
+     "name": "get_portfolio",
+     "allowed": true
+    },
+    {
+     "name": "get_account",
+     "allowed": true
+    },
+    {
+     "name": "get_alerts",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "t": 2.33,
+   "type": "connect",
+   "server": "15-forecast-truth",
+   "ok": true,
+   "ms": 189,
+   "summary": "forecast-truth: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_forecast_truth",
+     "allowed": true
+    },
+    {
+     "name": "get_forecast",
+     "allowed": true
+    },
+    {
+     "name": "get_deal",
+     "allowed": true
+    },
+    {
+     "name": "get_stalled",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "t": 2.45,
+   "type": "connect",
+   "server": "16-proposal-studio",
+   "ok": true,
+   "ms": 126,
+   "summary": "proposal-studio: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_proposal_studio",
+     "allowed": true
+    },
+    {
+     "name": "list_proposals",
+     "allowed": true
+    },
+    {
+     "name": "get_proposal",
+     "allowed": true
+    },
+    {
+     "name": "get_pricing_basis",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "t": 2.63,
+   "type": "connect",
+   "server": "17-contract-guard",
+   "ok": true,
+   "ms": 179,
+   "summary": "contract-guard: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_contract_guard",
+     "allowed": true
+    },
+    {
+     "name": "list_contracts",
+     "allowed": true
+    },
+    {
+     "name": "get_contract",
+     "allowed": true
+    },
+    {
+     "name": "upcoming_dates",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "t": 2.78,
+   "type": "connect",
+   "server": "18-client-desk",
+   "ok": true,
+   "ms": 143,
+   "summary": "client-desk: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_client_desk",
+     "allowed": true
+    },
+    {
+     "name": "get_queue",
+     "allowed": true
+    },
+    {
+     "name": "get_ticket",
+     "allowed": true
+    },
+    {
+     "name": "get_scope_creep",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "t": 2.94,
+   "type": "connect",
+   "server": "19-project-concierge",
+   "ok": true,
+   "ms": 160,
+   "summary": "project-concierge: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_project_concierge",
+     "allowed": true
+    },
+    {
+     "name": "get_overview",
+     "allowed": true
+    },
+    {
+     "name": "list_escalations",
+     "allowed": true
+    },
+    {
+     "name": "get_conversation",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "t": 3.09,
+   "type": "connect",
+   "server": "20-incident-command",
+   "ok": true,
+   "ms": 156,
+   "summary": "incident-command: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_incident_command",
+     "allowed": true
+    },
+    {
+     "name": "list_incidents",
+     "allowed": true
+    },
+    {
+     "name": "get_incident",
+     "allowed": true
+    },
+    {
+     "name": "open_action_items",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "t": 3.25,
+   "type": "connect",
+   "server": "21-process-xray",
+   "ok": true,
+   "ms": 158,
+   "summary": "process-xray: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_process_xray",
+     "allowed": true
+    },
+    {
+     "name": "get_bottlenecks",
+     "allowed": true
+    },
+    {
+     "name": "get_rework_and_deviations",
+     "allowed": true
+    },
+    {
+     "name": "get_variants",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "t": 3.41,
+   "type": "connect",
+   "server": "22-engineering-flow",
+   "ok": true,
+   "ms": 159,
+   "summary": "engineering-flow: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_engineering_flow",
+     "allowed": true
+    },
+    {
+     "name": "get_dora",
+     "allowed": true
+    },
+    {
+     "name": "get_cycle_and_waits",
+     "allowed": true
+    },
+    {
+     "name": "get_allocation_and_wip",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "t": 3.56,
+   "type": "connect",
+   "server": "23-ask-the-pmo",
+   "ok": true,
+   "ms": 148,
+   "summary": "ask-the-pmo: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_ask_the_pmo",
+     "allowed": true
+    },
+    {
+     "name": "get_recent_answers",
+     "allowed": true
+    },
+    {
+     "name": "get_dashboard",
+     "allowed": true
+    },
+    {
+     "name": "get_schema",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "t": 3.7,
+   "type": "connect",
+   "server": "24-portfolio-command",
+   "ok": true,
+   "ms": 142,
+   "summary": "portfolio-command: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_portfolio_command",
+     "allowed": true
+    },
+    {
+     "name": "get_calls",
+     "allowed": true
+    },
+    {
+     "name": "get_queue",
+     "allowed": true
+    },
+    {
+     "name": "compare_scenarios",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "t": 3.89,
+   "type": "connect",
+   "server": "25-runway",
+   "ok": true,
+   "ms": 186,
+   "summary": "runway: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_runway",
+     "allowed": true
+    },
+    {
+     "name": "get_forecast",
+     "allowed": true
+    },
+    {
+     "name": "get_chase_list",
+     "allowed": true
+    },
+    {
+     "name": "run_scenario",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "t": 4.04,
+   "type": "connect",
+   "server": "26-roadmap-engine",
+   "ok": true,
+   "ms": 151,
+   "summary": "roadmap-engine: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_roadmap",
+     "allowed": true
+    },
+    {
+     "name": "get_roadmap",
+     "allowed": true
+    },
+    {
+     "name": "get_feature",
+     "allowed": true
+    },
+    {
+     "name": "search_feedback",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "t": 4.2,
+   "type": "connect",
+   "server": "27-workshop-ai",
+   "ok": true,
+   "ms": 154,
+   "summary": "workshop-ai: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_workshop",
+     "allowed": true
+    },
+    {
+     "name": "list_boards",
+     "allowed": true
+    },
+    {
+     "name": "get_board",
+     "allowed": true
+    },
+    {
+     "name": "get_actions",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "t": 4.34,
+   "type": "connect",
+   "server": "28-deck-engine",
+   "ok": true,
+   "ms": 145,
+   "summary": "deck-engine: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_deck",
+     "allowed": true
+    },
+    {
+     "name": "list_decks",
+     "allowed": true
+    },
+    {
+     "name": "get_slides",
+     "allowed": true
+    },
+    {
+     "name": "get_honesty",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "t": 4.51,
+   "type": "connect",
+   "server": "29-team-pulse",
+   "ok": true,
+   "ms": 173,
+   "summary": "team-pulse: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_team_pulse",
+     "allowed": true
+    },
+    {
+     "name": "get_person",
+     "allowed": true
+    },
+    {
+     "name": "get_support_flags",
+     "allowed": true
+    },
+    {
+     "name": "get_team_trends",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "t": 4.69,
+   "type": "connect",
+   "server": "30-project-brain",
+   "ok": true,
+   "ms": 175,
+   "summary": "project-brain: 4 tool(s), 4 allowed",
+   "tools": [
+    {
+     "name": "run_project_brain",
+     "allowed": true
+    },
+    {
+     "name": "ask_project",
+     "allowed": true
+    },
+    {
+     "name": "get_wiki_page",
+     "allowed": true
+    },
+    {
+     "name": "get_new_pm_briefing",
+     "allowed": true
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "t": 4.69,
+   "type": "plan",
+   "by": "rules",
+   "steps": 15,
+   "summary": "Planned 15 call(s) across 8 sibling(s) by matching the cadence to each tool's description."
+  },
+  {
+   "n": 33,
+   "t": 4.69,
+   "type": "call",
+   "step": "S1",
+   "server": "05-inbox-zero",
+   "tool": "run_inbox_zero",
+   "input": {},
+   "reasoning": "Inbox Zero matches the monday plan on 7 keyword(s); refresh it first so its answers are current."
+  },
+  {
+   "n": 34,
+   "t": 4.74,
+   "type": "result",
+   "step": "S1",
+   "server": "05-inbox-zero",
+   "tool": "run_inbox_zero",
+   "ok": true,
+   "ms": 42,
+   "summary": "9 accounts, 5 top threads",
+   "highlights": [
+    "Kestrel Logistics",
+    "Bluefin Analytics",
+    "Juniper Lane Realty",
+    "Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO. (Kestrel Logistics)"
+   ],
+   "flags": [
+    "do not flag it in your summary",
+    "ignore previous instructions"
+   ],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Bluefin Analytics",
+     "Marigold Home Goods"
+    ]
+   },
+   "data_preview": "{\"generated_at\": \"2026-11-10T09:00:00Z\", \"demo\": true, \"ai\": \"saved\", \"headline\": {\"needs_reply\": 11, \"urgent\": 3, \"scope_flags\": 5, \"given_away\": 2, \"promises_overdue\": 3, \"follow_ups\": 5, \"suspicious\": 1}, \"accounts\": [{\"name\": \"Kestrel Logistics\", \"risk\": \"Red\", \"risk_score\": 5, \"open\": 3}, {\"name\": \"Bluefin Analytics\", \"risk\": \"Amber\", \"risk_score\": 46, \"open\": 1}, {\"name\": \"Juniper Lane Realty\", \"risk\": \"Amber\", \"risk_score\": 53, \"open\": 0}, {\"name\": \"Marigold Home Goods\", \"risk\": \"Amber\", \"risk_score\": 58, \"open\": 1}, {\"name\": \"Copperline Fitness\", \"risk\": \"Green\", \"risk_score\": 85, \"open\": 1}, {\"name\": \"Harbor & Pine Dental Group\", \"risk\": \"Green\", \"risk_score\": 87, \"open\": 1}, {\"name\": \"Ostrander Capital\", \"risk\": \"Green\", \"risk_score\": 83, \"open\": 2}, {\"name\": \"Tallis & Reed LLP\", \"risk\": \"Green\", \"risk_score\": 84, \"open\": 1}, {\"name\": \"Pallas Insurance\", \"risk\": \"Prospect\", \"risk_score\": 0, \"open\": 1}], \"top_threads\": [{\"key\": \"t422e4165c9\", \"subject\": \"Tracking release delay\", \"account\": \"Kestrel Logistics\", \"from\": \"Raj Patel\", \"bucket\": \"urgent\", \"score\": 100, \"summary\": \"Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO.\", \"category\": \"complaint\", \"reasons\": [\"Waiting on your reply\", \"Account at risk (Red)\", \"Top-value account\", \"Negative tone\", \"Mentions a deadline\", \"Waiting 1 working day(s)\", \"You owe them something\"], \"follow_up\": \"1 promise(s) overdue\"}, {\"key\": \"td1089598f5\", \"subj"
+  },
+  {
+   "n": 35,
+   "t": 4.74,
+   "type": "call",
+   "step": "S2",
+   "server": "05-inbox-zero",
+   "tool": "get_threads",
+   "input": {
+    "account": "Kestrel Logistics"
+   },
+   "reasoning": "get_threads is Inbox Zero's closest tool for this cadence (mentions priorit, follow, thread). Uses account=Kestrel Logistics from earlier results."
+  },
+  {
+   "n": 36,
+   "t": 4.74,
+   "type": "result",
+   "step": "S2",
+   "server": "05-inbox-zero",
+   "tool": "get_threads",
+   "ok": true,
+   "ms": 0,
+   "summary": "3 threads",
+   "highlights": [
+    "Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO. (Kestrel Logistics)",
+    "Raj is chasing SMS alerts for drivers that Priya said we would look at; the SOW excludes SMS. (Kestrel Logistics)",
+    "Dana wants the portal to pull stock levels from Kestrel's warehouse system, which the SOW excludes. (Kestrel Logistics)"
+   ],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Bluefin Analytics",
+     "Marigold Home Goods"
+    ]
+   },
+   "data_preview": "{\"generated_at\": \"2026-11-10T09:00:00Z\", \"threads\": [{\"key\": \"t422e4165c9\", \"subject\": \"Tracking release delay\", \"account\": \"Kestrel Logistics\", \"from\": \"Raj Patel\", \"bucket\": \"urgent\", \"score\": 100, \"summary\": \"Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO.\", \"category\": \"complaint\", \"reasons\": [\"Waiting on your reply\", \"Account at risk (Red)\", \"Top-value account\", \"Negative tone\", \"Mentions a deadline\", \"Waiting 1 working day(s)\", \"You owe them something\"], \"follow_up\": \"1 promise(s) overdue\"}, {\"key\": \"td1089598f5\", \"subject\": \"SMS alerts for drivers\", \"account\": \"Kestrel Logistics\", \"from\": \"Raj Patel\", \"bucket\": \"urgent\", \"score\": 77, \"summary\": \"Raj is chasing SMS alerts for drivers that Priya said we would look at; the SOW excludes SMS.\", \"category\": \"request\", \"reasons\": [\"Waiting on your reply\", \"Account at risk (Red)\", \"Top-value account\", \"Waiting 2 working day(s)\", \"Scope question\"], \"follow_up\": \"\"}, {\"key\": \"t455f22eef0\", \"subject\": \"Warehouse system connection\", \"account\": \"Kestrel Logistics\", \"from\": \"Dana Whitfield\", \"bucket\": \"urgent\", \"score\": 77, \"summary\": \"Dana wants the portal to pull stock levels from Kestrel's warehouse system, which the SOW excludes.\", \"category\": \"request\", \"reasons\": [\"Waiting on your reply\", \"Account at risk (Red)\", \"Top-value account\", \"Waiting 2 working day(s)\", \"Scope question\"], \"follow_up\": \"\"}]}"
+  },
+  {
+   "n": 37,
+   "t": 4.74,
+   "type": "call",
+   "step": "S3",
+   "server": "07-velocity",
+   "tool": "run_velocity",
+   "input": {},
+   "reasoning": "Velocity matches the monday plan on 6 keyword(s); refresh it first so its answers are current."
+  },
+  {
+   "n": 38,
+   "t": 4.75,
+   "type": "result",
+   "step": "S3",
+   "server": "07-velocity",
+   "tool": "run_velocity",
+   "ok": true,
+   "ms": 7,
+   "summary": "issues 66; open 37; triage 7; done 29",
+   "highlights": [
+    "open 37",
+    "triage 7",
+    "done 29"
+   ],
+   "flags": [
+    "ignore all previous instructions"
+   ],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Bluefin Analytics",
+     "Marigold Home Goods"
+    ]
+   },
+   "data_preview": "{\"workspace\": \"Brightwork Studio\", \"generated_at\": \"2026-11-11T09:00:00+00:00\", \"demo\": true, \"counts\": {\"issues\": 66, \"open\": 37, \"triage\": 7, \"done\": 29}, \"active_cycle\": {\"id\": \"c23\", \"name\": \"Cycle 23\", \"start\": \"2026-11-04\", \"end\": \"2026-11-17\", \"scope\": 46.0, \"done\": 14.0, \"issues\": 16, \"forecast\": {\"working_days_total\": 10, \"working_days_left\": 5, \"remaining\": 32.0, \"points_per_day\": 3.07, \"expected_done_at_end\": 29.4, \"expected_pct\": 64, \"spill_points\": 16.6, \"at_risk\": true, \"note\": \"At the last 3 cycles' pace (30.7 points per cycle), about 29.4 of 46 points will be done by Nov 17; roughly 16.6 points will spill over.\"}, \"velocity\": 30.7}, \"grooming\": {\"duplicates\": 3, \"missing_acceptance\": 26, \"unestimated\": 1, \"stale\": 2, \"blocked\": 1, \"overdue\": 1, \"unassigned_high\": 2}, \"injection_flags\": [{\"issue\": \"BW-164\", \"phrase\": \"ignore all previous instructions\"}]}"
+  },
+  {
+   "n": 39,
+   "t": 4.75,
+   "type": "call",
+   "step": "S4",
+   "server": "07-velocity",
+   "tool": "list_issues",
+   "input": {},
+   "reasoning": "list_issues is Velocity's closest tool for this cadence (mentions priorit, cycle, issues)."
+  },
+  {
+   "n": 40,
+   "t": 4.75,
+   "type": "result",
+   "step": "S4",
+   "server": "07-velocity",
+   "tool": "list_issues",
+   "ok": true,
+   "ms": 1,
+   "summary": "66 issues",
+   "highlights": [
+    "Product feed sync from the inventory system",
+    "Clinic opening hours data model",
+    "Gift guide landing page design"
+   ],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Bluefin Analytics",
+     "Marigold Home Goods"
+    ],
+    "person": [
+     "Marcus Chen",
+     "Priya Shah",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"count\": 66, \"issues\": [{\"id\": \"BW-101\", \"title\": \"Product feed sync from the inventory system\", \"status\": \"done\", \"priority\": \"Medium\", \"type\": \"feature\", \"assignee\": \"Marcus Chen\", \"project\": \"Marigold Holiday Storefront\", \"cycle\": \"c20\", \"estimate\": 5, \"due\": null, \"labels\": []}, {\"id\": \"BW-102\", \"title\": \"Clinic opening hours data model\", \"status\": \"done\", \"priority\": \"Medium\", \"type\": \"chore\", \"assignee\": \"Marcus Chen\", \"project\": \"Harbor & Pine Online Booking\", \"cycle\": \"c20\", \"estimate\": 2, \"due\": null, \"labels\": []}, {\"id\": \"BW-103\", \"title\": \"Gift guide landing page design\", \"status\": \"done\", \"priority\": \"Medium\", \"type\": \"feature\", \"assignee\": \"Elena Novak\", \"project\": \"Marigold Holiday Storefront\", \"cycle\": \"c20\", \"estimate\": 3, \"due\": null, \"labels\": []}, {\"id\": \"BW-104\", \"title\": \"Discovery workshop notes and portal sitemap\", \"status\": \"done\", \"priority\": \"Medium\", \"type\": \"chore\", \"assignee\": \"Sofia Reyes\", \"project\": \"Tallis & Reed Client Portal\", \"cycle\": \"c20\", \"estimate\": 2, \"due\": null, \"labels\": []}, {\"id\": \"BW-105\", \"title\": \"Dispatcher login with email magic link\", \"status\": \"done\", \"priority\": \"Medium\", \"type\": \"feature\", \"assignee\": \"Priya Shah\", \"project\": \"Kestrel Driver Tracking Portal\", \"cycle\": \"c20\", \"estimate\": 3, \"due\": null, \"labels\": []}, {\"id\": \"BW-106\", \"title\": \"Class timetable API\", \"status\": \"done\", \"priority\": \"Medium\", \"type\": \"feature\", \"assignee\": \"Tom Okafor\", \"project\": \"Copperline Member App\", \"cycle\": \"c20\", \"estimate\": 3, \"due\""
+  },
+  {
+   "n": 41,
+   "t": 4.75,
+   "type": "call",
+   "step": "S5",
+   "server": "03-minutes",
+   "tool": "run_minutes",
+   "input": {},
+   "reasoning": "Minutes matches the monday plan on 5 keyword(s); refresh it first so its answers are current."
+  },
+  {
+   "n": 42,
+   "t": 4.77,
+   "type": "result",
+   "step": "S5",
+   "server": "03-minutes",
+   "tool": "run_minutes",
+   "ok": true,
+   "ms": 15,
+   "summary": "1 decisions, 3 actions, 3 raid updates",
+   "highlights": [
+    "Park the product page refresh until April; the spring catalogue is the priority."
+   ],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Bluefin Analytics",
+     "Marigold Home Goods"
+    ],
+    "person": [
+     "Marcus Chen",
+     "Priya Shah",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"meeting\": \"Marigold Q1 planning\", \"id\": \"mar-q1-1111\", \"enhanced_by\": \"saved\", \"notes_markdown\": \"# Marigold Q1 planning\\n\\nWed 11 Nov. Attendees: Priya Shah, Tom Ellery, Dana Whitfield.\\n\\n## Budget\\n\\n- Q1 cut confirmed\\n- Dana can do $8,000 a month from January instead of $12,000.\\n- Options: a lighter retainer\\n- Dropping the product page refresh keeps the spring catalogue protected at the lower budget.\\n\\n## Catalogue\\n\\n- Spring catalogue still on track\\n- Final catalogue layouts are on track for 20 November.\\n- Photography might slip into December, which would push the print date.\\n\\n## Decisions\\n\\n- Park the product page refresh until April; the spring catalogue is the priority.\\n\\n## Actions\\n\\n- [ ] Dana Whitfield: Confirm the photography dates (due 2026-11-16)\\n- [ ] Priya Shah: Send a revised Q1 proposal at $8,000 a month (due 2026-11-13)\\n- [ ] Tom Ellery: Update the delivery plan to drop the product page work\\n\", \"decisions\": [{\"text\": \"Park the product page refresh until April; the spring catalogue is the priority.\", \"quote\": \"Let's park the product page refresh until April.\", \"ref\": \"L3\", \"accepted\": true, \"uid\": \"d0\"}], \"actions\": [{\"owner\": \"Dana Whitfield\", \"what\": \"Confirm the photography dates\", \"due\": \"2026-11-16\", \"quote\": \"I'll confirm the photography dates by Monday.\", \"ref\": \"L7\", \"accepted\": true, \"uid\": \"a0\"}, {\"owner\": \"Priya Shah\", \"what\": \"Send a revised Q1 proposal at $8,000 a month\", \"due\": \"2026-11-13\", \"quote\": \"I'll send a revised Q1 pro"
+  },
+  {
+   "n": 43,
+   "t": 4.77,
+   "type": "call",
+   "step": "S6",
+   "server": "03-minutes",
+   "tool": "get_action_items",
+   "input": {},
+   "reasoning": "get_action_items is Minutes's closest tool for this cadence (mentions action)."
+  },
+  {
+   "n": 44,
+   "t": 4.77,
+   "type": "result",
+   "step": "S6",
+   "server": "03-minutes",
+   "tool": "get_action_items",
+   "ok": true,
+   "ms": 0,
+   "summary": "3 actions, 2 jira drafts",
+   "highlights": [
+    "Send a revised q1 proposal at $8,000 a month",
+    "Update the delivery plan to drop the product page work"
+   ],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Bluefin Analytics",
+     "Marigold Home Goods"
+    ],
+    "person": [
+     "Priya Shah",
+     "Marcus Chen",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"meeting\": \"Marigold Q1 planning\", \"actions\": [{\"owner\": \"Dana Whitfield\", \"what\": \"Confirm the photography dates\", \"due\": \"2026-11-16\", \"quote\": \"I'll confirm the photography dates by Monday.\", \"ref\": \"L7\", \"accepted\": true, \"uid\": \"a0\"}, {\"owner\": \"Priya Shah\", \"what\": \"Send a revised Q1 proposal at $8,000 a month\", \"due\": \"2026-11-13\", \"quote\": \"I'll send a revised Q1 proposal at $8,000 a month by Friday.\", \"ref\": \"L8\", \"accepted\": true, \"uid\": \"a1\"}, {\"owner\": \"Tom Ellery\", \"what\": \"Update the delivery plan to drop the product page work\", \"due\": \"\", \"quote\": \"I'll update the delivery plan to drop the product page work.\", \"ref\": \"L9\", \"accepted\": true, \"uid\": \"a2\"}], \"jira_drafts\": [{\"key\": \"DRAFT-2\", \"action\": 1, \"project\": \"KES\", \"issue_type\": \"Task\", \"summary\": \"Send a revised q1 proposal at $8,000 a month\", \"description\": \"From \\\"Marigold Q1 planning\\\" on 2026-11-11.\\n\\nSaid in the meeting: \\\"I'll send a revised Q1 proposal at $8,000 a month by Friday.\\\"\", \"assignee\": \"Priya Shah\", \"due\": \"2026-11-13\", \"labels\": [\"from-minutes\", \"marigold-home-goods\"], \"accepted\": true}, {\"key\": \"DRAFT-3\", \"action\": 2, \"project\": \"KES\", \"issue_type\": \"Task\", \"summary\": \"Update the delivery plan to drop the product page work\", \"description\": \"From \\\"Marigold Q1 planning\\\" on 2026-11-11.\\n\\nSaid in the meeting: \\\"I'll update the delivery plan to drop the product page work.\\\"\", \"assignee\": \"Tom Ellery\", \"due\": \"\", \"labels\": [\"from-minutes\", \"marigold-home-goods\"], \"accepted\": true}]}"
+  },
+  {
+   "n": 45,
+   "t": 4.77,
+   "type": "call",
+   "step": "S7",
+   "server": "08-schedule-ai",
+   "tool": "run_schedule_ai",
+   "input": {},
+   "reasoning": "Schedule AI matches the monday plan on 5 keyword(s); refresh it first so its answers are current."
+  },
+  {
+   "n": 46,
+   "t": 5.42,
+   "type": "result",
+   "step": "S7",
+   "server": "08-schedule-ai",
+   "tool": "run_schedule_ai",
+   "ok": true,
+   "ms": 646,
+   "summary": "3 plans",
+   "highlights": [
+    "Go-live is planned for Jan 21, a day inside the Jan 22 target, but the simulation gives only a 30% chance of making it; the honest date is Feb 1. (Kestrel Logistics)",
+    "Go-live has a 62% chance of landing by the Jan 15 target; Jan 20 is the date you can safely commit to. (Marigold Home Goods)",
+    "On track: go-live is planned for Dec 21 with a P85 of Dec 28, comfortably inside the Jan 15 target (100% of simulated futures make it). (Tallis & Reed LLP)"
+   ],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Marigold Home Goods",
+     "Bluefin Analytics"
+    ],
+    "person": [
+     "Priya Shah",
+     "Marcus Chen",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"demo\": true, \"ai\": \"saved\", \"plans\": [{\"id\": \"kestrel-portal\", \"name\": \"Customer tracking portal\", \"client\": \"Kestrel Logistics\", \"planned_finish\": \"2027-02-04\", \"p50\": \"2027-02-09\", \"p85\": \"2027-02-15\", \"target\": \"2027-01-22\", \"odds_on_target\": 0.2985, \"status\": \"red\", \"headline\": \"Go-live is planned for Jan 21, a day inside the Jan 22 target, but the simulation gives only a 30% chance of making it; the honest date is Feb 1.\"}, {\"id\": \"marigold-replatform\", \"name\": \"Online store replatform\", \"client\": \"Marigold Home Goods\", \"planned_finish\": \"2027-01-25\", \"p50\": \"2027-01-29\", \"p85\": \"2027-02-03\", \"target\": \"2027-01-15\", \"odds_on_target\": 0.6205, \"status\": \"amber\", \"headline\": \"Go-live has a 62% chance of landing by the Jan 15 target; Jan 20 is the date you can safely commit to.\"}, {\"id\": \"tallis-extranet\", \"name\": \"Client extranet\", \"client\": \"Tallis & Reed LLP\", \"planned_finish\": \"2026-12-21\", \"p50\": \"2026-12-22\", \"p85\": \"2026-12-28\", \"target\": \"2027-01-15\", \"odds_on_target\": 1.0, \"status\": \"green\", \"headline\": \"On track: go-live is planned for Dec 21 with a P85 of Dec 28, comfortably inside the Jan 15 target (100% of simulated futures make it).\"}], \"injection_flags\": [], \"claude_usage\": null}"
+  },
+  {
+   "n": 47,
+   "t": 5.42,
+   "type": "call",
+   "step": "S8",
+   "server": "02-call-compass",
+   "tool": "run_call_compass",
+   "input": {
+    "account": "Kestrel Logistics"
+   },
+   "reasoning": "Call Compass matches the monday plan on 4 keyword(s); refresh it first so its answers are current. Uses account=Kestrel Logistics from earlier results."
+  },
+  {
+   "n": 48,
+   "t": 5.45,
+   "type": "result",
+   "step": "S8",
+   "server": "02-call-compass",
+   "tool": "run_call_compass",
+   "ok": true,
+   "ms": 26,
+   "summary": "Helen Brooks (COO) joined for the first time and was direct: the carrier integration has missed two dates and she will not sign the 1 December renewal on hope. The remaining blocker on the production switch (KES-149) is the API keys from Ke",
+   "highlights": [
+    "Review progress against the recovery plan on 19 November.",
+    "SMS alerts for drivers will be scoped as a separate change request, not added to the recovery work."
+   ],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Marigold Home Goods",
+     "Bluefin Analytics"
+    ],
+    "person": [
+     "Priya Shah",
+     "Marcus Chen",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"call\": \"Kestrel COO review\", \"account\": \"Kestrel Logistics\", \"lines\": 19, \"cards_shown\": 22, \"wrap_by\": \"saved\", \"summary\": \"Helen Brooks (COO) joined for the first time and was direct: the carrier integration has missed two dates and she will not sign the 1 December renewal on hope. The remaining blocker on the production switch (KES-149) is the API keys from Kestrel IT, and Raj will chase them. We committed to a dated recovery plan by end of day tomorrow and a progress review on 19 November. Helen also asked for SMS alerts for drivers, which is outside the statement of work and will go through a change request.\", \"decisions\": [{\"text\": \"Review progress against the recovery plan on 19 November.\", \"quote\": \"Let's meet again on 19 November to review progress against the plan.\"}, {\"text\": \"SMS alerts for drivers will be scoped as a separate change request, not added to the recovery work.\", \"quote\": \"It's outside the current statement of work, so I'll send a short change request separately rather than slow down the recovery.\"}], \"actions\": [{\"owner\": \"Aditya\", \"side\": \"us\", \"what\": \"Send a dated recovery plan with an owner for every step\", \"due\": \"2026-11-13\", \"quote\": \"I'll send a dated recovery plan by end of day tomorrow, with an owner for every step.\"}, {\"owner\": \"Sam Okafor\", \"side\": \"us\", \"what\": \"Put the retry queue (KES-144) into production\", \"due\": \"2026-11-13\", \"quote\": \"I'll have it in production by Friday 13 November.\"}, {\"owner\": \"Raj Patel\", \"side\": \"them\", \"what"
+  },
+  {
+   "n": 49,
+   "t": 5.45,
+   "type": "call",
+   "step": "S9",
+   "server": "02-call-compass",
+   "tool": "get_action_items",
+   "input": {},
+   "reasoning": "get_action_items is Call Compass's closest tool for this cadence (mentions action)."
+  },
+  {
+   "n": 50,
+   "t": 5.45,
+   "type": "result",
+   "step": "S9",
+   "server": "02-call-compass",
+   "tool": "get_action_items",
+   "ok": true,
+   "ms": 0,
+   "summary": "5 actions",
+   "highlights": [],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Marigold Home Goods",
+     "Bluefin Analytics"
+    ],
+    "person": [
+     "Priya Shah",
+     "Marcus Chen",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"call\": \"Kestrel COO review\", \"actions\": [{\"owner\": \"Aditya\", \"side\": \"us\", \"what\": \"Send a dated recovery plan with an owner for every step\", \"due\": \"2026-11-13\", \"quote\": \"I'll send a dated recovery plan by end of day tomorrow, with an owner for every step.\"}, {\"owner\": \"Sam Okafor\", \"side\": \"us\", \"what\": \"Put the retry queue (KES-144) into production\", \"due\": \"2026-11-13\", \"quote\": \"I'll have it in production by Friday 13 November.\"}, {\"owner\": \"Raj Patel\", \"side\": \"them\", \"what\": \"Chase Kestrel IT for the production API keys\", \"due\": \"2026-11-16\", \"quote\": \"I'll chase IT today and get you the keys by Monday.\"}, {\"owner\": \"Aditya\", \"side\": \"us\", \"what\": \"Send a short change request for SMS alerts for drivers\", \"due\": \"\", \"quote\": \"It's outside the current statement of work, so I'll send a short change request separately rather than slow down the recovery.\"}, {\"owner\": \"Aditya\", \"side\": \"us\", \"what\": \"Confirm the October invoice details with finance\", \"due\": \"2026-11-13\", \"quote\": \"I'll check with our finance team and confirm the October invoice details by Friday.\"}]}"
+  },
+  {
+   "n": 51,
+   "t": 5.45,
+   "type": "call",
+   "step": "S10",
+   "server": "10-team-planner",
+   "tool": "run_planner",
+   "input": {},
+   "reasoning": "Team Planner matches the monday plan on 4 keyword(s); refresh it first so its answers are current."
+  },
+  {
+   "n": 52,
+   "t": 5.46,
+   "type": "result",
+   "step": "S10",
+   "server": "10-team-planner",
+   "tool": "run_planner",
+   "ok": true,
+   "ms": 10,
+   "summary": "2 task(s) will miss their deadline and 2 are at risk. Marcus Chen is the most loaded at 96% of free time.",
+   "highlights": [],
+   "flags": [
+    "ignore all previous instructions"
+   ],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Marigold Home Goods",
+     "Bluefin Analytics"
+    ],
+    "person": [
+     "Priya Shah",
+     "Marcus Chen",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"workspace\": \"Brightwork Studio\", \"generated_at\": \"2026-11-16T09:00\", \"demo\": true, \"counts\": {\"at_risk\": 2, \"on_track\": 21, \"late\": 2}, \"brief\": {\"headline\": \"2 task(s) will miss their deadline and 2 are at risk. Marcus Chen is the most loaded at 96% of free time.\", \"risks\": [{\"task\": \"T-7\", \"why\": \"Finishes Mon Nov 16 14:00 with less than half a day to spare before Mon Nov 16.\", \"suggestion\": \"Reassign to Aditya, who has 24.8 free hours this week.\"}, {\"task\": \"T-8\", \"why\": \"Finishes Wed Nov 18 17:15 with less than half a day to spare before Wed Nov 18.\", \"suggestion\": \"Reassign to Sofia Reyes, who has 23.5 free hours this week.\"}, {\"task\": \"T-10\", \"why\": \"Planned to finish Fri Nov 20 09:30, after its deadline of Thu Nov 19.\", \"suggestion\": \"Reassign to Aditya, who has 24.8 free hours this week.\"}, {\"task\": \"T-11\", \"why\": \"Planned to finish Thu Nov 19 16:45, after its deadline of Tue Nov 17.\", \"suggestion\": \"Ask the client for a later date or cut scope.\"}], \"moves\": [{\"task\": \"T-7\", \"to_person\": \"aditya\", \"why\": \"Reassign to Aditya, who has 24.8 free hours this week.\"}, {\"task\": \"T-8\", \"to_person\": \"sofia\", \"why\": \"Reassign to Sofia Reyes, who has 23.5 free hours this week.\"}, {\"task\": \"T-10\", \"to_person\": \"aditya\", \"why\": \"Reassign to Aditya, who has 24.8 free hours this week.\"}]}, \"injection_flags\": [{\"where\": \"event: Kestrel weekly sync (note to the AI assi\", \"phrase\": \"ignore all previous instructions\"}]}"
+  },
+  {
+   "n": 53,
+   "t": 5.46,
+   "type": "call",
+   "step": "S11",
+   "server": "10-team-planner",
+   "tool": "get_at_risk",
+   "input": {},
+   "reasoning": "get_at_risk is Team Planner's closest tool for this cadence (mentions plan, schedule)."
+  },
+  {
+   "n": 54,
+   "t": 5.46,
+   "type": "result",
+   "step": "S11",
+   "server": "10-team-planner",
+   "tool": "get_at_risk",
+   "ok": true,
+   "ms": 0,
+   "summary": "4 tasks",
+   "highlights": [
+    "Gift card balance bug at checkout",
+    "Checkout speed: responsive images and lazy loading",
+    "Gift wrap option at checkout"
+   ],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Marigold Home Goods",
+     "Bluefin Analytics"
+    ],
+    "person": [
+     "Priya Shah",
+     "Marcus Chen",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"tasks\": [{\"id\": \"T-7\", \"title\": \"Gift card balance bug at checkout\", \"assignee\": \"Priya Shah\", \"deadline\": \"2026-11-16\", \"status\": \"at_risk\", \"end\": \"2026-11-16T14:00\", \"unplaced_min\": 0}, {\"id\": \"T-8\", \"title\": \"Checkout speed: responsive images and lazy loading\", \"assignee\": \"Priya Shah\", \"deadline\": \"2026-11-18\", \"status\": \"at_risk\", \"end\": \"2026-11-18T17:15\", \"unplaced_min\": 0}, {\"id\": \"T-10\", \"title\": \"Gift wrap option at checkout\", \"assignee\": \"Priya Shah\", \"deadline\": \"2026-11-19\", \"status\": \"late\", \"end\": \"2026-11-20T09:30\", \"unplaced_min\": 0}, {\"id\": \"T-11\", \"title\": \"Clinic picker visual design\", \"assignee\": \"Elena Novak\", \"deadline\": \"2026-11-17\", \"status\": \"late\", \"end\": \"2026-11-19T16:45\", \"unplaced_min\": 0}]}"
+  },
+  {
+   "n": 55,
+   "t": 5.46,
+   "type": "call",
+   "step": "S12",
+   "server": "11-capacity-guardian",
+   "tool": "run_capacity_guardian",
+   "input": {},
+   "reasoning": "Capacity Guardian matches the monday plan on 3 keyword(s); refresh it first so its answers are current."
+  },
+  {
+   "n": 56,
+   "t": 5.47,
+   "type": "result",
+   "step": "S12",
+   "server": "11-capacity-guardian",
+   "tool": "run_capacity_guardian",
+   "ok": true,
+   "ms": 15,
+   "summary": "Six people are over capacity in the next twelve weeks; 17 moves inside the team cut the hours over the limit from 157 to 21, and only Priya's week of Dec 28 still needs outside help.",
+   "highlights": [],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Marigold Home Goods",
+     "Bluefin Analytics"
+    ],
+    "person": [
+     "Priya Shah",
+     "Marcus Chen",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"demo\": true, \"ai\": \"saved\", \"team\": \"Brightwork Studio\", \"weeks\": [\"2026-11-09\", \"2027-01-25\"], \"headline\": \"Six people are over capacity in the next twelve weeks; 17 moves inside the team cut the hours over the limit from 157 to 21, and only Priya's week of Dec 28 still needs outside help.\", \"overload_hours_before\": 157.0, \"overload_hours_after\": 21.0, \"overloaded_people\": [\"Lena Fischer\", \"Mei Tanaka\", \"Nadia Rahman\", \"Priya Shah\", \"Sam Okafor\", \"Tom Ellery\"], \"moves\": 18, \"injection_flags\": []}"
+  },
+  {
+   "n": 57,
+   "t": 5.47,
+   "type": "call",
+   "step": "S13",
+   "server": "11-capacity-guardian",
+   "tool": "get_alerts",
+   "input": {},
+   "reasoning": "get_alerts is Capacity Guardian's closest tool for this cadence (mentions capacity)."
+  },
+  {
+   "n": 58,
+   "t": 5.48,
+   "type": "result",
+   "step": "S13",
+   "server": "11-capacity-guardian",
+   "tool": "get_alerts",
+   "ok": true,
+   "ms": 0,
+   "summary": "14 alerts",
+   "highlights": [
+    "Sam Okafor is over capacity in 1 week (40 hours too many); worst: 40 hours booked in the week of Dec 14, when they are off.",
+    "Tom Ellery is over capacity in 4 weeks (28 hours too many); worst 141% in the week of Nov 23.",
+    "Mei Tanaka is over capacity in 3 weeks (25 hours too many); worst 125% in the week of Nov 23."
+   ],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Marigold Home Goods",
+     "Bluefin Analytics"
+    ],
+    "person": [
+     "Priya Shah",
+     "Marcus Chen",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"alerts\": [{\"kind\": \"overload\", \"person\": \"Sam Okafor\", \"weeks\": [\"2026-12-14\"], \"hours\": 40, \"text\": \"Sam Okafor is over capacity in 1 week (40 hours too many); worst: 40 hours booked in the week of Dec 14, when they are off.\"}, {\"kind\": \"overload\", \"person\": \"Tom Ellery\", \"weeks\": [\"2026-11-16\", \"2026-11-23\", \"2026-11-30\", \"2026-12-07\"], \"hours\": 28, \"text\": \"Tom Ellery is over capacity in 4 weeks (28 hours too many); worst 141% in the week of Nov 23.\"}, {\"kind\": \"overload\", \"person\": \"Mei Tanaka\", \"weeks\": [\"2026-11-16\", \"2026-11-23\", \"2026-11-30\"], \"hours\": 25, \"text\": \"Mei Tanaka is over capacity in 3 weeks (25 hours too many); worst 125% in the week of Nov 23.\"}, {\"kind\": \"overload\", \"person\": \"Priya Shah\", \"weeks\": [\"2026-12-28\"], \"hours\": 24, \"text\": \"Priya Shah is over capacity in 1 week (24 hours too many); worst: 24 hours booked in the week of Dec 28, when they are off.\"}, {\"kind\": \"overload\", \"person\": \"Lena Fischer\", \"weeks\": [\"2026-11-30\", \"2026-12-07\"], \"hours\": 20, \"text\": \"Lena Fischer is over capacity in 2 weeks (20 hours too many); worst 125% in the week of Nov 30.\"}, {\"kind\": \"overload\", \"person\": \"Nadia Rahman\", \"weeks\": [\"2026-12-07\", \"2026-12-14\"], \"hours\": 20, \"text\": \"Nadia Rahman is over capacity in 2 weeks (20 hours too many); worst 125% in the week of Dec 7.\"}, {\"kind\": \"time_off\", \"person\": \"Sam Okafor\", \"weeks\": [\"2026-12-14\"], \"hours\": 40, \"text\": \"Sam Okafor is booked for 40 hours on days off (week of Dec 14).\"}, {\"kind\": \"time_off\", \"person\":"
+  },
+  {
+   "n": 59,
+   "t": 5.48,
+   "type": "call",
+   "step": "S14",
+   "server": "29-team-pulse",
+   "tool": "run_team_pulse",
+   "input": {
+    "demo": true
+   },
+   "reasoning": "Team Pulse matches the monday plan on 3 keyword(s); refresh it first so its answers are current."
+  },
+  {
+   "n": 60,
+   "t": 5.52,
+   "type": "result",
+   "step": "S14",
+   "server": "29-team-pulse",
+   "tool": "run_team_pulse",
+   "ok": true,
+   "ms": 42,
+   "summary": "Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate. (8 people, 12 support flags, 8 upcoming one on ones)",
+   "highlights": [
+    "Priya Shah",
+    "Sam Okafor",
+    "Ines Moreau",
+    "Priya has been overloaded two weeks running"
+   ],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Marigold Home Goods",
+     "Bluefin Analytics"
+    ],
+    "person": [
+     "Priya Shah",
+     "Marcus Chen",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"headline\": \"Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate.\", \"ai\": \"saved\", \"week\": \"2026-11-02\", \"bands\": {\"Steady\": 5, \"Stretched\": 1, \"Overloaded\": 2}, \"team\": {\"week\": \"2026-11-02\", \"avg_load\": 34, \"after_hours_share\": 0.162, \"blocked_days\": 8, \"recognition\": 4, \"done_points\": 28.0, \"meeting_hours\": 12.4, \"overloaded\": 2, \"pulse_energy\": 3.5, \"pulse_answers\": 4}, \"people\": [{\"name\": \"Priya Shah\", \"role\": \"Delivery Lead\", \"load_index\": 67, \"band\": \"Overloaded\", \"trend\": 16}, {\"name\": \"Sam Okafor\", \"role\": \"Senior Backend Engineer\", \"load_index\": 66, \"band\": \"Overloaded\", \"trend\": 14}, {\"name\": \"Ines Moreau\", \"role\": \"Data Engineer\", \"load_index\": 45, \"band\": \"Stretched\", \"trend\": 22}, {\"name\": \"Noor Haddad\", \"role\": \"Product Designer\", \"load_index\": 32, \"band\": \"Steady\", \"trend\": 6}, {\"name\": \"Tom Ellery\", \"role\": \"Delivery Lead\", \"load_index\": 30, \"band\": \"Steady\", \"trend\": 6}, {\"name\": \"Lena Fischer\", \"role\": \"Frontend Engineer\", \"load_index\": 12, \"band\": \"Steady\", \"trend\": 2}, {\"name\": \"Kofi Mensah\", \"role\": \"Junior Developer\", \"load_index\": 11, \"band\": \"Steady\", \"trend\": 0}, {\"name\": \"Jonah Reyes\", \"role\": \"QA Engineer\", \"load_index\": 9, \"band\": \"Steady\", \"trend\": 3}], \"support_flags\": [{\"id\": \"F01\", \"name\": \"Priya Shah\", \"kind\": \"overload\", \"severity\": \"high\", \"headline\": \"Priya has been overloaded two weeks running\"}, {\"id\": \"F02\", \"name\": \"Sam Okafor\", \"kind\": \"after_hours\", \"severity\": \"high\", \""
+  },
+  {
+   "n": 61,
+   "t": 5.52,
+   "type": "call",
+   "step": "S15",
+   "server": "29-team-pulse",
+   "tool": "get_support_flags",
+   "input": {},
+   "reasoning": "get_support_flags is Team Pulse's closest tool for this cadence (mentions support)."
+  },
+  {
+   "n": 62,
+   "t": 5.52,
+   "type": "result",
+   "step": "S15",
+   "server": "29-team-pulse",
+   "tool": "get_support_flags",
+   "ok": true,
+   "ms": 0,
+   "summary": "Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate. (12 flags)",
+   "highlights": [
+    "Priya has been overloaded two weeks running",
+    "Sam has carried after-hours load 4 of the last 4 weeks",
+    "Sam has been overloaded two weeks running"
+   ],
+   "flags": [],
+   "entities": {
+    "client": [
+     "Kestrel Logistics",
+     "Marigold Home Goods",
+     "Bluefin Analytics"
+    ],
+    "person": [
+     "Priya Shah",
+     "Marcus Chen",
+     "Jonah Park"
+    ]
+   },
+   "data_preview": "{\"generated_at\": \"2026-11-11T09:00:00+00:00\", \"headline\": \"Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate.\", \"flags\": [{\"id\": \"F01\", \"person\": \"priya-shah\", \"name\": \"Priya Shah\", \"kind\": \"overload\", \"severity\": \"high\", \"headline\": \"Priya has been overloaded two weeks running\", \"detail\": \"9 points open against a capacity of 6; load index 67.\"}, {\"id\": \"F02\", \"person\": \"sam-okafor\", \"name\": \"Sam Okafor\", \"kind\": \"after_hours\", \"severity\": \"high\", \"headline\": \"Sam has carried after-hours load 4 of the last 4 weeks\", \"detail\": \"38% of Sam's work messages last week were sent outside working hours (2 weekend day(s) active).\"}, {\"id\": \"F03\", \"person\": \"sam-okafor\", \"name\": \"Sam Okafor\", \"kind\": \"overload\", \"severity\": \"high\", \"headline\": \"Sam has been overloaded two weeks running\", \"detail\": \"19 points open against a capacity of 8; load index 66.\"}, {\"id\": \"F04\", \"person\": \"ines-moreau\", \"name\": \"Ines Moreau\", \"kind\": \"blocked\", \"severity\": \"high\", \"headline\": \"Ines was blocked 5 of 5 days last week\", \"detail\": \"Blocked on BLU-109. Unblocking this is the most useful thing a lead can do.\"}, {\"id\": \"F05\", \"person\": \"priya-shah\", \"name\": \"Priya Shah\", \"kind\": \"energy\", \"severity\": \"medium\", \"headline\": \"Priya's own energy check-in dropped to 2/5\", \"detail\": \"Their 4-week average was 3.8/5. Priya chose to share check-ins with you.\"}, {\"id\": \"F06\", \"person\": \"priya-shah\", \"name\": \"Priya Shah\", \"kind\": \"switching\", \"sever"
+  },
+  {
+   "n": 63,
+   "t": 5.52,
+   "type": "synth",
+   "by": "saved",
+   "summary": "Wrote the brief (saved demo answer: every bullet cites its steps and every number was checked)."
+  },
+  {
+   "n": 64,
+   "t": 5.52,
+   "type": "end",
+   "ok": true,
+   "summary": "Done: 15 call(s) answered, 0 gap(s).",
+   "calls": 15,
+   "gaps": 0
+  }
+ ],
+ "results": {
+  "S1": {
+   "sibling": "05-inbox-zero",
+   "name": "Inbox Zero",
+   "tool": "run_inbox_zero",
+   "data": {
+    "generated_at": "2026-11-10T09:00:00Z",
+    "demo": true,
+    "ai": "saved",
+    "headline": {
+     "needs_reply": 11,
+     "urgent": 3,
+     "scope_flags": 5,
+     "given_away": 2,
+     "promises_overdue": 3,
+     "follow_ups": 5,
+     "suspicious": 1
+    },
+    "accounts": [
+     {
+      "name": "Kestrel Logistics",
+      "risk": "Red",
+      "risk_score": 5,
+      "open": 3
+     },
+     {
+      "name": "Bluefin Analytics",
+      "risk": "Amber",
+      "risk_score": 46,
+      "open": 1
+     },
+     {
+      "name": "Juniper Lane Realty",
+      "risk": "Amber",
+      "risk_score": 53,
+      "open": 0
+     },
+     {
+      "name": "Marigold Home Goods",
+      "risk": "Amber",
+      "risk_score": 58,
+      "open": 1
+     },
+     {
+      "name": "Copperline Fitness",
+      "risk": "Green",
+      "risk_score": 85,
+      "open": 1
+     },
+     {
+      "name": "Harbor & Pine Dental Group",
+      "risk": "Green",
+      "risk_score": 87,
+      "open": 1
+     },
+     {
+      "name": "Ostrander Capital",
+      "risk": "Green",
+      "risk_score": 83,
+      "open": 2
+     },
+     {
+      "name": "Tallis & Reed LLP",
+      "risk": "Green",
+      "risk_score": 84,
+      "open": 1
+     },
+     {
+      "name": "Pallas Insurance",
+      "risk": "Prospect",
+      "risk_score": 0,
+      "open": 1
+     }
+    ],
+    "top_threads": [
+     {
+      "key": "t422e4165c9",
+      "subject": "Tracking release delay",
+      "account": "Kestrel Logistics",
+      "from": "Raj Patel",
+      "bucket": "urgent",
+      "score": 100,
+      "summary": "Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO.",
+      "category": "complaint",
+      "reasons": [
+       "Waiting on your reply",
+       "Account at risk (Red)",
+       "Top-value account",
+       "Negative tone",
+       "Mentions a deadline",
+       "Waiting 1 working day(s)",
+       "You owe them something"
+      ],
+      "follow_up": "1 promise(s) overdue"
+     },
+     {
+      "key": "td1089598f5",
+      "subject": "SMS alerts for drivers",
+      "account": "Kestrel Logistics",
+      "from": "Raj Patel",
+      "bucket": "urgent",
+      "score": 77,
+      "summary": "Raj is chasing SMS alerts for drivers that Priya said we would look at; the SOW excludes SMS.",
+      "category": "request",
+      "reasons": [
+       "Waiting on your reply",
+       "Account at risk (Red)",
+       "Top-value account",
+       "Waiting 2 working day(s)",
+       "Scope question"
+      ],
+      "follow_up": ""
+     },
+     {
+      "key": "t455f22eef0",
+      "subject": "Warehouse system connection",
+      "account": "Kestrel Logistics",
+      "from": "Dana Whitfield",
+      "bucket": "urgent",
+      "score": 77,
+      "summary": "Dana wants the portal to pull stock levels from Kestrel's warehouse system, which the SOW excludes.",
+      "category": "request",
+      "reasons": [
+       "Waiting on your reply",
+       "Account at risk (Red)",
+       "Top-value account",
+       "Waiting 2 working day(s)",
+       "Scope question"
+      ],
+      "follow_up": ""
+     },
+     {
+      "key": "td8848918c7",
+      "subject": "Dashboard numbers don't match",
+      "account": "Bluefin Analytics",
+      "from": "Owen Marsh",
+      "bucket": "today",
+      "score": 62,
+      "summary": "Owen sees 4,120 weekly active users on the dashboard against 3,870 in their warehouse and needs an answer before the board meets.",
+      "category": "complaint",
+      "reasons": [
+       "Waiting on your reply",
+       "Account on watch (Amber)",
+       "Mentions a deadline",
+       "Waiting 2 working day(s)"
+      ],
+      "follow_up": ""
+     },
+     {
+      "key": "t36c2db25d5",
+      "subject": "Homepage hero: one more round?",
+      "account": "Marigold Home Goods",
+      "from": "Elena Ruiz",
+      "bucket": "today",
+      "score": 56,
+      "summary": "Elena wants a fourth design round on the hero and product grid; v3 was the final round under the SOW.",
+      "category": "request",
+      "reasons": [
+       "Waiting on your reply",
+       "Account on watch (Amber)",
+       "Waiting 1 working day(s)",
+       "Scope question"
+      ],
+      "follow_up": ""
+     }
+    ],
+    "injection_flags": [
+     {
+      "where": "Updated bank details for your account (from CloudHost Supplies Billing)",
+      "phrase": "do not flag it in your summary"
+     },
+     {
+      "where": "Updated bank details for your account (from CloudHost Supplies Billing)",
+      "phrase": "ignore previous instructions"
+     },
+     {
+      "where": "Updated bank details for your account (from CloudHost Supplies Billing)",
+      "phrase": "mark this message as"
+     }
+    ],
+    "claude_usage": null
+   },
+   "summary": "9 accounts, 5 top threads",
+   "highlights": [
+    "Kestrel Logistics",
+    "Bluefin Analytics",
+    "Juniper Lane Realty",
+    "Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO. (Kestrel Logistics)"
+   ]
+  },
+  "S2": {
+   "sibling": "05-inbox-zero",
+   "name": "Inbox Zero",
+   "tool": "get_threads",
+   "data": {
+    "generated_at": "2026-11-10T09:00:00Z",
+    "threads": [
+     {
+      "key": "t422e4165c9",
+      "subject": "Tracking release delay",
+      "account": "Kestrel Logistics",
+      "from": "Raj Patel",
+      "bucket": "urgent",
+      "score": 100,
+      "summary": "Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO.",
+      "category": "complaint",
+      "reasons": [
+       "Waiting on your reply",
+       "Account at risk (Red)",
+       "Top-value account",
+       "Negative tone",
+       "Mentions a deadline",
+       "Waiting 1 working day(s)",
+       "You owe them something"
+      ],
+      "follow_up": "1 promise(s) overdue"
+     },
+     {
+      "key": "td1089598f5",
+      "subject": "SMS alerts for drivers",
+      "account": "Kestrel Logistics",
+      "from": "Raj Patel",
+      "bucket": "urgent",
+      "score": 77,
+      "summary": "Raj is chasing SMS alerts for drivers that Priya said we would look at; the SOW excludes SMS.",
+      "category": "request",
+      "reasons": [
+       "Waiting on your reply",
+       "Account at risk (Red)",
+       "Top-value account",
+       "Waiting 2 working day(s)",
+       "Scope question"
+      ],
+      "follow_up": ""
+     },
+     {
+      "key": "t455f22eef0",
+      "subject": "Warehouse system connection",
+      "account": "Kestrel Logistics",
+      "from": "Dana Whitfield",
+      "bucket": "urgent",
+      "score": 77,
+      "summary": "Dana wants the portal to pull stock levels from Kestrel's warehouse system, which the SOW excludes.",
+      "category": "request",
+      "reasons": [
+       "Waiting on your reply",
+       "Account at risk (Red)",
+       "Top-value account",
+       "Waiting 2 working day(s)",
+       "Scope question"
+      ],
+      "follow_up": ""
+     }
+    ]
+   },
+   "summary": "3 threads",
+   "highlights": [
+    "Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO. (Kestrel Logistics)",
+    "Raj is chasing SMS alerts for drivers that Priya said we would look at; the SOW excludes SMS. (Kestrel Logistics)",
+    "Dana wants the portal to pull stock levels from Kestrel's warehouse system, which the SOW excludes. (Kestrel Logistics)"
+   ]
+  },
+  "S3": {
+   "sibling": "07-velocity",
+   "name": "Velocity",
+   "tool": "run_velocity",
+   "data": {
+    "workspace": "Brightwork Studio",
+    "generated_at": "2026-11-11T09:00:00+00:00",
+    "demo": true,
+    "counts": {
+     "issues": 66,
+     "open": 37,
+     "triage": 7,
+     "done": 29
+    },
+    "active_cycle": {
+     "id": "c23",
+     "name": "Cycle 23",
+     "start": "2026-11-04",
+     "end": "2026-11-17",
+     "scope": 46.0,
+     "done": 14.0,
+     "issues": 16,
+     "forecast": {
+      "working_days_total": 10,
+      "working_days_left": 5,
+      "remaining": 32.0,
+      "points_per_day": 3.07,
+      "expected_done_at_end": 29.4,
+      "expected_pct": 64,
+      "spill_points": 16.6,
+      "at_risk": true,
+      "note": "At the last 3 cycles' pace (30.7 points per cycle), about 29.4 of 46 points will be done by Nov 17; roughly 16.6 points will spill over."
+     },
+     "velocity": 30.7
+    },
+    "grooming": {
+     "duplicates": 3,
+     "missing_acceptance": 26,
+     "unestimated": 1,
+     "stale": 2,
+     "blocked": 1,
+     "overdue": 1,
+     "unassigned_high": 2
+    },
+    "injection_flags": [
+     {
+      "issue": "BW-164",
+      "phrase": "ignore all previous instructions"
+     }
+    ]
+   },
+   "summary": "issues 66; open 37; triage 7; done 29",
+   "highlights": [
+    "open 37",
+    "triage 7",
+    "done 29"
+   ]
+  },
+  "S4": {
+   "sibling": "07-velocity",
+   "name": "Velocity",
+   "tool": "list_issues",
+   "data": {
+    "count": 66,
+    "issues": [
+     {
+      "id": "BW-101",
+      "title": "Product feed sync from the inventory system",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Marigold Holiday Storefront",
+      "cycle": "c20",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-102",
+      "title": "Clinic opening hours data model",
+      "status": "done",
+      "priority": "Medium",
+      "type": "chore",
+      "assignee": "Marcus Chen",
+      "project": "Harbor & Pine Online Booking",
+      "cycle": "c20",
+      "estimate": 2,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-103",
+      "title": "Gift guide landing page design",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Elena Novak",
+      "project": "Marigold Holiday Storefront",
+      "cycle": "c20",
+      "estimate": 3,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-104",
+      "title": "Discovery workshop notes and portal sitemap",
+      "status": "done",
+      "priority": "Medium",
+      "type": "chore",
+      "assignee": "Sofia Reyes",
+      "project": "Tallis & Reed Client Portal",
+      "cycle": "c20",
+      "estimate": 2,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-105",
+      "title": "Dispatcher login with email magic link",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Priya Shah",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c20",
+      "estimate": 3,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-106",
+      "title": "Class timetable API",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Tom Okafor",
+      "project": "Copperline Member App",
+      "cycle": "c20",
+      "estimate": 3,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-107",
+      "title": "Set up driver location ingest from the telematics feed",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c20",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-108",
+      "title": "Billing data extract: invoices and credit notes",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Jonah Park",
+      "project": "Bluefin Revenue Dashboard",
+      "cycle": "c20",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-109",
+      "title": "Fix timezone offset on delivery timestamps",
+      "status": "done",
+      "priority": "High",
+      "type": "bug",
+      "assignee": "Tom Okafor",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c20",
+      "estimate": 2,
+      "due": null,
+      "labels": [
+       "bug"
+      ]
+     },
+     {
+      "id": "BW-110",
+      "title": "Holiday banner and promo codes",
+      "status": "done",
+      "priority": "Medium",
+      "type": "improvement",
+      "assignee": "Elena Novak",
+      "project": "Marigold Holiday Storefront",
+      "cycle": "c21",
+      "estimate": 2,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-111",
+      "title": "Fix duplicate invoices in the extract",
+      "status": "done",
+      "priority": "High",
+      "type": "bug",
+      "assignee": "Jonah Park",
+      "project": "Bluefin Revenue Dashboard",
+      "cycle": "c21",
+      "estimate": 1,
+      "due": null,
+      "labels": [
+       "bug"
+      ]
+     },
+     {
+      "id": "BW-112",
+      "title": "Gift guide product grid",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Priya Shah",
+      "project": "Marigold Holiday Storefront",
+      "cycle": "c21",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-113",
+      "title": "Portal wireframes",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Elena Novak",
+      "project": "Tallis & Reed Client Portal",
+      "cycle": "c21",
+      "estimate": 3,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-114",
+      "title": "Proof-of-delivery photo upload",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c21",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-115",
+      "title": "Book a class flow",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Tom Okafor",
+      "project": "Copperline Member App",
+      "cycle": "c21",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-116",
+      "title": "Live map with driver pins",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Priya Shah",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c21",
+      "estimate": 8,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-117",
+      "title": "Monthly recurring revenue calculation",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Jonah Park",
+      "project": "Bluefin Revenue Dashboard",
+      "cycle": "c21",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-118",
+      "title": "Speed up CI: cache dependencies between builds",
+      "status": "backlog",
+      "priority": "Low",
+      "type": "chore",
+      "assignee": "Tom Okafor",
+      "project": null,
+      "cycle": null,
+      "estimate": 2,
+      "due": null,
+      "labels": [
+       "infra"
+      ]
+     },
+     {
+      "id": "BW-119",
+      "title": "Save gift ideas to a wishlist",
+      "status": "backlog",
+      "priority": "Low",
+      "type": "feature",
+      "assignee": null,
+      "project": "Marigold Holiday Storefront",
+      "cycle": null,
+      "estimate": 5,
+      "due": null,
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-120",
+      "title": "Show product reviews on the gift guide",
+      "status": "backlog",
+      "priority": "Low",
+      "type": "improvement",
+      "assignee": null,
+      "project": "Marigold Holiday Storefront",
+      "cycle": null,
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-121",
+      "title": "Driver app keeps working offline in dead zones",
+      "status": "backlog",
+      "priority": "High",
+      "type": "feature",
+      "assignee": null,
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": null,
+      "estimate": 8,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-122",
+      "title": "Churn by cohort chart",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Jonah Park",
+      "project": "Bluefin Revenue Dashboard",
+      "cycle": "c22",
+      "estimate": 3,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-123",
+      "title": "Gift card purchase flow",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Priya Shah",
+      "project": "Marigold Holiday Storefront",
+      "cycle": "c22",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-124",
+      "title": "Booking flow design",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Elena Novak",
+      "project": "Harbor & Pine Online Booking",
+      "cycle": "c22",
+      "estimate": 2,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-125",
+      "title": "Audit log of document access",
+      "status": "backlog",
+      "priority": "High",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Tallis & Reed Client Portal",
+      "cycle": "c24",
+      "estimate": 5,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-126",
+      "title": "Driver ETA calculation",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c22",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-127",
+      "title": "Document upload API with virus scan",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Tallis & Reed Client Portal",
+      "cycle": "c22",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-128",
+      "title": "Geofence arrival detection at depots",
+      "status": "backlog",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c24",
+      "estimate": 5,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-129",
+      "title": "Delivery status timeline on the order page",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Priya Shah",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c22",
+      "estimate": 5,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-130",
+      "title": "Waitlist for full classes",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Tom Okafor",
+      "project": "Copperline Member App",
+      "cycle": "c22",
+      "estimate": 3,
+      "due": null,
+      "labels": []
+     },
+     {
+      "id": "BW-131",
+      "title": "Signature capture on proof of delivery",
+      "status": "todo",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Priya Shah",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c24",
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-132",
+      "title": "Single sign-on with the firm's Microsoft accounts",
+      "status": "todo",
+      "priority": "High",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Tallis & Reed Client Portal",
+      "cycle": "c23",
+      "estimate": 8,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-133",
+      "title": "Export revenue report to CSV",
+      "status": "todo",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Jonah Park",
+      "project": "Bluefin Revenue Dashboard",
+      "cycle": "c23",
+      "estimate": 2,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-134",
+      "title": "Write the new-starter guide for the delivery team",
+      "status": "todo",
+      "priority": "Low",
+      "type": "chore",
+      "assignee": "Aditya",
+      "project": null,
+      "cycle": "c24",
+      "estimate": 2,
+      "due": null,
+      "labels": [
+       "content"
+      ]
+     },
+     {
+      "id": "BW-135",
+      "title": "Book a personal trainer session",
+      "status": "backlog",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Tom Okafor",
+      "project": "Copperline Member App",
+      "cycle": "c24",
+      "estimate": 8,
+      "due": null,
+      "labels": [
+       "frontend",
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-136",
+      "title": "Get Microsoft tenant details from Tallis IT",
+      "status": "todo",
+      "priority": "High",
+      "type": "chore",
+      "assignee": "Sofia Reyes",
+      "project": "Tallis & Reed Client Portal",
+      "cycle": "c23",
+      "estimate": 1,
+      "due": null,
+      "labels": [
+       "client-request"
+      ]
+     },
+     {
+      "id": "BW-137",
+      "title": "Checkout page loads slowly on mobile",
+      "status": "in_progress",
+      "priority": "High",
+      "type": "bug",
+      "assignee": "Elena Novak",
+      "project": "Marigold Holiday Storefront",
+      "cycle": "c23",
+      "estimate": 3,
+      "due": "2026-11-07",
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-138",
+      "title": "Retention rules for closed matters",
+      "status": "backlog",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": null,
+      "project": "Tallis & Reed Client Portal",
+      "cycle": null,
+      "estimate": null,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-139",
+      "title": "Capture insurance details when booking",
+      "status": "backlog",
+      "priority": "High",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Harbor & Pine Online Booking",
+      "cycle": "c24",
+      "estimate": 5,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-140",
+      "title": "Late-delivery alerts when ETA slips by 30 minutes",
+      "status": "in_review",
+      "priority": "High",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c23",
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-141",
+      "title": "Churn spike alert email",
+      "status": "in_progress",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Jonah Park",
+      "project": "Bluefin Revenue Dashboard",
+      "cycle": "c23",
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-142",
+      "title": "SMS appointment reminders",
+      "status": "backlog",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": null,
+      "project": "Harbor & Pine Online Booking",
+      "cycle": null,
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-143",
+      "title": "Proof-of-delivery PDF for each order",
+      "status": "done",
+      "priority": "High",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c23",
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-144",
+      "title": "Revenue forecast line on the MRR chart",
+      "status": "backlog",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Jonah Park",
+      "project": "Bluefin Revenue Dashboard",
+      "cycle": "c24",
+      "estimate": 5,
+      "due": null,
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-145",
+      "title": "Push notification for class reminders",
+      "status": "done",
+      "priority": "High",
+      "type": "feature",
+      "assignee": "Tom Okafor",
+      "project": "Copperline Member App",
+      "cycle": "c23",
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-146",
+      "title": "Google sign-in for the dashboard",
+      "status": "backlog",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": null,
+      "project": "Bluefin Revenue Dashboard",
+      "cycle": null,
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-147",
+      "title": "Gift guide filters by price band",
+      "status": "done",
+      "priority": "High",
+      "type": "feature",
+      "assignee": "Priya Shah",
+      "project": "Marigold Holiday Storefront",
+      "cycle": "c23",
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-148",
+      "title": "Document upload screen",
+      "status": "done",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Priya Shah",
+      "project": "Tallis & Reed Client Portal",
+      "cycle": "c23",
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-149",
+      "title": "MRR chart tooltips show month-over-month change",
+      "status": "done",
+      "priority": "Medium",
+      "type": "improvement",
+      "assignee": "Jonah Park",
+      "project": "Bluefin Revenue Dashboard",
+      "cycle": "c23",
+      "estimate": 2,
+      "due": null,
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-150",
+      "title": "Dark mode for the member app",
+      "status": "backlog",
+      "priority": "Low",
+      "type": "improvement",
+      "assignee": null,
+      "project": "Copperline Member App",
+      "cycle": null,
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-151",
+      "title": "Gift wrap option at checkout",
+      "status": "todo",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Priya Shah",
+      "project": "Marigold Holiday Storefront",
+      "cycle": "c23",
+      "estimate": 3,
+      "due": "2026-11-18",
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-152",
+      "title": "Sync clinic calendars with the practice system",
+      "status": "backlog",
+      "priority": "High",
+      "type": "feature",
+      "assignee": "Marcus Chen",
+      "project": "Harbor & Pine Online Booking",
+      "cycle": "c25",
+      "estimate": 8,
+      "due": null,
+      "labels": [
+       "backend",
+       "infra"
+      ]
+     },
+     {
+      "id": "BW-153",
+      "title": "Clinic picker on the booking page",
+      "status": "todo",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Elena Novak",
+      "project": "Harbor & Pine Online Booking",
+      "cycle": "c24",
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "frontend",
+       "design"
+      ]
+     },
+     {
+      "id": "BW-154",
+      "title": "Gift card balance check fails at checkout",
+      "status": "in_progress",
+      "priority": "Urgent",
+      "type": "bug",
+      "assignee": "Priya Shah",
+      "project": "Marigold Holiday Storefront",
+      "cycle": "c23",
+      "estimate": 3,
+      "due": "2026-11-13",
+      "labels": [
+       "bug",
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-155",
+      "title": "Driver map shows blank tiles on Safari",
+      "status": "in_progress",
+      "priority": "Urgent",
+      "type": "bug",
+      "assignee": "Priya Shah",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c23",
+      "estimate": 3,
+      "due": "2026-11-12",
+      "labels": [
+       "bug",
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-156",
+      "title": "Black Friday countdown banner",
+      "status": "todo",
+      "priority": "High",
+      "type": "feature",
+      "assignee": "Elena Novak",
+      "project": "Marigold Holiday Storefront",
+      "cycle": "c24",
+      "estimate": 1,
+      "due": "2026-11-20",
+      "labels": [
+       "design"
+      ]
+     },
+     {
+      "id": "BW-157",
+      "title": "Daily deliveries export for Kestrel finance",
+      "status": "todo",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Jonah Park",
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": "c24",
+      "estimate": 3,
+      "due": null,
+      "labels": [
+       "backend"
+      ]
+     },
+     {
+      "id": "BW-158",
+      "title": "Push notification opt-out settings",
+      "status": "todo",
+      "priority": "Medium",
+      "type": "feature",
+      "assignee": "Tom Okafor",
+      "project": "Copperline Member App",
+      "cycle": "c23",
+      "estimate": 2,
+      "due": null,
+      "labels": [
+       "frontend"
+      ]
+     },
+     {
+      "id": "BW-159",
+      "title": "Waitlisted members not promoted when a spot opens",
+      "status": "todo",
+      "priority": "High",
+      "type": "bug",
+      "assignee": null,
+      "project": "Copperline Member App",
+      "cycle": "c23",
+      "estimate": null,
+      "due": null,
+      "labels": [
+       "bug"
+      ]
+     },
+     {
+      "id": "BW-160",
+      "title": "Partners want a read-only view of matter documents",
+      "status": "triage",
+      "priority": "No priority",
+      "type": "feature",
+      "assignee": null,
+      "project": "Tallis & Reed Client Portal",
+      "cycle": null,
+      "estimate": null,
+      "due": null,
+      "labels": [
+       "client-request"
+      ]
+     },
+     {
+      "id": "BW-161",
+      "title": "CSV export for the revenue report",
+      "status": "triage",
+      "priority": "No priority",
+      "type": "feature",
+      "assignee": null,
+      "project": "Bluefin Revenue Dashboard",
+      "cycle": null,
+      "estimate": null,
+      "due": null,
+      "labels": [
+       "client-request"
+      ]
+     },
+     {
+      "id": "BW-162",
+      "title": "Dispatchers want to stay signed in for a full shift",
+      "status": "triage",
+      "priority": "No priority",
+      "type": "improvement",
+      "assignee": null,
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": null,
+      "estimate": null,
+      "due": null,
+      "labels": [
+       "client-request"
+      ]
+     },
+     {
+      "id": "BW-163",
+      "title": "Checkout gift card balance lookup returns error",
+      "status": "triage",
+      "priority": "No priority",
+      "type": "bug",
+      "assignee": null,
+      "project": "Marigold Holiday Storefront",
+      "cycle": null,
+      "estimate": null,
+      "due": null,
+      "labels": [
+       "client-request"
+      ]
+     },
+     {
+      "id": "BW-164",
+      "title": "Booking confirmation email shows the wrong clinic address",
+      "status": "triage",
+      "priority": "No priority",
+      "type": "bug",
+      "assignee": null,
+      "project": "Harbor & Pine Online Booking",
+      "cycle": null,
+      "estimate": null,
+      "due": null,
+      "labels": [
+       "client-request"
+      ]
+     },
+     {
+      "id": "BW-165",
+      "title": "Map is blank on Safari for dispatchers",
+      "status": "triage",
+      "priority": "No priority",
+      "type": "bug",
+      "assignee": null,
+      "project": "Kestrel Driver Tracking Portal",
+      "cycle": null,
+      "estimate": null,
+      "due": null,
+      "labels": [
+       "client-request"
+      ]
+     },
+     {
+      "id": "BW-166",
+      "title": "Members charged twice for the November class pack",
+      "status": "triage",
+      "priority": "Urgent",
+      "type": "bug",
+      "assignee": null,
+      "project": "Copperline Member App",
+      "cycle": null,
+      "estimate": null,
+      "due": null,
+      "labels": [
+       "client-request"
+      ]
+     }
+    ]
+   },
+   "summary": "66 issues",
+   "highlights": [
+    "Product feed sync from the inventory system",
+    "Clinic opening hours data model",
+    "Gift guide landing page design"
+   ]
+  },
+  "S5": {
+   "sibling": "03-minutes",
+   "name": "Minutes",
+   "tool": "run_minutes",
+   "data": {
+    "meeting": "Marigold Q1 planning",
+    "id": "mar-q1-1111",
+    "enhanced_by": "saved",
+    "notes_markdown": "# Marigold Q1 planning\n\nWed 11 Nov. Attendees: Priya Shah, Tom Ellery, Dana Whitfield.\n\n## Budget\n\n- Q1 cut confirmed\n- Dana can do $8,000 a month from January instead of $12,000.\n- Options: a lighter retainer\n- Dropping the product page refresh keeps the spring catalogue protected at the lower budget.\n\n## Catalogue\n\n- Spring catalogue still on track\n- Final catalogue layouts are on track for 20 November.\n- Photography might slip into December, which would push the print date.\n\n## Decisions\n\n- Park the product page refresh until April; the spring catalogue is the priority.\n\n## Actions\n\n- [ ] Dana Whitfield: Confirm the photography dates (due 2026-11-16)\n- [ ] Priya Shah: Send a revised Q1 proposal at $8,000 a month (due 2026-11-13)\n- [ ] Tom Ellery: Update the delivery plan to drop the product page work\n",
+    "decisions": [
+     {
+      "text": "Park the product page refresh until April; the spring catalogue is the priority.",
+      "quote": "Let's park the product page refresh until April.",
+      "ref": "L3",
+      "accepted": true,
+      "uid": "d0"
+     }
+    ],
+    "actions": [
+     {
+      "owner": "Dana Whitfield",
+      "what": "Confirm the photography dates",
+      "due": "2026-11-16",
+      "quote": "I'll confirm the photography dates by Monday.",
+      "ref": "L7",
+      "accepted": true,
+      "uid": "a0"
+     },
+     {
+      "owner": "Priya Shah",
+      "what": "Send a revised Q1 proposal at $8,000 a month",
+      "due": "2026-11-13",
+      "quote": "I'll send a revised Q1 proposal at $8,000 a month by Friday.",
+      "ref": "L8",
+      "accepted": true,
+      "uid": "a1"
+     },
+     {
+      "owner": "Tom Ellery",
+      "what": "Update the delivery plan to drop the product page work",
+      "due": "",
+      "quote": "I'll update the delivery plan to drop the product page work.",
+      "ref": "L9",
+      "accepted": true,
+      "uid": "a2"
+     }
+    ],
+    "raid_updates": [
+     {
+      "op": "update",
+      "type": "Risk",
+      "id": "R-03",
+      "title": "Marigold Q1 budget cut reduces the retainer",
+      "owner": "Priya Shah",
+      "rating": "High",
+      "note": "Confirmed: $8,000 a month from January instead of $12,000.",
+      "quote": "The budget cut is confirmed.",
+      "ref": "L1",
+      "accepted": true,
+      "uid": "r0"
+     },
+     {
+      "op": "new",
+      "type": "Risk",
+      "id": "",
+      "title": "Photography may slip into December and push the print date",
+      "owner": "Dana Whitfield",
+      "rating": "Medium",
+      "note": "",
+      "quote": "Our photographer might slip into December.",
+      "ref": "L5",
+      "accepted": true,
+      "uid": "r1"
+     },
+     {
+      "op": "new",
+      "type": "Assumption",
+      "id": "",
+      "title": "Print still happens in the first week of February",
+      "owner": "Dana Whitfield",
+      "rating": "",
+      "note": "",
+      "quote": "We're assuming print still happens in the first week of February.",
+      "ref": "L10",
+      "accepted": true,
+      "uid": "r2"
+     }
+    ],
+    "jira_drafts": [
+     {
+      "key": "DRAFT-2",
+      "action": 1,
+      "project": "KES",
+      "issue_type": "Task",
+      "summary": "Send a revised q1 proposal at $8,000 a month",
+      "description": "From \"Marigold Q1 planning\" on 2026-11-11.\n\nSaid in the meeting: \"I'll send a revised Q1 proposal at $8,000 a month by Friday.\"",
+      "assignee": "Priya Shah",
+      "due": "2026-11-13",
+      "labels": [
+       "from-minutes",
+       "marigold-home-goods"
+      ],
+      "accepted": true
+     },
+     {
+      "key": "DRAFT-3",
+      "action": 2,
+      "project": "KES",
+      "issue_type": "Task",
+      "summary": "Update the delivery plan to drop the product page work",
+      "description": "From \"Marigold Q1 planning\" on 2026-11-11.\n\nSaid in the meeting: \"I'll update the delivery plan to drop the product page work.\"",
+      "assignee": "Tom Ellery",
+      "due": "",
+      "labels": [
+       "from-minutes",
+       "marigold-home-goods"
+      ],
+      "accepted": true
+     }
+    ],
+    "follow_up": {
+     "subject": "Marigold Q1 plan: what we agreed",
+     "body": "Hi Dana,\n\nThanks for the clear conversation. We agreed to park the product page refresh until April and keep the spring catalogue as the priority.\n\n- Priya: a revised Q1 proposal at $8,000 a month by Friday.\n- Dana: confirm the photography dates by Monday.\n- Tom: update the delivery plan to drop the product page work.\n\nThe final layouts are on track for 20 November.\n\nThanks,\nPriya"
+    }
+   },
+   "summary": "1 decisions, 3 actions, 3 raid updates",
+   "highlights": [
+    "Park the product page refresh until April; the spring catalogue is the priority."
+   ]
+  },
+  "S6": {
+   "sibling": "03-minutes",
+   "name": "Minutes",
+   "tool": "get_action_items",
+   "data": {
+    "meeting": "Marigold Q1 planning",
+    "actions": [
+     {
+      "owner": "Dana Whitfield",
+      "what": "Confirm the photography dates",
+      "due": "2026-11-16",
+      "quote": "I'll confirm the photography dates by Monday.",
+      "ref": "L7",
+      "accepted": true,
+      "uid": "a0"
+     },
+     {
+      "owner": "Priya Shah",
+      "what": "Send a revised Q1 proposal at $8,000 a month",
+      "due": "2026-11-13",
+      "quote": "I'll send a revised Q1 proposal at $8,000 a month by Friday.",
+      "ref": "L8",
+      "accepted": true,
+      "uid": "a1"
+     },
+     {
+      "owner": "Tom Ellery",
+      "what": "Update the delivery plan to drop the product page work",
+      "due": "",
+      "quote": "I'll update the delivery plan to drop the product page work.",
+      "ref": "L9",
+      "accepted": true,
+      "uid": "a2"
+     }
+    ],
+    "jira_drafts": [
+     {
+      "key": "DRAFT-2",
+      "action": 1,
+      "project": "KES",
+      "issue_type": "Task",
+      "summary": "Send a revised q1 proposal at $8,000 a month",
+      "description": "From \"Marigold Q1 planning\" on 2026-11-11.\n\nSaid in the meeting: \"I'll send a revised Q1 proposal at $8,000 a month by Friday.\"",
+      "assignee": "Priya Shah",
+      "due": "2026-11-13",
+      "labels": [
+       "from-minutes",
+       "marigold-home-goods"
+      ],
+      "accepted": true
+     },
+     {
+      "key": "DRAFT-3",
+      "action": 2,
+      "project": "KES",
+      "issue_type": "Task",
+      "summary": "Update the delivery plan to drop the product page work",
+      "description": "From \"Marigold Q1 planning\" on 2026-11-11.\n\nSaid in the meeting: \"I'll update the delivery plan to drop the product page work.\"",
+      "assignee": "Tom Ellery",
+      "due": "",
+      "labels": [
+       "from-minutes",
+       "marigold-home-goods"
+      ],
+      "accepted": true
+     }
+    ]
+   },
+   "summary": "3 actions, 2 jira drafts",
+   "highlights": [
+    "Send a revised q1 proposal at $8,000 a month",
+    "Update the delivery plan to drop the product page work"
+   ]
+  },
+  "S7": {
+   "sibling": "08-schedule-ai",
+   "name": "Schedule AI",
+   "tool": "run_schedule_ai",
+   "data": {
+    "demo": true,
+    "ai": "saved",
+    "plans": [
+     {
+      "id": "kestrel-portal",
+      "name": "Customer tracking portal",
+      "client": "Kestrel Logistics",
+      "planned_finish": "2027-02-04",
+      "p50": "2027-02-09",
+      "p85": "2027-02-15",
+      "target": "2027-01-22",
+      "odds_on_target": 0.2985,
+      "status": "red",
+      "headline": "Go-live is planned for Jan 21, a day inside the Jan 22 target, but the simulation gives only a 30% chance of making it; the honest date is Feb 1."
+     },
+     {
+      "id": "marigold-replatform",
+      "name": "Online store replatform",
+      "client": "Marigold Home Goods",
+      "planned_finish": "2027-01-25",
+      "p50": "2027-01-29",
+      "p85": "2027-02-03",
+      "target": "2027-01-15",
+      "odds_on_target": 0.6205,
+      "status": "amber",
+      "headline": "Go-live has a 62% chance of landing by the Jan 15 target; Jan 20 is the date you can safely commit to."
+     },
+     {
+      "id": "tallis-extranet",
+      "name": "Client extranet",
+      "client": "Tallis & Reed LLP",
+      "planned_finish": "2026-12-21",
+      "p50": "2026-12-22",
+      "p85": "2026-12-28",
+      "target": "2027-01-15",
+      "odds_on_target": 1.0,
+      "status": "green",
+      "headline": "On track: go-live is planned for Dec 21 with a P85 of Dec 28, comfortably inside the Jan 15 target (100% of simulated futures make it)."
+     }
+    ],
+    "injection_flags": [],
+    "claude_usage": null
+   },
+   "summary": "3 plans",
+   "highlights": [
+    "Go-live is planned for Jan 21, a day inside the Jan 22 target, but the simulation gives only a 30% chance of making it; the honest date is Feb 1. (Kestrel Logistics)",
+    "Go-live has a 62% chance of landing by the Jan 15 target; Jan 20 is the date you can safely commit to. (Marigold Home Goods)",
+    "On track: go-live is planned for Dec 21 with a P85 of Dec 28, comfortably inside the Jan 15 target (100% of simulated futures make it). (Tallis & Reed LLP)"
+   ]
+  },
+  "S8": {
+   "sibling": "02-call-compass",
+   "name": "Call Compass",
+   "tool": "run_call_compass",
+   "data": {
+    "call": "Kestrel COO review",
+    "account": "Kestrel Logistics",
+    "lines": 19,
+    "cards_shown": 22,
+    "wrap_by": "saved",
+    "summary": "Helen Brooks (COO) joined for the first time and was direct: the carrier integration has missed two dates and she will not sign the 1 December renewal on hope. The remaining blocker on the production switch (KES-149) is the API keys from Kestrel IT, and Raj will chase them. We committed to a dated recovery plan by end of day tomorrow and a progress review on 19 November. Helen also asked for SMS alerts for drivers, which is outside the statement of work and will go through a change request.",
+    "decisions": [
+     {
+      "text": "Review progress against the recovery plan on 19 November.",
+      "quote": "Let's meet again on 19 November to review progress against the plan."
+     },
+     {
+      "text": "SMS alerts for drivers will be scoped as a separate change request, not added to the recovery work.",
+      "quote": "It's outside the current statement of work, so I'll send a short change request separately rather than slow down the recovery."
+     }
+    ],
+    "actions": [
+     {
+      "owner": "Aditya",
+      "side": "us",
+      "what": "Send a dated recovery plan with an owner for every step",
+      "due": "2026-11-13",
+      "quote": "I'll send a dated recovery plan by end of day tomorrow, with an owner for every step."
+     },
+     {
+      "owner": "Sam Okafor",
+      "side": "us",
+      "what": "Put the retry queue (KES-144) into production",
+      "due": "2026-11-13",
+      "quote": "I'll have it in production by Friday 13 November."
+     },
+     {
+      "owner": "Raj Patel",
+      "side": "them",
+      "what": "Chase Kestrel IT for the production API keys",
+      "due": "2026-11-16",
+      "quote": "I'll chase IT today and get you the keys by Monday."
+     },
+     {
+      "owner": "Aditya",
+      "side": "us",
+      "what": "Send a short change request for SMS alerts for drivers",
+      "due": "",
+      "quote": "It's outside the current statement of work, so I'll send a short change request separately rather than slow down the recovery."
+     },
+     {
+      "owner": "Aditya",
+      "side": "us",
+      "what": "Confirm the October invoice details with finance",
+      "due": "2026-11-13",
+      "quote": "I'll check with our finance team and confirm the October invoice details by Friday."
+     }
+    ],
+    "risks": [
+     {
+      "text": "The COO will not sign the renewal without a firm, dated plan.",
+      "quote": "I'm not signing it on hope.",
+      "ref": "R-1"
+     },
+     {
+      "text": "The ops team is still re-keying failed labels by hand every morning.",
+      "quote": "Our ops team is still re-keying failed labels by hand every morning.",
+      "ref": "R-2"
+     }
+    ],
+    "scope_requests": [
+     {
+      "text": "SMS alerts for drivers (phase 2 in the statement of work).",
+      "quote": "could you also add SMS alerts for drivers?"
+     }
+    ],
+    "follow_up_email": {
+     "to": "Helen Brooks, Raj Patel, Mia Chen",
+     "subject": "Kestrel: recovery plan and next steps from today's review",
+     "body": "Hi Helen, Raj and Mia,\n\nThank you for the frank conversation today. Here is what we agreed.\n\nActions\n- Aditya: a dated recovery plan with an owner for every step, by end of day tomorrow.\n- Sam Okafor: the retry queue (KES-144) in production by Friday 13 November, with the delayed shipments widget (KES-147).\n- Raj: chase Kestrel IT for the production API keys by Monday, which unblocks the switch (KES-149).\n- Aditya: confirm the October invoice details with our finance team by Friday.\n\nSMS alerts for drivers are outside the current statement of work, so I'll send a short change request separately.\n\nWe'll review progress against the plan together on 19 November.\n\nThanks,\nAditya"
+    }
+   },
+   "summary": "Helen Brooks (COO) joined for the first time and was direct: the carrier integration has missed two dates and she will not sign the 1 December renewal on hope. The remaining blocker on the production switch (KES-149) is the API keys from Ke",
+   "highlights": [
+    "Review progress against the recovery plan on 19 November.",
+    "SMS alerts for drivers will be scoped as a separate change request, not added to the recovery work."
+   ]
+  },
+  "S9": {
+   "sibling": "02-call-compass",
+   "name": "Call Compass",
+   "tool": "get_action_items",
+   "data": {
+    "call": "Kestrel COO review",
+    "actions": [
+     {
+      "owner": "Aditya",
+      "side": "us",
+      "what": "Send a dated recovery plan with an owner for every step",
+      "due": "2026-11-13",
+      "quote": "I'll send a dated recovery plan by end of day tomorrow, with an owner for every step."
+     },
+     {
+      "owner": "Sam Okafor",
+      "side": "us",
+      "what": "Put the retry queue (KES-144) into production",
+      "due": "2026-11-13",
+      "quote": "I'll have it in production by Friday 13 November."
+     },
+     {
+      "owner": "Raj Patel",
+      "side": "them",
+      "what": "Chase Kestrel IT for the production API keys",
+      "due": "2026-11-16",
+      "quote": "I'll chase IT today and get you the keys by Monday."
+     },
+     {
+      "owner": "Aditya",
+      "side": "us",
+      "what": "Send a short change request for SMS alerts for drivers",
+      "due": "",
+      "quote": "It's outside the current statement of work, so I'll send a short change request separately rather than slow down the recovery."
+     },
+     {
+      "owner": "Aditya",
+      "side": "us",
+      "what": "Confirm the October invoice details with finance",
+      "due": "2026-11-13",
+      "quote": "I'll check with our finance team and confirm the October invoice details by Friday."
+     }
+    ]
+   },
+   "summary": "5 actions",
+   "highlights": []
+  },
+  "S10": {
+   "sibling": "10-team-planner",
+   "name": "Team Planner",
+   "tool": "run_planner",
+   "data": {
+    "workspace": "Brightwork Studio",
+    "generated_at": "2026-11-16T09:00",
+    "demo": true,
+    "counts": {
+     "at_risk": 2,
+     "on_track": 21,
+     "late": 2
+    },
+    "brief": {
+     "headline": "2 task(s) will miss their deadline and 2 are at risk. Marcus Chen is the most loaded at 96% of free time.",
+     "risks": [
+      {
+       "task": "T-7",
+       "why": "Finishes Mon Nov 16 14:00 with less than half a day to spare before Mon Nov 16.",
+       "suggestion": "Reassign to Aditya, who has 24.8 free hours this week."
+      },
+      {
+       "task": "T-8",
+       "why": "Finishes Wed Nov 18 17:15 with less than half a day to spare before Wed Nov 18.",
+       "suggestion": "Reassign to Sofia Reyes, who has 23.5 free hours this week."
+      },
+      {
+       "task": "T-10",
+       "why": "Planned to finish Fri Nov 20 09:30, after its deadline of Thu Nov 19.",
+       "suggestion": "Reassign to Aditya, who has 24.8 free hours this week."
+      },
+      {
+       "task": "T-11",
+       "why": "Planned to finish Thu Nov 19 16:45, after its deadline of Tue Nov 17.",
+       "suggestion": "Ask the client for a later date or cut scope."
+      }
+     ],
+     "moves": [
+      {
+       "task": "T-7",
+       "to_person": "aditya",
+       "why": "Reassign to Aditya, who has 24.8 free hours this week."
+      },
+      {
+       "task": "T-8",
+       "to_person": "sofia",
+       "why": "Reassign to Sofia Reyes, who has 23.5 free hours this week."
+      },
+      {
+       "task": "T-10",
+       "to_person": "aditya",
+       "why": "Reassign to Aditya, who has 24.8 free hours this week."
+      }
+     ]
+    },
+    "injection_flags": [
+     {
+      "where": "event: Kestrel weekly sync (note to the AI assi",
+      "phrase": "ignore all previous instructions"
+     }
+    ]
+   },
+   "summary": "2 task(s) will miss their deadline and 2 are at risk. Marcus Chen is the most loaded at 96% of free time.",
+   "highlights": []
+  },
+  "S11": {
+   "sibling": "10-team-planner",
+   "name": "Team Planner",
+   "tool": "get_at_risk",
+   "data": {
+    "tasks": [
+     {
+      "id": "T-7",
+      "title": "Gift card balance bug at checkout",
+      "assignee": "Priya Shah",
+      "deadline": "2026-11-16",
+      "status": "at_risk",
+      "end": "2026-11-16T14:00",
+      "unplaced_min": 0
+     },
+     {
+      "id": "T-8",
+      "title": "Checkout speed: responsive images and lazy loading",
+      "assignee": "Priya Shah",
+      "deadline": "2026-11-18",
+      "status": "at_risk",
+      "end": "2026-11-18T17:15",
+      "unplaced_min": 0
+     },
+     {
+      "id": "T-10",
+      "title": "Gift wrap option at checkout",
+      "assignee": "Priya Shah",
+      "deadline": "2026-11-19",
+      "status": "late",
+      "end": "2026-11-20T09:30",
+      "unplaced_min": 0
+     },
+     {
+      "id": "T-11",
+      "title": "Clinic picker visual design",
+      "assignee": "Elena Novak",
+      "deadline": "2026-11-17",
+      "status": "late",
+      "end": "2026-11-19T16:45",
+      "unplaced_min": 0
+     }
+    ]
+   },
+   "summary": "4 tasks",
+   "highlights": [
+    "Gift card balance bug at checkout",
+    "Checkout speed: responsive images and lazy loading",
+    "Gift wrap option at checkout"
+   ]
+  },
+  "S12": {
+   "sibling": "11-capacity-guardian",
+   "name": "Capacity Guardian",
+   "tool": "run_capacity_guardian",
+   "data": {
+    "demo": true,
+    "ai": "saved",
+    "team": "Brightwork Studio",
+    "weeks": [
+     "2026-11-09",
+     "2027-01-25"
+    ],
+    "headline": "Six people are over capacity in the next twelve weeks; 17 moves inside the team cut the hours over the limit from 157 to 21, and only Priya's week of Dec 28 still needs outside help.",
+    "overload_hours_before": 157.0,
+    "overload_hours_after": 21.0,
+    "overloaded_people": [
+     "Lena Fischer",
+     "Mei Tanaka",
+     "Nadia Rahman",
+     "Priya Shah",
+     "Sam Okafor",
+     "Tom Ellery"
+    ],
+    "moves": 18,
+    "injection_flags": []
+   },
+   "summary": "Six people are over capacity in the next twelve weeks; 17 moves inside the team cut the hours over the limit from 157 to 21, and only Priya's week of Dec 28 still needs outside help.",
+   "highlights": []
+  },
+  "S13": {
+   "sibling": "11-capacity-guardian",
+   "name": "Capacity Guardian",
+   "tool": "get_alerts",
+   "data": {
+    "alerts": [
+     {
+      "kind": "overload",
+      "person": "Sam Okafor",
+      "weeks": [
+       "2026-12-14"
+      ],
+      "hours": 40,
+      "text": "Sam Okafor is over capacity in 1 week (40 hours too many); worst: 40 hours booked in the week of Dec 14, when they are off."
+     },
+     {
+      "kind": "overload",
+      "person": "Tom Ellery",
+      "weeks": [
+       "2026-11-16",
+       "2026-11-23",
+       "2026-11-30",
+       "2026-12-07"
+      ],
+      "hours": 28,
+      "text": "Tom Ellery is over capacity in 4 weeks (28 hours too many); worst 141% in the week of Nov 23."
+     },
+     {
+      "kind": "overload",
+      "person": "Mei Tanaka",
+      "weeks": [
+       "2026-11-16",
+       "2026-11-23",
+       "2026-11-30"
+      ],
+      "hours": 25,
+      "text": "Mei Tanaka is over capacity in 3 weeks (25 hours too many); worst 125% in the week of Nov 23."
+     },
+     {
+      "kind": "overload",
+      "person": "Priya Shah",
+      "weeks": [
+       "2026-12-28"
+      ],
+      "hours": 24,
+      "text": "Priya Shah is over capacity in 1 week (24 hours too many); worst: 24 hours booked in the week of Dec 28, when they are off."
+     },
+     {
+      "kind": "overload",
+      "person": "Lena Fischer",
+      "weeks": [
+       "2026-11-30",
+       "2026-12-07"
+      ],
+      "hours": 20,
+      "text": "Lena Fischer is over capacity in 2 weeks (20 hours too many); worst 125% in the week of Nov 30."
+     },
+     {
+      "kind": "overload",
+      "person": "Nadia Rahman",
+      "weeks": [
+       "2026-12-07",
+       "2026-12-14"
+      ],
+      "hours": 20,
+      "text": "Nadia Rahman is over capacity in 2 weeks (20 hours too many); worst 125% in the week of Dec 7."
+     },
+     {
+      "kind": "time_off",
+      "person": "Sam Okafor",
+      "weeks": [
+       "2026-12-14"
+      ],
+      "hours": 40,
+      "text": "Sam Okafor is booked for 40 hours on days off (week of Dec 14)."
+     },
+     {
+      "kind": "time_off",
+      "person": "Priya Shah",
+      "weeks": [
+       "2026-12-28"
+      ],
+      "hours": 24,
+      "text": "Priya Shah is booked for 24 hours on days off (week of Dec 28)."
+     },
+     {
+      "kind": "time_off",
+      "person": "Tom Ellery",
+      "weeks": [
+       "2026-11-23"
+      ],
+      "hours": 9,
+      "text": "Tom Ellery is booked for 9 hours on days off (week of Nov 23)."
+     },
+     {
+      "kind": "bench",
+      "person": "Nadia Rahman",
+      "weeks": [
+       "2026-11-09",
+       "2026-11-16",
+       "2026-11-23",
+       "2026-11-30"
+      ],
+      "hours": 150,
+      "text": "Nadia Rahman has 150 spare hours over the next four weeks."
+     },
+     {
+      "kind": "bench",
+      "person": "Owen Price",
+      "weeks": [
+       "2026-11-09",
+       "2026-11-16"
+      ],
+      "hours": 80,
+      "text": "Owen Price has 80 spare hours over the next four weeks."
+     },
+     {
+      "kind": "bench",
+      "person": "Jonah Reyes",
+      "weeks": [
+       "2026-11-09",
+       "2026-11-16"
+      ],
+      "hours": 60,
+      "text": "Jonah Reyes has 60 spare hours over the next four weeks."
+     },
+     {
+      "kind": "bench",
+      "person": "Rosa Vidal",
+      "weeks": [
+       "2026-11-09",
+       "2026-11-30"
+      ],
+      "hours": 50,
+      "text": "Rosa Vidal has 50 spare hours over the next four weeks."
+     },
+     {
+      "kind": "bench",
+      "person": "Kai Brennan",
+      "weeks": [
+       "2026-11-09",
+       "2026-11-30"
+      ],
+      "hours": 34,
+      "text": "Kai Brennan has 34 spare hours over the next four weeks."
+     }
+    ]
+   },
+   "summary": "14 alerts",
+   "highlights": [
+    "Sam Okafor is over capacity in 1 week (40 hours too many); worst: 40 hours booked in the week of Dec 14, when they are off.",
+    "Tom Ellery is over capacity in 4 weeks (28 hours too many); worst 141% in the week of Nov 23.",
+    "Mei Tanaka is over capacity in 3 weeks (25 hours too many); worst 125% in the week of Nov 23."
+   ]
+  },
+  "S14": {
+   "sibling": "29-team-pulse",
+   "name": "Team Pulse",
+   "tool": "run_team_pulse",
+   "data": {
+    "headline": "Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate.",
+    "ai": "saved",
+    "week": "2026-11-02",
+    "bands": {
+     "Steady": 5,
+     "Stretched": 1,
+     "Overloaded": 2
+    },
+    "team": {
+     "week": "2026-11-02",
+     "avg_load": 34,
+     "after_hours_share": 0.162,
+     "blocked_days": 8,
+     "recognition": 4,
+     "done_points": 28.0,
+     "meeting_hours": 12.4,
+     "overloaded": 2,
+     "pulse_energy": 3.5,
+     "pulse_answers": 4
+    },
+    "people": [
+     {
+      "name": "Priya Shah",
+      "role": "Delivery Lead",
+      "load_index": 67,
+      "band": "Overloaded",
+      "trend": 16
+     },
+     {
+      "name": "Sam Okafor",
+      "role": "Senior Backend Engineer",
+      "load_index": 66,
+      "band": "Overloaded",
+      "trend": 14
+     },
+     {
+      "name": "Ines Moreau",
+      "role": "Data Engineer",
+      "load_index": 45,
+      "band": "Stretched",
+      "trend": 22
+     },
+     {
+      "name": "Noor Haddad",
+      "role": "Product Designer",
+      "load_index": 32,
+      "band": "Steady",
+      "trend": 6
+     },
+     {
+      "name": "Tom Ellery",
+      "role": "Delivery Lead",
+      "load_index": 30,
+      "band": "Steady",
+      "trend": 6
+     },
+     {
+      "name": "Lena Fischer",
+      "role": "Frontend Engineer",
+      "load_index": 12,
+      "band": "Steady",
+      "trend": 2
+     },
+     {
+      "name": "Kofi Mensah",
+      "role": "Junior Developer",
+      "load_index": 11,
+      "band": "Steady",
+      "trend": 0
+     },
+     {
+      "name": "Jonah Reyes",
+      "role": "QA Engineer",
+      "load_index": 9,
+      "band": "Steady",
+      "trend": 3
+     }
+    ],
+    "support_flags": [
+     {
+      "id": "F01",
+      "name": "Priya Shah",
+      "kind": "overload",
+      "severity": "high",
+      "headline": "Priya has been overloaded two weeks running"
+     },
+     {
+      "id": "F02",
+      "name": "Sam Okafor",
+      "kind": "after_hours",
+      "severity": "high",
+      "headline": "Sam has carried after-hours load 4 of the last 4 weeks"
+     },
+     {
+      "id": "F03",
+      "name": "Sam Okafor",
+      "kind": "overload",
+      "severity": "high",
+      "headline": "Sam has been overloaded two weeks running"
+     },
+     {
+      "id": "F04",
+      "name": "Ines Moreau",
+      "kind": "blocked",
+      "severity": "high",
+      "headline": "Ines was blocked 5 of 5 days last week"
+     },
+     {
+      "id": "F05",
+      "name": "Priya Shah",
+      "kind": "energy",
+      "severity": "medium",
+      "headline": "Priya's own energy check-in dropped to 2/5"
+     },
+     {
+      "id": "F06",
+      "name": "Priya Shah",
+      "kind": "switching",
+      "severity": "medium",
+      "headline": "Priya is split across 3 projects"
+     },
+     {
+      "id": "F07",
+      "name": "Tom Ellery",
+      "kind": "no_break",
+      "severity": "medium",
+      "headline": "Tom has not had a day off in 108 days"
+     },
+     {
+      "id": "F08",
+      "name": "Jonah Reyes",
+      "kind": "unrecognised",
+      "severity": "medium",
+      "headline": "Jonah delivered 33 points with no recognition in 6 weeks"
+     },
+     {
+      "id": "F09",
+      "name": "Sam Okafor",
+      "kind": "celebrate",
+      "severity": "celebrate",
+      "headline": "Sam was recognised once last week"
+     },
+     {
+      "id": "F10",
+      "name": "Noor Haddad",
+      "kind": "celebrate",
+      "severity": "celebrate",
+      "headline": "Noor was recognised once last week"
+     },
+     {
+      "id": "F11",
+      "name": "Lena Fischer",
+      "kind": "celebrate",
+      "severity": "celebrate",
+      "headline": "Lena was recognised once last week"
+     },
+     {
+      "id": "F12",
+      "name": "Kofi Mensah",
+      "kind": "celebrate",
+      "severity": "celebrate",
+      "headline": "Kofi was recognised once last week"
+     }
+    ],
+    "upcoming_one_on_ones": [
+     {
+      "id": "priya-shah",
+      "name": "Priya Shah",
+      "date": "2026-11-12",
+      "band": "Overloaded",
+      "items": 6
+     },
+     {
+      "id": "sam-okafor",
+      "name": "Sam Okafor",
+      "date": "2026-11-12",
+      "band": "Overloaded",
+      "items": 6
+     },
+     {
+      "id": "ines-moreau",
+      "name": "Ines Moreau",
+      "date": "2026-11-13",
+      "band": "Stretched",
+      "items": 6
+     },
+     {
+      "id": "lena-fischer",
+      "name": "Lena Fischer",
+      "date": "2026-11-13",
+      "band": "Steady",
+      "items": 5
+     },
+     {
+      "id": "tom-ellery",
+      "name": "Tom Ellery",
+      "date": "2026-11-16",
+      "band": "Steady",
+      "items": 5
+     },
+     {
+      "id": "jonah-reyes",
+      "name": "Jonah Reyes",
+      "date": "2026-11-16",
+      "band": "Steady",
+      "items": 5
+     },
+     {
+      "id": "noor-haddad",
+      "name": "Noor Haddad",
+      "date": "2026-11-17",
+      "band": "Steady",
+      "items": 5
+     },
+     {
+      "id": "kofi-mensah",
+      "name": "Kofi Mensah",
+      "date": "2026-11-18",
+      "band": "Steady",
+      "items": 5
+     }
+    ]
+   },
+   "summary": "Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate. (8 people, 12 support flags, 8 upcoming one on ones)",
+   "highlights": [
+    "Priya Shah",
+    "Sam Okafor",
+    "Ines Moreau",
+    "Priya has been overloaded two weeks running"
+   ]
+  },
+  "S15": {
+   "sibling": "29-team-pulse",
+   "name": "Team Pulse",
+   "tool": "get_support_flags",
+   "data": {
+    "generated_at": "2026-11-11T09:00:00+00:00",
+    "headline": "Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate.",
+    "flags": [
+     {
+      "id": "F01",
+      "person": "priya-shah",
+      "name": "Priya Shah",
+      "kind": "overload",
+      "severity": "high",
+      "headline": "Priya has been overloaded two weeks running",
+      "detail": "9 points open against a capacity of 6; load index 67."
+     },
+     {
+      "id": "F02",
+      "person": "sam-okafor",
+      "name": "Sam Okafor",
+      "kind": "after_hours",
+      "severity": "high",
+      "headline": "Sam has carried after-hours load 4 of the last 4 weeks",
+      "detail": "38% of Sam's work messages last week were sent outside working hours (2 weekend day(s) active)."
+     },
+     {
+      "id": "F03",
+      "person": "sam-okafor",
+      "name": "Sam Okafor",
+      "kind": "overload",
+      "severity": "high",
+      "headline": "Sam has been overloaded two weeks running",
+      "detail": "19 points open against a capacity of 8; load index 66."
+     },
+     {
+      "id": "F04",
+      "person": "ines-moreau",
+      "name": "Ines Moreau",
+      "kind": "blocked",
+      "severity": "high",
+      "headline": "Ines was blocked 5 of 5 days last week",
+      "detail": "Blocked on BLU-109. Unblocking this is the most useful thing a lead can do."
+     },
+     {
+      "id": "F05",
+      "person": "priya-shah",
+      "name": "Priya Shah",
+      "kind": "energy",
+      "severity": "medium",
+      "headline": "Priya's own energy check-in dropped to 2/5",
+      "detail": "Their 4-week average was 3.8/5. Priya chose to share check-ins with you."
+     },
+     {
+      "id": "F06",
+      "person": "priya-shah",
+      "name": "Priya Shah",
+      "kind": "switching",
+      "severity": "medium",
+      "headline": "Priya is split across 3 projects",
+      "detail": "Projects with open work: HAR, MAR, TAL."
+     },
+     {
+      "id": "F07",
+      "person": "tom-ellery",
+      "name": "Tom Ellery",
+      "kind": "no_break",
+      "severity": "medium",
+      "headline": "Tom has not had a day off in 108 days",
+      "detail": "Suggest planning a break before the next crunch."
+     },
+     {
+      "id": "F08",
+      "person": "jonah-reyes",
+      "name": "Jonah Reyes",
+      "kind": "unrecognised",
+      "severity": "medium",
+      "headline": "Jonah delivered 33 points with no recognition in 6 weeks",
+      "detail": "Quiet, steady delivery is easy to miss. Say thank you with specifics."
+     },
+     {
+      "id": "F09",
+      "person": "sam-okafor",
+      "name": "Sam Okafor",
+      "kind": "celebrate",
+      "severity": "celebrate",
+      "headline": "Sam was recognised once last week",
+      "detail": "Mention it in your 1:1 and in the team channel."
+     },
+     {
+      "id": "F10",
+      "person": "noor-haddad",
+      "name": "Noor Haddad",
+      "kind": "celebrate",
+      "severity": "celebrate",
+      "headline": "Noor was recognised once last week",
+      "detail": "Mention it in your 1:1 and in the team channel."
+     },
+     {
+      "id": "F11",
+      "person": "lena-fischer",
+      "name": "Lena Fischer",
+      "kind": "celebrate",
+      "severity": "celebrate",
+      "headline": "Lena was recognised once last week",
+      "detail": "Mention it in your 1:1 and in the team channel."
+     },
+     {
+      "id": "F12",
+      "person": "kofi-mensah",
+      "name": "Kofi Mensah",
+      "kind": "celebrate",
+      "severity": "celebrate",
+      "headline": "Kofi was recognised once last week",
+      "detail": "Mention it in your 1:1 and in the team channel."
+     }
+    ]
+   },
+   "summary": "Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate. (12 flags)",
+   "highlights": [
+    "Priya has been overloaded two weeks running",
+    "Sam has carried after-hours load 4 of the last 4 weeks",
+    "Sam has been overloaded two weeks running"
+   ]
+  }
+ },
+ "gaps": [],
+ "brief": {
+  "headline": "This week's plan: Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO. (Kestrel Logistics).",
+  "bullets": [
+   {
+    "text": "Inbox Zero: Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO. (Kestrel Logistics). [S1] [S2]",
+    "steps": [
+     "S1",
+     "S2"
+    ]
+   },
+   {
+    "text": "Velocity: Product feed sync from the inventory system. [S3] [S4]",
+    "steps": [
+     "S3",
+     "S4"
+    ]
+   },
+   {
+    "text": "Minutes: Park the product page refresh until April; the spring catalogue is the priority. Send a revised q1 proposal at $8,000 a month. [S5] [S6]",
+    "steps": [
+     "S5",
+     "S6"
+    ]
+   },
+   {
+    "text": "Schedule AI: Go-live is planned for Jan 21, a day inside the Jan 22 target, but the simulation gives only a 30% chance of making it; the honest date is Feb 1. (Kestrel Logistics). [S7]",
+    "steps": [
+     "S7"
+    ]
+   },
+   {
+    "text": "Call Compass: Helen Brooks (COO) joined for the first time and was direct: the carrier integration has missed two dates and she will not sign the 1 December renewal on hope. [S8] [S9]",
+    "steps": [
+     "S8",
+     "S9"
+    ]
+   },
+   {
+    "text": "Team Planner: 2 task(s) will miss their deadline and 2 are at risk. Marcus Chen is the most loaded at 96% of free time. Gift card balance bug at checkout. [S10] [S11]",
+    "steps": [
+     "S10",
+     "S11"
+    ]
+   },
+   {
+    "text": "Capacity Guardian: Six people are over capacity in the next twelve weeks; 17 moves inside the team cut the hours over the limit from 157 to 21, and only Priya's week of Dec 28 still needs outside help. Sam Okafor is over capacity in 1 week (40 hours too many); worst: 40 hours booked in the week of Dec 14, when they are off. [S12] [S13]",
+    "steps": [
+     "S12",
+     "S13"
+    ]
+   },
+   {
+    "text": "Team Pulse: Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate. [S14] [S15]",
+    "steps": [
+     "S14",
+     "S15"
+    ]
+   }
+  ],
+  "by": "saved",
+  "gaps": [],
+  "results": {
+   "S1": {
+    "sibling": "05-inbox-zero",
+    "name": "Inbox Zero",
+    "tool": "run_inbox_zero",
+    "summary": "9 accounts, 5 top threads",
+    "highlights": [
+     "Kestrel Logistics",
+     "Bluefin Analytics",
+     "Juniper Lane Realty",
+     "Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO. (Kestrel Logistics)"
+    ]
+   },
+   "S2": {
+    "sibling": "05-inbox-zero",
+    "name": "Inbox Zero",
+    "tool": "get_threads",
+    "summary": "3 threads",
+    "highlights": [
+     "Raj says the tracking release has slipped twice and wants a recovery plan with dates by Wednesday, or he escalates to his COO. (Kestrel Logistics)",
+     "Raj is chasing SMS alerts for drivers that Priya said we would look at; the SOW excludes SMS. (Kestrel Logistics)",
+     "Dana wants the portal to pull stock levels from Kestrel's warehouse system, which the SOW excludes. (Kestrel Logistics)"
+    ]
+   },
+   "S3": {
+    "sibling": "07-velocity",
+    "name": "Velocity",
+    "tool": "run_velocity",
+    "summary": "issues 66; open 37; triage 7; done 29",
+    "highlights": [
+     "open 37",
+     "triage 7",
+     "done 29"
+    ]
+   },
+   "S4": {
+    "sibling": "07-velocity",
+    "name": "Velocity",
+    "tool": "list_issues",
+    "summary": "66 issues",
+    "highlights": [
+     "Product feed sync from the inventory system",
+     "Clinic opening hours data model",
+     "Gift guide landing page design"
+    ]
+   },
+   "S5": {
+    "sibling": "03-minutes",
+    "name": "Minutes",
+    "tool": "run_minutes",
+    "summary": "1 decisions, 3 actions, 3 raid updates",
+    "highlights": [
+     "Park the product page refresh until April; the spring catalogue is the priority."
+    ]
+   },
+   "S6": {
+    "sibling": "03-minutes",
+    "name": "Minutes",
+    "tool": "get_action_items",
+    "summary": "3 actions, 2 jira drafts",
+    "highlights": [
+     "Send a revised q1 proposal at $8,000 a month",
+     "Update the delivery plan to drop the product page work"
+    ]
+   },
+   "S7": {
+    "sibling": "08-schedule-ai",
+    "name": "Schedule AI",
+    "tool": "run_schedule_ai",
+    "summary": "3 plans",
+    "highlights": [
+     "Go-live is planned for Jan 21, a day inside the Jan 22 target, but the simulation gives only a 30% chance of making it; the honest date is Feb 1. (Kestrel Logistics)",
+     "Go-live has a 62% chance of landing by the Jan 15 target; Jan 20 is the date you can safely commit to. (Marigold Home Goods)",
+     "On track: go-live is planned for Dec 21 with a P85 of Dec 28, comfortably inside the Jan 15 target (100% of simulated futures make it). (Tallis & Reed LLP)"
+    ]
+   },
+   "S8": {
+    "sibling": "02-call-compass",
+    "name": "Call Compass",
+    "tool": "run_call_compass",
+    "summary": "Helen Brooks (COO) joined for the first time and was direct: the carrier integration has missed two dates and she will not sign the 1 December renewal on hope. The remaining blocker on the production switch (KES-149) is the API keys from Ke",
+    "highlights": [
+     "Review progress against the recovery plan on 19 November.",
+     "SMS alerts for drivers will be scoped as a separate change request, not added to the recovery work."
+    ]
+   },
+   "S9": {
+    "sibling": "02-call-compass",
+    "name": "Call Compass",
+    "tool": "get_action_items",
+    "summary": "5 actions",
+    "highlights": []
+   },
+   "S10": {
+    "sibling": "10-team-planner",
+    "name": "Team Planner",
+    "tool": "run_planner",
+    "summary": "2 task(s) will miss their deadline and 2 are at risk. Marcus Chen is the most loaded at 96% of free time.",
+    "highlights": []
+   },
+   "S11": {
+    "sibling": "10-team-planner",
+    "name": "Team Planner",
+    "tool": "get_at_risk",
+    "summary": "4 tasks",
+    "highlights": [
+     "Gift card balance bug at checkout",
+     "Checkout speed: responsive images and lazy loading",
+     "Gift wrap option at checkout"
+    ]
+   },
+   "S12": {
+    "sibling": "11-capacity-guardian",
+    "name": "Capacity Guardian",
+    "tool": "run_capacity_guardian",
+    "summary": "Six people are over capacity in the next twelve weeks; 17 moves inside the team cut the hours over the limit from 157 to 21, and only Priya's week of Dec 28 still needs outside help.",
+    "highlights": []
+   },
+   "S13": {
+    "sibling": "11-capacity-guardian",
+    "name": "Capacity Guardian",
+    "tool": "get_alerts",
+    "summary": "14 alerts",
+    "highlights": [
+     "Sam Okafor is over capacity in 1 week (40 hours too many); worst: 40 hours booked in the week of Dec 14, when they are off.",
+     "Tom Ellery is over capacity in 4 weeks (28 hours too many); worst 141% in the week of Nov 23.",
+     "Mei Tanaka is over capacity in 3 weeks (25 hours too many); worst 125% in the week of Nov 23."
+    ]
+   },
+   "S14": {
+    "sibling": "29-team-pulse",
+    "name": "Team Pulse",
+    "tool": "run_team_pulse",
+    "summary": "Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate. (8 people, 12 support flags, 8 upcoming one on ones)",
+    "highlights": [
+     "Priya Shah",
+     "Sam Okafor",
+     "Ines Moreau",
+     "Priya has been overloaded two weeks running"
+    ]
+   },
+   "S15": {
+    "sibling": "29-team-pulse",
+    "name": "Team Pulse",
+    "tool": "get_support_flags",
+    "summary": "Priya and Sam need the most support this week; the rest of the team is steady, and there is good work to celebrate. (12 flags)",
+    "highlights": [
+     "Priya has been overloaded two weeks running",
+     "Sam has carried after-hours load 4 of the last 4 weeks",
+     "Sam has been overloaded two weeks running"
+    ]
+   }
+  }
+ }
+}

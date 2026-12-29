@@ -1,0 +1,4 @@
+# Example crontab lines (crontab -e). Replace FULL_PATH.
+0 9 * * 1  cd FULL_PATH/31-autopilot-pm && /usr/bin/python3 run.py --cadence monday
+0 13 * * 3 cd FULL_PATH/31-autopilot-pm && /usr/bin/python3 run.py --cadence midweek
+0 15 * * 5 cd FULL_PATH/31-autopilot-pm && /usr/bin/python3 run.py --cadence friday
