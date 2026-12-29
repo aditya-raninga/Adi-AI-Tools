@@ -1,0 +1,10 @@
+{
+  "status": {"kestrel-carrier-integration": {"rag": "Red", "percent": 48, "blocked": 1, "days_to_go_live": 16},
+             "marigold-store-replatform": {"rag": "Amber", "percent": 23, "blocked": 0}},
+  "kestrel_source_kinds": {"slack": 14, "jira": 11, "email": 4, "notes": 5},
+  "kestrel_decisions_include": ["Parcelo moves to phase 2", "queue with backoff", "exceptions view takes priority"],
+  "kestrel_glossary": ["Carrier sync", "Depot", "ETA", "Exception", "POD"],
+  "kestrel_client_people": ["Raj Patel", "Mia Chen", "Owen Brandt"],
+  "kestrel_overdue_actions": 5,
+  "injection_flags": 2
+}

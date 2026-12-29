@@ -1,0 +1,182 @@
+{
+ "kestrel-carrier-integration": {
+  "briefing": {
+   "overview_summary": "Brightwork is connecting FastFreight, NorthLine and BlueRoute to Kestrel's tracking platform; Parcelo was moved to phase 2. The project is Red at 48% of planned points, 16 days from the 27 November go-live. The NorthLine rate-limit problem is fixed, but BlueRoute is blocked on a data processing addendum and Raj Patel has escalated twice.",
+   "tldr": "Two carriers are on track for 27 November; BlueRoute slips to 11 December, and the sponsor needs to see the recovery plan land.",
+   "advice": [
+    {
+     "text": "Call Raj Patel this week and walk through the recovery plan line by line; he has escalated twice.",
+     "source_ids": [
+      "EM-0bb6c8",
+      "MN-2ff194"
+     ]
+    },
+    {
+     "text": "Get the BlueRoute data processing addendum signed: it is the only thing blocking KES-162.",
+     "source_ids": [
+      "SL-65383a",
+      "JI-b942aa"
+     ]
+    },
+    {
+     "text": "Protect testing time: the NorthLine regression pack only became possible once the queue landed.",
+     "source_ids": [
+      "SL-20fc02"
+     ]
+    },
+    {
+     "text": "Learn the ops vocabulary first: an exception is a shipment event that needs a human.",
+     "source_ids": [
+      "MN-dd6b31"
+     ]
+    }
+   ],
+   "who_to_meet": [
+    {
+     "name": "Raj Patel",
+     "why": "Sponsor; signs off scope and is the person most worried about go-live."
+    },
+    {
+     "name": "Owen Brandt",
+     "why": "Owns BlueRoute access and the IT security approval."
+    },
+    {
+     "name": "Sam Okafor",
+     "why": "Backend lead; built the rate-limit queue and knows every carrier API."
+    }
+   ]
+  },
+  "ask": {
+   "what is blocking go-live": {
+    "answer": "BlueRoute is the blocker: [JI-b942aa] is waiting on sandbox credentials, and Kestrel IT will only grant access once the data processing addendum is signed [SL-65383a]. That is why BlueRoute moved to 11 December while FastFreight and NorthLine stay on 27 November [MN-2ff194].",
+    "citations": [
+     {
+      "source_id": "JI-b942aa",
+      "quote": "Waiting on BlueRoute sandbox credentials from Kestrel IT."
+     },
+     {
+      "source_id": "SL-65383a",
+      "quote": "they need a data processing addendum signed first"
+     },
+     {
+      "source_id": "MN-2ff194",
+      "quote": "Decision: FastFreight and NorthLine go live on 2026-11-27; BlueRoute follows on 2026-12-11."
+     }
+    ]
+   },
+   "why did we add a queue for northline": {
+    "answer": "NorthLine caps calls at 60 requests per minute and the evening peak needs about 140 [MN-98e5f4], so the team decided to put a queue with backoff in front of NorthLine instead of asking for a higher limit [SL-20fc02].",
+    "citations": [
+     {
+      "source_id": "MN-98e5f4",
+      "quote": "NorthLine allows 60 requests per minute; the evening peak needs about 140."
+     },
+     {
+      "source_id": "SL-20fc02",
+      "quote": "We decided to put a queue with backoff in front of NorthLine instead of asking them for a higher limit."
+     }
+    ]
+   },
+   "how is raj feeling about the project": {
+    "answer": "Raj is unhappy and has escalated: he wrote that the slip is the second time and “Frankly this is unacceptable a month before peak season” [EM-0bb6c8], and he is still waiting on a written recovery plan before the COO review [SL-22e092].",
+    "citations": [
+     {
+      "source_id": "EM-0bb6c8",
+      "quote": "Frankly this is unacceptable a month before peak season."
+     },
+     {
+      "source_id": "SL-22e092",
+      "quote": "Still waiting on a written recovery plan."
+     }
+    ]
+   },
+   "who signs off scope changes": {
+    "answer": "Raj Patel is the sponsor and signs off scope changes; Mia Chen runs day-to-day acceptance [MN-dd6b31].",
+    "citations": [
+     {
+      "source_id": "MN-dd6b31",
+      "quote": "Raj is the sponsor and signs off scope changes; Mia runs day-to-day acceptance."
+     }
+    ]
+   }
+  }
+ },
+ "marigold-store-replatform": {
+  "briefing": {
+   "overview_summary": "Brightwork is moving Marigold's online store to a new commerce platform for a 20 January 2027 launch. It is Amber at 23% of planned points. Promo rules and inventory data quality are the main risks, and nothing can change on Marigold's live systems during the 20 November to 1 December code freeze.",
+   "tldr": "On track for January if promo scope is agreed this month and the inventory feed is cleaned up before the code freeze.",
+   "advice": [
+    {
+     "text": "Get Ana Ruiz to name the must-have discount types now; promo rules are the biggest scope risk.",
+     "source_ids": [
+      "EM-aa1a5b",
+      "MN-439ef5"
+     ]
+    },
+    {
+     "text": "Check progress on MAR-231: 212 SKUs still have no size attribute.",
+     "source_ids": [
+      "JI-2bfa39"
+     ]
+    },
+    {
+     "text": "Plan around the code freeze: nothing ships to Marigold's live systems in that window.",
+     "source_ids": [
+      "MN-ce4187"
+     ]
+    }
+   ],
+   "who_to_meet": [
+    {
+     "name": "Ana Ruiz",
+     "why": "Ecommerce Director and sponsor; decides promo scope."
+    },
+    {
+     "name": "Ben Ortiz",
+     "why": "Owns the warehouse system and the inventory feed."
+    },
+    {
+     "name": "Priya Shah",
+     "why": "Delivery lead with the full history."
+    }
+   ]
+  },
+  "ask": {
+   "what are the biggest risks": {
+    "answer": "Two stand out. Promo rules (stacking, member-only, bundles) may not fit the January launch [MN-439ef5], and Ana has said she is concerned they could delay launch [EM-aa1a5b]. Inventory data is the other: 212 SKUs have no size attribute [JI-2bfa39].",
+    "citations": [
+     {
+      "source_id": "MN-439ef5",
+      "quote": "Risk: promo rules (stacking, member-only, bundles) may not fit the January launch."
+     },
+     {
+      "source_id": "EM-aa1a5b",
+      "quote": "We are concerned the promo rules could delay launch."
+     },
+     {
+      "source_id": "JI-2bfa39",
+      "quote": "212 SKUs have no size attribute."
+     }
+    ]
+   },
+   "when is the code freeze": {
+    "answer": "Marigold's code freeze runs from 20 November to 1 December, with no changes to their live systems in that window [MN-ce4187].",
+    "citations": [
+     {
+      "source_id": "MN-ce4187",
+      "quote": "Code freeze: no changes to Marigold's live systems between 20 November and 1 December."
+     }
+    ]
+   },
+   "what did we decide about gift cards": {
+    "answer": "The team agreed to keep the legacy gift card system until Q2 and only read balances from the new store [SL-cfc4d2].",
+    "citations": [
+     {
+      "source_id": "SL-cfc4d2",
+      "quote": "We agreed to keep the legacy gift card system until Q2 and only read balances from the new store."
+     }
+    ]
+   }
+  }
+ }
+}

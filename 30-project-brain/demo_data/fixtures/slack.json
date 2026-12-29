@@ -1,0 +1,233 @@
+{
+ "me": "U0ADITYA",
+ "team_id": "TBRIGHT",
+ "workspace": "brightwork-demo",
+ "users": {
+  "U0ADITYA": {
+   "name": "Aditya",
+   "team": "TBRIGHT"
+  },
+  "USAM": {
+   "name": "Sam Okafor",
+   "team": "TBRIGHT"
+  },
+  "ULENA": {
+   "name": "Lena Fischer",
+   "team": "TBRIGHT"
+  },
+  "UJONAH": {
+   "name": "Jonah Reyes",
+   "team": "TBRIGHT"
+  },
+  "UPRIYA": {
+   "name": "Priya Shah",
+   "team": "TBRIGHT"
+  },
+  "UNOOR": {
+   "name": "Noor Haddad",
+   "team": "TBRIGHT"
+  },
+  "UINES": {
+   "name": "Ines Moreau",
+   "team": "TBRIGHT"
+  },
+  "URAJ": {
+   "name": "Raj Patel",
+   "team": "TKES",
+   "email": "raj.patel@kestrel-logistics.example"
+  },
+  "UMIA": {
+   "name": "Mia Chen",
+   "team": "TKES"
+  },
+  "UOWEN": {
+   "name": "Owen Brandt",
+   "team": "TKES"
+  },
+  "UANA": {
+   "name": "Ana Ruiz",
+   "team": "TMAR"
+  },
+  "UBEN": {
+   "name": "Ben Ortiz",
+   "team": "TMAR"
+  }
+ },
+ "channels": [
+  {
+   "id": "C0P0",
+   "name": "kestrel-delivery",
+   "is_im": false,
+   "messages": [
+    {
+     "type": "message",
+     "user": "U0ADITYA",
+     "ts": "1794320400.000000",
+     "text": "Recovery plan sent to Raj. Proposed go-live stays 27 November for FastFreight and NorthLine, BlueRoute follows on 11 December.",
+     "team": "TBRIGHT"
+    },
+    {
+     "type": "message",
+     "user": "UOWEN",
+     "ts": "1794215700.000000",
+     "text": "Security approved BlueRoute access in principle but they need a data processing addendum signed first.",
+     "team": "TKES"
+    },
+    {
+     "type": "message",
+     "user": "URAJ",
+     "ts": "1793873100.000000",
+     "text": "Still waiting on a written recovery plan. Our COO review is on Thursday.",
+     "team": "TKES"
+    },
+    {
+     "type": "message",
+     "user": "USAM",
+     "ts": "1793813400.000000",
+     "text": "Rate-limit queue merged. NorthLine sync is green on staging for 24 hours.",
+     "team": "TBRIGHT"
+    },
+    {
+     "type": "message",
+     "user": "UJONAH",
+     "ts": "1793189400.000000",
+     "text": "Regression pack for FastFreight passes. NorthLine pack blocked until the queue lands.",
+     "team": "TBRIGHT"
+    },
+    {
+     "type": "message",
+     "user": "URAJ",
+     "ts": "1793094600.000000",
+     "text": "The carrier sync is slipping again and we're concerned about the go-live date.",
+     "team": "TKES"
+    },
+    {
+     "type": "message",
+     "user": "USAM",
+     "ts": "1792509300.000000",
+     "text": "We decided to put a queue with backoff in front of NorthLine instead of asking them for a higher limit.",
+     "team": "TBRIGHT"
+    },
+    {
+     "type": "message",
+     "user": "UOWEN",
+     "ts": "1791974700.000000",
+     "text": "BlueRoute sandbox credentials are with our IT security team. Waiting on their approval.",
+     "team": "TKES"
+    },
+    {
+     "type": "message",
+     "user": "USAM",
+     "ts": "1791896400.000000",
+     "text": "NorthLine caps us at 60 requests a minute. During the evening peak we hit it within ten minutes.",
+     "team": "TBRIGHT"
+    },
+    {
+     "type": "message",
+     "user": "UMIA",
+     "ts": "1791278400.000000",
+     "text": "The shipment exceptions view is really clear, the ops team picked it up immediately.",
+     "team": "TKES"
+    },
+    {
+     "type": "message",
+     "user": "ULENA",
+     "ts": "1790700000.000000",
+     "text": "Exceptions view is on staging. Filters by depot and carrier, CSV export next.",
+     "team": "TBRIGHT"
+    },
+    {
+     "type": "message",
+     "user": "URAJ",
+     "ts": "1790075100.000000",
+     "text": "Agreed to push Parcelo to phase 2. Their API is not ready and we would rather go live with three carriers.",
+     "team": "TKES"
+    },
+    {
+     "type": "message",
+     "user": "UMIA",
+     "ts": "1789482600.000000",
+     "text": "Quick one: our depots call a shipment event that needs a human an exception. Same word in the UI please.",
+     "team": "TKES"
+    },
+    {
+     "type": "message",
+     "user": "USAM",
+     "ts": "1788948720.000000",
+     "text": "Kickoff notes are in the shared folder. We'll go with webhooks for FastFreight and NorthLine, polling only for BlueRoute.",
+     "team": "TBRIGHT"
+    }
+   ]
+  },
+  {
+   "id": "C0P1",
+   "name": "marigold-replatform",
+   "is_im": false,
+   "messages": [
+    {
+     "type": "message",
+     "user": "UPRIYA",
+     "ts": "1794231000.000000",
+     "text": "Content migration dry run done: 3,480 products moved, 41 failed on missing images.",
+     "team": "TBRIGHT"
+    },
+    {
+     "type": "message",
+     "user": "UANA",
+     "ts": "1793879100.000000",
+     "text": "The new returns flow tested really well with our customers.",
+     "team": "TMAR"
+    },
+    {
+     "type": "message",
+     "user": "UBEN",
+     "ts": "1793290200.000000",
+     "text": "Promo rules are more complex than we thought: stacking, member-only and bundle discounts.",
+     "team": "TMAR"
+    },
+    {
+     "type": "message",
+     "user": "UANA",
+     "ts": "1792665000.000000",
+     "text": "Let's go with hourly inventory updates. Ben confirmed the warehouse system can do it.",
+     "team": "TMAR"
+    },
+    {
+     "type": "message",
+     "user": "UINES",
+     "ts": "1792072800.000000",
+     "text": "Feed mapping found 212 SKUs with no size attribute. List is in MAR-231.",
+     "team": "TBRIGHT"
+    },
+    {
+     "type": "message",
+     "user": "UBEN",
+     "ts": "1791452400.000000",
+     "text": "The inventory feed export from our warehouse system only runs every four hours today.",
+     "team": "TMAR"
+    },
+    {
+     "type": "message",
+     "user": "UNOOR",
+     "ts": "1790854200.000000",
+     "text": "Returns portal designs are up for review. Three steps, no account needed.",
+     "team": "TBRIGHT"
+    },
+    {
+     "type": "message",
+     "user": "UPRIYA",
+     "ts": "1790176800.000000",
+     "text": "We agreed to keep the legacy gift card system until Q2 and only read balances from the new store.",
+     "team": "TBRIGHT"
+    },
+    {
+     "type": "message",
+     "user": "UANA",
+     "ts": "1789552800.000000",
+     "text": "Excited to get going. Reminder that our code freeze runs 20 November to 1 December for Black Friday.",
+     "team": "TMAR"
+    }
+   ]
+  }
+ ]
+}

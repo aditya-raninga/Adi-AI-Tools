@@ -33,5 +33,6 @@ Offline suites only (free, no API key). Each tool's own scorecard is in its `eva
 | 27-workshop-ai | 13/13 | 15/15 | - | - | - | 11/11 | 4/4 | 6/6 | **49/49** |
 | 28-deck-engine | 13/13 | 12/12 | - | - | - | 10/10 | 4/4 | 6/6 | **45/45** |
 | 29-team-pulse | 13/13 | 18/18 | - | - | 8/8 | 5/5 | 4/4 | 6/6 | **61/61** |
+| 30-project-brain | 13/13 | 13/13 | - | - | 7/7 | 6/6 | 4/4 | 6/6 | **55/55** |
 
-**1701/1701 checks passed across 29 tools.**
+**1756/1756 checks passed across 30 tools.**
